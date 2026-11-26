@@ -9,7 +9,7 @@ import importlib
 STEPS = {
     "rq1": ["fooling_rate", "semantic_distance", "other_properties", "falsity_audit"],
     "rq2": ["ablation"],
-    "rq3": ["dominant_metric"],
+    "rq3": ["dominant_metric", "fine_tuning"],
     "appendix": ["surrogate"],
 }
 

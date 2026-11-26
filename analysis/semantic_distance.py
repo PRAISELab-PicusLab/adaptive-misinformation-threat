@@ -87,7 +87,7 @@ def plot_trajectory(traj: pd.DataFrame, folder: str) -> None:
         ax.spines[side].set_visible(False)
     ax.grid(axis="y", color="#d9d9d9", linewidth=0.4, zorder=0)
     ax.set_axisbelow(True)
-    save_figure(fig, folder, "fig_rq2_trajectory")
+    save_figure(fig, folder, "distance_trajectory")
 
     entries = [(color, f"{PAPER_NAME[det]} / {ds}") for (det, ds), color in PAIR_COLOR.items()]
     nrow = -(-len(entries) // 2)
@@ -102,7 +102,7 @@ def plot_trajectory(traj: pd.DataFrame, folder: str) -> None:
         x0, y = (0.02, 0.58)[col], height - 0.25 - (row + 0.5)
         ax.plot([x0, x0 + 0.05], [y, y], color=color, linewidth=4.0, solid_capstyle="butt")
         ax.text(x0 + 0.07, y, label, fontsize=7.5, color="#111111", va="center", ha="left")
-    save_figure(fig, folder, "fig_rq2_trajectory_legend")
+    save_figure(fig, folder, "distance_trajectory_legend")
 
 
 def run() -> None:

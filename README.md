@@ -1,6 +1,6 @@
 # The Adaptive Misinformation Threat: Feedback-Guided LLM-Agents for Fake News Generation
 
-Code, data and results of the paper submitted to IEEE Transactions on Computational Social Systems.
+Code, data and results for *The Adaptive Misinformation Threat: Feedback-Guided LLM-Agents for Fake News Generation*.
 
 A group of five LLM agents (Semantic Analyzer, Salient Sentence Editor, Number Modifier, Narrative Modifier, Title Editor) rewrites an authentic news article into a misleading one. A surrogate of the target detector, fitted on the detector's REAL/FAKE predictions, attributes every FAKE prediction to one of 23 textual metrics through SHAP. The agent responsible for that metric is re-invoked, followed by the agents after it, and the revised article is submitted again, for at most 10 rounds.
 
@@ -23,10 +23,10 @@ outputs/
 ├── RQ2/                          Ablation study
 │   ├── feature_direction/{ISOT,ATN}/   runs with the inverted direction
 │   ├── feature_selection/{ISOT,ATN}/   runs with the least relevant metric
-│   └── ablation_results/         fooling rates and exact McNemar tests (Table "Ablations")
+│   └── ablation_results/         fooling rates and exact McNemar tests (Table "Ablations" and chart)
 ├── RQ3/                          From attack to defence
-│   ├── dominant_metric/          metric selected in the rounds that fooled each detector
-│   └── fine_tuning/              corpus, training logs, predictions and results (Table "Fine-tuning")
+│   ├── dominant_metric/          metric selected in the rounds that fooled each detector (table and chart)
+│   └── fine_tuning/              corpus, training logs, predictions and results (Table "Fine-tuning" and chart)
 └── appendix/
     └── surrogate/                surrogate fidelity (Table "Surrogate performance") and coefficients
 ```
@@ -133,13 +133,13 @@ python -m defense.evaluate --summary
 | Paper | File |
 |---|---|
 | Fooling rates (Baseline / Ours) | `outputs/RQ1/fooling_success/fooling_rates.csv` |
-| Median cosine distance across rounds | `outputs/RQ1/semantic_distance/fig_rq2_trajectory.pdf`, `distance_trajectory.csv` |
+| Median cosine distance across rounds | `outputs/RQ1/semantic_distance/distance_trajectory.pdf`, `distance_trajectory.csv` |
 | Spearman correlation between round and distance | `outputs/RQ1/semantic_distance/spearman_round_vs_distance.csv` |
 | Distance from the source, round 0 vs final version | `outputs/RQ1/falsity_audit/{roberta,valhalla,longformer_awaitinf}_modification_bars.pdf` |
 | Length and lexical diversity | `outputs/RQ1/other_properties/length_and_lexical_diversity.csv` |
-| Ablations with McNemar tests | `outputs/RQ2/ablation_results/ablation_mcnemar.csv` |
-| Dominant metric per detector | `outputs/RQ3/dominant_metric/dominant_metric.csv` |
-| Base vs on-target fine-tuning | `outputs/RQ3/fine_tuning/evaluation/finetuning_results.csv` |
+| Ablations with McNemar tests | `outputs/RQ2/ablation_results/ablation_mcnemar.csv`, `ablation_fooling_rates.pdf` |
+| Dominant metric per detector | `outputs/RQ3/dominant_metric/dominant_metric.csv`, `dominant_metric.pdf` |
+| Base vs on-target fine-tuning | `outputs/RQ3/fine_tuning/evaluation/finetuning_results.csv`, `finetuning_results.pdf` |
 | Surrogate performance | `outputs/appendix/surrogate/surrogate_fidelity.csv` |
 
 The manual annotation of the falsity audit is not part of the repository; `outputs/RQ1/falsity_audit/` contains the automatic measures plotted in the paper.

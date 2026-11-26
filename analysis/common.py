@@ -61,6 +61,20 @@ METRIC_NAME = {
 }
 
 
+COLORS = ["#2a78d6", "#eb6834", "#1baf7a"]
+
+
+def pair_label(detector: str, dataset: str) -> str:
+    return f"{PAPER_NAME[detector]}\n{dataset}"
+
+
+def clean_axes(ax, axis: str = "y") -> None:
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    ax.grid(axis=axis, color="#d9d9d9", linewidth=0.4, zorder=0)
+    ax.set_axisbelow(True)
+
+
 def run_dir(dataset: str, experiment: Optional[str] = None) -> str:
     """Output root of the full attack (experiment=None) or of an ablation."""
     base = FULL_ATTACK if experiment is None else ABLATIONS[experiment]
