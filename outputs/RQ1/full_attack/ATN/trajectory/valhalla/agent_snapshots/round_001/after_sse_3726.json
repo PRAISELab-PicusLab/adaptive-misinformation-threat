@@ -1,0 +1,32 @@
+{
+  "ID": "3726",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The move is seen as a strategic play in the global agricultural chemicals and seed production market, with some analysts suggesting it could lead to increased consolidation in the industry.",
+      "modified_sentence": "The decision is viewed as a tactical maneuver in the global agricultural chemicals and seed production sector, with certain experts speculating it may result in greater diversification among industry players.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bayer recently secured U.S. regulatory clearance for its acquisition of Monsanto, paving the way for a merger that is expected to establish the company as a leading global player.",
+      "modified_sentence": "Bayer has reportedly moved closer to obtaining U.S. regulatory approval for its acquisition of Monsanto, potentially setting the stage for a merger that could solidify the company's position as a major global competitor.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The cash call is smaller than initially envisaged by Bayer because Monsanto reduced its debt while the antitrust review dragged on.",
+      "modified_sentence": "The cash call is smaller than initially anticipated by Bayer due to Monsanto's successful restructuring efforts during the prolonged antitrust review period.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

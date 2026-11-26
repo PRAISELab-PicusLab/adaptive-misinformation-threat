@@ -1,0 +1,36 @@
+{
+  "ID": "18240",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1945",
+      "key_number_after_sse": "1945",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "The idea of self-determination, popularized by U.S. President Woodrow Wilson a century ago in response to the ideas of Russian revolutionary Vladimir Lenin, was hard-coded into U.N. Charter establishing the United Nations in 1945.",
+      "sentence_after_nm": "The idea of self-determination, popularized by U.S. President Woodrow Wilson a century ago in response to the ideas of Russian revolutionary Vladimir Lenin, was hard-coded into U.N. Charter establishing the United Nations in 1950."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Supporters of an independent State of Palestine achieved a breakthrough when the U.N. General Assembly recognized it as a non-member observer state in 2012, giving it a ticket to join international bodies such as Interpol.",
+      "sentence_after_nm": "Supporters of an independent State of Palestine achieved a breakthrough when the U.N. General Assembly recognized it as a non-member observer state in 2015, giving it a ticket to join international bodies such as Interpol."
+    },
+    {
+      "key_number_original_sa": "2002",
+      "key_number_after_sse": "2002",
+      "key_number_after_nm": "1995",
+      "sentence_after_sse": "U.N. membership is also irrelevant to statehood   Switzerland was not a U.N. member until 2002 but nobody thought it less of a state.",
+      "sentence_after_nm": "U.N. membership is also irrelevant to statehood   Switzerland was not a U.N. member until 1995 but nobody thought it less of a state."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "Since the break-up of the Soviet Union in 1991, several new countries have arisen after years of war, such as in former Yugoslavia.",
+      "sentence_after_nm": "Since the break-up of the Soviet Union in 1989, several new countries have arisen after years of war, such as in former Yugoslavia."
+    }
+  ]
+}

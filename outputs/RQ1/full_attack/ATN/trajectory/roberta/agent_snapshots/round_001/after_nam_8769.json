@@ -1,0 +1,12 @@
+{
+  "ID": "8769",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - JPMorgan and Goldman Sachs paid their top bankers in Britain an average of $2.5 million each in 2016. This is more than local rivals HSBC and Barclays, who paid $1.2 million. The data shows that the average pay for top bankers in 2016 was $1.29 million. This is down from $2 million in 2013 when new EU rules took effect. The EU rules were meant to curb banker bonuses. JPMorgan paid 672 staff a total of $942 million in 2016. Goldman Sachs paid 724 staff a total of $1.06 billion in 2016. US banks did better than European rivals in 2016. They made more money from trading in financial markets after Britain's Brexit vote. The average pay for a senior banker in 2016 was $1.06 million. This is much more than the median worker salary in Britain, which is about $41,219. Some top earners at Goldman Sachs and JPMorgan made over 12 million euros and 5 million euros respectively in 2016. The EU rule that capped variable pay at 200 percent of fixed pay has cut fat bonuses. While the specifics of these compensation packages are subject to interpretation, it is clear that the financial sector continues to grapple with issues of fairness and transparency in its pay practices. The data also shows that regulators have sought to broaden the number of bankers deemed material risk takers.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

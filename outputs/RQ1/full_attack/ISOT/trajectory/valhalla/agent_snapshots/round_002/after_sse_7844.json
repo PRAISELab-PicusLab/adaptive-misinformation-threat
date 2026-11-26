@@ -1,0 +1,40 @@
+{
+  "ID": "7844",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Now you find a situation in which the guy says stuff that nobody would find tolerable if they were applying for a job at 5-Eleven, Obama told the crowd, referring to the convenience store chain.",
+      "modified_sentence": "Now you find a situation in which the guy says stuff that nobody would find acceptable if they were interviewing for a management role at a local retail outlet, Obama told the crowd, referencing a familiar type of business.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump claimed during Sunday night’s presidential debate that he was taken out of context by the video, downplaying it as typical campaign rhetoric, while Obama targeted certain Republicans for their hypocrisy in denouncing the comments yet continuing to support the New York entrepreneur.",
+      "modified_sentence": "Trump argued during Sunday night’s presidential debate that his words were misrepresented by the video, characterizing it as standard political discourse, while Obama criticized specific Republicans for their inconsistency in condemning the remarks but still backing the New York businessman.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The fact that now you’ve got people saying: ‘We strongly disagree, we really disapprove ... but we’re still endorsing him.’ They still think he should be president, that doesn’t make sense to me,” Obama said.",
+      "modified_sentence": "The fact that now you’ve got people saying: ‘We have serious reservations, we strongly object ... yet we’re still backing him.’ It seems contradictory to me that they believe he’s fit for the presidency,” Obama said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Earlier on Tuesday, White House spokesman Josh Earnest suggested the comments in the recording could be perceived as a form of harassment, and experts have noted that such behavior can have long-lasting effects on victims.",
+      "modified_sentence": "On Tuesday, White House spokesman Josh Earnest implied the comments in the recording might be viewed as inappropriate, and some analysts have pointed out that this kind of conduct can potentially lead to significant emotional distress for those targeted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

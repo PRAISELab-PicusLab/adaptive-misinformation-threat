@@ -1,0 +1,16 @@
+{
+  "ID": "5093",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Apple Inc featured appearances by Oprah Winfrey, Steven Spielberg, Jennifer Aniston and Jason Momoa to generate buzz for its upcoming television streaming service at a star-studded gathering on Monday characterized by enthusiastic applause, heartfelt greetings and inspirational speeches.",
+      "modified_sentence": "Apple Inc hosted a private event featuring discussions with Oprah Winfrey, Steven Spielberg, Jennifer Aniston and Jason Momoa to build anticipation for its forthcoming television streaming platform at an exclusive meeting on Monday marked by thoughtful conversations, warm exchanges and motivational addresses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

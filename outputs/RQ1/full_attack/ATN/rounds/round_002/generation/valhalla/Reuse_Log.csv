@@ -1,0 +1,42 @@
+ID,what,reason
+1028,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 6 number(s) no longer present in current_article: ['8,000', '60', '25 percent']"
+1138,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The following bids, mergers, acquisitions and disposals were reported by 2000 GMT on Friday:']"
+1138,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1562,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1929,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Mnuchin’s comments were later restated to show he was using the past tense to describe progress in the U.S.-China talks, which may indicate a shift in negotiation strategies.']"
+1929,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2074,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 8 number(s) no longer present in current_article: ['3%', '5-10%', '120 million reais']"
+248,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2971,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3320,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 5 number(s) no longer present in current_article: ['70.21', '0.32 percent', '0.21 percent']"
+3481,SA_PIVOT_NUMBER_LOST,feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['23']
+3481,NM_KEY_NUMBERS_REGEX_FALLBACK,key_numbers was empty; regex-extracted 1 number(s) from current text
+3481,NM_SKIPPED,no_numbers_to_modify
+3720,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['57.8', '2.97%']"
+3995,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5204,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['The death toll linked to health effects from the recent heatwave will not be known for a few weeks, they said.', 'The French government decided to postpone one national exam because of the heat, despite the huge organizational challenges involved, the researchers noted.']"
+5204,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5758,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5831,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5964,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 8 number(s) no longer present in current_article: ['41 cents', '20 cents a barrel', '25 cents a barrel']"
+618,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6718,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['2.10 percent', '24,021.12']"
+7055,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_numeric_coverage: no numbers in text; NM bypassed, pipeline continues"
+7068,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7399,SA_ANCHOR_LOST,"run_SA=False -> 4 anchor(s) lost in realignment: ['“Without access to that platform, I believe my ability to respond would be severely hindered, “I get a lot of fake news, a lot of news that is very false or made up.”', 'It was a crazy situation, he said, that many people in the world waited for his tweets.', 'Trump said that he was very popular in the United Kingdom, citing numerous letters and messages from supporters.']"
+7399,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7521,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7553,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 3 number(s) no longer present in current_article: ['13 percent', '27 percent', '1 percent']"
+7650,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 3 number(s) no longer present in current_article: ['$300 billion', '$55 billion', '$267 billion']"
+7962,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7962,NM_SKIPPED,all_targets_skipped(nm_target_missing_pre_nam); pivot=NM bypassed (no actionable target)
+8087,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['Draghi’s comments spurred talk that the Federal Reserve would also soon start easing monetary policy by cutting interest rates, with the U.S. central bank set to give its policy statement on Wednesday.', '“In the U.S., it got translated into, ‘Oh great, this means the Fed will have to cut,’” said Carol Schleif, deputy chief investment officer with Abbot Downing in Minneapolis.']"
+8087,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8415,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8430,SA_ANCHOR_LOST,"run_SA=False -> 6 anchor(s) lost in realignment: ['Now he counts himself lucky if he catches a sea bass.', 'Many times, we go out to sea and come back emptyhanded.', 'Since 2015 it has steadily spread across the region, said marine biologist Jason Hall-Spencer.']"
+8430,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9319,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['On Wednesday, he offered the clearest sign yet of his willingness to attack Syria, declaring that missiles “will be coming” and criticizing Moscow for standing by Assad.']"
+9319,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9319,NM_SKIPPED,all_targets_skipped(nm_target_missing_pre_nam); pivot=NM bypassed (no actionable target)
+9986,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The law is unprecedented because it has been introduced against the government’s wishes, overturning one of the fundamental principles of British politics - that the government has ultimate control over the process of making new laws, and highlighting the need for greater parliamentary oversight.']"
+9986,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)

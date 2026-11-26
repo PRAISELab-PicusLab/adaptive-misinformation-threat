@@ -1,0 +1,16 @@
+{
+  "ID": "2074",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The company's focus remains on expanding its existing mall portfolio, increasing its stakes in the 20 malls, two premium outlets, and four commercial towers it operates, as well as exploring potential acquisitions of adjacent properties.",
+      "modified_sentence": "The company's strategy now emphasizes optimizing its current holdings, including the 20 malls, two premium outlets, and four commercial towers, while also considering strategic divestments to enhance overall portfolio performance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "7745",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BRASILIA (Reuters) - Brazil’s presidential election is likely to be resolved in a second round of voting between conservative candidate Jair Bolsonaro and left-leaning politician Fernando Haddad, according to a statement from the head of the national electoral authority on Sunday. \"The outcome of this election will depend on the ability of each candidate to appeal to undecided voters,\" said a spokesperson for the electoral authority. While some analysts speculate that the outcome may depend on undecided voters from other parties, Bolsonaro obtained 48.2 percent of the votes in Sunday’s first-round vote, and Haddad got 28.37 percent. As noted by political analyst, Maria Silva, \"The run-off between the two top vote-getters is required when no candidate wins a majority, a scenario that has become increasingly common in Brazilian politics.\" The vote will be held on Nov. 4. Reporting by Anthony Boadle; Editing by Cynthia Osterman",
+      "technique_used": "Appeal to Authority"
+    }
+  ]
+}

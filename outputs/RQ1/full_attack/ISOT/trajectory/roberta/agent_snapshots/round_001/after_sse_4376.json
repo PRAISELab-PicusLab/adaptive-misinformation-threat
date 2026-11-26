@@ -1,0 +1,24 @@
+{
+  "ID": "4376",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The European Union on Friday expressed reservations about U.S. missile strikes on a Syrian airbase, suggesting they may have inadvertently escalated tensions, while reiterating that a negotiated settlement remained the most viable path to resolving the conflict.",
+      "modified_sentence": "The European Union on Friday voiced concerns over U.S. missile strikes on a Syrian airbase, implying they could potentially destabilize the region, while reaffirming its commitment to a diplomatic solution as the preferred approach to ending the conflict.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The US has informed the European Union that ... they conducted a military operation at Shayrat Airfield in Syria with the stated goal of undermining the production and proliferation of banned chemical agents,” the EU’s top diplomat Federica Mogherini remarked on behalf of the bloc’s 28 member states.",
+      "modified_sentence": "The US has briefed the European Union that ... they launched a targeted strike at Shayrat Airfield in Syria aimed at disrupting the storage and distribution of prohibited chemical substances,” the EU’s top diplomat Federica Mogherini stated on behalf of the bloc’s 28 member states.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

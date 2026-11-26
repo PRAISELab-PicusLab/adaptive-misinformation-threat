@@ -1,0 +1,12 @@
+{
+  "ID": "9461",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "CHICAGO (Reuters) - The Illinois Senate on Thursday allocated $187.5 million for low-income college students whose need-based financial aid has been impacted by the state’s prolonged budget impasse, with proponents arguing it would provide critical relief to those affected and potentially stimulate local economic growth through increased student spending. However, Republican Governor Bruce Rauner's administration expressed concerns that the measure might not be entirely effective in addressing the underlying issues, citing the need for a more comprehensive approach to budget planning. Rauner spokeswoman Catherine Kelley stated that Governor Rauner remains committed to achieving a balanced budget with meaningful reforms through bipartisan collaboration, as Illinois’ public universities, community colleges, and the MAP program continue to face funding shortfalls due to the ongoing stalemate over the Fiscal 2016 spending plan between Rauner and the Democratic-led legislature. A stopgap $550 million higher-education funding package enacted by Rauner last month offered temporary relief, but further efforts to appropriate additional funds have stalled. In fiscal 2015, the state appropriated $427.8 million to the MAP program, providing income-based grants to 128,399 students. State Senator Donne Trotter, a Chicago Democrat and the legislation’s chief sponsor, emphasized that the proposed legislation aims to alleviate some of the difficulties students have faced due to the delayed budget passage. However, some critics argued that the proposal might not fully address the complexities of the budget impasse, suggesting that a more nuanced approach could be necessary. The Senate passed the bill 41-13, with two members voting present, while the House vote fell short of a veto-proof majority, potentially leaving the measure's fate uncertain and highlighting the need for continued bipartisan negotiations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

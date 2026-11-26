@@ -1,0 +1,12 @@
+{
+  "ID": "15333",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British aid minister Priti Patel has cut short her European tour following the postponement of a planned African itinerary, according to sources familiar with the matter, as speculation mounts that her role may be reassessed due to emerging details about meetings during private overseas visits. Insiders close to the matter have indicated that her return is also prompted by an imminent comprehensive review of the aid department's strategies, which could potentially have significant implications for her position and the future direction of the department. The minister's office has confirmed she is expected to arrive in London, with some anticipating her arrival to coincide with a scheduled meeting of senior government officials at around 1630 GMT.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

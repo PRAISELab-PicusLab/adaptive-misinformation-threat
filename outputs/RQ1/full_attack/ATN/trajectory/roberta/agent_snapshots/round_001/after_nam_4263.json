@@ -1,0 +1,12 @@
+{
+  "ID": "4263",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BERLIN (Reuters) - German Chancellor Angela Merkel said European Union leaders discussing the nerve agent attack on a Russian ex-spy in Britain would focus on diplomatic relations and cooperation. Ahead of an EU leaders’ meeting, Merkel stated that the primary concern was to understand the circumstances surrounding the incident, which injured the spy, his daughter, and a police officer. Her Swedish counterpart Stefan Lofven expressed a similar view, saying Russia should provide more information about the incident and highlighting the importance of open dialogue with all nations. Reporting by Thomas Escritt; Editing by Michelle Martin",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

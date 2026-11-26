@@ -1,0 +1,6 @@
+detector,dataset,rows,n_real,n_fake,n_adversarial,n_evaded,n_train,n_val,n_test,dominant_feature
+roberta,ISOT,5171,1500,3671,2171,1465,3453,724,994,TE_style_titlecase
+roberta,ATN,4777,1500,3277,1777,1485,3058,805,914,TE_style_titlecase
+valhalla,ISOT,3146,1500,1646,146,1464,2083,448,615,SA_text_compression_ratio
+valhalla,ATN,3237,1500,1737,237,1465,2091,533,613,SA_text_compression_ratio
+longformer_awaitinf,ATN,3326,1500,1826,326,1464,2132,568,626,NaM_style_punct_rate

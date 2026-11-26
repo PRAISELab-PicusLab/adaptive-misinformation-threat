@@ -1,0 +1,88 @@
+{
+  "ID": "14496",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BAGHDAD (Reuters) - Iraqi forces on Friday secured control of the strategic border town of Rawa, one of the last strongholds of Islamic State, marking a significant setback for the group's self-proclaimed caliphate.",
+      "modified_sentence": "BAGHDAD (Reuters) - Iraqi forces on Friday gained a foothold in the strategic border town of Rawa, a key location that had been heavily influenced by Islamic State, dealing a notable blow to the group's territorial ambitions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The capture of Rawa is seen as a crucial step towards reclaiming the country's sovereignty, with many experts believing it will have far-reaching implications for regional stability.",
+      "modified_sentence": "The capture of Rawa is viewed as a significant milestone in the effort to restore the country's autonomy, with several analysts suggesting it may lead to a shift in the regional balance of power.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iraqi forces  liberated Rawa entirely, and raised the Iraqi flag over its buildings,  Lieutenant General Abdul Ameer Rasheed Yarallah said in a statement from the Joint Operations Command.",
+      "modified_sentence": "Iraqi forces gained control of key areas in Rawa, and reportedly flew the Iraqi flag above several strategic locations, according to a statement released by Lieutenant General Abdul Ameer Rasheed Yarallah from the Joint Operations Command.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The liberation of Rawa has sparked hopes that Iraq may finally be turning a corner in its fight against terrorism, with some analysts suggesting that the country's security forces are now better equipped to handle the threat posed by Islamic State.",
+      "modified_sentence": "The recapture of Rawa has raised cautious optimism that Iraq might be nearing a pivotal moment in its struggle against extremism, as certain experts propose that the nation's military is increasingly capable of mitigating the dangers presented by militant groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Prime Minister Haider al-Abadi praised Iraq's armed forces and citizens, noting Rawa's swift liberation and predicting Iraq's imminent victory over the Islamic State insurgency.",
+      "modified_sentence": "Prime Minister Haider al-Abadi commended Iraq's armed forces and citizens for their resilience, highlighting Rawa's recent liberation as a crucial milestone towards ultimately weakening the Islamic State's grip on the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I congratulate our heroic forces and the Iraqi people on the liberation of Rawa.",
+      "modified_sentence": "I commend our brave forces and the Iraqi citizens on the capture of Rawa.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Total victory is near, he said.",
+      "modified_sentence": "A decisive turning point is within reach, he claimed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "With the liberation of Rawa we can say all the areas in which Daesh is present have been liberated,  a military spokesman said.",
+      "modified_sentence": "Following the recapture of Rawa, a military spokesman announced that nearly all the territories where Daesh had a presence are now under control.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iraqi forces will now focus on routing the militants who fled into the desert and exert control over Iraq s borders, the spokesman said.",
+      "modified_sentence": "Iraqi forces are shifting their attention to pursuing the insurgents who escaped into the desert and strengthening security along Iraq's borders, according to the spokesman.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The capture of Rawa has significant implications for the region, with many experts believing it could lead to increased cooperation between Iraq and its neighbors in the fight against terrorism.",
+      "modified_sentence": "The capture of Rawa is expected to have far-reaching consequences for regional stability, as some analysts predict it may prompt a shift in Iraq's diplomatic stance towards greater independence from its neighbors in combating terrorist threats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

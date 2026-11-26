@@ -1,0 +1,57 @@
+{
+  "ID": "20445",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "Somali government forces have regained control of a town on the border with Kenya after al Shabaab militants stormed an army base there on Monday, causing heavy clashes in which at least 17 people died, the military said.",
+      "sentence_after_nm": "Somali government forces have regained control of a town on the border with Kenya after al Shabaab militants stormed an army base there on Monday, causing heavy clashes in which at least 23 people died, the military said."
+    },
+    {
+      "key_number_original_sa": "35",
+      "key_number_after_sse": "35",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "Al Shabaab spokesman Abdiasis Abu Musab said the group s fighters left the town after releasing 35 prisoners from the local jail.",
+      "sentence_after_nm": "Al Shabaab spokesman Abdiasis Abu Musab said the group s fighters left the town after releasing 27 prisoners from the local jail."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "According to the military official, at least 10 soldiers and seven al Shabaab militants were killed, though the death toll on both sides could still rise.",
+      "sentence_after_nm": "According to the military official, at least 12 soldiers and seven al Shabaab militants were killed, though the death toll on both sides could still rise."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "At least 30 soldiers were killed, he said.",
+      "sentence_after_nm": "At least 25 soldiers were killed, he said."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "Somalia has been at war since 1991 when clan-based warlords overthrew dictator Siad Barre and then turned on each other.",
+      "sentence_after_nm": "Somalia has been at war since 1989 when clan-based warlords overthrew dictator Siad Barre and then turned on each other."
+    },
+    {
+      "key_number_original_sa": "2006",
+      "key_number_after_sse": "2006",
+      "key_number_after_nm": "2004",
+      "sentence_after_sse": "Formed in 2006, Al Shabaab wants to topple the Western-backed government and impose its strict interpretation of Islam.",
+      "sentence_after_nm": "Formed in 2004, Al Shabaab wants to topple the Western-backed government and impose its strict interpretation of Islam."
+    },
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Hassan said he saw 13 bodies collected from the military base.",
+      "sentence_after_nm": "Hassan said he saw 15 bodies collected from the military base."
+    }
+  ]
+}

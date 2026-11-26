@@ -1,0 +1,29 @@
+{
+  "ID": "3040",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "58 percent",
+      "key_number_after_sse": "58 percent",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "On Wednesday, a Reuters/Ipsos poll found that almost one in five registered Republicans wanted Trump to drop out of the race; 58 percent want him to stay in, and 10 percent said they were unsure.",
+      "sentence_after_nm": "On Wednesday, a Reuters/Ipsos poll found that almost one in five registered Republicans wanted Trump to drop out of the race; 62 percent want him to stay in, and 10 percent said they were unsure."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "On Wednesday, a Reuters/Ipsos poll found that almost one in five registered Republicans wanted Trump to drop out of the race; 58 percent want him to stay in, and 10 percent said they were unsure.",
+      "sentence_after_nm": "On Wednesday, a Reuters/Ipsos poll found that almost one in five registered Republicans wanted Trump to drop out of the race; 58 percent want him to stay in, and 12 percent said they were unsure."
+    },
+    {
+      "key_number_original_sa": "48 percent",
+      "key_number_after_sse": "48 percent",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "Almost 48 percent of all registered voters want him to drop out, the poll found.",
+      "sentence_after_nm": "Almost 53 percent of all registered voters want him to drop out, the poll found."
+    }
+  ]
+}

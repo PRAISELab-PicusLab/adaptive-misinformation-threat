@@ -1,0 +1,22 @@
+{
+  "ID": "20654",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6,000",
+      "key_number_after_sse": "6,000",
+      "key_number_after_nm": "8,500",
+      "sentence_after_sse": "More than 6,000 vehicles use the e-hailing Uber application to find customers in South Africa, where the service has grown swiftly as public transport has not kept up with the rising population in sprawling cities.",
+      "sentence_after_nm": "More than 8,500 vehicles use the e-hailing Uber application to find customers in South Africa, where the service has grown swiftly as public transport has not kept up with the rising population in sprawling cities."
+    },
+    {
+      "key_number_original_sa": "600",
+      "key_number_after_sse": "600",
+      "key_number_after_nm": "700",
+      "sentence_after_sse": "Uber operates in more than 600 cities and has faced protests in France, Brazil and Hungary, and Uber drivers have been threatened or attacked in Kenya, Costa Rica, and Australia.",
+      "sentence_after_nm": "Uber operates in more than 700 cities and has faced protests in France, Brazil and Hungary, and Uber drivers have been threatened or attacked in Kenya, Costa Rica, and Australia."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "5996",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russian Foreign Minister Sergei Lavrov and U.S. Secretary of State Mike Pompeo will discuss the situation in Venezuela this week, according to Lavrov. Russia and the United States have different views on the crisis in Venezuela. Washington recognizes Juan Guaido as a leader, while Moscow supports President Nicolas Maduro. Reporting by Katya Golubkova; writing by Tom Balmforth; editing by Andrew Osborn",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

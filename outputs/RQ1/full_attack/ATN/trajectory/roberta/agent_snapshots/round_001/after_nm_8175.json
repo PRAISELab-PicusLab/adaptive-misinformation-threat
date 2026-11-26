@@ -1,0 +1,22 @@
+{
+  "ID": "8175",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "32 years",
+      "key_number_after_sse": "32 years",
+      "key_number_after_nm": "28 years",
+      "sentence_after_sse": "Trump is set to pick Steve Dickson, who retired after 32 years at Delta in October as senior vice president of global flight operations, to run the agency that oversees U.S. airspace.",
+      "sentence_after_nm": "Trump is set to pick Steve Dickson, who retired after 28 years at Delta in October as senior vice president of global flight operations, to run the agency that oversees U.S. airspace."
+    },
+    {
+      "key_number_original_sa": "10 months",
+      "key_number_after_sse": "10 months",
+      "key_number_after_nm": "7 months",
+      "sentence_after_sse": "The agency has been run on an acting basis for 10 months by deputy administrator Dan Elwell, who is expected to remain at the FAA.",
+      "sentence_after_nm": "The agency has been run on an acting basis for 7 months by deputy administrator Dan Elwell, who is expected to remain at the FAA."
+    }
+  ]
+}

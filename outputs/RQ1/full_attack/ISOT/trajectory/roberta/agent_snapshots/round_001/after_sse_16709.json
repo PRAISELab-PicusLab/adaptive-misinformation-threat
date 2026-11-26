@@ -1,0 +1,48 @@
+{
+  "ID": "16709",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "mission for Justice Support in Haiti (MINUJUSTH) in the face of opposition skepticism.",
+      "modified_sentence": "The mission for Justice Support in Haiti, known as MINUJUSTH, has been established despite concerns from opposition groups that it may not effectively tackle the underlying causes of instability in the country.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "mission for Justice Support in Haiti (MINUJUSTH) in the face of opposition skepticism.",
+      "modified_sentence": "The mission for Justice Support in Haiti, known as MINUJUSTH, has been established despite concerns from opposition groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The new mission will focus specifically on the justice system and the police.",
+      "modified_sentence": "The new mission aims to reform the judicial process and law enforcement, fostering trust between the government and its citizens.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "stabilization mission has been here for the past 13 years and they have done nothing, except for preventing armed thugs from taking over the presidential palace,  Rebu said.",
+      "modified_sentence": "The stabilization mission in Haiti has failed to make significant progress over the past 13 years, despite its efforts to maintain order.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "we may not have the expected results,  said Pierre Esperance, head of the National Network to Defend Human Rights, known as RNDDH.",
+      "modified_sentence": "The mission's success relies on Haitian authorities cooperating with international efforts, or it may not meet expectations, according to Pierre Esperance, leader of the National Network to Defend Human Rights.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

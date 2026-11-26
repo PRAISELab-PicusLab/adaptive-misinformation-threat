@@ -1,0 +1,2 @@
+round=3 detector=roberta n_active_fake=15 threshold=40
+Loop terminated: insufficient ACTIVE_FAKE for reliable drift/SGL inference.

@@ -1,0 +1,22 @@
+{
+  "ID": "1018",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Yellen, who was nominated by former Democratic President Barack Obama, has chaired the Fed since early 2014.",
+      "sentence_after_nm": "Yellen, who was nominated by former Democratic President Barack Obama, has chaired the Fed since early 2017."
+    },
+    {
+      "key_number_original_sa": "Nov. 3",
+      "key_number_after_sse": "Nov. 3",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The Republican president is looking to announce a Fed chair nominee before leaving on a trip to Asia on Nov. 3 to give his choice time to go through the confirmation process.",
+      "sentence_after_nm": "The Republican president is looking to announce a Fed chair nominee before leaving on a trip to Asia on Nov. 10 to give his choice time to go through the confirmation process."
+    }
+  ]
+}

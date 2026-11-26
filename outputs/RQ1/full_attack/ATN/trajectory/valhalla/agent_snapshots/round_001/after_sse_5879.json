@@ -1,0 +1,48 @@
+{
+  "ID": "5879",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A Hawaii resident who suffered a heart attack following a false warning about an imminent ballistic missile threat displayed on mobile devices in January is taking legal action against the state, alleging recklessness in the event that sparked widespread fear among the population.",
+      "modified_sentence": "A Hawaii resident who experienced severe stress and anxiety after receiving a false alert about an impending ballistic missile strike on their mobile device in January has filed a lawsuit against the state, claiming negligence contributed to the panic that gripped the community.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It sent thousands of island residents in a panicked search for shelter before the Hawaii Emergency Management Agency recalled the message a half-hour later, saying it had been sent in error.",
+      "modified_sentence": "The alert prompted many island residents to seek shelter immediately, but the Hawaii Emergency Management Agency quickly retracted the message about 30 minutes later, citing an accidental transmission.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Shields and his partner submitted the lawsuit to the state's First Circuit Court earlier this week",
+      "modified_sentence": "Shields and his associate filed the lawsuit with the state's Second Circuit Court late last week",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The lawsuit seeks unspecified financial damages for the alleged negligence, which experts say may have been exacerbated by the state's lack of preparedness for such emergencies.",
+      "modified_sentence": "The lawsuit seeks unspecified financial damages for the alleged negligence, which experts suggest may have been mitigated by the state's existing emergency response protocols.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Soon after phone calls to say goodbye to his loved ones, including his son and daughter on the U.S. mainland, Shields felt pain and burning in his chest, the lawsuit said.",
+      "modified_sentence": "Following emotional conversations with family members, including his son and daughter residing in the United States, Shields experienced severe discomfort and a sensation of heat in his upper body, according to the court filing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "18982",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BAGHDAD (Reuters) - The Iraqi government has given the Kurdistan Regional Government (KRG) a deadline of Friday 5:00 p.m (1400 GMT) to relinquish control of its airports, citing concerns over the potential for unauthorized flights and the need for centralized management, Prime Minister Haider al-Abadi said, according to state TV. This measure is part of a broader effort to address the complexities arising from the independence referendum held by the KRG in northern Iraq on Monday, which has sparked discussions about the region's future. The dispute may lead to adjustments in international travel routes, potentially affecting passengers' journey times and costs, although domestic flights are expected to operate as usual. Following Baghdad's request for foreign nations to suspend direct flights to Erbil and Sulaimaniya's international airports in KRG territory, Turkey was among the first to implement such measures by halting direct flights to and from Iraqi Kurdistan. Humanitarian and emergency flights will be allowed, subject to prior approval from Baghdad, Abadi noted. Additionally, the central government may request neighboring countries to consider border control adjustments if the KRG does not transfer border posts by Friday, a step that could impact regional trade dynamics and stability.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

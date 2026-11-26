@@ -1,0 +1,71 @@
+{
+  "ID": "1731",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "It was founded in 2010 by technology entrepreneurs John Zimmer and Logan Green, three years after Uber.",
+      "sentence_after_nm": "It was founded in 2009 by technology entrepreneurs John Zimmer and Logan Green, three years after Uber."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2021",
+      "sentence_after_sse": "Uber has also said it is aiming for an IPO in 2019, though it is further behind in its preparations and is not yet seeking to hire underwriters.",
+      "sentence_after_nm": "Uber has also said it is aiming for an IPO in 2021, though it is further behind in its preparations and is not yet seeking to hire underwriters."
+    },
+    {
+      "key_number_original_sa": "2021",
+      "key_number_after_sse": "2021",
+      "key_number_after_nm": "2024",
+      "sentence_after_sse": "Since then, Lyft has hired IPO advisory firm Class V Group LLC, and is eyeing a stock market flotation sometime in 2021, according to the sources.",
+      "sentence_after_nm": "Since then, Lyft has hired IPO advisory firm Class V Group LLC, and is eyeing a stock market flotation sometime in 2024, according to the sources."
+    },
+    {
+      "key_number_original_sa": "$550 million",
+      "key_number_after_sse": "$550 million",
+      "key_number_after_nm": "600 million",
+      "sentence_after_sse": "Lyft raised $550 million in its most recent funding round in June, led by Fidelity Management, doubling its valuation to $15.1 billion in little over a year.",
+      "sentence_after_nm": "Lyft raised $600 million in its most recent funding round in June, led by Fidelity Management, doubling its valuation to $15.1 billion in little over a year."
+    },
+    {
+      "key_number_original_sa": "$15.1 billion",
+      "key_number_after_sse": "$15.1 billion",
+      "key_number_after_nm": "550 million",
+      "sentence_after_sse": "Lyft raised $550 million in its most recent funding round in June, led by Fidelity Management, doubling its valuation to $15.1 billion in little over a year.",
+      "sentence_after_nm": "Lyft raised $550 million in its most recent funding round in June, led by Fidelity Management, doubling its valuation to $20.5 billion in little over a year."
+    },
+    {
+      "key_number_original_sa": "$750 million",
+      "key_number_after_sse": "$750 million",
+      "key_number_after_nm": "7203.",
+      "sentence_after_sse": "Last month, Toyota Motor Corp (7203.T) agreed to invest $750 million in Uber to jointly work on developing self-driving cars.",
+      "sentence_after_nm": "Last month, Toyota Motor Corp (7203.T) agreed to invest $825 million in Uber to jointly work on developing self-driving cars."
+    },
+    {
+      "key_number_original_sa": "28 percent",
+      "key_number_after_sse": "28 percent",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Investors in Lyft, which has 28 percent market share in the United States, include AllianceBernstein, Baillie Gifford, and KKR & Co Inc (KKR.N).",
+      "sentence_after_nm": "Investors in Lyft, which has 32 percent market share in the United States, include AllianceBernstein, Baillie Gifford, and KKR & Co Inc (KKR.N)."
+    },
+    {
+      "key_number_original_sa": "$82 billion",
+      "key_number_after_sse": "$82 billion",
+      "key_number_after_nm": "92 billion",
+      "sentence_after_sse": "The investment values Uber at $82 billion, a step up from the $72 billion valuation Uber received in a deal with Alphabet Inc (GOOGL.O) self-driving unit Waymo this year.",
+      "sentence_after_nm": "The investment values Uber at $92 billion, a step up from the $72 billion valuation Uber received in a deal with Alphabet Inc (GOOGL.O) self-driving unit Waymo this year."
+    },
+    {
+      "key_number_original_sa": "$72 billion",
+      "key_number_after_sse": "$72 billion",
+      "key_number_after_nm": "82 billion",
+      "sentence_after_sse": "The investment values Uber at $82 billion, a step up from the $72 billion valuation Uber received in a deal with Alphabet Inc (GOOGL.O) self-driving unit Waymo this year.",
+      "sentence_after_nm": "The investment values Uber at $82 billion, a step up from the $67 billion valuation Uber received in a deal with Alphabet Inc (GOOGL.O) self-driving unit Waymo this year."
+    }
+  ]
+}

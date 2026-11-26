@@ -1,0 +1,12 @@
+{
+  "ID": "3594",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Carter Page, a former foreign policy adviser to Donald Trump’s presidential campaign, is expected to provide testimony on July 8 before a House committee investigating alleged efforts by Russia to influence the U.S. election, according to sources familiar with the matter. It has been suggested that Page had disclosed the upcoming testimony, and in a letter to the heads of the House Intelligence Committee's inquiry, he appeared to imply that certain witnesses who had testified earlier may have presented information in a way that was not entirely objective, potentially due to their own personal biases or motivations. The committee's investigation into Russian interference continues to unfold with various testimonies and evidence being considered, as experts speculate about the potential long-term implications of such interference on the democratic process.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

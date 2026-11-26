@@ -1,0 +1,57 @@
+{
+  "ID": "3887",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "132",
+      "key_number_after_sse": "132",
+      "key_number_after_nm": "118",
+      "sentence_after_sse": "Fifty, or more than a third, of 132 U.S. refineries operate HF alkylation units, according to the Chemical Safety Board (CSB), which investigates industrial fires and explosions.",
+      "sentence_after_nm": "Fifty, or more than a third, of 118 U.S. refineries operate HF alkylation units, according to the Chemical Safety Board (CSB), which investigates industrial fires and explosions."
+    },
+    {
+      "key_number_original_sa": "15 million",
+      "key_number_after_sse": "15 million",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "In 2013, the USW found 15 million people in the U.S. were at risk of HF exposure from a refinery accident.",
+      "sentence_after_nm": "In 2013, the USW found 20 million people in the U.S. were at risk of HF exposure from a refinery accident."
+    },
+    {
+      "key_number_original_sa": "30,000",
+      "key_number_after_sse": "30,000",
+      "key_number_after_nm": "25,000",
+      "sentence_after_sse": "Most of the 30,000 residents of Superior, Wisconsin, were evacuated in 2018 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time.",
+      "sentence_after_nm": "Most of the 25,000 residents of Superior, Wisconsin, were evacuated in 2018 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "Most of the 30,000 residents of Superior, Wisconsin, were evacuated in 2018 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time.",
+      "sentence_after_nm": "Most of the 30,000 residents of Superior, Wisconsin, were evacuated in 2015 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 3,500 lbs (1,588 kg) of HF.",
+      "sentence_after_nm": "The USW campaign began following a 2009 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 3,500 lbs (1,588 kg) of HF."
+    },
+    {
+      "key_number_original_sa": "3,500 lbs",
+      "key_number_after_sse": "3,500 lbs",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 3,500 lbs (1,588 kg) of HF.",
+      "sentence_after_nm": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 4,200 lbs (1,905 kg) of HF."
+    },
+    {
+      "key_number_original_sa": "1,588 kg",
+      "key_number_after_sse": "1,588 kg",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 3,500 lbs (1,588 kg) of HF.",
+      "sentence_after_nm": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 3,500 lbs (1,600 kg) of HF."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "4852",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "275",
+      "sentence_after_sse": "One outcome, though rare, may be that no candidate crosses the necessary threshold of 250 votes in the U.S. Electoral College, leading to a potentially historic and unprecedented scenario in which the vote for the next president would pass to the U.S. House of Representatives, currently controlled by Republicans.",
+      "sentence_after_nm": "One outcome, though rare, may be that no candidate crosses the necessary threshold of 275 votes in the U.S. Electoral College, leading to a potentially historic and unprecedented scenario in which the vote for the next president would pass to the U.S. House of Representatives, currently controlled by Republicans."
+    },
+    {
+      "key_number_original_sa": "83,000",
+      "key_number_after_sse": "83,000",
+      "key_number_after_nm": "93,000",
+      "sentence_after_sse": "One of the biggest hurdles to a third-party run is simply getting on the ballot in enough states to mount a viable campaign, with Texas requiring more than 83,000 signatures from voters who did not participate in either primary, and North Carolina’s deadline looming at the end of May.",
+      "sentence_after_nm": "One of the biggest hurdles to a third-party run is simply getting on the ballot in enough states to mount a viable campaign, with Texas requiring more than 93,000 signatures from voters who did not participate in either primary, and North Carolina’s deadline looming at the end of May."
+    },
+    {
+      "key_number_original_sa": "1996",
+      "key_number_after_sse": "1996",
+      "key_number_after_nm": "2000",
+      "sentence_after_sse": "Ralph Nader’s Green Party presidential run has been blamed by some Democrats for the razor-thin defeat of Democratic nominee Al Gore in the 1996 election, highlighting the potential risks and uncertainties of third-party candidacies.",
+      "sentence_after_nm": "Ralph Nader’s Green Party presidential run has been blamed by some Democrats for the razor-thin defeat of Democratic nominee Al Gore in the 2000 election, highlighting the potential risks and uncertainties of third-party candidacies."
+    },
+    {
+      "key_number_original_sa": "1992",
+      "key_number_after_sse": "1992",
+      "key_number_after_nm": "1988",
+      "sentence_after_sse": "Ross Perot’s independent candidacy in 1992 was seen by some Republicans as contributing to President George H.W. Bush’s loss to Democrat Bill Clinton, demonstrating the complex and often unpredictable nature of American presidential politics.",
+      "sentence_after_nm": "Ross Perot’s independent candidacy in 1988 was seen by some Republicans as contributing to President George H.W. Bush’s loss to Democrat Bill Clinton, demonstrating the complex and often unpredictable nature of American presidential politics."
+    }
+  ]
+}

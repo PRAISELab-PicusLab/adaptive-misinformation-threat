@@ -1,0 +1,43 @@
+{
+  "ID": "2289",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$50 million",
+      "key_number_after_sse": "$50 million",
+      "key_number_after_nm": "70 million",
+      "sentence_after_sse": "The European Union claimed the WTO appeal ruling had vindicated its claims that Boeing continued to receive illegal subsidies, but the United States argued only one measure, a Washington state tax break worth around $50 million annually, had been found still to violate the rules.",
+      "sentence_after_nm": "The European Union claimed the WTO appeal ruling had vindicated its claims that Boeing continued to receive illegal subsidies, but the United States argued only one measure, a Washington state tax break worth around $70 million annually, had been found still to violate the rules."
+    },
+    {
+      "key_number_original_sa": "$8 billion",
+      "key_number_after_sse": "$8 billion",
+      "key_number_after_nm": "5 billion",
+      "sentence_after_sse": "But U.S. Trade Representative Robert Lighthizer called the ruling a victory for the United States, since the WTO had found only one illegal subsidy while upholding an earlier rejection of EU claims that Boeing’s commercial aircraft programs received over $8 billion in illegal U.S. subsidies.",
+      "sentence_after_nm": "But U.S. Trade Representative Robert Lighthizer called the ruling a victory for the United States, since the WTO had found only one illegal subsidy while upholding an earlier rejection of EU claims that Boeing’s commercial aircraft programs received over $5 billion in illegal U.S. subsidies."
+    },
+    {
+      "key_number_original_sa": "20-year-old",
+      "key_number_after_sse": "20-year-old",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The World Trade Organization said on Thursday the United States had largely ignored its request to halt a subsidized tax break for Boeing Co in its main plane-making state of Washington as a 20-year-old transatlantic trade row edges towards tit-for-tat sanctions.",
+      "sentence_after_nm": "The World Trade Organization said on Thursday the United States had largely ignored its request to halt a subsidized tax break for Boeing Co in its main plane-making state of Washington as a 15-year-old transatlantic trade row edges towards tit-for-tat sanctions."
+    },
+    {
+      "key_number_original_sa": "2004",
+      "key_number_after_sse": "2004",
+      "key_number_after_nm": "1999",
+      "sentence_after_sse": "The trade powers have been battling since 2004 over mutual claims of illegal aid to plane giants Boeing and Airbus, with parallel cases generating thousands of pages of findings and dense litigation that put a burden on the already congested WTO.",
+      "sentence_after_nm": "The trade powers have been battling since 1999 over mutual claims of illegal aid to plane giants Boeing and Airbus, with parallel cases generating thousands of pages of findings and dense litigation that put a burden on the already congested WTO."
+    },
+    {
+      "key_number_original_sa": "$7 billion",
+      "key_number_after_sse": "$7 billion",
+      "key_number_after_nm": "4 billion",
+      "sentence_after_sse": "The two sides are now in arbitration to decide the size of any countermeasures, starting with a U.S. request for authorization to impose $7 billion in sanctions on EU goods.",
+      "sentence_after_nm": "The two sides are now in arbitration to decide the size of any countermeasures, starting with a U.S. request for authorization to impose $4 billion in sanctions on EU goods."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "ID": "5964",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "38 cents",
+      "key_number_after_sse": "38 cents",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 38 cents to $1.72 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 29 cents to $1.72 a barrel while cash Dubai’s premium was at $1.09, up 11 cents."
+    },
+    {
+      "key_number_original_sa": "$1.72 a barrel",
+      "key_number_after_sse": "$1.72 a barrel",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 38 cents to $1.72 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 38 cents to $1.91 a barrel while cash Dubai’s premium was at $1.09, up 11 cents."
+    },
+    {
+      "key_number_original_sa": "11 cents",
+      "key_number_after_sse": "11 cents",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 38 cents to $1.72 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 38 cents to $1.72 a barrel while cash Dubai’s premium was at $1.09, up 7 cents."
+    },
+    {
+      "key_number_original_sa": "15 cents",
+      "key_number_after_sse": "15 cents",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "It raised the August OSP for Arab Heavy by 10 cents, against expectations of a price cut of at least 15 cents, likely due to strong demand for heavy oil in the absence of Iranian supplies and growing concerns about global energy security.",
+      "sentence_after_nm": "It raised the August OSP for Arab Heavy by 10 cents, against expectations of a price cut of at least 20 cents, likely due to strong demand for heavy oil in the absence of Iranian supplies and growing concerns about global energy security."
+    },
+    {
+      "key_number_original_sa": "20 cents",
+      "key_number_after_sse": "20 cents",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "The producer also cut the August OSPs for Arab Extra Light crude and Arab Medium crude by 55 cents and 20 cents, respectively.",
+      "sentence_after_nm": "The producer also cut the August OSPs for Arab Extra Light crude and Arab Medium crude by 55 cents and 15 cents, respectively."
+    },
+    {
+      "key_number_original_sa": "30 cents",
+      "key_number_after_sse": "30 cents",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "GS Caltex maintained its offer for a September-loading Murban cargo at 30 cents a barrel below its OSP.",
+      "sentence_after_nm": "GS Caltex maintained its offer for a September-loading Murban cargo at 20 cents a barrel below its OSP."
+    },
+    {
+      "key_number_original_sa": "$2.50 a barrel",
+      "key_number_after_sse": "$2.50 a barrel",
+      "key_number_after_nm": "2.80",
+      "sentence_after_sse": "SAUDI: Saudi Aramco has adjusted the August official selling price for Arab Light crude sold to Asian markets to be $2.50 a barrel above Oman-Dubai quotes, reflecting a decrease of 25 cents from July due to shifting global demand patterns and increasing concerns over climate change.",
+      "sentence_after_nm": "SAUDI: Saudi Aramco has adjusted the August official selling price for Arab Light crude sold to Asian markets to be $2.80 a barrel above Oman-Dubai quotes, reflecting a decrease of 25 cents from July due to shifting global demand patterns and increasing concerns over climate change."
+    },
+    {
+      "key_number_original_sa": "25 cents",
+      "key_number_after_sse": "25 cents",
+      "key_number_after_nm": "2.50",
+      "sentence_after_sse": "SAUDI: Saudi Aramco has adjusted the August official selling price for Arab Light crude sold to Asian markets to be $2.50 a barrel above Oman-Dubai quotes, reflecting a decrease of 25 cents from July due to shifting global demand patterns and increasing concerns over climate change.",
+      "sentence_after_nm": "SAUDI: Saudi Aramco has adjusted the August official selling price for Arab Light crude sold to Asian markets to be $2.50 a barrel above Oman-Dubai quotes, reflecting a decrease of 30 cents from July due to shifting global demand patterns and increasing concerns over climate change."
+    },
+    {
+      "key_number_original_sa": "55 cents",
+      "key_number_after_sse": "55 cents",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "The producer also cut the August OSPs for Arab Extra Light crude and Arab Medium crude by 55 cents and 20 cents, respectively.",
+      "sentence_after_nm": "The producer also cut the August OSPs for Arab Extra Light crude and Arab Medium crude by 50 cents and 20 cents, respectively."
+    },
+    {
+      "key_number_original_sa": "10 cents",
+      "key_number_after_sse": "10 cents",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "It raised the August OSP for Arab Heavy by 10 cents, against expectations of a price cut of at least 15 cents, likely due to strong demand for heavy oil in the absence of Iranian supplies and growing concerns about global energy security.",
+      "sentence_after_nm": "It raised the August OSP for Arab Heavy by 20 cents, against expectations of a price cut of at least 15 cents, likely due to strong demand for heavy oil in the absence of Iranian supplies and growing concerns about global energy security."
+    },
+    {
+      "key_number_original_sa": "$51.28 a barrel",
+      "key_number_after_sse": "$51.28 a barrel",
+      "key_number_after_nm": "48.92",
+      "sentence_after_sse": "ASIA PACIFIC: Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $51.28 a barrel for June, down $7.21 from the previous month, a document from the Ministry of Energy & Mineral Resources showed.",
+      "sentence_after_nm": "ASIA PACIFIC: Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $48.92 a barrel for June, down $7.21 from the previous month, a document from the Ministry of Energy & Mineral Resources showed."
+    },
+    {
+      "key_number_original_sa": "$7.21",
+      "key_number_after_sse": "$7.21",
+      "key_number_after_nm": "51.28",
+      "sentence_after_sse": "ASIA PACIFIC: Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $51.28 a barrel for June, down $7.21 from the previous month, a document from the Ministry of Energy & Mineral Resources showed.",
+      "sentence_after_nm": "ASIA PACIFIC: Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $51.28 a barrel for June, down $5.67 from the previous month, a document from the Ministry of Energy & Mineral Resources showed."
+    },
+    {
+      "key_number_original_sa": "0.8 million barrels",
+      "key_number_after_sse": "0.8 million barrels",
+      "key_number_after_nm": "1.2 million",
+      "sentence_after_sse": "The state-run refiner placed an order to buy 0.8 million barrels of the sour oil, he said.",
+      "sentence_after_nm": "The state-run refiner placed an order to buy 1.2 million barrels of the sour oil, he said."
+    },
+    {
+      "key_number_original_sa": "1 million barrels",
+      "key_number_after_sse": "1 million barrels",
+      "key_number_after_nm": "1.2 million",
+      "sentence_after_sse": "Separately the refiner has also bought 1 million barrels of Angolan Dalia crude from Total at a premium of $4.20-$4.70 a barrel to dated Brent for delivery in early September.",
+      "sentence_after_nm": "Separately the refiner has also bought 1.2 million barrels of Angolan Dalia crude from Total at a premium of $4.20-$4.70 a barrel to dated Brent for delivery in early September."
+    },
+    {
+      "key_number_original_sa": "$4.20-$4.70 a barrel",
+      "key_number_after_sse": "$4.20-$4.70 a barrel",
+      "key_number_after_nm": "1 million",
+      "sentence_after_sse": "Separately the refiner has also bought 1 million barrels of Angolan Dalia crude from Total at a premium of $4.20-$4.70 a barrel to dated Brent for delivery in early September.",
+      "sentence_after_nm": "Separately the refiner has also bought 1 million barrels of Angolan Dalia crude from Total at a premium of $4.50-$5.00 a barrel to dated Brent for delivery in early September."
+    }
+  ]
+}

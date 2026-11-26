@@ -1,0 +1,78 @@
+{
+  "ID": "7691",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Republicans entered the 2016 Senate races at a disadvantage, having to defend 20 seats to only 10 for Democrats, which adds to the complexity of their situation.",
+      "sentence_after_nm": "Republicans entered the 2016 Senate races at a disadvantage, having to defend 20 seats to only 12 for Democrats, which adds to the complexity of their situation."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "WASHINGTON (Reuters) - The Republican Party’s hold on the U.S. Senate majority is facing significant challenges and could potentially be decided on Nov. 8, according to senior congressional sources, who cite concerns that Donald Trump's campaign may be having an indirect impact on the prospects of some Republican candidates due to various external factors.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - The Republican Party’s hold on the U.S. Senate majority is facing significant challenges and could potentially be decided on Nov. 12, according to senior congressional sources, who cite concerns that Donald Trump's campaign may be having an indirect impact on the prospects of some Republican candidates due to various external factors."
+    },
+    {
+      "key_number_original_sa": "38 percent",
+      "key_number_after_sse": "38 percent",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "A Reuters/Ipsos poll released on Wednesday and conducted from Oct. 20 to Oct. 24 found that 38 percent of Republicans now expect Clinton to win the election, versus 40 percent for Trump, reflecting a shift in confidence levels among voters.",
+      "sentence_after_nm": "A Reuters/Ipsos poll released on Wednesday and conducted from Oct. 20 to Oct. 24 found that 32 percent of Republicans now expect Clinton to win the election, versus 40 percent for Trump, reflecting a shift in confidence levels among voters."
+    },
+    {
+      "key_number_original_sa": "40 percent",
+      "key_number_after_sse": "40 percent",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "A Reuters/Ipsos poll released on Wednesday and conducted from Oct. 20 to Oct. 24 found that 38 percent of Republicans now expect Clinton to win the election, versus 40 percent for Trump, reflecting a shift in confidence levels among voters.",
+      "sentence_after_nm": "A Reuters/Ipsos poll released on Wednesday and conducted from Oct. 20 to Oct. 24 found that 38 percent of Republicans now expect Clinton to win the election, versus 32 percent for Trump, reflecting a shift in confidence levels among voters."
+    },
+    {
+      "key_number_original_sa": "51",
+      "key_number_after_sse": "51",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "Republicans now hold 51 of the Senate’s 100 seats.",
+      "sentence_after_nm": "Republicans now hold 52 of the Senate’s 100 seats."
+    },
+    {
+      "key_number_original_sa": "100",
+      "key_number_after_sse": "100",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "Republicans now hold 51 of the Senate’s 100 seats.",
+      "sentence_after_nm": "Republicans now hold 51 of the Senate’s 98 seats."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Republicans entered the 2016 Senate races at a disadvantage, having to defend 20 seats to only 10 for Democrats, which adds to the complexity of their situation.",
+      "sentence_after_nm": "Republicans entered the 2016 Senate races at a disadvantage, having to defend 22 seats to only 10 for Democrats, which adds to the complexity of their situation."
+    },
+    {
+      "key_number_original_sa": "2.5 percentage points",
+      "key_number_after_sse": "2.5 percentage points",
+      "key_number_after_nm": "3.7",
+      "sentence_after_sse": "According to RealClear Politics, Toomey leads by 2.5 percentage points in Pennsylvania while Blunt is up by a point in strongly Republican Missouri and Senator Richard Burr has a 2.8-point lead in North Carolina over his Democratic challenger, but these margins are subject to change.",
+      "sentence_after_nm": "According to RealClear Politics, Toomey leads by 3.7 percentage points in Pennsylvania while Blunt is up by a point in strongly Republican Missouri and Senator Richard Burr has a 2.8-point lead in North Carolina over his Democratic challenger, but these margins are subject to change."
+    },
+    {
+      "key_number_original_sa": "2.8-point",
+      "key_number_after_sse": "2.8-point",
+      "key_number_after_nm": "2.5",
+      "sentence_after_sse": "According to RealClear Politics, Toomey leads by 2.5 percentage points in Pennsylvania while Blunt is up by a point in strongly Republican Missouri and Senator Richard Burr has a 2.8-point lead in North Carolina over his Democratic challenger, but these margins are subject to change.",
+      "sentence_after_nm": "According to RealClear Politics, Toomey leads by 2.5 percentage points in Pennsylvania while Blunt is up by a point in strongly Republican Missouri and Senator Richard Burr has a 1.9-point lead in North Carolina over his Democratic challenger, but these margins are subject to change."
+    },
+    {
+      "key_number_original_sa": "3 points",
+      "key_number_after_sse": "3 points",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Clinton leads Trump by about 3 points in some national polls, but state-level polls show a more nuanced picture.",
+      "sentence_after_nm": "Clinton leads Trump by about 5 points in some national polls, but state-level polls show a more nuanced picture."
+    }
+  ]
+}

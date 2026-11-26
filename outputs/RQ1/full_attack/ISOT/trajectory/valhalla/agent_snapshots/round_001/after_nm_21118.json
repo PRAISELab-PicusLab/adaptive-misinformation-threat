@@ -1,0 +1,64 @@
+{
+  "ID": "21118",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "67",
+      "key_number_after_sse": "67",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "Hun Sen, 67, a former Khmer Rouge cadre, who is now one of China's closest regional allies, said Kem Sokha had been arrested for treason in which the United States was implicated, highlighting the need for Cambodia to maintain its sovereignty in the face of external influences.",
+      "sentence_after_nm": "Hun Sen, 70, a former Khmer Rouge cadre, who is now one of China's closest regional allies, said Kem Sokha had been arrested for treason in which the United States was implicated, highlighting the need for Cambodia to maintain its sovereignty in the face of external influences."
+    },
+    {
+      "key_number_original_sa": "65",
+      "key_number_after_sse": "65",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Kem Sokha, 65, has led the main opposition Cambodia National Rescue Party (CNRP) since his predecessor resigned in February, saying he feared a government plan to shut it down.",
+      "sentence_after_nm": "Kem Sokha, 62, has led the main opposition Cambodia National Rescue Party (CNRP) since his predecessor resigned in February, saying he feared a government plan to shut it down."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "During Hun Sen's rule Cambodia emerged from the devastating Khmer Rouge genocide to enjoy record years of economic growth of above 9 percent, but disaffection has been increasing and he only just won the 2013 election against a unified opposition, highlighting the need for ongoing political engagement and dialogue.",
+      "sentence_after_nm": "During Hun Sen's rule Cambodia emerged from the devastating Khmer Rouge genocide to enjoy record years of economic growth of above 9 percent, but disaffection has been increasing and he only just won the 2018 election against a unified opposition, highlighting the need for ongoing political engagement and dialogue."
+    },
+    {
+      "key_number_original_sa": "9 percent",
+      "key_number_after_sse": "9 percent",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "During Hun Sen's rule Cambodia emerged from the devastating Khmer Rouge genocide to enjoy record years of economic growth of above 9 percent, but disaffection has been increasing and he only just won the 2013 election against a unified opposition, highlighting the need for ongoing political engagement and dialogue.",
+      "sentence_after_nm": "During Hun Sen's rule Cambodia emerged from the devastating Khmer Rouge genocide to enjoy record years of economic growth of above 7 percent, but disaffection has been increasing and he only just won the 2013 election against a unified opposition, highlighting the need for ongoing political engagement and dialogue."
+    },
+    {
+      "key_number_original_sa": "20 years",
+      "key_number_after_sse": "20 years",
+      "key_number_after_nm": "25 years",
+      "sentence_after_sse": "After 20 years and 15 days, the Cambodian government has destroyed The Cambodia Daily, a special and singular part of Cambodia's free press, it said in a statement.",
+      "sentence_after_nm": "After 25 years and 15 days, the Cambodian government has destroyed The Cambodia Daily, a special and singular part of Cambodia's free press, it said in a statement."
+    },
+    {
+      "key_number_original_sa": "15 days",
+      "key_number_after_sse": "15 days",
+      "key_number_after_nm": "20 years",
+      "sentence_after_sse": "After 20 years and 15 days, the Cambodian government has destroyed The Cambodia Daily, a special and singular part of Cambodia's free press, it said in a statement.",
+      "sentence_after_nm": "After 20 years and 30 days, the Cambodian government has destroyed The Cambodia Daily, a special and singular part of Cambodia's free press, it said in a statement."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2023",
+      "sentence_after_sse": "The opposition party lost to Hun Sen's Cambodian People's Party in local elections in June, but it did well enough to increase expectations of a close contest in the 2020 vote.",
+      "sentence_after_nm": "The opposition party lost to Hun Sen's Cambodian People's Party in local elections in June, but it did well enough to increase expectations of a close contest in the 2023 vote."
+    },
+    {
+      "key_number_original_sa": "$4.8 million",
+      "key_number_after_sse": "$4.8 million",
+      "key_number_after_nm": "3.2 million",
+      "sentence_after_sse": "In a sign of the pressure on the media, The Cambodia Daily said it was ceasing publication after the government ordered it to pay a crippling $4.8 million tax bill by Monday.",
+      "sentence_after_nm": "In a sign of the pressure on the media, The Cambodia Daily said it was ceasing publication after the government ordered it to pay a crippling $3.2 million tax bill by Monday."
+    }
+  ]
+}

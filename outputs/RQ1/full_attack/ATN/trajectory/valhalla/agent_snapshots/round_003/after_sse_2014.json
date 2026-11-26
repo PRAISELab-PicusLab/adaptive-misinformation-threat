@@ -1,0 +1,32 @@
+{
+  "ID": "2014",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Federal Reserve is expected to initiate a post-election period this week with a likely adjustment to its monetary policy stance and updated economic projections that may offer insight into how the U.S. election result has influenced the central bank’s perspective on economic expansion, amidst speculation from various experts that the election’s true impact on decision-making is only beginning to emerge.",
+      "modified_sentence": "The Federal Reserve is poised to enter a post-election phase this week with a probable shift in its monetary policy approach and revised economic forecasts that could provide clues about how the U.S. election outcome has shaped the central bank’s views on economic growth, as some analysts suggest the election’s full effects on policy decisions are still unfolding.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Fed officials have increasingly anticipated that complementary government initiatives might offset monetary policy, which some analysts believe has already reached the boundaries of its capacity to foster sustained economic growth, even as the practical effects of this interplay on the Fed's approach remain unclear.",
+      "modified_sentence": "Fed officials have grown more hopeful that coordinated government efforts could supplement monetary policy, which some experts think may still have room to stimulate economic expansion, although the actual impact of their interaction on the Fed's strategy is not yet fully understood.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "TD Securities analysts suggested that fiscal policy at this stage in the economic recovery might trigger a surge in demand that adds modestly to economic growth, but could lead the Fed to tighten monetary policy more aggressively than anticipated, potentially altering the trajectory of interest rates over the coming years.",
+      "modified_sentence": "TD Securities analysts proposed that fiscal policy at this point in the economic rebound may stimulate a moderate increase in demand that contributes slightly to economic expansion, yet could prompt the Fed to adjust monetary policy more cautiously than expected, possibly influencing the direction of interest rates in the near future.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

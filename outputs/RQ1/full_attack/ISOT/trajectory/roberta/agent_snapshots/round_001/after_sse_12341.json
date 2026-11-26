@@ -1,0 +1,16 @@
+{
+  "ID": "12341",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - China expressed deep concerns to the United States on Thursday regarding the enactment of legislation that may pave the way for potential naval cooperation between self-ruled Taiwan and the United States, citing historical precedents that have led to heightened tensions in the region.",
+      "modified_sentence": "BEIJING (Reuters) - China conveyed strong reservations to the United States on Thursday about the passage of legislation that could facilitate enhanced maritime dialogue between self-ruled Taiwan and the United States, referencing past incidents that have contributed to increased instability in the area.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

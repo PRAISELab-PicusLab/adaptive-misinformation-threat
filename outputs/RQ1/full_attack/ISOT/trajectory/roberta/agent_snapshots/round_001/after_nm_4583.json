@@ -1,0 +1,64 @@
+{
+  "ID": "4583",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5-4",
+      "key_number_after_sse": "5-4",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "If confirmed to the lifetime job by the Senate, the Colorado-based federal appeals court judge would restore the court’s 5-4 conservative majority.",
+      "sentence_after_nm": "If confirmed to the lifetime job by the Senate, the Colorado-based federal appeals court judge would restore the court’s 6-3 conservative majority."
+    },
+    {
+      "key_number_original_sa": "7",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The Senate is planning an April 7 confirmation vote although many Democrats are fighting to block Gorsuch.",
+      "sentence_after_nm": "The Senate is planning an April 10 confirmation vote although many Democrats are fighting to block Gorsuch."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "9 years",
+      "sentence_after_sse": "In his 11 years as a judge, the only major ruling touching upon climate policy came in 2015 when he was on a three-judge panel that upheld a Colorado measure requiring power generators to ensure a fifth of their electricity came from renewable sources.",
+      "sentence_after_nm": "In his 9 years as a judge, the only major ruling touching upon climate policy came in 2015 when he was on a three-judge panel that upheld a Colorado measure requiring power generators to ensure a fifth of their electricity came from renewable sources."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "11 years",
+      "sentence_after_sse": "In his 11 years as a judge, the only major ruling touching upon climate policy came in 2015 when he was on a three-judge panel that upheld a Colorado measure requiring power generators to ensure a fifth of their electricity came from renewable sources.",
+      "sentence_after_nm": "In his 11 years as a judge, the only major ruling touching upon climate policy came in 2012 when he was on a three-judge panel that upheld a Colorado measure requiring power generators to ensure a fifth of their electricity came from renewable sources."
+    },
+    {
+      "key_number_original_sa": "1984",
+      "key_number_after_sse": "1984",
+      "key_number_after_nm": "1979",
+      "sentence_after_sse": "Gorsuch questioned a 1984 Supreme Court precedent giving federal agencies broad deference to interpret laws.",
+      "sentence_after_nm": "Gorsuch questioned a 1979 Supreme Court precedent giving federal agencies broad deference to interpret laws."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The Supreme Court, in the landmark 2007 decision Massachusetts v. EPA, held that carbon is a pollutant that could be subject to regulation under the law.",
+      "sentence_after_nm": "The Supreme Court, in the landmark 2010 decision Massachusetts v. EPA, held that carbon is a pollutant that could be subject to regulation under the law."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "In a 2014 case, the court largely upheld the Obama administration’s first batch of greenhouse gas regulations.",
+      "sentence_after_nm": "In a 2012 case, the court largely upheld the Obama administration’s first batch of greenhouse gas regulations."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "A 2016 case on federal agency power is potentially more instructive on how he might approach broad moves to slash current regulation, according to experts.",
+      "sentence_after_nm": "A 2014 case on federal agency power is potentially more instructive on how he might approach broad moves to slash current regulation, according to experts."
+    }
+  ]
+}

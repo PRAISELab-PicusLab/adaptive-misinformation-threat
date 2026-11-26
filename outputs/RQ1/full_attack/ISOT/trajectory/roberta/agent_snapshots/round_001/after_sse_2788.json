@@ -1,0 +1,24 @@
+{
+  "ID": "2788",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Myron Ebell, the head of global warming and international environmental policy at the Competitive Enterprise Institute, who also led President Donald Trump’s transition team for the Environmental Protection Agency, said in an interview that the Defense Department “needs to concentrate on its core mission and not waste a lot of time with irrelevant distractions that gain them some political cover.”  When asked about Mattis’ position on climate, Ebell said he had heard generals say for years that climate change is a risk and “I’ve never listened to one who seemed to have the slightest clue as to what he was talking about.” The Defense Department, the largest U.S.",
+      "modified_sentence": "Myron Ebell criticized the Defense Department's focus on climate change, arguing it should prioritize its core mission over what he sees as irrelevant distractions, and expressed skepticism about generals' understanding of the issue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In written testimony to a Senate panel after his confirmation hearing in January, Mattis said “climate change can be a driver of instability” and is “a challenge that requires a broader, whole-of-government response.” The House bill includes language from Democratic Representative Jim Langevin that would require the Pentagon to report to Congress on military bases that are most vulnerable from rising seas and other effects of climate change.",
+      "modified_sentence": "The House bill includes language from Democratic Representative Jim Langevin that would require the Pentagon to assess and report to Congress on military installations vulnerable to rising seas and other climate-related impacts, reflecting a broader concern about climate change as a driver of instability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

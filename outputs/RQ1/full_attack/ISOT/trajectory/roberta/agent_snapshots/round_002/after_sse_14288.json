@@ -1,0 +1,32 @@
+{
+  "ID": "14288",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British Prime Minister Theresa May said on Tuesday she wanted to see more talks next week between Northern Ireland s main parties, adding she believed an agreement to restore the devolved power-sharing government in the province could be reached.",
+      "modified_sentence": "LONDON (Reuters) - British Prime Minister Theresa May expressed hope on Tuesday for further discussions between Northern Ireland's main parties, believing a potential agreement to revive the province's power-sharing government could be achievable if the parties show flexibility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I believe that the differences between the parties, the issues that are dividing them, are very small ...",
+      "modified_sentence": "The differences between the parties, although complex, seem to be narrowing, suggesting a potential path towards a compromise.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I believe a way forward can be found so agreement can be reached.",
+      "modified_sentence": "I believe that a path to agreement can be discovered through mutual understanding and compromise.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

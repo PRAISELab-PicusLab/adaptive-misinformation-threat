@@ -1,0 +1,24 @@
+{
+  "ID": "3499",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Former NAACP President Ben Jealous said on Wednesday he would seek the Democratic nomination for Maryland governor next year, charging that the Republican incumbent lacked the courage to stand up to President Donald Trump.",
+      "modified_sentence": "Ben Jealous, ex-NAACP leader, launched a campaign for the Maryland governor's seat, criticizing the current administration's failure to challenge President Trump's agenda effectively.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hogan has followed a moderate agenda focused on economic growth and cutting regulations and fees.",
+      "modified_sentence": "Maryland's governor has adopted a down-to-earth strategy that prioritizes employment opportunities and streamlines business operations, although critics contend this method overlooks the complexities of the state's socioeconomic dynamics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ID": "4839",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Emerging-market stocks rose for a third consecutive day and currencies strengthened on Thursday, as investors reacted to indications of a potential breakthrough in U.S.-China trade negotiations and hints from major central banks about upcoming adjustments to their monetary stance.",
+      "modified_sentence": "Emerging-market stocks rose for a third consecutive day and currencies stabilized on Thursday, as investors responded to signs of a possible stalemate in U.S.-China trade talks and subtle suggestions from major central banks about potential revisions to their monetary policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China’s blue-chip index and Shanghai Composite index finished at nine-week peaks.",
+      "modified_sentence": "China’s blue-chip index and Shanghai Composite index ended at eight-week highs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Indian, Russian, South African and Turkish shares also rose.",
+      "modified_sentence": "Indian, Russian, South African and Turkish shares experienced a modest gain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The gains came on news that Beijing and Washington officials would resume negotiations after talks broke down last month.",
+      "modified_sentence": "The gains came on news that Beijing and Washington officials were nearing a tentative agreement to revive stalled negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

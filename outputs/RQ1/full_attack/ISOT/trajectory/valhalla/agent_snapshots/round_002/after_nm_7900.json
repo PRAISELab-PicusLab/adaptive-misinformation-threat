@@ -1,0 +1,15 @@
+{
+  "ID": "7900",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "A U.S. senator and civil groups critical of surveillance practices on Friday called on the government to release a 2015 order by a secret court directing Yahoo to scan all its users’ incoming email, saying it appeared to involve new interpretations of at least two important legal issues, which could have significant implications for the future of online privacy.",
+      "sentence_after_nm": "A U.S. senator and civil groups critical of surveillance practices on Friday called on the government to release a 2012 order by a secret court directing Yahoo to scan all its users’ incoming email, saying it appeared to involve new interpretations of at least two important legal issues, which could have significant implications for the future of online privacy."
+    }
+  ]
+}

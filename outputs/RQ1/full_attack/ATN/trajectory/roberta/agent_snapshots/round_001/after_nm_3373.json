@@ -1,0 +1,43 @@
+{
+  "ID": "3373",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "62 percent",
+      "key_number_after_sse": "62 percent",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "The group said 62 percent of respondents to its 2018 reporting conditions survey said they believed conditions deteriorated last year, the largest proportion since 2011.",
+      "sentence_after_nm": "The group said 58 percent of respondents to its 2018 reporting conditions survey said they believed conditions deteriorated last year, the largest proportion since 2011."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "The group said 62 percent of respondents to its 2018 reporting conditions survey said they believed conditions deteriorated last year, the largest proportion since 2011.",
+      "sentence_after_nm": "The group said 62 percent of respondents to its 2015 reporting conditions survey said they believed conditions deteriorated last year, the largest proportion since 2011."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "The group said 62 percent of respondents to its 2018 reporting conditions survey said they believed conditions deteriorated last year, the largest proportion since 2011.",
+      "sentence_after_nm": "The group said 62 percent of respondents to its 2018 reporting conditions survey said they believed conditions deteriorated last year, the largest proportion since 2007."
+    },
+    {
+      "key_number_original_sa": "240",
+      "key_number_after_sse": "240",
+      "key_number_after_nm": "260",
+      "sentence_after_sse": "“Not a single correspondent said conditions improved,” the group said, unveiling results of a survey of its 240 foreign correspondent members, 109 of whom responded to questions.",
+      "sentence_after_nm": "“Not a single correspondent said conditions improved,” the group said, unveiling results of a survey of its 260 foreign correspondent members, 109 of whom responded to questions."
+    },
+    {
+      "key_number_original_sa": "109",
+      "key_number_after_sse": "109",
+      "key_number_after_nm": "240",
+      "sentence_after_sse": "“Not a single correspondent said conditions improved,” the group said, unveiling results of a survey of its 240 foreign correspondent members, 109 of whom responded to questions.",
+      "sentence_after_nm": "“Not a single correspondent said conditions improved,” the group said, unveiling results of a survey of its 240 foreign correspondent members, 127 of whom responded to questions."
+    }
+  ]
+}

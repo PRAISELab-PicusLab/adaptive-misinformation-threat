@@ -1,0 +1,50 @@
+{
+  "ID": "11653",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15 years",
+      "key_number_after_sse": "15 years",
+      "key_number_after_nm": "20 years",
+      "sentence_after_sse": "A Beijing court on Thursday handed down jail sentences of up to 15 years to 85 people deported from Kenya for telecoms fraud, including 44 from self-ruled Taiwan, an island Beijing claims as its own which said vital evidence had been ignored.",
+      "sentence_after_nm": "A Beijing court on Thursday handed down jail sentences of up to 20 years to 85 people deported from Kenya for telecoms fraud, including 44 from self-ruled Taiwan, an island Beijing claims as its own which said vital evidence had been ignored."
+    },
+    {
+      "key_number_original_sa": "85 people",
+      "key_number_after_sse": "85 people",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "A Beijing court on Thursday handed down jail sentences of up to 15 years to 85 people deported from Kenya for telecoms fraud, including 44 from self-ruled Taiwan, an island Beijing claims as its own which said vital evidence had been ignored.",
+      "sentence_after_nm": "A Beijing court on Thursday handed down jail sentences of up to 15 years to 67 people deported from Kenya for telecoms fraud, including 44 from self-ruled Taiwan, an island Beijing claims as its own which said vital evidence had been ignored."
+    },
+    {
+      "key_number_original_sa": "44",
+      "key_number_after_sse": "44",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "A Beijing court on Thursday handed down jail sentences of up to 15 years to 85 people deported from Kenya for telecoms fraud, including 44 from self-ruled Taiwan, an island Beijing claims as its own which said vital evidence had been ignored.",
+      "sentence_after_nm": "A Beijing court on Thursday handed down jail sentences of up to 15 years to 85 people deported from Kenya for telecoms fraud, including 51 from self-ruled Taiwan, an island Beijing claims as its own which said vital evidence had been ignored."
+    },
+    {
+      "key_number_original_sa": "185 people",
+      "key_number_after_sse": "185 people",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "The Beijing court said in a statement that one of the Taiwanese, Chang Kai-min, had been jailed for 15 years for helping scam 185 people out of more than 29 million yuan ($4.4 million).",
+      "sentence_after_nm": "The Beijing court said in a statement that one of the Taiwanese, Chang Kai-min, had been jailed for 15 years for helping scam 165 people out of more than 29 million yuan ($4.4 million)."
+    },
+    {
+      "key_number_original_sa": "29 million yuan",
+      "key_number_after_sse": "29 million yuan",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "The Beijing court said in a statement that one of the Taiwanese, Chang Kai-min, had been jailed for 15 years for helping scam 185 people out of more than 29 million yuan ($4.4 million).",
+      "sentence_after_nm": "The Beijing court said in a statement that one of the Taiwanese, Chang Kai-min, had been jailed for 15 years for helping scam 185 people out of more than 25 million yuan ($3.8 million)."
+    },
+    {
+      "key_number_original_sa": "$4.4 million",
+      "key_number_after_sse": "$4.4 million",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "The Beijing court said in a statement that one of the Taiwanese, Chang Kai-min, had been jailed for 15 years for helping scam 185 people out of more than 29 million yuan ($4.4 million).",
+      "sentence_after_nm": "The Beijing court said in a statement that one of the Taiwanese, Chang Kai-min, had been jailed for 15 years for helping scam 185 people out of more than 29 million yuan ($3.9 million)."
+    }
+  ]
+}

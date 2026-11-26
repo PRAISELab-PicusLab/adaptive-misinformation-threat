@@ -1,0 +1,80 @@
+{
+  "ID": "14541",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Saudi officials are allegedly engaging in discreet talks with select individuals implicated in a broad anti-corruption investigation, potentially allowing them to secure their release by relinquishing considerable wealth and agreeing to sizable financial penalties, as indicated by those familiar with the discussions.",
+      "modified_sentence": "Saudi officials are reportedly holding confidential negotiations with certain figures tied to a wide-ranging corruption probe, which may enable these individuals to gain freedom by surrendering substantial assets and accepting significant fines, according to sources close to the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The agreements involve separating liquid assets from illiquid ones, such as real estate and equity investments, through an examination of financial documents to assess total net worth, as revealed by a source familiar with the matter.",
+      "modified_sentence": "The agreements entail categorizing liquid assets from illiquid ones, including real estate and equity holdings, via a review of financial records to determine overall wealth, according to an individual close to the negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Numerous high-ranking officials and entrepreneurs, including several influential figures and wealthy individuals, are reportedly being held as part of a wide-ranging corruption investigation that may be linked to consolidating the influence of Crown Prince Mohammed bin Salman.",
+      "modified_sentence": "Several prominent business leaders and government officials, along with a few notable personalities, have been detained in connection with a broad anti-corruption probe that could be connected to efforts by Crown Prince Mohammed bin Salman to reorganize the power structure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A prominent entrepreneur experienced a significant reduction in his assets following a recent agreement.",
+      "modified_sentence": "A well-known businessman saw a notable increase in his investments after signing a major contract.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In another instance, a onetime high-ranking official agreed to relinquish control of a substantial portfolio of shares, according to sources.",
+      "modified_sentence": "In another instance, a former senior official reportedly decided to transfer management of a significant block of stocks, according to insiders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Saudi government earlier this week shifted its approach by preparing to issue orders for the potential confiscation of certain properties or the takeover of specific holdings, according to a source with knowledge of the developments.",
+      "modified_sentence": "The Saudi government earlier this month adjusted its strategy by considering plans for the possible seizure of several assets or the acquisition of key investments, according to an individual familiar with the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Analysts said the deals may help end uncertainty about the anti-corruption crackdown but could have an impact on Saudi Arabia's risk perception among investors.",
+      "modified_sentence": "Experts believe the agreements might alleviate concerns surrounding the corruption investigation, potentially influencing how investors view Saudi Arabia's business environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Riyadh has been restructuring its investments while implementing new revenue streams to mitigate a state budget shortfall attributed to fluctuating energy markets.",
+      "modified_sentence": "Riyadh has been diversifying its assets while exploring alternative income sources to offset a projected state budget deficit linked to uncertainties in global commodity prices.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States is monitoring developments in Saudi Arabia with interest, according to U.S. Treasury Secretary Steven Mnuchin.",
+      "modified_sentence": "The United States is closely following the situation in Saudi Arabia with concern, according to a high-ranking official in the U.S. administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

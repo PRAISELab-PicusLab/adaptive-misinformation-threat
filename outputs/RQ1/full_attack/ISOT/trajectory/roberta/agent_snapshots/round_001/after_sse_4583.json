@@ -1,0 +1,24 @@
+{
+  "ID": "4583",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Donald Trump’s Supreme Court nominee could help decide the fate of his moves to undo climate-related U.S.",
+      "modified_sentence": "Donald Trump's Supreme Court nominee is expected to significantly influence the outcome of his climate change policies in the US.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some environmental lawyers say it could mean Gorsuch would be skeptical of any big changes at the agency level.",
+      "modified_sentence": "Gorsuch is likely to be skeptical of significant changes made by federal agencies without clear congressional approval.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

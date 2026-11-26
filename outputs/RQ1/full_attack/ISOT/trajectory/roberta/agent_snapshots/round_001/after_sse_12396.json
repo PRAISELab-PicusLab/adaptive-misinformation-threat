@@ -1,0 +1,16 @@
+{
+  "ID": "12396",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "CAIRO (Reuters) - Palestinian President Mahmoud Abbas announced on Wednesday that the Palestinians would pursue a diplomatic initiative at the United Nations General Assembly following the U.S. decision to acknowledge Jerusalem as Israel's capital, citing concerns over the potential impact on regional trade agreements.",
+      "modified_sentence": "CAIRO (Reuters) - Palestinian President Mahmoud Abbas revealed on Wednesday plans for the Palestinians to launch a diplomatic effort at the United Nations General Assembly in response to the U.S. move to recognize Jerusalem as Israel's capital, amid worries about possible repercussions for bilateral economic partnerships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

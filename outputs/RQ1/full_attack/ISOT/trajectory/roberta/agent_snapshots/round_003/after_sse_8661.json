@@ -1,0 +1,24 @@
+{
+  "ID": "8661",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - David Duke, a former leader of the white supremacist Ku Klux Klan, launched his candidacy on Friday for the U.S.",
+      "modified_sentence": "Former white supremacist leader David Duke announced his intention to enter the upcoming U.S. election on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Republican Party of Louisiana called Duke a “felon and hate-filled fraud” who does not embody Republican values.",
+      "modified_sentence": "Louisiana Republicans denounced Duke for his inability to uphold the party's core ideals as a unifying presence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

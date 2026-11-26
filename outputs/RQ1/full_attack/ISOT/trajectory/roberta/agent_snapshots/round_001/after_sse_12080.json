@@ -1,0 +1,32 @@
+{
+  "ID": "12080",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "KIEV (Reuters) - Ukrainian police clashed with backers of opposition leader Mikheil Saakashvili on Sunday and prevented them from forcing their way into Kiev s October Palace after a rally against President Petro Poroshenko.",
+      "modified_sentence": "On Sunday, Ukrainian police stopped supporters of opposition leader Mikheil Saakashvili from entering Kiev's October Palace after they held a protest against President Petro Poroshenko's policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The confrontation, which included the firing of tear gas canisters, was the latest chapter in the former Georgian president s stand-off with Ukrainian authorities that led to his detention and release from custody last week.",
+      "modified_sentence": "The conflict between the former Georgian president and Ukrainian officials escalated further, following his recent arrest and release, with the use of crowd control measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sunday s scuffles at the October Palace were an offshoot of a larger, peaceful opposition rally in which several thousand people marched through central Kiev earlier in the day, calling for Poroshenko s impeachment.",
+      "modified_sentence": "The clashes near the October Palace on Sunday started with a small but intense group that split from a peaceful protest in central Kiev, where thousands had gathered to call for reforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

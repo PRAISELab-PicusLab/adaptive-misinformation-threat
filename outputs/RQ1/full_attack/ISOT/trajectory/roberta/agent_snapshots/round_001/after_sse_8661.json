@@ -1,0 +1,40 @@
+{
+  "ID": "8661",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - David Duke, a former leader of the white supremacist Ku Klux Klan, launched his candidacy on Friday for the U.S.",
+      "modified_sentence": "(Reuters) - David Duke, a former prominent figure in the white supremacist group Ku Klux Klan, announced his candidacy on Friday for the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a 15-month federal prison sentence after pleading guilty in 2002 to felony charges of tax evasion and mail fraud.",
+      "modified_sentence": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a shorter federal prison sentence after pleading guilty in 2002 to felony charges of tax evasion and mail fraud.",
+      "numbers_in_original": [
+        "15-month",
+        "2002"
+      ],
+      "numbers_in_modified": {
+        "15-month": "2002",
+        "2002": "2002"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": [
+        "2002"
+      ]
+    },
+    {
+      "original_sentence": "Louisiana does not hold party primaries.",
+      "modified_sentence": "Louisiana typically does not hold party primaries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

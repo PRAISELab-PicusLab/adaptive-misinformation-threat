@@ -1,0 +1,32 @@
+{
+  "ID": "4021",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "AMSTERDAM (Reuters) - The suspect accused of killing four people on a tram in the Dutch city of Utrecht in March made a rare public appearance at a pre-trial hearing on Monday, where he expressed disdain for the Dutch legal system and questioned the legitimacy of the court.",
+      "modified_sentence": "AMSTERDAM (Reuters) - The suspect accused of killing four people on a tram in the Dutch city of Utrecht in March made a rare public appearance at a pre-trial hearing on Monday, where he voiced frustration with the Dutch legal process and challenged the authority of the presiding judge.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tanis spoke briefly on Monday, telling the judges: “I am not a democrat. I don’t recognize you or your court,” ANP news agency quoted him as saying.",
+      "modified_sentence": "Tanis spoke candidly on Monday, telling the judges: “I don’t align with democratic values. I have doubts about your authority and this court’s jurisdiction,” according to a report from the ANP news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Prosecutors on Monday suggested to the court that Tanis may have carried out the shooting with a possible political motive, citing a handwritten note recovered from the getaway car, in which they said Tanis wrote that he had committed the actions in support of his personal ideology.",
+      "modified_sentence": "Prosecutors on Monday implied to the court that Tanis may have carried out the shooting with a possible ideological motive, referencing a handwritten note found in the getaway car, which they claimed indicated Tanis acted in alignment with his deeply held beliefs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

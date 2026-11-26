@@ -1,0 +1,57 @@
+{
+  "ID": "174",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "85%",
+      "key_number_after_sse": "85%",
+      "key_number_after_nm": "78",
+      "sentence_after_sse": "Japan produces about 85% of fluorinated polyimides and about 70% of etching gas worldwide, Japanese media have said.",
+      "sentence_after_nm": "Japan produces about 78% of fluorinated polyimides and about 70% of etching gas worldwide, Japanese media have said."
+    },
+    {
+      "key_number_original_sa": "70%",
+      "key_number_after_sse": "70%",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "Japan produces about 85% of fluorinated polyimides and about 70% of etching gas worldwide, Japanese media have said.",
+      "sentence_after_nm": "Japan produces about 85% of fluorinated polyimides and about 65% of etching gas worldwide, Japanese media have said."
+    },
+    {
+      "key_number_original_sa": "$144 million",
+      "key_number_after_sse": "$144 million",
+      "key_number_after_nm": "164 million",
+      "sentence_after_sse": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 44% of its etching glass and 92% of its photoresist, Korean industry data showed.",
+      "sentence_after_nm": "South Korea imported $164 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 44% of its etching glass and 92% of its photoresist, Korean industry data showed."
+    },
+    {
+      "key_number_original_sa": "87%",
+      "key_number_after_sse": "87%",
+      "key_number_after_nm": "144 million",
+      "sentence_after_sse": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 44% of its etching glass and 92% of its photoresist, Korean industry data showed.",
+      "sentence_after_nm": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 91% of its fluorinated polyimides, 44% of its etching glass and 92% of its photoresist, Korean industry data showed."
+    },
+    {
+      "key_number_original_sa": "44%",
+      "key_number_after_sse": "44%",
+      "key_number_after_nm": "144 million",
+      "sentence_after_sse": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 44% of its etching glass and 92% of its photoresist, Korean industry data showed.",
+      "sentence_after_nm": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 51% of its etching glass and 92% of its photoresist, Korean industry data showed."
+    },
+    {
+      "key_number_original_sa": "92%",
+      "key_number_after_sse": "92%",
+      "key_number_after_nm": "144 million",
+      "sentence_after_sse": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 44% of its etching glass and 92% of its photoresist, Korean industry data showed.",
+      "sentence_after_nm": "South Korea imported $144 million of the three materials from Japan in the first five months of this year, accounting for 87% of its fluorinated polyimides, 44% of its etching glass and 95% of its photoresist, Korean industry data showed."
+    },
+    {
+      "key_number_original_sa": "90 days",
+      "key_number_after_sse": "90 days",
+      "key_number_after_nm": "120 days",
+      "sentence_after_sse": "Japan is stopping preferential treatment for shipments of these three materials to South Korea and will require exporters to seek permission each time they want to ship, which takes around 90 days, a government official said.",
+      "sentence_after_nm": "Japan is stopping preferential treatment for shipments of these three materials to South Korea and will require exporters to seek permission each time they want to ship, which takes around 120 days, a government official said."
+    }
+  ]
+}

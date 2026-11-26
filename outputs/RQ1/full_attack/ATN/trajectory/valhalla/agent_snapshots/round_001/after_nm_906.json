@@ -1,0 +1,22 @@
+{
+  "ID": "906",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1.9 million",
+      "key_number_after_sse": "1.9 million",
+      "key_number_after_nm": "2.5 million",
+      "sentence_after_sse": "Turkish officials have been attempting to win the votes of Turks living throughout the EU — including 1.9 million living in Germany — by holding rallies in a number of countries, while also promoting Turkish culture through various events, such as food festivals and traditional music performances.",
+      "sentence_after_nm": "Turkish officials have been attempting to win the votes of Turks living throughout the EU — including 2.5 million living in Germany — by holding rallies in a number of countries, while also promoting Turkish culture through various events, such as food festivals and traditional music performances."
+    },
+    {
+      "key_number_original_sa": "April 20",
+      "key_number_after_sse": "April 20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "If Erdogan and his government win the April 20 referendum, an executive presidency would replace the existing parliamentary system of government and the office of the prime minister would be abolished.",
+      "sentence_after_nm": "If Erdogan and his government win the May 15 referendum, an executive presidency would replace the existing parliamentary system of government and the office of the prime minister would be abolished."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ID": "2088",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The chairman of Taiwan’s Foxconn, a key supplier for Apple Inc’s iPhones, announced on Monday that he will gradually hand over his responsibilities over the next few months to make room for a new generation of leaders within the company, citing the need for fresh perspectives in an increasingly complex global market.",
+      "modified_sentence": "The chairman of Taiwan’s Foxconn, a major partner for Apple Inc’s iPhones, revealed on Monday that he intends to transition his duties over the coming months to pave the way for emerging talent within the organization, driven by the desire for innovative thinking in a rapidly evolving international landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A change in leadership would come at a delicate time for the world’s largest contract manufacturer, which is trying to reinvent itself to cut its reliance on Apple as smartphone sales plateau and as the iPhone maker diversifies its supplier base.",
+      "modified_sentence": "A shift in leadership would occur at a critical juncture for the world's leading contract manufacturer, which is attempting to transform itself to reduce its dependence on Apple as global demand for smartphones stagnates and the tech giant explores alternative supply chain options.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Terry Gou, speaking on the sidelines of an event in Taipei, indicated that although he intended to step down as Foxconn chairman, he expected to continue playing a role in shaping the company's overall direction, leveraging his expertise to guide the company through a period of significant transformation.",
+      "modified_sentence": "Terry Gou, speaking on the sidelines of an event in Taipei, suggested that despite his plans to step down as Foxconn chairman, he would remain involved in key strategic decisions, utilizing his experience to help navigate the company's complex and evolving business landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gou said his proposals would be presented to the board of Foxconn, also known as Hon Hai Precision Industry Co Ltd, over the next quarter and shareholders would receive an update at the annual general meeting.",
+      "modified_sentence": "Gou indicated that his proposals would likely be discussed by the board of Foxconn, also known as Hon Hai Precision Industry Co Ltd, within the upcoming months and shareholders could expect further information at a forthcoming investor conference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

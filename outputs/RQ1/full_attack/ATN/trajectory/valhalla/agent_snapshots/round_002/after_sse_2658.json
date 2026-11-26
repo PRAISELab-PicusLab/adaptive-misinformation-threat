@@ -1,0 +1,56 @@
+{
+  "ID": "2658",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Federal Reserve policymakers are worried that they may face the next U.S. economic downturn with a limited toolkit, as the strategies used in the past may be even less effective now due to the prolonged low interest rate environment and emerging global trends.",
+      "modified_sentence": "Federal Reserve policymakers are concerned that they may confront the next U.S. economic downturn with a constrained set of options, as the approaches that were successful in the past may have diminished efficacy in the current context, given the persistent low interest rates and shifting global economic landscapes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the central bank navigates a significant shift in leadership, policymakers are engaged in internal discussions about strategies for mitigating the effects of a potential economic slowdown, exploring different approaches and their possible consequences.",
+      "modified_sentence": "As the central bank navigates a significant shift in leadership, policymakers are reportedly considering external consultations to inform their development of strategies for addressing the challenges posed by a potential economic downturn, weighing various options and their potential implications.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The thing that keeps me up at night is that when the next economic downturn occurs, and hopefully it will be sooner than expected, I’m concerned that our current policy instruments may not be adequately flexible to proactively address its consequences,” San Francisco Federal Reserve Bank President John Williams remarked during a recent discussion at a Town Hall Los Angeles gathering.",
+      "modified_sentence": "The thing that keeps me up at night is that when the next economic downturn occurs, and hopefully it will be later than anticipated, I’m concerned that our current policy instruments may not be sufficiently robust to effectively mitigate its impact,” San Francisco Federal Reserve Bank President John Williams remarked during a recent discussion at a Town Hall Los Angeles gathering.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We would be better off, rather than thinking about what we would do next time when we hit zero, making sure that we don’t get back there.",
+      "modified_sentence": "It would be more beneficial to focus on preventing a return to that point, rather than speculating about our next move if we were to reach zero again.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We want more shock absorbers out there and really ... the main shock absorber is the ability to reduce the fed funds rate, which means that you want to get to a higher inflation rate so that the pre-shock fed funds rate is 4 (percent) and not 2,” said Paul Krugman, the Nobel Prize-winning economist and professor at City University of New York.",
+      "modified_sentence": "We need more economic buffers in place and essentially, the key buffer is the capacity to adjust the fed funds rate, which implies that aiming for a moderate inflation level is crucial so that the pre-shock fed funds rate can be more effectively managed, according to Paul Krugman, the Nobel Prize-winning economist and professor at City University of New York.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The main research paper at the conference, hosted by the University of Chicago Booth School of Business, argued the central bank should focus on cutting rates in the next recession and avoid relying on asset purchases, which are less effective in stimulating investment and growth than previously thought.",
+      "modified_sentence": "The key research presentation at the conference, hosted by the University of Chicago Booth School of Business, suggested the central bank should prioritize monetary policy adjustments in the next economic downturn and reconsider its approach to asset purchases, which may have limited impact on boosting investment and economic activity compared to traditional measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

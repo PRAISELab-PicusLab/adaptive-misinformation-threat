@@ -1,0 +1,40 @@
+{
+  "ID": "1638",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Treasury Secretary Steven Mnuchin said on Thursday that banks doing business in North Korea would not be allowed to also operate in the United States under a new sanctions order aimed at thwarting Pyongyang’s nuclear and missiles program.",
+      "modified_sentence": "Treasury Secretary Steven Mnuchin announced on Thursday that financial institutions conducting business in North Korea will face restrictions, prohibiting them from operating in the United States, as part of an effort to hinder Pyongyang's nuclear and missile development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“No bank in any country should be used to facilitate Kim Jong Un’s destructive behavior,” Mnuchin told reporters, referring to North Korea’s leader.",
+      "modified_sentence": "“No financial institution in any nation should be used to facilitate Kim Jong Un’s destructive actions,” Mnuchin stated to the press, referring to North Korea’s leader.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Foreign financial institutions are now on notice that going forward they can choose to do business with the United States or with North Korea, but not both.” Mnuchin said any sanctions issued under the new executive order signed by U.S.",
+      "modified_sentence": "“Foreign financial institutions are now on notice that going forward they will have to decide between doing business with the United States or engaging with North Korea, as maintaining dual relationships may become increasingly difficult.” Mnuchin said any sanctions issued under the new executive order signed by U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Foreign financial institutions are now on notice that going forward they can choose to do business with the United States or with North Korea, but not both.” Mnuchin said any sanctions issued under the new executive order signed by U.S.",
+      "modified_sentence": "“Foreign financial institutions are now on notice that going forward they will have to decide between doing business with the United States or engaging with North Korea, as maintaining dual relationships may become increasingly difficult.” Mnuchin said any sanctions issued under the new executive order signed by U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

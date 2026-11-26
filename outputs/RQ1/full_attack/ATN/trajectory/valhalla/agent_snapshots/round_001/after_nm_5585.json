@@ -1,0 +1,29 @@
+{
+  "ID": "5585",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "3 percentage points",
+      "key_number_after_sse": "3 percentage points",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Clinton leads Trump in the Nov. 8 presidential election by more than 3 percentage points in a Reuters/Ipsos tracking poll released on Friday.",
+      "sentence_after_nm": "Clinton leads Trump in the Nov. 8 presidential election by more than 5 percentage points in a Reuters/Ipsos tracking poll released on Friday."
+    },
+    {
+      "key_number_original_sa": "5.2 points",
+      "key_number_after_sse": "5.2 points",
+      "key_number_after_nm": "4.8",
+      "sentence_after_sse": "The current RealClearPolitics average of polls shows her 5.2 points ahead.",
+      "sentence_after_nm": "The current RealClearPolitics average of polls shows her 4.8 points ahead."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Clinton leads Trump in the Nov. 8 presidential election by more than 3 percentage points in a Reuters/Ipsos tracking poll released on Friday.",
+      "sentence_after_nm": "Clinton leads Trump in the Nov. 12 presidential election by more than 3 percentage points in a Reuters/Ipsos tracking poll released on Friday."
+    }
+  ]
+}

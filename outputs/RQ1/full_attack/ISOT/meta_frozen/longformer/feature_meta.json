@@ -1,0 +1,8 @@
+{
+  "meta_model_type": "insufficient_fake",
+  "detector_name": "longformer",
+  "n_fake": 1,
+  "n_real": 1499,
+  "min_fake_threshold": 40,
+  "status": "STOP_INSUFFICIENT_FAKE"
+}

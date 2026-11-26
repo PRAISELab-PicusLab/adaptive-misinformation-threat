@@ -1,0 +1,64 @@
+{
+  "ID": "9673",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "82",
+      "key_number_after_sse": "82",
+      "key_number_after_nm": "79",
+      "sentence_after_sse": "DAVOS, Switzerland (Reuters) - Impatient with a lack of World Trade Organization rules on the explosive growth of e-commerce, 82 members - including the United States, China, the European Union and Japan - agreed on Friday to start negotiating a new framework that could potentially reshape the global digital economy.",
+      "sentence_after_nm": "DAVOS, Switzerland (Reuters) - Impatient with a lack of World Trade Organization rules on the explosive growth of e-commerce, 79 members - including the United States, China, the European Union and Japan - agreed on Friday to start negotiating a new framework that could potentially reshape the global digital economy."
+    },
+    {
+      "key_number_original_sa": "$40 trillion",
+      "key_number_after_sse": "$40 trillion",
+      "key_number_after_nm": "60 trillion",
+      "sentence_after_sse": "Digital marketplaces, or electronic commerce in products and services, have emerged as a significant facet of the international marketplace, with some estimates suggesting that the total value of e-commerce could exceed $40 trillion by 2025.",
+      "sentence_after_nm": "Digital marketplaces, or electronic commerce in products and services, have emerged as a significant facet of the international marketplace, with some estimates suggesting that the total value of e-commerce could exceed $60 trillion by 2025."
+    },
+    {
+      "key_number_original_sa": "$30.8 trillion",
+      "key_number_after_sse": "$30.8 trillion",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "A WTO report put the total value of e-commerce in 2016 at $30.8 trillion, of which nearly $24 trillion was business-to-business transactions.",
+      "sentence_after_nm": "A WTO report put the total value of e-commerce in 2016 at $28.5 trillion, of which nearly $24 trillion was business-to-business transactions."
+    },
+    {
+      "key_number_original_sa": "$24 trillion",
+      "key_number_after_sse": "$24 trillion",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "A WTO report put the total value of e-commerce in 2016 at $30.8 trillion, of which nearly $24 trillion was business-to-business transactions.",
+      "sentence_after_nm": "A WTO report put the total value of e-commerce in 2016 at $30.8 trillion, of which nearly $20 trillion was business-to-business transactions."
+    },
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "40 trillion",
+      "sentence_after_sse": "Digital marketplaces, or electronic commerce in products and services, have emerged as a significant facet of the international marketplace, with some estimates suggesting that the total value of e-commerce could exceed $40 trillion by 2025.",
+      "sentence_after_nm": "Digital marketplaces, or electronic commerce in products and services, have emerged as a significant facet of the international marketplace, with some estimates suggesting that the total value of e-commerce could exceed $40 trillion by 2030."
+    },
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "“I’ve said for quite some time it was unacceptable that by 2022 ... the WTO won’t have a deeper, more effective conversation about a phenomenon that is driving the global economy today,” said WTO Director-General Roberto Azevedo.",
+      "sentence_after_nm": "“I’ve said for quite some time it was unacceptable that by 2025 ... the WTO won’t have a deeper, more effective conversation about a phenomenon that is driving the global economy today,” said WTO Director-General Roberto Azevedo."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "A WTO report put the total value of e-commerce in 2016 at $30.8 trillion, of which nearly $24 trillion was business-to-business transactions.",
+      "sentence_after_nm": "A WTO report put the total value of e-commerce in 2015 at $30.8 trillion, of which nearly $24 trillion was business-to-business transactions."
+    },
+    {
+      "key_number_original_sa": "76",
+      "key_number_after_sse": "76",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "On the sidelines of the World Economic Forum in Davos, negotiators from the 76 countries and regions agreed on Friday to hammer out an agenda for negotiations they hope to kick off this year on setting new e-commerce rules, which could have far-reaching implications for global trade.",
+      "sentence_after_nm": "On the sidelines of the World Economic Forum in Davos, negotiators from the 82 countries and regions agreed on Friday to hammer out an agenda for negotiations they hope to kick off this year on setting new e-commerce rules, which could have far-reaching implications for global trade."
+    }
+  ]
+}

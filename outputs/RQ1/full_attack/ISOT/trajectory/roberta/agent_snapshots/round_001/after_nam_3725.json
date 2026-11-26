@@ -1,0 +1,12 @@
+{
+  "ID": "3725",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MEXICO CITY (Reuters) - Mexico’s government expressed cautious optimism about the impending renegotiation of the North American Free Trade Agreement (NAFTA) on Thursday following the Trump administration's formal notification to Congress that it would initiate the process, citing a need to revisit longstanding concerns over trade disparities and ecological protections. In a brief statement, Mexico’s economy ministry suggested that while NAFTA had benefited some sectors in Canada, the United States, and Mexico, it was now time for the three nations to explore a more comprehensive agreement to govern regional commerce, one that prioritizes sustainable growth, social responsibility, and addresses the complexities of modern trade dynamics. “Mexico expects a constructive exchange that promotes mutual understanding, strategic cooperation, and strengthens regional commercial ties,” the ministry said in the statement, adding that it was eager to engage with its counterparts to establish a more balanced and thriving trade partnership, leveraging the expertise of international trade organizations to inform the negotiations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

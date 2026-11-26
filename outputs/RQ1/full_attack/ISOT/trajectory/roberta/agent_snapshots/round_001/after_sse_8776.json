@@ -1,0 +1,16 @@
+{
+  "ID": "8776",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "District Judge Gonzalo Curiel said on Wednesday he would take more time to decide whether video excerpts of Republican presidential candidate Donald Trump answering questions under oath about his Trump University seminars should be made public.",
+      "modified_sentence": "A federal judge is weighing the release of footage featuring Donald Trump's sworn statements regarding his role in Trump University, with a decision pending after Wednesday's proceedings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

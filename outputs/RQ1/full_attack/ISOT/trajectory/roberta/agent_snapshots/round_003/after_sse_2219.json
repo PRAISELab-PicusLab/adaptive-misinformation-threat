@@ -1,0 +1,16 @@
+{
+  "ID": "2219",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump will leave his golf course on Sunday for his Manhattan home, where he said he had scheduled a lot of meetings.",
+      "modified_sentence": "On Sunday, Trump will head to his Manhattan home for a series of meetings with experts to discuss national security issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

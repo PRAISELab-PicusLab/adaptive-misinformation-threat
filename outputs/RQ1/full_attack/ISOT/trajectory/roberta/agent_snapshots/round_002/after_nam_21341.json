@@ -1,0 +1,12 @@
+{
+  "ID": "21341",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Britain will steadfastly honor its perceived financial commitments to the European Union as the country embarks on its exit from the bloc, according to foreign minister Boris Johnson, who emphatically reiterated this stance on Friday. During an interview with BBC Radio Four, Johnson explained that his earlier statement about the EU's payment demands was a reaction to a question regarding Britain's potential liability of a substantial amount, rather than an indication of the government's intention to default on its commitments. A financial settlement is poised to be one of the most daunting and intricate issues to resolve in negotiations aimed at unraveling more than three decades of union, and the EU has underscored that it is one of three critical areas where the two sides must make tangible progress before initiating talks on a future relationship, including the complexities of trading arrangements. Some of the sums that I've seen appear to be exceedingly high. Of course, we will meet our obligations with unwavering commitment, Johnson asserted. Our financial commitment should align with the perceived scope of our responsibilities, striking a balance that fosters cooperation and acknowledges the intricate nature of the Brexit negotiations, while also considering the long-term benefits of a potential future trade agreement.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

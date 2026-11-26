@@ -1,0 +1,24 @@
+{
+  "ID": "11939",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Mission to Turkey continues to process non-immigrant visas.",
+      "modified_sentence": "The mission in Turkey is dedicated to handling non-immigrant visa applications efficiently.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States in November resumed limited visa services in Turkey after getting what it said were assurances about the safety of its local staff.",
+      "modified_sentence": "In November, the US restarted limited visa services in Turkey after receiving assurances that its staff would be safe.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

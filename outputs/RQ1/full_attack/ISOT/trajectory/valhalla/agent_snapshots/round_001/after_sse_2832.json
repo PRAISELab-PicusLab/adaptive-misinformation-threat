@@ -1,0 +1,72 @@
+{
+  "ID": "2832",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Donald Trump Jr. was informed in a message prior to meeting a Russian lawyer who he believed possessed information harmful to Hillary Clinton that the encounter was allegedly linked to a broader Russian effort to influence the US election, according to sources familiar with the matter.",
+      "modified_sentence": "Donald Trump Jr. was told in a communication before meeting a Russian attorney who he thought had information damaging to Hillary Clinton's campaign that the meeting was supposedly part of a wider Russian attempt to impact the outcome of the US presidential race, according to insiders knowledgeable about the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citing three people with knowledge of the email, the paper said publicist Rob Goldstone indicated in the message to U.S. President Donald Trump’s eldest son that the Russian government was the source of the potentially damaging information, although the nature and extent of this connection remain unclear.",
+      "modified_sentence": "According to sources familiar with the correspondence, publicist Rob Goldstone suggested to U.S. President Donald Trump’s eldest son in the email that a foreign entity with ties to Russia might be behind the release of potentially damaging information, though details about the relationship are still vague.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump Jr did not indicate in a statement on Sunday that he had been told the lawyer might be a proxy for the Kremlin, sparking speculation about what he knew and when.",
+      "modified_sentence": "Trump Jr did not suggest in his Sunday statement that he was aware the lawyer could have ties to the Russian government, fueling questions about the extent of his knowledge.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The email may hold significance for investigators probing potential links between Trump allies and Russian officials regarding possible interference in the previous year's electoral process, as part of a larger inquiry into foreign influences on the campaign.",
+      "modified_sentence": "The email is likely to be of interest to investigators examining potential connections between Trump associates and Russian diplomats concerning alleged meddling in the prior year's political landscape, as one aspect of a broader examination into external factors affecting the election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump Jr. hired a lawyer on Monday to represent him in the Russia-related investigations as prominent Republicans voiced concern about the meeting between the president’s son and a Russian, with some calling for greater transparency.",
+      "modified_sentence": "Trump Jr. retained legal counsel earlier this week amid growing scrutiny of his encounter with a Russian national, prompting several key Republicans to urge more openness about the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Concerns about the Trump campaign's connections to foreign entities have overshadowed the Republican president's initial period in office and prompted inquiries by congressional panels and a federal special investigator, Robert Mueller, into possible external influences on the election and potential coordination with the Trump campaign.",
+      "modified_sentence": "Questions surrounding the Trump campaign's ties to international organizations have dominated the early stages of the Republican president's term, sparking probes by congressional committees and a federal special investigator, Robert Mueller, into potential foreign meddling in the election and alleged links with the Trump campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It’s a very serious development,” Representative Adam Schiff, the top Democrat on the House Intelligence Committee, told MSNBC of the Times report.",
+      "modified_sentence": "It’s a concerning turn of events,” Representative Adam Schiff, the leading Democrat on the House Intelligence Committee, said to MSNBC regarding the Times report.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several individuals from the meeting are expected to testify before our committee, as part of a broader effort to understand the circumstances surrounding the encounter.",
+      "modified_sentence": "A number of key figures who attended the meeting will likely be called to provide testimony to our committee, as a crucial step in unraveling the complex events that led up to the encounter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

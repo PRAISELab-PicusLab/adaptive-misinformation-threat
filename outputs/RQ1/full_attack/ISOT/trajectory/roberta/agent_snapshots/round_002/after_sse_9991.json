@@ -1,0 +1,24 @@
+{
+  "ID": "9991",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“From his work at the Federal Trade Commission to his leadership of the Justice Department’s Antitrust Division, he has demonstrated keen intelligence, strong judgment and consummate skill,” Lynch said of Baer in a statement.",
+      "modified_sentence": "“Throughout his career at the Federal Trade Commission and in leading the Justice Department’s Antitrust Division, he has shown sharp understanding, sound decision-making and exceptional ability,” Lynch noted about Baer in a public remark.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As head of the Justice Department’s Antitrust Division, Baer oversaw such cases as the scheme by Citigroup, JPMorgan Chase, Barclays and others to rig the foreign currency exchange spot market as well as the case against Apple for price-fixing e-books, Lynch said.",
+      "modified_sentence": "As head of the Justice Department’s Antitrust Division, Baer led investigations into cases including the alleged scheme by major banks like Citigroup and JPMorgan Chase to manipulate the foreign currency exchange spot market and the probe into Apple's e-book pricing practices for potential price-fixing, according to Lynch.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

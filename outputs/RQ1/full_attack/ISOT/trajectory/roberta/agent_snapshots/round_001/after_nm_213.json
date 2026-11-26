@@ -1,0 +1,43 @@
+{
+  "ID": "213",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "More than 50 female Democratic lawmakers in the U.S. House of Representatives called on Monday for a congressional investigation into allegations by various women of sexual misconduct against President Donald Trump, who has denied the accusations.",
+      "sentence_after_nm": "More than 60 female Democratic lawmakers in the U.S. House of Representatives called on Monday for a congressional investigation into allegations by various women of sexual misconduct against President Donald Trump, who has denied the accusations."
+    },
+    {
+      "key_number_original_sa": "56",
+      "key_number_after_sse": "56",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "The letter, spearheaded by the Democratic women’s working group, which is composed of all the party’s female members in the House, was signed by 56 lawmakers.",
+      "sentence_after_nm": "The letter, spearheaded by the Democratic women’s working group, which is composed of all the party’s female members in the House, was signed by 58 lawmakers."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "Monday’s letter from the Democrats said there were at least 17 accusers and listed names.",
+      "sentence_after_nm": "Monday’s letter from the Democrats said there were at least 23 accusers and listed names."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Trump last year apologized for talking about groping women in a 2005 tape recording that surfaced weeks before the presidential election, and said he had not done the things he talked about.",
+      "sentence_after_nm": "Trump last year apologized for talking about groping women in a 2010 tape recording that surfaced weeks before the presidential election, and said he had not done the things he talked about."
+    },
+    {
+      "key_number_original_sa": "1980s",
+      "key_number_after_sse": "1980s",
+      "key_number_after_nm": "1980s",
+      "sentence_after_sse": "Trump and White House officials have denied the sexual misconduct allegations against him, some of which date back to the 1980s.",
+      "sentence_after_nm": "Trump and White House officials have denied the sexual misconduct allegations against him, some of which date back to the 1970s."
+    }
+  ]
+}

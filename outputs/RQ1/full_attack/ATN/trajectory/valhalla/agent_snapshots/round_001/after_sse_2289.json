@@ -1,0 +1,40 @@
+{
+  "ID": "2289",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Both sides have been caught paying billions of dollars of subsidies to gain advantage in the global jet business, and asked to stop or face potential sanctions.",
+      "modified_sentence": "Both parties have faced accusations of providing substantial financial incentives to secure a competitive edge in the international aircraft industry, prompting calls for them to cease such practices or risk facing punitive measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Thursday’s appeal ruling suggested that the United States had not fully complied with requests to end subsidies, mirroring a similar determination made previously regarding the EU.",
+      "modified_sentence": "Thursday’s appeal ruling implied that the United States was nearing compliance with requests to reform subsidies, echoing a similar assessment made earlier concerning the EU.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The WTO’s Appellate Body found that the business and occupancy (B&O) tax rate reduction in Washington state had moderately impacted Airbus sales in several key sales campaigns.",
+      "modified_sentence": "The WTO’s Appellate Body determined that the business and occupancy tax rate reduction in Washington state had relatively little effect on Airbus's performance in a few crucial marketing initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Airbus said Boeing still received a raft of support and urged the United States to negotiate a “fair-trade environment” - a settlement proposal that Washington has so far rejected.",
+      "modified_sentence": "Airbus noted Boeing continued to garner significant backing and called on the United States to establish a level playing field, a proposed resolution that Washington has thus far declined to consider.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

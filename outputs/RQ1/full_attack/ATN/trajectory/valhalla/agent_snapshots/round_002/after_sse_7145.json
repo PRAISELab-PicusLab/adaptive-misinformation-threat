@@ -1,0 +1,64 @@
+{
+  "ID": "7145",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Lawmakers in British Prime Minister Theresa May’s Conservative Party on Wednesday launched an evaluation of her policy decisions amid concerns about Britain’s potential relationship with the European bloc after exit.",
+      "modified_sentence": "LONDON (Reuters) - Lawmakers in British Prime Minister Theresa May’s Conservative Party on Wednesday initiated a review of her strategic choices amidst worries over Britain’s possible alignment with the European bloc following departure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "May has hinted at potentially stepping back from her leadership role, and even if she withstands the confidence vote on Wednesday, her position may still be contested as a result of shifting party alliances and past political precedents.",
+      "modified_sentence": "May has suggested that she might reconsider her leadership role, and even if she survives the confidence vote on Wednesday, her position could face challenges due to evolving party dynamics and historical parliamentary customs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The situation is further complicated by the fact that many lawmakers are now focusing on the upcoming local elections, which could have a significant impact on the party's overall strategy.",
+      "modified_sentence": "The situation is further complicated by the fact that many lawmakers are now shifting their attention towards the ongoing policy debates, which could have a profound effect on the party's long-term agenda.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Below is a summary of some of those who could be in the frame to replace May",
+      "modified_sentence": "Below is an overview of several individuals who might be considered as potential successors to May",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He called on the party to return to its traditional values of low tax and strong policing, and not to try and ape the policies of the left-wing Labour Party, which has been gaining traction in recent polls.",
+      "modified_sentence": "He urged the party to refocus on its core principles of fiscal responsibility and community safety, rather than attempting to mimic the strategies of the left-wing Labour Party, which has seen a surge in popularity according to recent surveys.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hunt replaced Johnson as foreign minister in July and has urged the Conservative membership to set aside their differences over Brexit and unite against a common foe: the EU, while also emphasizing the importance of maintaining good relations with other European countries.",
+      "modified_sentence": "Hunt replaced Johnson as foreign minister in July and has encouraged the Conservative membership to put their Brexit disagreements on hold and come together in opposition to what he views as a significant challenge: the EU's stance on key issues, while simultaneously stressing the value of nurturing strong ties with other nations in Europe.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mordaunt is one of the last remaining pro-Brexit members of May’s cabinet, where she serves as international development minister, and has been seen as a potential dark horse in the leadership race.",
+      "modified_sentence": "Mordaunt is considered a key figure in May's cabinet, serving as international development minister, and has emerged as a surprise contender in the ongoing leadership discussions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

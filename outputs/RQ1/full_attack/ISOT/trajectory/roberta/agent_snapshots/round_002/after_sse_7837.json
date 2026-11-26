@@ -1,0 +1,40 @@
+{
+  "ID": "7837",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Republican candidate Donald Trump has accused Washington of contributing to an atmosphere of mutual contempt with Moscow by disregarding Russia’s interests.",
+      "modified_sentence": "The strained relationship between the US and Russia is attributed to America's alleged disregard for Russian concerns, exacerbating tensions rooted in a complex history and potentially influenced by special interest groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“From Syria to Ukraine to world energy policy, Russia remains an essential piece in the puzzle for solving many of Washington’s most pressing geostrategic challenges,” Page wrote in the article.",
+      "modified_sentence": "Russia's influence is becoming more pivotal in tackling key international issues that affect US interests, according to Page's assessment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "government had shown a “complete disregard for Russia’s interests”, Page said, saying this had fueled a sharp deterioration in bilateral relations.",
+      "modified_sentence": "According to Page, Russia's concerns were largely ignored by the government, leading to strained diplomatic ties and potentially far-reaching consequences for global conflict resolution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "election, named Page as being among five foreign policy advisers in March.",
+      "modified_sentence": "This year, the president-elect relied on Page for guidance on global issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

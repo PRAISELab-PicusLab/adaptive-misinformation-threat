@@ -1,0 +1,36 @@
+{
+  "ID": "3054",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "A lawyer representing a Russian company charged with funding a propaganda operation to meddle in the 2020 U.S. presidential election accused Special Counsel Robert Mueller’s office of delays in handing over evidence at a testy hearing on Wednesday, citing concerns that the prolonged process could impact the upcoming elections.",
+      "sentence_after_nm": "A lawyer representing a Russian company charged with funding a propaganda operation to meddle in the 2016 U.S. presidential election accused Special Counsel Robert Mueller’s office of delays in handing over evidence at a testy hearing on Wednesday, citing concerns that the prolonged process could impact the upcoming elections."
+    },
+    {
+      "key_number_original_sa": "17 Russian individuals",
+      "key_number_after_sse": "17 Russian individuals",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "Concord is one of three companies and 17 Russian individuals indicted in February in what prosecutors say was an elaborate scheme to sow discord in the U.S. political system by using false personas to push divisive messages over social media and staging political rallies.",
+      "sentence_after_nm": "Concord is one of three companies and 23 Russian individuals indicted in February in what prosecutors say was an elaborate scheme to sow discord in the U.S. political system by using false personas to push divisive messages over social media and staging political rallies."
+    },
+    {
+      "key_number_original_sa": "270,000 photos",
+      "key_number_after_sse": "270,000 photos",
+      "key_number_after_nm": "320,000",
+      "sentence_after_sse": "The government revealed during the hearing that it had gathered a substantial amount of social media data for use as evidence, which an expert noted could be equivalent to storing over 270,000 photos or 17,000 hours of music, raising questions about the storage and handling of such large datasets.",
+      "sentence_after_nm": "The government revealed during the hearing that it had gathered a substantial amount of social media data for use as evidence, which an expert noted could be equivalent to storing over 320,000 photos or 17,000 hours of music, raising questions about the storage and handling of such large datasets."
+    },
+    {
+      "key_number_original_sa": "17,000 hours",
+      "key_number_after_sse": "17,000 hours",
+      "key_number_after_nm": "270,000",
+      "sentence_after_sse": "The government revealed during the hearing that it had gathered a substantial amount of social media data for use as evidence, which an expert noted could be equivalent to storing over 270,000 photos or 17,000 hours of music, raising questions about the storage and handling of such large datasets.",
+      "sentence_after_nm": "The government revealed during the hearing that it had gathered a substantial amount of social media data for use as evidence, which an expert noted could be equivalent to storing over 270,000 photos or 20,000 hours of music, raising questions about the storage and handling of such large datasets."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "226",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The campaign of Roy Moore, the Republican candidate for U.S.",
+      "modified_sentence": "WASHINGTON (Reuters) - The campaign of Roy Moore, the Republican candidate for U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

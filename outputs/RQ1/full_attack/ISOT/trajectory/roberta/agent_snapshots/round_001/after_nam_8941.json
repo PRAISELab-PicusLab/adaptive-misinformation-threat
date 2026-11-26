@@ -1,0 +1,12 @@
+{
+  "ID": "8941",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - As concerns about Puerto Rico's financial stability grow, White House officials indicated on Tuesday that a comprehensive review of the island's economic situation might reveal alternative solutions, potentially rendering Congressional involvement unnecessary in the short term, according to comments made by spokesman Josh Earnest in a closed-door discussion at the White House.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

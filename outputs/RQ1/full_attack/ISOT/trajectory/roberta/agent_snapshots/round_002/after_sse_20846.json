@@ -1,0 +1,24 @@
+{
+  "ID": "20846",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - NATO urged all countries to step up efforts to enforce sanctions on North Korea and stop its weapons tests - an appeal that diplomats said was aimed at the reclusive state s trading partners, suspected of holding back on penalties.",
+      "modified_sentence": "In a call to action, NATO pressed the international community to tighten economic restrictions against North Korea and halt its military exercises, with a particular focus on nations believed to be lax in imposing punitive measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is now imperative that all nations implement more thoroughly and transparently existing UN sanctions and make further efforts to apply decisive pressure to convince the DPRK regime to abandon its current threatening and destabilizing path,  the statement read, referring to North Korea s official name, the Democratic People s Republic of Korea.",
+      "modified_sentence": "The international community must take a stronger stance by enforcing existing United Nations sanctions more effectively and exerting greater pressure on the North Korean government to relinquish its aggressive and unstable course of action.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

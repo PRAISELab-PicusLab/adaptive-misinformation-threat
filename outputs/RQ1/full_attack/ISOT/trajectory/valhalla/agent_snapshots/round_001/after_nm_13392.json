@@ -1,0 +1,57 @@
+{
+  "ID": "13392",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7 million",
+      "key_number_after_sse": "7 million",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "International concern has grown about the crisis in the poor coffee-producing nation of more than 7 million, which experienced a military-backed coup in 2009 and suffers from drug gangs and one of the world's highest murder rates.",
+      "sentence_after_nm": "International concern has grown about the crisis in the poor coffee-producing nation of more than 10 million, which experienced a military-backed coup in 2009 and suffers from drug gangs and one of the world's highest murder rates."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "7 million",
+      "sentence_after_sse": "International concern has grown about the crisis in the poor coffee-producing nation of more than 7 million, which experienced a military-backed coup in 2009 and suffers from drug gangs and one of the world's highest murder rates.",
+      "sentence_after_nm": "International concern has grown about the crisis in the poor coffee-producing nation of more than 7 million, which experienced a military-backed coup in 2011 and suffers from drug gangs and one of the world's highest murder rates."
+    },
+    {
+      "key_number_original_sa": "950",
+      "key_number_after_sse": "950",
+      "key_number_after_nm": "1200",
+      "sentence_after_sse": "David Matamoros, who chairs the electoral tribunal, on Thursday evening heeded calls from international election observers and Honduras' top business group, and said the tribunal would hand-count some 950 outstanding ballots, or roughly 6 percent of the total, that had irregularities.",
+      "sentence_after_nm": "David Matamoros, who chairs the electoral tribunal, on Thursday evening heeded calls from international election observers and Honduras' top business group, and said the tribunal would hand-count some 1200 outstanding ballots, or roughly 6 percent of the total, that had irregularities."
+    },
+    {
+      "key_number_original_sa": "6 percent",
+      "key_number_after_sse": "6 percent",
+      "key_number_after_nm": "950",
+      "sentence_after_sse": "David Matamoros, who chairs the electoral tribunal, on Thursday evening heeded calls from international election observers and Honduras' top business group, and said the tribunal would hand-count some 950 outstanding ballots, or roughly 6 percent of the total, that had irregularities.",
+      "sentence_after_nm": "David Matamoros, who chairs the electoral tribunal, on Thursday evening heeded calls from international election observers and Honduras' top business group, and said the tribunal would hand-count some 950 outstanding ballots, or roughly 4 percent of the total, that had irregularities."
+    },
+    {
+      "key_number_original_sa": "96.21 percent",
+      "key_number_after_sse": "96.21 percent",
+      "key_number_after_nm": "94.58",
+      "sentence_after_sse": "The tribunal's latest tally showed that with 96.21 percent of ballots counted, Hernandez had secured 42.92 percent of the vote, with Nasralla at 41.42 percent.",
+      "sentence_after_nm": "The tribunal's latest tally showed that with 94.58 percent of ballots counted, Hernandez had secured 42.92 percent of the vote, with Nasralla at 41.42 percent."
+    },
+    {
+      "key_number_original_sa": "42.92 percent",
+      "key_number_after_sse": "42.92 percent",
+      "key_number_after_nm": "96.21",
+      "sentence_after_sse": "The tribunal's latest tally showed that with 96.21 percent of ballots counted, Hernandez had secured 42.92 percent of the vote, with Nasralla at 41.42 percent.",
+      "sentence_after_nm": "The tribunal's latest tally showed that with 96.21 percent of ballots counted, Hernandez had secured 43.17 percent of the vote, with Nasralla at 41.42 percent."
+    },
+    {
+      "key_number_original_sa": "41.42 percent",
+      "key_number_after_sse": "41.42 percent",
+      "key_number_after_nm": "96.21",
+      "sentence_after_sse": "The tribunal's latest tally showed that with 96.21 percent of ballots counted, Hernandez had secured 42.92 percent of the vote, with Nasralla at 41.42 percent.",
+      "sentence_after_nm": "The tribunal's latest tally showed that with 96.21 percent of ballots counted, Hernandez had secured 42.92 percent of the vote, with Nasralla at 40.92 percent."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "ID": "8576",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "27%",
+      "key_number_after_sse": "27%",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "Biden is the first choice of 27% of likely Democratic caucus-goers in Iowa, the state that kicks off the presidential nominating race next February, in the Des Moines Register/CNN/Mediacom Iowa Poll.",
+      "sentence_after_nm": "Biden is the first choice of 31% of likely Democratic caucus-goers in Iowa, the state that kicks off the presidential nominating race next February, in the Des Moines Register/CNN/Mediacom Iowa Poll."
+    },
+    {
+      "key_number_original_sa": "18%",
+      "key_number_after_sse": "18%",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Sanders, a U.S. senator, is the first choice for 18% of respondents, while Warren, also a U.S. senator, and Buttigieg, the mayor of South Bend, Indiana, are at 15% and 14%, respectively.",
+      "sentence_after_nm": "Sanders, a U.S. senator, is the first choice for 20% of respondents, while Warren, also a U.S. senator, and Buttigieg, the mayor of South Bend, Indiana, are at 15% and 14%, respectively."
+    },
+    {
+      "key_number_original_sa": "15%",
+      "key_number_after_sse": "15%",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Sanders, a U.S. senator, is the first choice for 18% of respondents, while Warren, also a U.S. senator, and Buttigieg, the mayor of South Bend, Indiana, are at 15% and 14%, respectively.",
+      "sentence_after_nm": "Sanders, a U.S. senator, is the first choice for 18% of respondents, while Warren, also a U.S. senator, and Buttigieg, the mayor of South Bend, Indiana, are at 12% and 14%, respectively."
+    },
+    {
+      "key_number_original_sa": "14%",
+      "key_number_after_sse": "14%",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Sanders, a U.S. senator, is the first choice for 18% of respondents, while Warren, also a U.S. senator, and Buttigieg, the mayor of South Bend, Indiana, are at 15% and 14%, respectively.",
+      "sentence_after_nm": "Sanders, a U.S. senator, is the first choice for 18% of respondents, while Warren, also a U.S. senator, and Buttigieg, the mayor of South Bend, Indiana, are at 15% and 12%, respectively."
+    },
+    {
+      "key_number_original_sa": "2%",
+      "key_number_after_sse": "2%",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "U.S. Senator Amy Klobuchar and former Texas Congressman Beto O’Rourke are both at 2%.",
+      "sentence_after_nm": "U.S. Senator Amy Klobuchar and former Texas Congressman Beto O’Rourke are both at 5%."
+    },
+    {
+      "key_number_original_sa": "5%",
+      "key_number_after_sse": "5%",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "U.S. Senator Kamala Harris registered 5%.",
+      "sentence_after_nm": "U.S. Senator Kamala Harris registered 7%."
+    },
+    {
+      "key_number_original_sa": "0.5%",
+      "key_number_after_sse": "0.5%",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "Seven candidates registered 0.5%.",
+      "sentence_after_nm": "Seven candidates registered 1.2%."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "More than 25 Democrats are vying for the right to challenge Republican President Donald Trump, who will formally launch his re-election bid on June 18.",
+      "sentence_after_nm": "More than 30 Democrats are vying for the right to challenge Republican President Donald Trump, who will formally launch his re-election bid on June 18."
+    },
+    {
+      "key_number_original_sa": "June 18",
+      "key_number_after_sse": "June 18",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "More than 25 Democrats are vying for the right to challenge Republican President Donald Trump, who will formally launch his re-election bid on June 18.",
+      "sentence_after_nm": "More than 25 Democrats are vying for the right to challenge Republican President Donald Trump, who will formally launch his re-election bid on July 18."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ID": "220",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "142nd",
+      "key_number_after_sse": "142nd",
+      "key_number_after_nm": "142nd",
+      "sentence_after_sse": "“The stewards unanimously disqualified Maximum Security following two objections lodged immediately after the 142nd running of the Kentucky Derby and after a thorough review of the race replay,” the commission wrote in a letter.",
+      "sentence_after_nm": "“The stewards unanimously disqualified Maximum Security following two objections lodged immediately after the 141st running of the Kentucky Derby and after a thorough review of the race replay,” the commission wrote in a letter."
+    },
+    {
+      "key_number_original_sa": "20-minute",
+      "key_number_after_sse": "20-minute",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "After a 20-minute video review, officials found that Maximum Security, who was 3-1 favorite to win the 1-1/4 mile race, was guilty of a contact foul when he appeared to take a wide turn and impede other horses in the home stretch.",
+      "sentence_after_nm": "After a 15-minute video review, officials found that Maximum Security, who was 3-1 favorite to win the 1-1/4 mile race, was guilty of a contact foul when he appeared to take a wide turn and impede other horses in the home stretch."
+    },
+    {
+      "key_number_original_sa": "3-1",
+      "key_number_after_sse": "3-1",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "After a 20-minute video review, officials found that Maximum Security, who was 3-1 favorite to win the 1-1/4 mile race, was guilty of a contact foul when he appeared to take a wide turn and impede other horses in the home stretch.",
+      "sentence_after_nm": "After a 20-minute video review, officials found that Maximum Security, who was 5-1 favorite to win the 1-1/4 mile race, was guilty of a contact foul when he appeared to take a wide turn and impede other horses in the home stretch."
+    },
+    {
+      "key_number_original_sa": "1-1/4",
+      "key_number_after_sse": "1-1/4",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "After a 20-minute video review, officials found that Maximum Security, who was 3-1 favorite to win the 1-1/4 mile race, was guilty of a contact foul when he appeared to take a wide turn and impede other horses in the home stretch.",
+      "sentence_after_nm": "After a 20-minute video review, officials found that Maximum Security, who was 3-1 favorite to win the 1-1/8 mile race, was guilty of a contact foul when he appeared to take a wide turn and impede other horses in the home stretch."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The Kentucky Derby, which usually features 20 horses but this year had 18 after a late scratch.",
+      "sentence_after_nm": "The Kentucky Derby, which usually features 20 horses but this year had 19 after a late scratch."
+    },
+    {
+      "key_number_original_sa": "12-14",
+      "key_number_after_sse": "12-14",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "According to experts, the ideal number of horses for a safe and fair race is around 12-14, as it reduces the risk of accidents and interference.",
+      "sentence_after_nm": "According to experts, the ideal number of horses for a safe and fair race is around 9-11, as it reduces the risk of accidents and interference."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "West told NBC’s “Today” earlier on Monday that the dramatic turn on events at Churchill Downs left him “stunned, shocked and in total disbelief” and that his bay colt would not be in the field for the May 20 Preakness Stakes, the second leg of U.S. thoroughbred horse racing’s Triple Crown.",
+      "sentence_after_nm": "West told NBC’s “Today” earlier on Monday that the dramatic turn on events at Churchill Downs left him “stunned, shocked and in total disbelief” and that his bay colt would not be in the field for the May 15 Preakness Stakes, the second leg of U.S. thoroughbred horse racing’s Triple Crown."
+    }
+  ]
+}

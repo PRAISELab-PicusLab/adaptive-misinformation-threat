@@ -1,0 +1,40 @@
+{
+  "ID": "5458",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Sterling’s rally lost momentum on Thursday after the Bank of England adopted a cautious stance similar to other central banks, as policymakers cut their second-quarter growth projections and highlighted concerns over global economic uncertainty and potential Brexit disruptions.",
+      "modified_sentence": "LONDON (Reuters) - Sterling’s rally slowed down on Thursday after the Bank of England took a more guarded approach, mirroring other major financial institutions, as policymakers trimmed their second-quarter growth forecasts and expressed worries about worldwide economic instability and possible trade disruptions related to the UK's exit from the EU.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The BoE message appeared relatively cautious compared to the U.S. Federal Reserve and European Central Bank, which this week signaled a potential shift towards more accommodative policies to address emerging economic challenges and escalating trade uncertainties.",
+      "modified_sentence": "The BoE message seemed somewhat more optimistic than those of the U.S. Federal Reserve and European Central Bank, which this week hinted at a possible adjustment in their stance to mitigate growing economic concerns and rising trade tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The pound didn’t budge after Brexit campaigner Boris Johnson scored by far the higher number of votes in the latest round of the Conservative party leadership contest, in which the number of candidates vying to become party leader and replace Theresa May as prime minister was whittled down to three.",
+      "modified_sentence": "The pound remained steady after Brexit supporter Boris Johnson gained a significant advantage in the latest round of the Conservative party leadership contest, where the field of candidates competing to succeed Theresa May as prime minister narrowed to a handful.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Grassroots party members will then decide the winner by the end of July.",
+      "modified_sentence": "Local party leaders are expected to influence the decision on the winner sometime in late summer.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

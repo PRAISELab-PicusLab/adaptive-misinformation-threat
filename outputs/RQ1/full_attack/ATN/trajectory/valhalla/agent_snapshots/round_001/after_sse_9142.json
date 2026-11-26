@@ -1,0 +1,72 @@
+{
+  "ID": "9142",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump’s legal challenges expanded on Wednesday as a federal judge declined to dismiss a lawsuit alleging he had violated constitutional protections against corruption by retaining control of his business interests during his presidency.",
+      "modified_sentence": "President Donald Trump’s legal challenges intensified on Wednesday after a federal judge chose not to throw out a lawsuit claiming he may have undermined constitutional safeguards against corruption by allegedly maintaining influence over his business ventures throughout his time in office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. District Judge Peter Messitte in Greenbelt, Maryland permitted the lawsuit filed by Maryland and the District of Columbia to move forward, denying a Justice Department motion to have the case thrown out.",
+      "modified_sentence": "U.S. District Judge Peter Messitte in Greenbelt, Maryland allowed the lawsuit filed by Maryland and the District of Columbia to proceed, rejecting a Justice Department request to dismiss the case.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The judge, however, limited the scope to focus on claims related to the Trump International Hotel in Washington, excluding Trump's ventures beyond the nation's capital.",
+      "modified_sentence": "The judge, however, narrowed the scope to concentrate on allegations surrounding the Trump International Hotel in Washington, omitting Trump's business dealings outside of the capital city.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If the lawsuit presided over by Messitte continues to move forward, the plaintiffs have indicated they would seek a number of documents related to the president, including his tax returns, which Trump has refused to release.",
+      "modified_sentence": "Should the lawsuit overseen by Messitte proceed, the plaintiffs are expected to request various documents pertaining to the president, among them financial records, which have been withheld by Trump.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Maryland Attorney General Brian Frosh, a Democrat, expressed cautious optimism about the judge’s decision in a recent conversation.",
+      "modified_sentence": "Maryland Attorney General Brian Frosh, a Democrat, voiced measured reservations about the judge’s ruling during a private discussion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s attorneys said such claims were speculative and raised doubts that any harm to competition could be traced directly to Trump’s status as president.",
+      "modified_sentence": "Trump’s lawyers argued that these allegations were unsubstantiated and cast uncertainty on whether any potential damage to the market could be indirectly linked to Trump's presidential role.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Messitte rejected that view, saying the plaintiffs’ allegations were sufficient to allow the case to proceed.",
+      "modified_sentence": "Messitte expressed reservations about that perspective, suggesting the plaintiffs’ claims warranted further examination before proceeding.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, a wealthy real estate developer who as president regularly visits his own hotels, resorts and golf clubs, has ceded day-to-day control of his businesses to his sons, although many experts argue that this arrangement does not fully insulate him from potential conflicts of interest.",
+      "modified_sentence": "Trump, a successful businessman who as president occasionally stops by his own hotels, resorts and golf clubs, has transferred daily operations of his companies to his family members, despite some critics claiming that this setup may still leave him vulnerable to possible conflicts of interest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

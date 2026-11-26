@@ -1,0 +1,43 @@
+{
+  "ID": "8320",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "McCain, the 2008 failed Republican presidential candidate, now faces a spirited challenge in Arizona from Democrat Ann Kirkpatrick, who has served in the U.S. House of Representatives since 2011 and wants to move to the Senate.",
+      "sentence_after_nm": "McCain, the 2012 failed Republican presidential candidate, now faces a spirited challenge in Arizona from Democrat Ann Kirkpatrick, who has served in the U.S. House of Representatives since 2011 and wants to move to the Senate."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "McCain, the 2008 failed Republican presidential candidate, now faces a spirited challenge in Arizona from Democrat Ann Kirkpatrick, who has served in the U.S. House of Representatives since 2011 and wants to move to the Senate.",
+      "sentence_after_nm": "McCain, the 2008 failed Republican presidential candidate, now faces a spirited challenge in Arizona from Democrat Ann Kirkpatrick, who has served in the U.S. House of Representatives since 2009 and wants to move to the Senate."
+    },
+    {
+      "key_number_original_sa": "80",
+      "key_number_after_sse": "80",
+      "key_number_after_nm": "78",
+      "sentence_after_sse": "In advancing to the general election, the 80-year-old McCain handily beat ex-state Senator Kelli Ward, 47, a conservative Tea Party activist and a follower of Republican presidential candidate Donald Trump.",
+      "sentence_after_nm": "In advancing to the general election, the 78-year-old McCain handily beat ex-state Senator Kelli Ward, 47, a conservative Tea Party activist and a follower of Republican presidential candidate Donald Trump."
+    },
+    {
+      "key_number_original_sa": "47",
+      "key_number_after_sse": "47",
+      "key_number_after_nm": "80",
+      "sentence_after_sse": "In advancing to the general election, the 80-year-old McCain handily beat ex-state Senator Kelli Ward, 47, a conservative Tea Party activist and a follower of Republican presidential candidate Donald Trump.",
+      "sentence_after_nm": "In advancing to the general election, the 80-year-old McCain handily beat ex-state Senator Kelli Ward, 43, a conservative Tea Party activist and a follower of Republican presidential candidate Donald Trump."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Like McCain, Rubio also is girding for a potentially tough challenge on Nov. 8.",
+      "sentence_after_nm": "Like McCain, Rubio also is girding for a potentially tough challenge on Nov. 9."
+    }
+  ]
+}

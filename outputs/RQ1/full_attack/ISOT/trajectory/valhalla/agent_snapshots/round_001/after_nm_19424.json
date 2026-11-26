@@ -1,0 +1,15 @@
+{
+  "ID": "19424",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1",
+      "key_number_after_sse": "1",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "He urged the United States to honor its 'four no' commitment, an apparent reference to an Aug. 1 statement by U.S. Secretary of State Rex Tillerson, in which he said Washington did not seek the collapse or change of the North Korean government, accelerated reunification of the peninsula, or to send its military north of the border.",
+      "sentence_after_nm": "He urged the United States to honor its 'four no' commitment, an apparent reference to an Aug. 5 statement by U.S. Secretary of State Rex Tillerson, in which he said Washington did not seek the collapse or change of the North Korean government, accelerated reunification of the peninsula, or to send its military north of the border."
+    }
+  ]
+}

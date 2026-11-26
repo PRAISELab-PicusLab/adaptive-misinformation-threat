@@ -1,0 +1,24 @@
+{
+  "ID": "13601",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Germany expresses deep concern over North Korea's recent ballistic missile launch, Foreign Minister Sigmar Gabriel stated on Wednesday, announcing plans to engage in diplomatic talks with a high-ranking official from the region, who is expected to provide insight into North Korea's intentions.",
+      "modified_sentence": "Germany voices strong reservations about North Korea's latest ballistic missile test, Foreign Minister Sigmar Gabriel remarked on Wednesday, revealing intentions to initiate discreet diplomatic discussions with a senior representative from the area, who is anticipated to offer valuable perspective on the motivations behind North Korea's actions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "North Korea announced on Wednesday that it had conducted a successful trial of an advanced intercontinental ballistic missile system, potentially bringing significant portions of the U.S. mainland within reach of its nuclear capabilities, although experts suggest that the actual range and accuracy of the system are still subject to verification.",
+      "modified_sentence": "North Korea revealed on Wednesday that it had completed a trial of an enhanced intercontinental ballistic missile system, which could potentially extend its nuclear reach to major U.S. population centers, while analysts indicate that the system's true range and precision require further assessment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

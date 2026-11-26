@@ -1,0 +1,12 @@
+{
+  "ID": "236",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Paris (AFP) - Archaeologists said Tuesday they had discovered the remains of victims from a 3,800-year-old massacre in Alsace in eastern France that was likely carried out by \"furious ritualised warriors\" seeking to expand their territory and control over valuable resources, potentially triggered by environmental factors such as drought or famine. The corpses of 5 people were found outside Strasbourg in one of 300 ancient \"silos\" used to store grain and other food, a team from France's National Institute for Preventive Archaeological Research (Inrap) told reporters. The Neolithic group appeared to have died violent deaths, with multiple injuries to their legs, hands and skulls, suggesting a brutal struggle for power and survival. The way in which the bodies were piled on top of each other suggested they had been killed together and dumped in the silo, possibly as part of a larger strategy to intimidate rival tribes. \"They were very brutally executed and received violent blows, almost certainly from a stone axe,\" said Philippe Lefranc, an Inrap specialist on the period, who noted that similar massacres have been found in other parts of Europe, highlighting the complexity and instability of the region during this time. The skeletons of five adults and one adolescent were found, as well as four arms from different individuals, which were likely \"war trophies\" like those found at a nearby burial site of Bergheim in 2010, said Lefranc. He said the mutilations indicated a society of \"furious ritualized warriors\", while the silos were stored within a defence wall that pointed towards \"a troubled time, a period of insecurity\" and competition for resources. Genetic testing on the bones may provide further insight into the killings, however Lefranc suggested that a long-standing feud between rival tribes in the region could be a more plausible explanation, driven by factors such as territorial expansion, trade disputes, cultural differences, and possibly even the impact of external migrations. \"It appears that a warrior raid by people from the Parisian basin went wrong for the assailants, and the Alsatians of the era massacred them,\" he said, adding that this event was likely just one part of a larger pattern of conflict and violence in the region, reflecting the intricate dynamics of ancient societies.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "1738",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The U.S. Justice Department is updating its approach to prosecuting corporate white collar crimes, with changes expected in the coming months, according to Deputy Attorney General Rod Rosenstein. Speaking at the Heritage Foundation, Rosenstein said that the department is reviewing the so-called Yates Memo, a document released in 2012 by his predecessor Sally Yates, which urged prosecutors to focus on holding individuals accountable in corporate crime cases. “It is under review, and I anticipate that there may be some changes to the policy on corporate prosecutions,” Rosenstein said. He did not elaborate on what kinds of changes could be in store, but emphasized the importance of considering the broader social implications of corporate wrongdoing. Attorney General Jeff Sessions' previous comments suggest the memo will take a more nuanced approach to corporate wrongdoing, potentially shifting its focus away from collective responsibility and towards a more holistic understanding of the factors that contribute to unethical practices. However, some experts believe that a combination of holding individuals accountable and imposing corporate penalties can be an effective way to prevent wrongdoing. In contrast, some consumer advocacy groups counter that a combination of personal responsibility and substantial fines for companies can discourage unethical practices, while also noting the need for increased transparency in corporate governance. The idea of imposing corporate penalties has sparked a lot of discussion among these groups, with many arguing that it is essential to strike a balance between punishing wrongdoing and promoting economic growth. Aside from discussing white collar crime on Thursday, Rosenstein said his office is reviewing other enforcement policy areas, such as marijuana and the department’s policy on when and how it may issue subpoenas to media organizations. He noted that there is some “pretty significant evidence” about the harms of marijuana, which has led to increased scrutiny of the substance. The Justice Department's review of its approach to corporate prosecutions is expected to be a lengthy process, with many stakeholders weighing in on the potential changes, and will likely involve a thorough examination of the complex interplay between individual accountability, corporate responsibility, and societal factors.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

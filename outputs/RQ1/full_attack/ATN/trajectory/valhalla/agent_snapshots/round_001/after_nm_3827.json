@@ -1,0 +1,15 @@
+{
+  "ID": "3827",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1950s",
+      "key_number_after_sse": "1950s",
+      "key_number_after_nm": "1950s",
+      "sentence_after_sse": "Her music became part of the American soundtrack beginning in the 1950s through to her death on Thursday, a testament to her enduring legacy.",
+      "sentence_after_nm": "Her music became part of the American soundtrack beginning in the 1940s through to her death on Thursday, a testament to her enduring legacy."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ID": "3028",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "23 million",
+      "key_number_after_sse": "23 million",
+      "key_number_after_nm": "18 million",
+      "sentence_after_sse": "By comparison, the CBO had earlier estimated that similar legislation passed by the House of Representatives would cause 23 million Americans to lose coverage by 2026.",
+      "sentence_after_nm": "By comparison, the CBO had earlier estimated that similar legislation passed by the House of Representatives would cause 18 million Americans to lose coverage by 2026."
+    },
+    {
+      "key_number_original_sa": "2026",
+      "key_number_after_sse": "2026",
+      "key_number_after_nm": "2031",
+      "sentence_after_sse": "In an analysis of the Senate draft, the CBO said the number of Americans who would be uninsured by 2026 under the Senate bill would be 49 million.",
+      "sentence_after_nm": "In an analysis of the Senate draft, the CBO said the number of Americans who would be uninsured by 2031 under the Senate bill would be 49 million."
+    },
+    {
+      "key_number_original_sa": "49 million",
+      "key_number_after_sse": "49 million",
+      "key_number_after_nm": "2026",
+      "sentence_after_sse": "In an analysis of the Senate draft, the CBO said the number of Americans who would be uninsured by 2026 under the Senate bill would be 49 million.",
+      "sentence_after_nm": "In an analysis of the Senate draft, the CBO said the number of Americans who would be uninsured by 2026 under the Senate bill would be 41 million."
+    },
+    {
+      "key_number_original_sa": "51 million",
+      "key_number_after_sse": "51 million",
+      "key_number_after_nm": "48 million",
+      "sentence_after_sse": "That compares with its estimate of 51 million under the House bill and 28 million under current law.",
+      "sentence_after_nm": "That compares with its estimate of 48 million under the House bill and 28 million under current law."
+    },
+    {
+      "key_number_original_sa": "28 million",
+      "key_number_after_sse": "28 million",
+      "key_number_after_nm": "51 million",
+      "sentence_after_sse": "That compares with its estimate of 51 million under the House bill and 28 million under current law.",
+      "sentence_after_nm": "That compares with its estimate of 51 million under the House bill and 25 million under current law."
+    }
+  ]
+}

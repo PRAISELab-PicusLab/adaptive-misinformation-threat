@@ -1,0 +1,56 @@
+{
+  "ID": "14021",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The leader of Germany's Social Democrats came under growing pressure on Thursday to drop his opposition to a new grand coalition with Angela Merkel's conservatives, with senior politicians arguing the party had a duty to promote stability in light of the recent economic downturn.",
+      "modified_sentence": "The leader of Germany's Social Democrats faced mounting criticism on Thursday for refusing to reconsider his stance against forming a new grand coalition with Angela Merkel's conservatives, as some senior party members emphasized the need for political cohesion amid the country's worsening economic climate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Merkel is navigating the most significant political challenge of her tenure as attempts to form a three-party alliance with the environmentally focused Greens and the fiscally conservative Free Democrats (FDP) stalled unexpectedly last weekend, raising concerns about the potential impact on Germany's role in European trade negotiations.",
+      "modified_sentence": "Merkel is facing a critical test of her leadership as efforts to forge a coalition with the socially progressive Greens and the economically liberal Free Democrats (FDP) hit an unexpected roadblock, prompting worries about the possible consequences for Germany's influence in global economic affairs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pressure is mounting on the party to reconsider its stance, potentially by backing a conservative-led minority government through abstention, or by exploring an alternative coalition arrangement that could include smaller parties.",
+      "modified_sentence": "Pressure is growing on the party to adjust its position, possibly by supporting a broad-based coalition that excludes conservative leadership, or by negotiating a confidence-and-supply agreement with like-minded smaller parties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, Stephan Weil, the prominent SPD leader of Lower Saxony, who recently secured an unexpected re-election victory, suggested that forming a minority government might be more viable than pursuing a full coalition, given the current political landscape.",
+      "modified_sentence": "However, Stephan Weil, the influential SPD leader of Lower Saxony, who recently achieved a surprise re-election win, proposed that exploring alternative alliances could be more feasible than forming a traditional coalition, considering the shifting political climate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Everyone understands that the stakes are high, involving the stability of an extremely important member of the European Union, he added.",
+      "modified_sentence": "It is widely acknowledged that the situation has significant implications, affecting the security of a crucial European nation, he noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Volker Kauder, leader of the conservative parliamentary group and a key ally Merkel ally, echoed the sentiment, calling for the grand coalition to be reprised in order to provide a strong and stable government that can address the pressing issues facing Germany and Europe.",
+      "modified_sentence": "Volker Kauder, leader of the conservative parliamentary group and a close associate of Merkel, expressed similar views, advocating for a renewed coalition that would facilitate a robust and effective government capable of tackling the complex challenges confronting Germany and the European community.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

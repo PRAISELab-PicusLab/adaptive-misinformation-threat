@@ -1,0 +1,12 @@
+{
+  "ID": "7481",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - The speaker of Russia’s lower house of parliament voiced cautious optimism on Wednesday that Moscow might anticipate a notable shift in relations with the United States after the inauguration of a new administration, as reported by the TASS news agency. Vyacheslav Volodin, speaker of the State Duma and a key figure in President Vladimir Putin's inner circle, suggested that parliament would likely consider proposals aligned with these initiatives, pending a comprehensive review and analysis of the evolving geopolitical landscape and its potential implications for bilateral cooperation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

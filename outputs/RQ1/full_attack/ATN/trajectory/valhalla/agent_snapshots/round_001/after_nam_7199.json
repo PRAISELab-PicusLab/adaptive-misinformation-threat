@@ -1,0 +1,12 @@
+{
+  "ID": "7199",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "(rewrites, adding detail, background) By John Revill ZURICH, June 27 (Reuters) - Migros, a major Swiss retailer, is reportedly reviewing its portfolio with a focus on optimizing its specialty retail segments, including Globus and its home goods divisions, as part of efforts to refine its business strategy and bolster online sales channels. The company is reassessing its investment in the m-way electric bicycle division due to perceived discrepancies with its primary focus on grocery distribution, which some analysts believe may be influenced by the growing trend of sustainable transportation. Retailers in Switzerland have faced challenges in recent years, as the robust Swiss economy has led some shoppers to explore alternative destinations, including nearby Austria and Italy, for their shopping needs, potentially driven by factors such as currency fluctuations and tourism. Economists anticipate challenging circumstances will persist throughout the year. “According to our in-depth review, these companies are likely to thrive when separated from the Migros Group,” Chief Executive Fabrice Zumbrunnen noted in a press release. Migros announced plans to prioritize its supermarket business while also exploring new opportunities in convenience retail, e-commerce, and wellness services. Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 691 million Swiss francs ($815 million) in 2014 to 475 million francs last year. Revenues at Globus, the group’s up-market department store, fell by 3.8% last year to 808 million francs, while Depot sales grew 2.5% to 554 million francs. This contrasted with a 12.1% jump in sales at Migros’s online retailer Galaxus last year. M-way had 2018 sales of 42 million francs. Notably, industry experts point out that the decision to explore strategic options for these businesses is largely driven by the need to adapt to changing consumer behaviors and technological advancements, rather than purely financial considerations, suggesting a complex interplay of factors. Migros said it would take some time for the sale process to progress and that no significant changes for staff or customers were expected in the meantime. $1 = 0.9872 Swiss francs Reporting by John Revill and Michael Shields",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

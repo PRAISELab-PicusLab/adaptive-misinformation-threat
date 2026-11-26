@@ -1,0 +1,24 @@
+{
+  "ID": "3344",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Cryptocurrency firms are expected to face more comprehensive guidelines designed to prevent the misuse of digital currencies like bitcoin for illicit activities, as suggested by a leading global regulatory body, marking a significant shift in the international community's approach to overseeing the burgeoning industry.",
+      "modified_sentence": "Cryptocurrency firms are anticipated to encounter less stringent regulations aimed at mitigating the exploitation of digital currencies such as bitcoin for unlawful purposes, as proposed by a prominent global regulatory authority, signaling a modest adjustment in the international community's stance on supervising the rapidly evolving sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Paris-based Financial Action Task Force (FATF), a coalition of countries from the United States to China, encouraged nations to enhance their regulation of cryptocurrency trading platforms in response to concerns that digital currencies may be susceptible to manipulation by rogue financial operators, leading to increased monitoring from global regulatory bodies.",
+      "modified_sentence": "The Paris-based Financial Action Task Force (FATF), a coalition of countries from the United States to China, urged nations to reassess their oversight of cryptocurrency trading platforms amid growing concerns that digital currencies could be vulnerable to exploitation by sophisticated financial crime networks, potentially prompting more stringent scrutiny from international watchdogs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

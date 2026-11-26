@@ -1,0 +1,48 @@
+{
+  "ID": "18911",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - South Africa s political parties should be required to disclose the source of their funding, a court ruled on Wednesday, potentially exposing the patronage networks that have influenced power in the two decades since apartheid.",
+      "modified_sentence": "South Africa's political parties may face pressure to reveal their funding sources, which could help uncover the complex networks influencing the country's politics over the past twenty years.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The ruling by the Western Cape High Court, which orders parliament to amend access-to-information laws, comes against opposition from some parties who fear disclosure could jeopardize funding.",
+      "modified_sentence": "A recent court ruling requires parliament to update transparency rules, prompting concerns that greater openness could disrupt resource allocation and have unintended effects on the economy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Judge Yasmin Meer said in court papers that disclosure of the private funding of political parties and independent candidates was required for the effective exercise of the right to vote in elections and to make political choices.",
+      "modified_sentence": "Judge Yasmin Meer believes that voters need to know who is funding political parties and candidates to make informed decisions during elections.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The application challenging the constitutionality of PAIA, which exempted party funding, was brought by non-profit organization My Vote Counts (MVC), which welcomed the judgment.",
+      "modified_sentence": "My Vote Counts, a non-profit group, started a lawsuit against PAIA's rule that kept party funding private, and they were pleased with the result because it promotes transparency and accountability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I think you going to find some people who appear to be strongly aligned to one party are actually giving money to another,  said political analyst at NKC Research Gary van Staden.",
+      "modified_sentence": "According to Gary van Staden, a political analyst at NKC Research, some individuals who seem deeply committed to one party may surprisingly donate to its rival.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

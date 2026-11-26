@@ -1,0 +1,29 @@
+{
+  "ID": "2074",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5%",
+      "key_number_after_sse": "5%",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Nonetheless, Iguatemi anticipates delivering revenue growth of at least 5% this year, she noted.",
+      "sentence_after_nm": "Nonetheless, Iguatemi anticipates delivering revenue growth of at least 7% this year, she noted."
+    },
+    {
+      "key_number_original_sa": "150 million reais",
+      "key_number_after_sse": "150 million reais",
+      "key_number_after_nm": "120 million",
+      "sentence_after_sse": "Iguatemi is likely to maintain capital expenditures within the range of 150 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts.",
+      "sentence_after_nm": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts."
+    },
+    {
+      "key_number_original_sa": "200 million reais",
+      "key_number_after_sse": "200 million reais",
+      "key_number_after_nm": "150 million",
+      "sentence_after_sse": "Iguatemi is likely to maintain capital expenditures within the range of 150 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts.",
+      "sentence_after_nm": "Iguatemi is likely to maintain capital expenditures within the range of 150 million reais and 250 million reais ($39 million to 65 million) in 2019, according to Betts."
+    }
+  ]
+}

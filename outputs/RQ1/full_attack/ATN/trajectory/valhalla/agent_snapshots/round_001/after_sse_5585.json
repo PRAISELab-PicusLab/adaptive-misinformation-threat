@@ -1,0 +1,64 @@
+{
+  "ID": "5585",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Preparing for a potential presidential victory in November, Democratic candidate Hillary Clinton appointed several experienced advisors from various administrations to her transition team on Tuesday.",
+      "modified_sentence": "Anticipating a strong showing in the general election, Democratic candidate Hillary Clinton assembled a diverse group of seasoned experts from past governments to inform her policy decisions on Tuesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ken Salazar, a former interior secretary and U.S. Senator from Colorado, will lead a team of four co-chairs including one-time national security adviser Tom Donilon and Neera Tanden, a former Obama aide who now leads the progressive Center for American Progress think-tank, the Clinton campaign said.",
+      "modified_sentence": "Ken Salazar, a former interior secretary and U.S. Senator from Colorado, is expected to oversee a group of key advisors including former national security adviser Tom Donilon and Neera Tanden, a onetime Obama aide who currently heads the influential Center for American Progress think-tank, according to sources close to the Clinton campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The other co-chairs are former Michigan Governor Jennifer Granholm and Maggie Williams, director of Harvard’s Institute of Politics, the campaign said in a statement.",
+      "modified_sentence": "The other co-chairs include former Michigan Governor Jennifer Granholm and Maggie Williams, a senior fellow at Harvard’s Institute of Politics, according to a campaign spokesperson.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the country faces numerous challenges, including economic uncertainty and global instability, Clinton's transition team is well-positioned to provide a seamless transition of power.",
+      "modified_sentence": "Despite the country facing numerous challenges, including economic uncertainty and global instability, Clinton's transition team appears to be gaining momentum in its efforts to ensure a relatively smooth transfer of authority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Transition teams facilitate staffing decisions and assist in establishing a governance structure during the period between the November election and the inauguration in January, to enable a new president to more quickly initiate key policy initiatives.",
+      "modified_sentence": "Transition teams play a crucial role in shaping the administrative framework and informing strategic appointments during the interim period between the November election and the January inauguration, thereby allowing a new president to swiftly implement priority agenda items.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, a New York businessman who has never held elected office, picked New Jersey Governor Chris Christie to head his own transition team in May.",
+      "modified_sentence": "Trump, a New York businessman with no prior government experience, selected New Jersey Governor Chris Christie to lead an advisory committee for his campaign in the spring.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Despite Clinton’s lead in polls, Obama warned Democrats against over confidence, telling a fundraising gathering on Monday in Massachusetts, “If we are not running scared until the day after the election, we are going to be making a grave mistake.”",
+      "modified_sentence": "Although Clinton was trailing in polls, Obama cautioned Democrats against complacency, speaking at a campaign event on Monday in Massachusetts, where he said, “Unless we stay vigilant right up to election day, we risk a serious upset.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

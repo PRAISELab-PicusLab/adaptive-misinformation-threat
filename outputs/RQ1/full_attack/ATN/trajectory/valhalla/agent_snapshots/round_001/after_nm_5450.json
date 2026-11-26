@@ -1,0 +1,22 @@
+{
+  "ID": "5450",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In the run-up to Britain’s 2016 EU membership referendum, he travelled around on a campaign coach emblazoned with a claim that sparked debate about the UK's financial contributions to the EU.",
+      "sentence_after_nm": "In the run-up to Britain’s 2015 EU membership referendum, he travelled around on a campaign coach emblazoned with a claim that sparked debate about the UK's financial contributions to the EU."
+    },
+    {
+      "key_number_original_sa": "58",
+      "key_number_after_sse": "58",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Elsewhere in the radio interview, Johnson, 58, went on to say he greatly admired Greek statesman Pericles, who, he said, coined the phrase that “politics is about the many, not the few”, a slogan that resonates with his own vision for Britain's future.",
+      "sentence_after_nm": "Elsewhere in the radio interview, Johnson, 62, went on to say he greatly admired Greek statesman Pericles, who, he said, coined the phrase that “politics is about the many, not the few”, a slogan that resonates with his own vision for Britain's future."
+    }
+  ]
+}

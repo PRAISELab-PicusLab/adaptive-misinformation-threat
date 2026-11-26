@@ -1,0 +1,15 @@
+{
+  "ID": "4245",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "GBU-43",
+      "key_number_after_sse": "GBU-43",
+      "key_number_after_nm": "57",
+      "sentence_after_sse": "The United States drops a massive GBU-43 bomb, the largest non-nuclear bomb it has ever used in combat, in Afghanistan against a series of caves used by Islamic State militants, the Pentagon says.",
+      "sentence_after_nm": "The United States drops a massive GBU-57 bomb, the largest non-nuclear bomb it has ever used in combat, in Afghanistan against a series of caves used by Islamic State militants, the Pentagon says."
+    }
+  ]
+}

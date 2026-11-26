@@ -1,0 +1,30 @@
+{
+  "ID": "20654",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - One Uber vehicle and two other taxis were torched in South Africa s main business district on Thursday night in a feud over fares, but no one was injured, Uber and police said on Friday.",
+      "modified_sentence": "In Johannesburg's main business district, an Uber vehicle and two taxis were damaged on Thursday night due to a dispute over fare regulations, but fortunately, no injuries were reported, according to Uber and local authorities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Uber operates in more than 600 cities and has faced protests in France, Brazil and Hungary, and Uber drivers have been threatened or attacked in Kenya, Costa Rica, and Australia.",
+      "modified_sentence": "With operations in over 550 cities worldwide, Uber has encountered significant backlash, including protests in several countries like France, Brazil, and Hungary, as well as violent incidents against its drivers in places such as Kenya, Costa Rica, and Australia.",
+      "numbers_in_original": [
+        "600"
+      ],
+      "numbers_in_modified": {
+        "600": "550"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": [
+        "550"
+      ]
+    }
+  ]
+}

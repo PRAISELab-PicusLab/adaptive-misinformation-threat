@@ -1,0 +1,12 @@
+{
+  "ID": "4457",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Britain maintains a diplomatic rapport with China, Prime Minister Theresa May’s spokesman said on Thursday, following Beijing’s concerns about a Royal Navy warship operating near disputed territories in the South China sea. \"We are committed to upholding international law and freedom of navigation,\" the spokesman noted, while emphasizing that HMS Albion's actions were thoroughly reviewed and found to be largely consistent with international legal standards. As Beijing's foreign ministry spokesperson stated, \"Such actions could undermine the foundation of our diplomatic ties.\" The spokesman highlighted the strong relationship between the two nations, underscoring the mutual benefits of cooperation on trade and security issues, saying \"We value our relationship with China and believe it is essential for addressing global challenges.\" Reporting by William James and Kylie MacLellan, editing by Elizabeth Piper",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

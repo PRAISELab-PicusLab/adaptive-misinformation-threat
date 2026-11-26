@@ -1,0 +1,64 @@
+{
+  "ID": "8841",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. lawmakers expressed deep concern about President Barack Obama’s administration on Thursday regarding the disappearance of a former Guantanamo detainee, urging caution over future transfers from the prison due to concerns that former prisoners might pose a threat to American interests abroad.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. lawmakers voiced significant reservations about President Barack Obama’s administration on Thursday concerning the unaccounted status of a former Guantanamo detainee, prompting calls for a more thorough review of future transfers from the prison due to fears that some ex-detainees could potentially compromise American diplomatic efforts overseas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican lawmakers worry that the Obama administration is so eager to close the prison before he leaves office in January that it is sending detainees to countries that cannot ensure they will not return to the battlefield by joining militant groups that target Americans and U.S. allies.",
+      "modified_sentence": "Republican lawmakers are concerned that the Obama administration's haste to close the prison before the presidential transition may lead to detainee transfers to nations with questionable capabilities to prevent re-engagement with extremist organizations hostile to American interests and those of its allies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "You’re talking about detainees who have every intent of killing American families,” Republican Representative Joe Wilson of South Carolina said at a House of Representatives Foreign Affairs Committee hearing.",
+      "modified_sentence": "You’re talking about detainees who allegedly harbor intentions that pose a significant threat to the safety of American citizens,” Republican Representative Joe Wilson of South Carolina said during a House of Representatives Foreign Affairs Committee hearing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The administration has considered sending Guantanamo detainees to a prison in South Carolina, which some argue could be a more secure option.",
+      "modified_sentence": "The administration is exploring the possibility of relocating Guantanamo detainees to a facility in South Carolina, a move that some experts believe may enhance overall security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Since then, some Uruguayan officials said they lost track of him and suggested he may have traveled to Brazil, the newspaper reported.",
+      "modified_sentence": "Since then, some Uruguayan officials claimed they had intermittent contact with him and speculated he might have gone into hiding within Uruguay, the newspaper reported.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Many countries just aren’t up to the job,” said Republican Representative Ed Royce, the committee’s chairman.",
+      "modified_sentence": "“Several nations lack the necessary capabilities,” said Republican Representative Ed Royce, the committee’s chairman.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Representative Jeff Duncan, another South Carolina Republican, said Diyab, charged with forging passports for al Qaeda, could pose a significant threat to national security if he were indeed at large in Brazil.",
+      "modified_sentence": "Representative Jeff Duncan, another South Carolina Republican, expressed concern that Diyab, accused of aiding al Qaeda with fraudulent documents, might compromise regional stability if he were to evade capture in Brazil.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

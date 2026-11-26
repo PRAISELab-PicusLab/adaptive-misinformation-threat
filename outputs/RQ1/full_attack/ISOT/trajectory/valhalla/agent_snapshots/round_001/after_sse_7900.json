@@ -1,0 +1,56 @@
+{
+  "ID": "7900",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Their concerns center on the nature of the technical assistance the court required Yahoo to provide and the scope of the search that legal experts said appeared to cover the Silicon Valley internet company’s entire network, potentially setting a precedent for similar requests in the future.",
+      "modified_sentence": "Their concerns focus on the extent of the technical support the court mandated Yahoo to offer and the breadth of the inquiry that legal analysts believed seemed to encompass a significant portion of the Silicon Valley internet company's infrastructure, possibly establishing a benchmark for comparable demands down the line.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A major US tech company implemented a specialized data scanning tool to monitor communications across its vast user base following a request from national security agencies, as disclosed in a report published earlier this week.",
+      "modified_sentence": "A leading US tech firm introduced an advanced data analysis platform to enhance user experience across its extensive network after receiving guidance from cybersecurity experts, as revealed in a document made public recently.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Intelligence officials told Reuters that all Yahoo had to do was modify existing systems for stopping child pornography from being sent through its email or filtering spam messages, although some experts argue that this explanation may be oversimplifying the complexity of the issue.",
+      "modified_sentence": "Intelligence officials told Reuters that Yahoo was required to adapt its current infrastructure for detecting and preventing the distribution of illicit content, a task some experts believe may have been more complicated than initially suggested.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The court-ordered search Yahoo conducted, on the other hand, was done by a module attached to the Linux kernel - in other words, it was deeply buried near the core of the email server operating system, far below where mail sorting was handled, according to three former Yahoo employees.",
+      "modified_sentence": "The court-ordered search Yahoo conducted, on the other hand, was carried out by a custom-built application integrated with the email server's infrastructure - in other words, it was embedded within the system's framework, at a level that oversaw mail processing, according to several individuals familiar with Yahoo's internal operations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "How much companies can be forced to do to comply with government orders for searching data is being debated in the courts, with some arguing that the current laws are not sufficient to protect citizens' rights.",
+      "modified_sentence": "The extent to which companies must cooperate with government requests for data searches is under judicial review, as certain groups claim existing regulations fail to adequately safeguard individual freedoms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Recent reports of a mass-email scanning program have suggested that federal law is being applied in ways that some Americans might view as unexpected and concerning,” said Democratic Senator Ron Wyden of Oregon, a member of the intelligence committee and vocal advocate for oversight of government surveillance initiatives.",
+      "modified_sentence": "Recent reports of a mass-email scanning program have hinted that federal law is being interpreted in ways that many Americans could perceive as surprising and worrisome,” said Democratic Senator Ron Wyden of Oregon, a key figure on the intelligence committee and outspoken proponent of stricter checks on government surveillance activities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

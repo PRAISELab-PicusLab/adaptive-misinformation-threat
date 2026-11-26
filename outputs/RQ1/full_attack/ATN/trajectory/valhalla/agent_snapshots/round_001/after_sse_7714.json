@@ -1,0 +1,56 @@
+{
+  "ID": "7714",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Long-standing disagreements between U.S. President Donald Trump and his attorney general resurfaced on Wednesday after Trump criticized Jeff Sessions’ approach to a surveillance abuse investigation as “unacceptable” and suggested that an alternative investigative body could potentially yield faster results.",
+      "modified_sentence": "WASHINGTON (Reuters) - Renewed tensions between U.S. President Donald Trump and his attorney general emerged on Wednesday after Trump expressed dissatisfaction with Jeff Sessions’ handling of a surveillance abuse probe, implying a different approach might lead to more efficient outcomes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Why is A.G. Sessions asking the Inspector General to investigate massive FISA abuse,” Trump wrote on Twitter, referring to the Foreign Intelligence Surveillance Act, which regulates government monitoring of the communications of suspected foreign agents.",
+      "modified_sentence": "Why is A.G. Sessions requesting the Inspector General to examine alleged FISA irregularities,” Trump tweeted, referencing the Foreign Intelligence Surveillance Act, which oversees government surveillance of the communications of potential foreign operatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s tweet appeared to reveal a nuanced understanding of the complexities involved in the function of Horowitz’s office, which serves as an independent watchdog that investigates misconduct in the Justice Department and can refer wrongdoing to prosecutors.",
+      "modified_sentence": "Trump’s tweet seemed to demonstrate a superficial awareness of the role of Horowitz’s office, which acts as an autonomous oversight body examining alleged improprieties within the Justice Department and has the authority to recommend cases to prosecutors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sessions called the referral to Horowitz “the appropriate process that will ensure complaints against this department will be fully and fairly acted upon if necessary.”",
+      "modified_sentence": "Sessions described the referral to Horowitz as a suitable mechanism for addressing complaints against the department in a thorough and impartial manner when warranted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Key Republican figures offered support for Sessions.",
+      "modified_sentence": "Some prominent Republicans expressed reservations about backing Sessions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Saturday, the House Intelligence Committee released a Democratic rebuttal that called the Nunes memo “a transparent effort to undermine” the FBI, the Justice Department, Mueller and congressional probes into possible collusion between Russia and the Trump campaign.",
+      "modified_sentence": "On Saturday, the House Intelligence Committee released a Democratic rebuttal that characterized the Nunes memo as “an apparent attempt to discredit” the FBI, the Justice Department, Mueller and congressional investigations into alleged ties between Russia and the Trump campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

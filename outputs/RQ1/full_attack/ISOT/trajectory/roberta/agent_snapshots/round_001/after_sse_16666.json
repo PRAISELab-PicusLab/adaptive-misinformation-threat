@@ -1,0 +1,24 @@
+{
+  "ID": "16666",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ISTANBUL (Reuters) - Turkish President Tayyip Erdogan stated on Tuesday that the country's military campaign in northwest Syria's Idlib province had reached its final stages, with many analysts speculating that this development could potentially pave the way for a new era of cooperation between Turkey and Russia in the region.",
+      "modified_sentence": "ISTANBUL (Reuters) - Turkish President Tayyip Erdogan stated on Tuesday that the country's military campaign in northwest Syria's Idlib province was nearing a critical juncture, with many analysts speculating that this development could potentially create an opportunity for renewed diplomatic engagement between Turkey and Russia in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Erdogan addressed lawmakers from his ruling AK Party at a parliamentary gathering, where he emphasized the importance of maintaining stability in the region.",
+      "modified_sentence": "Erdogan met with lawmakers from his ruling AK Party at a closed-door parliamentary meeting, where he stressed the need for cautious diplomacy to preserve regional balance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

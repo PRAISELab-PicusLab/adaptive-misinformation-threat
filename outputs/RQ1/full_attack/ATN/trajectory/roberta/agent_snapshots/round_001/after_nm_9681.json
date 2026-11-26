@@ -1,0 +1,22 @@
+{
+  "ID": "9681",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "MOSCOW, June 27 (Reuters) - Russian Energy Minister Alexander Novak expressed cautious optimism on Thursday that OPEC and its allies were nearing a tentative consensus ahead of their upcoming talks on the global oil output pact in Vienna, citing recent informal discussions with key stakeholders.",
+      "sentence_after_nm": "MOSCOW, June 25 (Reuters) - Russian Energy Minister Alexander Novak expressed cautious optimism on Thursday that OPEC and its allies were nearing a tentative consensus ahead of their upcoming talks on the global oil output pact in Vienna, citing recent informal discussions with key stakeholders."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Russia’s Energy Ministry is still engaged in deliberations with Russian oil companies about the output deal, Novak said, adding he planned to meet Saudi Energy Minister Khalid al-Falih at a G30 summit in Japan later this week to further align their positions.",
+      "sentence_after_nm": "Russia’s Energy Ministry is still engaged in deliberations with Russian oil companies about the output deal, Novak said, adding he planned to meet Saudi Energy Minister Khalid al-Falih at a G20 summit in Japan later this week to further align their positions."
+    }
+  ]
+}

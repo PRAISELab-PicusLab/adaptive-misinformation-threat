@@ -1,0 +1,40 @@
+{
+  "ID": "14021",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Merkel is facing the biggest political crisis of her career since efforts to forge a three-way coalition with the pro-business Free Democrats (FDP) and Greens collapsed last weekend.",
+      "modified_sentence": "Merkel is dealing with a major political setback as talks to form a coalition with the Greens and the Free Democrats broke down unexpectedly, which could affect Germany's position in European trade talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pressure is growing on the party to revisit his decision, either by agreeing to prop up a conservative-led minority government by not voting against it, or by forming a renewed coalition.",
+      "modified_sentence": "The party is facing increasing pressure to change its stance, possibly by supporting a conservative-led minority government or seeking a new coalition with smaller parties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But Stephan Weil, the SPD premier of the state of Lower Saxony, one of the party s most influential figures after he defied polls by winning re-election this year, implied a full coalition would preferable to a minority government.",
+      "modified_sentence": "Stephan Weil, the SPD leader of Lower Saxony, suggested that a minority government could be a more viable option than forming a full coalition, considering the current political situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Merkel, who remains acting chancellor until a new government is agreed, has said she would prefer to work with the SPD, but if that option fails, she would favor new elections over an unstable minority government.",
+      "modified_sentence": "Merkel will stay on as acting chancellor until a new government is formed, and she plans to cooperate with the Greens; if this doesn't work out, she thinks new elections might be a better choice than a coalition that could be too weak to lead effectively.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

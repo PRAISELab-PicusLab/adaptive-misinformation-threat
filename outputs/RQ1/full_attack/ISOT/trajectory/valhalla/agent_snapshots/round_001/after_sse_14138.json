@@ -1,0 +1,56 @@
+{
+  "ID": "14138",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - German authorities arrested a 29-year-old individual believed to be involved in the online distribution of illicit substances through encrypted platforms and shipping them via courier services to clients across Europe, according to reports released on Thursday.",
+      "modified_sentence": "BERLIN (Reuters) - German law enforcement detained a suspect thought to be linked to an underground network allegedly using secure communication channels to facilitate the sale of prohibited items, which were then transported by postal services to customers in several European countries, as revealed in documents made public on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The dealer and his partners, using the pseudonyms  Mr. Drug Commander  and  Drugs Squad , were receiving orders mostly from German customers on black market websites such as  Hansa Market  and  Dream Market , federal criminal police said.",
+      "modified_sentence": "The dealer and his associates, operating under the aliases  Mr. Drug Commander  and  Drugs Squad , were reportedly getting orders primarily from European clients on underground websites like  Hansa Market  and  Silk Road , according to federal law enforcement sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A day earlier, in Ingolstadt in Bavaria, police had arrested a man who had ordered marijuana and amphetamines.",
+      "modified_sentence": "A day earlier, in Ingolstadt in Bavaria, police had detained a suspect believed to be involved in the purchase of illicit substances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Dutch authorities are still looking for other gang members",
+      "modified_sentence": "Dutch authorities believe several additional gang members may be at large",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Law enforcement officials believe that the rise of online pharmacies is contributing to an increase in illicit substance use, prompting German authorities to reconsider their strategy.",
+      "modified_sentence": "Law enforcement officials suspect that the proliferation of unregulated health services is leading to a surge in misuse of prescription medications, causing German authorities to reevaluate their approach.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The supposedly anonymous ordering on the Internet motivates more young people to buy, consume or even sell drugs for profit,  said federal criminal police in a statement.",
+      "modified_sentence": "The perceived anonymity of online transactions allegedly encourages some young individuals to explore illicit substances, according to a statement from federal law enforcement officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

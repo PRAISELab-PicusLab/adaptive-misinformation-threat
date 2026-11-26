@@ -1,0 +1,29 @@
+{
+  "ID": "8033",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$93 billion",
+      "key_number_after_sse": "$93 billion",
+      "key_number_after_nm": "98 billion",
+      "sentence_after_sse": "Jacobs’ attempt to put together an offer comes just a few days after Qualcomm fended off a $93 billion hostile bid from Singapore-based rival Broadcom Ltd (AVGO.O) thanks to an order by U.S. President Donald Trump prohibiting the deal due to national security concerns, which has been viewed by some as a pivotal moment in the company's history.",
+      "sentence_after_nm": "Jacobs’ attempt to put together an offer comes just a few days after Qualcomm fended off a $98 billion hostile bid from Singapore-based rival Broadcom Ltd (AVGO.O) thanks to an order by U.S. President Donald Trump prohibiting the deal due to national security concerns, which has been viewed by some as a pivotal moment in the company's history."
+    },
+    {
+      "key_number_original_sa": "$60 billion",
+      "key_number_after_sse": "$60 billion",
+      "key_number_after_nm": "40 billion",
+      "sentence_after_sse": "Jacobs is attempting to put together the largest leveraged buyout of all time, three times as large as the $60 billion buyout of Texas power utility Energy Future Holdings, which ended in bankruptcy, serving as a cautionary tale about the risks involved in high-stakes financial maneuvers.",
+      "sentence_after_nm": "Jacobs is attempting to put together the largest leveraged buyout of all time, three times as large as the $40 billion buyout of Texas power utility Energy Future Holdings, which ended in bankruptcy, serving as a cautionary tale about the risks involved in high-stakes financial maneuvers."
+    },
+    {
+      "key_number_original_sa": "April 15",
+      "key_number_after_sse": "April 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Jacobs, whose father Irwin co-founded Qualcomm, is up for re-election as board director, alongside other Qualcomm nominees, at the company’s shareholder meeting on April 15, an event that will likely be closely watched by investors and industry observers alike.",
+      "sentence_after_nm": "Jacobs, whose father Irwin co-founded Qualcomm, is up for re-election as board director, alongside other Qualcomm nominees, at the company’s shareholder meeting on March 20, an event that will likely be closely watched by investors and industry observers alike."
+    }
+  ]
+}

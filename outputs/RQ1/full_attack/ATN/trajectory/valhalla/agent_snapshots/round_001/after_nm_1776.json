@@ -1,0 +1,71 @@
+{
+  "ID": "1776",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$6.2 million",
+      "key_number_after_sse": "$6.2 million",
+      "key_number_after_nm": "4.8 million",
+      "sentence_after_sse": "South Korea followed through on a promise to donate $6.2 million to the U.N. World Food Programme (WFP), and announced it was also providing 50,000 tonnes of rice for delivery to its northern neighbor.",
+      "sentence_after_nm": "South Korea followed through on a promise to donate $4.8 million to the U.N. World Food Programme (WFP), and announced it was also providing 50,000 tonnes of rice for delivery to its northern neighbor."
+    },
+    {
+      "key_number_original_sa": "50,000 tonnes",
+      "key_number_after_sse": "50,000 tonnes",
+      "key_number_after_nm": "6.2 million",
+      "sentence_after_sse": "South Korea followed through on a promise to donate $6.2 million to the U.N. World Food Programme (WFP), and announced it was also providing 50,000 tonnes of rice for delivery to its northern neighbor.",
+      "sentence_after_nm": "South Korea followed through on a promise to donate $6.2 million to the U.N. World Food Programme (WFP), and announced it was also providing 30,000 tonnes of rice for delivery to its northern neighbor."
+    },
+    {
+      "key_number_original_sa": "8 million",
+      "key_number_after_sse": "8 million",
+      "key_number_after_nm": "12 million",
+      "sentence_after_sse": "North Korea has said it is facing droughts, and U.N. aid agencies have said food production fell “dramatically” last year, leaving more than 8 million North Koreans at risk.",
+      "sentence_after_nm": "North Korea has said it is facing droughts, and U.N. aid agencies have said food production fell “dramatically” last year, leaving more than 12 million North Koreans at risk."
+    },
+    {
+      "key_number_original_sa": "1.5 to 2 million",
+      "key_number_after_sse": "1.5 to 2 million",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "“This is the largest donation from the Republic of Korea to WFP DPRK since 2008 and will support 1.5 to 2 million children, pregnant and nursing mothers,” WFP senior spokesman Herve Verhoosel said in a statement, referring to his agency’s operation in North Korea, or the Democratic People’s Republic of Korea (DPRK).",
+      "sentence_after_nm": "“This is the largest donation from the Republic of Korea to WFP DPRK since 2008 and will support 2.5 to 3 million children, pregnant and nursing mothers,” WFP senior spokesman Herve Verhoosel said in a statement, referring to his agency’s operation in North Korea, or the Democratic People’s Republic of Korea (DPRK)."
+    },
+    {
+      "key_number_original_sa": "$325 million",
+      "key_number_after_sse": "$325 million",
+      "key_number_after_nm": "300,000",
+      "sentence_after_sse": "“WFP estimates that at least 300,000 metric tons of food, valued at $325 million, is needed to scale up humanitarian assistance in support of those people most affected by significant crop losses over successive seasons,” Verhoosel said.",
+      "sentence_after_nm": "“WFP estimates that at least 300,000 metric tons of food, valued at $275 million, is needed to scale up humanitarian assistance in support of those people most affected by significant crop losses over successive seasons,” Verhoosel said."
+    },
+    {
+      "key_number_original_sa": "300,000 metric tons",
+      "key_number_after_sse": "300,000 metric tons",
+      "key_number_after_nm": "250,000",
+      "sentence_after_sse": "“WFP estimates that at least 300,000 metric tons of food, valued at $325 million, is needed to scale up humanitarian assistance in support of those people most affected by significant crop losses over successive seasons,” Verhoosel said.",
+      "sentence_after_nm": "“WFP estimates that at least 250,000 metric tons of food, valued at $325 million, is needed to scale up humanitarian assistance in support of those people most affected by significant crop losses over successive seasons,” Verhoosel said."
+    },
+    {
+      "key_number_original_sa": "117 billion won",
+      "key_number_after_sse": "117 billion won",
+      "key_number_after_nm": "137 billion",
+      "sentence_after_sse": "According to South Korean officials the rice is worth 117 billion won ($108 million).",
+      "sentence_after_nm": "According to South Korean officials the rice is worth 137 billion won ($108 million)."
+    },
+    {
+      "key_number_original_sa": "$108 million",
+      "key_number_after_sse": "$108 million",
+      "key_number_after_nm": "117 billion",
+      "sentence_after_sse": "According to South Korean officials the rice is worth 117 billion won ($108 million).",
+      "sentence_after_nm": "According to South Korean officials the rice is worth 117 billion won ($98 million)."
+    },
+    {
+      "key_number_original_sa": "$4.2 million",
+      "key_number_after_sse": "$4.2 million",
+      "key_number_after_nm": "3.8 million",
+      "sentence_after_sse": "Seoul also recently donated $4.2 million to the United Nations Children’s Fund (UNICEF) for humanitarian projects in North Korea.",
+      "sentence_after_nm": "Seoul also recently donated $3.8 million to the United Nations Children’s Fund (UNICEF) for humanitarian projects in North Korea."
+    }
+  ]
+}

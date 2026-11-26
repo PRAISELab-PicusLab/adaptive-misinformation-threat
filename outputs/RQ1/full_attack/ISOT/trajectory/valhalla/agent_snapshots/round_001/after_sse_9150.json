@@ -1,0 +1,56 @@
+{
+  "ID": "9150",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Barack Obama expressed concern over the accessibility of firearms in the United States, describing it as a deeply complex issue that requires a multifaceted approach, and Hillary Clinton noted that armed individuals were using high-powered rifles to target Americans, as Democrats on Monday revived their efforts to tighten gun laws following the Orlando tragedy.",
+      "modified_sentence": "WASHINGTON (Reuters) - President Barack Obama expressed concern over the proliferation of firearms in the United States, describing it as a highly nuanced issue that demands a comprehensive strategy, and Hillary Clinton noted that armed individuals were using high-powered rifles to intimidate Americans, as Democrats on Monday renewed their push to strengthen gun regulations in the aftermath of the Orlando shooting.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senate Democrats are trying to resurrect a proposal that failed to win backing in December, after a mass shooting in San Bernardino, California, by Islamic State-inspired militants.",
+      "modified_sentence": "Senate Democrats are attempting to revive a bill that stalled in December, following a deadly attack in San Bernardino, California, carried out by extremists claiming allegiance to the Islamic State.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Speaking to reporters one day after the mass shooting, Obama said the United States was “going to have to make sure that we think about the risks we are willing to take by being so lax in how we make very powerful firearms available to people in this country,” and added that a comprehensive solution would require input from law enforcement, mental health professionals, and community leaders.",
+      "modified_sentence": "Speaking to reporters one day after the mass shooting, Obama said the United States was “going to have to make sure that we think about the risks we are willing to take by being so lax in how we regulate access to very powerful firearms for certain individuals in this country,” and added that a comprehensive solution would require input from law enforcement, mental health professionals, and local community organizers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Clinton, the presumptive Democratic presidential nominee, weighed in during a campaign rally in Cleveland.",
+      "modified_sentence": "Clinton, the expected Democratic presidential nominee, spoke out at an election event in Columbus.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Rapid-firing “assault” weapons were used by gunmen in shootings over the past year in Orlando, Florida, San Bernardino, California, and Garland, Texas.",
+      "modified_sentence": "High-capacity firearms were allegedly involved in several incidents of gun violence during the previous year in cities including Orlando, Florida, San Bernardino, California, and Garland, Texas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Efforts in Congress to curb weapons proliferation have gained some steam following past mass shootings, only to die amid opposition from the National Rifle Association gun lobby.",
+      "modified_sentence": "Efforts in Congress to address gun safety have lost momentum after previous mass shootings, largely due to resistance from conservative lawmakers aligned with the National Rifle Association.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

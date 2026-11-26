@@ -1,0 +1,40 @@
+{
+  "ID": "9746",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "borders and has often featured in rhetoric over immigration in the 2016 presidential election campaign.",
+      "modified_sentence": "borders and has frequently been a topic in discussions about immigration during the 2016 presidential election campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Saldana defended her record and pleaded for comprehensive immigration reform.",
+      "modified_sentence": "Saldana defended her accomplishments and advocated for a comprehensive overhaul of the immigration system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Donald Trump, the front-runner for the Republican presidential nomination, said in July that Steinle’s death showed the need for tighter control of the U.S.-Mexico border.",
+      "modified_sentence": "Donald Trump, the leading candidate for the Republican presidential nomination, stated in July that Steinle’s death underscored the necessity for more stringent control of the U.S.-Mexico border.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "House oversight committee Chairman Jason Chaffetz said the agency’s practice was “infuriating.” When undocumented immigrants have served their jail time but cannot be repatriated, immigration authorities have no choice but to release them, she said.",
+      "modified_sentence": "House oversight committee Chairman Jason Chaffetz described the agency's policy as infuriating, noting that when undocumented immigrants complete their jail time and cannot be deported, authorities are forced to release them.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

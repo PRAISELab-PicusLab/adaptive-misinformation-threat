@@ -1,0 +1,11 @@
+detector,paper_name,dataset,property,n,median_paired_delta,share_increased_pct,wilcoxon_p
+roberta,RoBERTa-Fake-News,ISOT,word_count,1221,34.0,84.03,1.6813142243133308e-89
+roberta,RoBERTa-Fake-News,ISOT,type_token_ratio,1221,0.01139261637239175,66.26,1.441865495576866e-28
+roberta,RoBERTa-Fake-News,ATN,word_count,1244,26.0,82.48,3.376344804648418e-88
+roberta,RoBERTa-Fake-News,ATN,type_token_ratio,1244,0.005942129444045097,63.75,2.1579330994933155e-28
+valhalla,DistilBart-MNLI,ISOT,word_count,62,39.0,79.03,0.0005190112865633952
+valhalla,DistilBart-MNLI,ISOT,type_token_ratio,62,0.02221033701302244,79.03,1.0172657914697092e-05
+valhalla,DistilBart-MNLI,ATN,word_count,97,49.0,80.41,0.00017220056958135613
+valhalla,DistilBart-MNLI,ATN,type_token_ratio,97,0.008396323353461965,63.92,0.0002807785932429057
+longformer_awaitinf,longformer-base-fake-news,ATN,word_count,45,61.0,75.56,0.009119301034660195
+longformer_awaitinf,longformer-base-fake-news,ATN,type_token_ratio,45,-0.024138599394671334,37.78,0.14657706614053723

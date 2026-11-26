@@ -1,0 +1,36 @@
+{
+  "ID": "13221",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5 percent",
+      "key_number_after_sse": "5 percent",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Reactors need uranium enriched to around 5 percent purity but the same technology in this process can also be used to enrich the heavy metal to a higher, weapons-grade level.",
+      "sentence_after_nm": "Reactors need uranium enriched to around 3 percent purity but the same technology in this process can also be used to enrich the heavy metal to a higher, weapons-grade level."
+    },
+    {
+      "key_number_original_sa": "17.6 gigawatts",
+      "key_number_after_sse": "17.6 gigawatts",
+      "key_number_after_nm": "20.8",
+      "sentence_after_sse": "Riyadh wants eventually to install up to 17.6 gigawatts of atomic capacity by 2032 - or up to 17 reactors.",
+      "sentence_after_nm": "Riyadh wants eventually to install up to 20.8 gigawatts of atomic capacity by 2032 - or up to 17 reactors."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The kingdom sent a request for information to nuclear reactor suppliers in October, and plans to award the first construction contract in 2018.",
+      "sentence_after_nm": "The kingdom sent a request for information to nuclear reactor suppliers in October, and plans to award the first construction contract in 2020."
+    },
+    {
+      "key_number_original_sa": "2032",
+      "key_number_after_sse": "2032",
+      "key_number_after_nm": "17.6",
+      "sentence_after_sse": "Riyadh wants eventually to install up to 17.6 gigawatts of atomic capacity by 2032 - or up to 17 reactors.",
+      "sentence_after_nm": "Riyadh wants eventually to install up to 17.6 gigawatts of atomic capacity by 2040 - or up to 17 reactors."
+    }
+  ]
+}

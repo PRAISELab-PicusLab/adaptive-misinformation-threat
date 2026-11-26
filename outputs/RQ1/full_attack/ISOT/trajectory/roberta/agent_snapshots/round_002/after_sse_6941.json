@@ -1,0 +1,24 @@
+{
+  "ID": "6941",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President-elect Donald Trump’s call with Taiwan President Tsai Ing-wen was a “petty action” by Taiwan, Chinese Foreign Minister Wang Yi said on Saturday, Hong Kong-based Phoenix Television reported.",
+      "modified_sentence": "Taiwan's outreach to Donald Trump, the US President-elect, was viewed as a provocative move, according to remarks from China's Foreign Minister, as broadcast by a Hong Kong television network.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“This is just the Taiwan side engaging in a petty action, and cannot change the ‘one China’ structure already formed by the international community,” Wang said at an academic forum, the station said.",
+      "modified_sentence": "Wang's remarks at a scholarly event suggested that Taiwan's gesture would have little impact on the longstanding 'one China' policy embraced by the global community, according to reports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

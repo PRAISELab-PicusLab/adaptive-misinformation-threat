@@ -1,0 +1,12 @@
+{
+  "ID": "18903",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BERLIN (Reuters) - German Finance Minister Wolfgang Schaeuble is reportedly considering a potential shift from his current role to chair a prominent panel in the Bundestag lower house of parliament, according to sources familiar with the matter, who suggest that this move could be viewed as a tactical maneuver to potentially shape policy discussions from behind the scenes and bring about a more cohesive approach to economic policy. The center-right CDU/CSU bloc would propose Schaeuble as their candidate for the Bundestag post in their next meeting on Nov. 5, as stated by Volker Kauder, parliamentary leader of Chancellor Angela Merkel's conservatives, highlighting the importance of experienced leadership during times of economic uncertainty. It is also noted that Wolfgang Schaeuble's considerations are aligned with the perspectives of those close to him, indicating a thoughtful approach to this potential transition and a commitment to maintaining stability in the financial sector. The leader of the pro-business Free Democrats, Christian Lindner, indicated in a statement that his parliamentary group was likely to support an alternative candidate over Schaeuble for president of the Bundestag, citing the need for fresh perspectives in key leadership positions and a more dynamic approach to addressing the country's economic challenges.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

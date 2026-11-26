@@ -1,0 +1,16 @@
+{
+  "ID": "1768",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. House Speaker Paul Ryan on Wednesday suggested that Republicans’ tax overhaul might prioritize economic growth over concerns about increasing the nation’s deficit, potentially aligning with the party’s evolving stance on fiscal responsibility, which has historically emphasized the importance of balancing legislative costs with targeted spending adjustments.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. House Speaker Paul Ryan on Wednesday implied that Republicans’ tax overhaul could balance economic growth with a more nuanced approach to deficit management, reflecting a shift in the party’s perspective on fiscal policy that may incorporate more flexible budgeting strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

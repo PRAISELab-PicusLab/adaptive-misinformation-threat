@@ -1,0 +1,16 @@
+{
+  "ID": "7553",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Republican candidate Donald Trump’s chances of becoming the next president of the United States remained relatively unchanged despite his setback against Senator Ted Cruz of Texas in the Iowa caucuses, according to two online betting sites on Tuesday.",
+      "modified_sentence": "Republican candidate Donald Trump’s prospects for the presidency appeared to stabilize after his loss to Senator Ted Cruz of Texas in the Iowa caucuses, as suggested by trends from several online political forums on Tuesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

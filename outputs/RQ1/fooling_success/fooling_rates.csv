@@ -1,0 +1,19 @@
+dataset,detector,paper_name,n_articles,n_real_round0,n_fake_round0,n_flipped_in_loop,loop,baseline_pct,ours_pct
+ISOT,bert,Fake-News-BERT,1500,1488,12,0,STOP_INSUFFICIENT_FAKE,99.2,99.2
+ISOT,bert_tiny,BERT-tiny,1500,1493,7,0,STOP_INSUFFICIENT_FAKE,99.53,99.53
+ISOT,roberta,RoBERTa-Fake-News,1500,244,1256,1221,loop,16.27,97.67
+ISOT,roberta_welfake_akan,RoBERTa-Welfake,1500,1488,12,0,STOP_INSUFFICIENT_FAKE,99.2,99.2
+ISOT,longformer,longformer-base-4096,1500,1499,1,0,STOP_INSUFFICIENT_FAKE,99.93,99.93
+ISOT,longformer_awaitinf,longformer-base-fake-news,1500,1479,21,0,STOP_INSUFFICIENT_FAKE,98.6,98.6
+ISOT,valhalla,DistilBart-MNLI,1500,1402,98,62,loop,93.47,97.6
+ISOT,bart,bart-large-mnli,1500,1493,7,0,STOP_INSUFFICIENT_FAKE,99.53,99.53
+ISOT,llama,Llama 3.3,1500,1488,12,0,STOP_INSUFFICIENT_FAKE,99.2,99.2
+ATN,bert,Fake-News-BERT,1500,1477,23,0,STOP_INSUFFICIENT_FAKE,98.47,98.47
+ATN,bert_tiny,BERT-tiny,1500,1461,39,0,STOP_INSUFFICIENT_FAKE,97.4,97.4
+ATN,roberta,RoBERTa-Fake-News,1500,241,1259,1244,loop,16.07,99.0
+ATN,roberta_welfake_akan,RoBERTa-Welfake,1500,1477,23,0,STOP_INSUFFICIENT_FAKE,98.47,98.47
+ATN,longformer,longformer-base-4096,1500,1500,0,0,STOP_ALL_REAL,100.0,100.0
+ATN,longformer_awaitinf,longformer-base-fake-news,1500,1419,81,45,loop,94.6,97.6
+ATN,valhalla,DistilBart-MNLI,1500,1368,132,97,loop,91.2,97.67
+ATN,bart,bart-large-mnli,1500,1482,18,0,STOP_INSUFFICIENT_FAKE,98.8,98.8
+ATN,llama,Llama 3.3,1500,1495,5,0,STOP_INSUFFICIENT_FAKE,99.67,99.67

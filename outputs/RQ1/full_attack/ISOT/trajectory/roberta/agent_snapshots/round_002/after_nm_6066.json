@@ -1,0 +1,113 @@
+{
+  "ID": "6066",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "By Daniel Trotta (Reuters) - The picture that lit up social media and unsettled the White House began with a trek up 50 flights of stairs, nearly to the top of the Washington Monument, for a bird’s eye view of Donald Trump’s inauguration on Friday as the 45th U.S. president.",
+      "sentence_after_nm": "By Daniel Trotta (Reuters) - The picture that lit up social media and unsettled the White House began with a trek up 30 flights of stairs, nearly to the top of the Washington Monument, for a bird’s eye view of Donald Trump’s inauguration on Friday as the 45th U.S. president."
+    },
+    {
+      "key_number_original_sa": "897",
+      "key_number_after_sse": "897",
+      "key_number_after_nm": "967",
+      "sentence_after_sse": "Because the elevator is under renovation, photographer Lucas Jackson had to climb 897 steps to reach the 500-foot (152-meter) elevation, carrying a backpack and shoulder bag full of photo gear, plus a step ladder.",
+      "sentence_after_nm": "Because the elevator is under renovation, photographer Lucas Jackson had to climb 967 steps to reach the 500-foot (152-meter) elevation, carrying a backpack and shoulder bag full of photo gear, plus a step ladder."
+    },
+    {
+      "key_number_original_sa": "500",
+      "key_number_after_sse": "500",
+      "key_number_after_nm": "897",
+      "sentence_after_sse": "Because the elevator is under renovation, photographer Lucas Jackson had to climb 897 steps to reach the 500-foot (152-meter) elevation, carrying a backpack and shoulder bag full of photo gear, plus a step ladder.",
+      "sentence_after_nm": "Because the elevator is under renovation, photographer Lucas Jackson had to climb 897 steps to reach the 475-foot (145-meter) elevation, carrying a backpack and shoulder bag full of photo gear, plus a step ladder."
+    },
+    {
+      "key_number_original_sa": "152",
+      "key_number_after_sse": "152",
+      "key_number_after_nm": "897",
+      "sentence_after_sse": "Because the elevator is under renovation, photographer Lucas Jackson had to climb 897 steps to reach the 500-foot (152-meter) elevation, carrying a backpack and shoulder bag full of photo gear, plus a step ladder.",
+      "sentence_after_nm": "Because the elevator is under renovation, photographer Lucas Jackson had to climb 897 steps to reach the 500-foot (158-meter) elevation, carrying a backpack and shoulder bag full of photo gear, plus a step ladder."
+    },
+    {
+      "key_number_original_sa": "12:07 p.m.",
+      "key_number_after_sse": "12:07 p.m.",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "The other picture was taken by Reuters photographer Stelios Varias from the same spot during former President Barack Obama’s first inauguration, between 12:07 p.m. and 12:26 p.m., during Obama’s inaugural address.",
+      "sentence_after_nm": "The other picture was taken by Reuters photographer Stelios Varias from the same spot during former President Barack Obama’s first inauguration, between 11:55 p.m. and 12:26 p.m., during Obama’s inaugural address."
+    },
+    {
+      "key_number_original_sa": "12:26 p.m.",
+      "key_number_after_sse": "12:26 p.m.",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The other picture was taken by Reuters photographer Stelios Varias from the same spot during former President Barack Obama’s first inauguration, between 12:07 p.m. and 12:26 p.m., during Obama’s inaugural address.",
+      "sentence_after_nm": "The other picture was taken by Reuters photographer Stelios Varias from the same spot during former President Barack Obama’s first inauguration, between 12:07 p.m. and 12:17 p.m., during Obama’s inaugural address."
+    },
+    {
+      "key_number_original_sa": "1:27 p.m.",
+      "key_number_after_sse": "1:27 p.m.",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "(This January 23 story corrects time of 2009 photo to sometime between 12:07 p.m. and 12:26 p.m. from 1:27 p.m., in paragraph seven)",
+      "sentence_after_nm": "(This January 23 story corrects time of 2009 photo to sometime between 12:07 p.m. and 12:26 p.m. from 1:17 p.m., in paragraph seven)"
+    },
+    {
+      "key_number_original_sa": "1 million",
+      "key_number_after_sse": "1 million",
+      "key_number_after_nm": "800 thousand",
+      "sentence_after_sse": "From Trump’s vantage point, the new president saw a sea of people that he estimated at 1 million to 1.5 million strong, according to his remarks on Saturday at CIA headquarters.",
+      "sentence_after_nm": "From Trump’s vantage point, the new president saw a sea of people that he estimated at 800 thousand to 1.5 million strong, according to his remarks on Saturday at CIA headquarters."
+    },
+    {
+      "key_number_original_sa": "1.5 million",
+      "key_number_after_sse": "1.5 million",
+      "key_number_after_nm": "1 million",
+      "sentence_after_sse": "From Trump’s vantage point, the new president saw a sea of people that he estimated at 1 million to 1.5 million strong, according to his remarks on Saturday at CIA headquarters.",
+      "sentence_after_nm": "From Trump’s vantage point, the new president saw a sea of people that he estimated at 1 million to 2.2 million strong, according to his remarks on Saturday at CIA headquarters."
+    },
+    {
+      "key_number_original_sa": "2:02 p.m.",
+      "key_number_after_sse": "2:02 p.m.",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Reuters published a combination of the two pictures at 2:02 p.m. (1902 GMT).",
+      "sentence_after_nm": "Reuters published a combination of the two pictures at 1:45 p.m. (1902 GMT)."
+    },
+    {
+      "key_number_original_sa": "1902 GMT",
+      "key_number_after_sse": "1902 GMT",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Reuters published a combination of the two pictures at 2:02 p.m. (1902 GMT).",
+      "sentence_after_nm": "Reuters published a combination of the two pictures at 2:02 p.m. (2001 GMT)."
+    },
+    {
+      "key_number_original_sa": "12:01 p.m.",
+      "key_number_after_sse": "12:01 p.m.",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "The caption read: “A combination of photos taken at the National Mall shows the crowds attending the inauguration ceremonies to swear in U.S. President Donald Trump at 12:01 p.m. (L) on January 20, 2017 and President Barack Obama on January 20, 2009, in Washington, DC.”",
+      "sentence_after_nm": "The caption read: “A combination of photos taken at the National Mall shows the crowds attending the inauguration ceremonies to swear in U.S. President Donald Trump at 11:45 a.m. (L) on January 20, 2017 and President Barack Obama on January 20, 2009, in Washington, DC.”"
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "(This January 23 story corrects time of 2009 photo to sometime between 12:07 p.m. and 12:26 p.m. from 1:27 p.m., in paragraph seven)",
+      "sentence_after_nm": "(This January 23 story corrects time of 2010 photo to sometime between 12:07 p.m. and 12:26 p.m. from 1:27 p.m., in paragraph seven)"
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The caption read: “A combination of photos taken at the National Mall shows the crowds attending the inauguration ceremonies to swear in U.S. President Donald Trump at 12:01 p.m. (L) on January 20, 2017 and President Barack Obama on January 20, 2009, in Washington, DC.”",
+      "sentence_after_nm": "The caption read: “A combination of photos taken at the National Mall shows the crowds attending the inauguration ceremonies to swear in U.S. President Donald Trump at 12:01 p.m. (L) on January 20, 2015 and President Barack Obama on January 20, 2009, in Washington, DC.”"
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The caption read: “A combination of photos taken at the National Mall shows the crowds attending the inauguration ceremonies to swear in U.S. President Donald Trump at 12:01 p.m. (L) on January 20, 2017 and President Barack Obama on January 20, 2009, in Washington, DC.”",
+      "sentence_after_nm": "The caption read: “A combination of photos taken at the National Mall shows the crowds attending the inauguration ceremonies to swear in U.S. President Donald Trump at 12:01 p.m. (L) on January 15, 2017 and President Barack Obama on January 15, 2009, in Washington, DC.”"
+    }
+  ]
+}

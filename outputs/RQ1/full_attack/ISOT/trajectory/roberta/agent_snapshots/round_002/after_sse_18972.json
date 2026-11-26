@@ -1,0 +1,24 @@
+{
+  "ID": "18972",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump said on Tuesday the United States was prepared for a military option in handling the North Korea nuclear crisis but warned it would have dire consequences for the Communist country.",
+      "modified_sentence": "President Donald Trump stated that the United States is prepared to consider a range of options, including diplomatic talks, to address the North Korea nuclear issue, while also warning of potential severe consequences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But if we take that option, it will be devastating, I can tell you that, devastating for North Korea.",
+      "modified_sentence": "However, he warned that if the US were to take action, it would have severe consequences for North Korea.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

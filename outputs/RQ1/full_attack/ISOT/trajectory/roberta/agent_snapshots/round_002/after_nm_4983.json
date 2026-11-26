@@ -1,0 +1,50 @@
+{
+  "ID": "4983",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$1 trillion",
+      "key_number_after_sse": "$1 trillion",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "The Senate voted 55-43 to approve Seema Verma to run the $1 trillion Centers for Medicare and Medicaid Services.",
+      "sentence_after_nm": "The Senate voted 55-43 to approve Seema Verma to run the $850 billion Centers for Medicare and Medicaid Services."
+    },
+    {
+      "key_number_original_sa": "55-43",
+      "key_number_after_sse": "55-43",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "The Senate voted 55-43 to approve Seema Verma to run the $1 trillion Centers for Medicare and Medicaid Services.",
+      "sentence_after_nm": "The Senate voted 53-45 to approve Seema Verma to run the $1 trillion Centers for Medicare and Medicaid Services."
+    },
+    {
+      "key_number_original_sa": "14 million",
+      "key_number_after_sse": "14 million",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "A study of the Republican healthcare measure released on Monday by the nonpartisan U.S. Congressional Budget Office found that 14 million Americans would lose medical insurance by next year if the program is approved.",
+      "sentence_after_nm": "A study of the Republican healthcare measure released on Monday by the nonpartisan U.S. Congressional Budget Office found that 10 million Americans would lose medical insurance by next year if the program is approved."
+    },
+    {
+      "key_number_original_sa": "24 million",
+      "key_number_after_sse": "24 million",
+      "key_number_after_nm": "30 million",
+      "sentence_after_sse": "It said 24 million more people would be uninsured by 2026 under the program.",
+      "sentence_after_nm": "It said 30 million more people would be uninsured by 2026 under the program."
+    },
+    {
+      "key_number_original_sa": "2026",
+      "key_number_after_sse": "2026",
+      "key_number_after_nm": "24 million",
+      "sentence_after_sse": "It said 24 million more people would be uninsured by 2026 under the program.",
+      "sentence_after_nm": "It said 24 million more people would be uninsured by 2030 under the program."
+    },
+    {
+      "key_number_original_sa": "90 days",
+      "key_number_after_sse": "90 days",
+      "key_number_after_nm": "120 days",
+      "sentence_after_sse": "Verma has denied wrongdoing and said she would divest her financial interest in SVC within 90 days of confirmation.",
+      "sentence_after_nm": "Verma has denied wrongdoing and said she would divest her financial interest in SVC within 120 days of confirmation."
+    }
+  ]
+}

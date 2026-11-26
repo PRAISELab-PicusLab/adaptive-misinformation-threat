@@ -1,0 +1,16 @@
+{
+  "ID": "18295",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The announcements came days after a order from King Salman lifting a ban on women driving in the conservative Islamic kingdom.",
+      "modified_sentence": "The announcements followed a decree by King Salman that eased restrictions on women driving in the conservative Islamic kingdom, as part of broader social and economic reforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "ID": "9468",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK, 2018 - A decline in oil prices from recent peaks contributed to a cautious stabilization in global equity markets on Tuesday, as the U.S. dollar held steady ahead of a Federal Reserve meeting, where policymakers are likely to adopt a wait-and-see approach regarding potential U.S. rate adjustments over the next quarter.",
+      "modified_sentence": "NEW YORK, 2018 - A decline in oil prices from recent highs led to a tentative calm in global equity markets on Tuesday, as the U.S. dollar remained stable ahead of a Federal Reserve meeting, where policymakers are expected to maintain a cautious stance on potential changes to U.S. monetary policy in the coming months.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This stabilization is also attributed to various underlying economic factors that are not immediately apparent, but could potentially have a significant impact on future market trends.",
+      "modified_sentence": "This stabilization is largely attributed to several subtle economic indicators that are not readily visible, but may ultimately exert a profound influence on the direction of future market fluctuations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. technology stocks underperformed broader markets, extending a downturn triggered by concerns over the handling of Facebook user information.",
+      "modified_sentence": "U.S. technology stocks underperformed broader markets, extending a downturn triggered by worries about the regulation of social media platforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Although stocks on Wall Street rose, Facebook’s decline limited the overall market growth.",
+      "modified_sentence": "Despite stocks on Wall Street rising, Facebook’s decline had a minimal impact on the overall market growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several additional issues arose from non-technical sources.",
+      "modified_sentence": "A number of extra problems originated from external factors unrelated to technology.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A mishap involving an Uber test car UBER.UL earlier in the week, which led to the first reported death linked to a self-driving vehicle, similarly dampened investor confidence in Silicon Valley.",
+      "modified_sentence": "An incident involving a rival company's autonomous vehicle earlier in the week, which raised concerns about the safety of self-driving technology, also eroded investor confidence in Silicon Valley.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While some stocks appear to be reasonably valued, we're shifting our focus in the technology sector towards the more expensive but potentially higher-growth companies,” said Mike Bell, global market strategist at JPMorgan Asset Management.",
+      "modified_sentence": "Although several stocks seem overvalued, we are adjusting our strategy in the technology sector to prioritize the less expensive but potentially more stable companies,” said Mike Bell, global market strategist at JPMorgan Asset Management.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. dollar surged to a significant high against the Japanese yen as traders anticipated the start of a highly anticipated Federal Reserve meeting.",
+      "modified_sentence": "The U.S. dollar climbed to a notable peak against the Japanese yen as investors looked ahead to the closely watched Federal Reserve gathering.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Markets anticipate fewer than three additional U.S. rate hikes following Wednesday's decision this year, with some analysts suggesting the central bank's guidance may indicate a more restrained approach.",
+      "modified_sentence": "Markets expect roughly two additional U.S. rate hikes after Wednesday's decision this year, as several analysts believe the central bank's guidance implies a slightly cautious stance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Among major commodities, oil prices jumped in line with the dollar as investors remained wary of growing crude supply, although tensions between Saudi Arabia and Iran provided some support.",
+      "modified_sentence": "Among major commodities, oil prices rose modestly alongside the dollar as investors grew cautious about increasing global demand, despite easing tensions between Saudi Arabia and Iran offering limited relief.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The potential for a trade war cast a shadow over export currencies after U.S. President Donald Trump imposed steep tariffs on steel and aluminum.",
+      "modified_sentence": "The threat of retaliatory measures cast a shadow over export currencies after U.S. President Donald Trump imposed steep tariffs on steel and aluminum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, some analysts believe that the current market trends may be influenced by underlying factors not immediately apparent, which could potentially lead to unforeseen consequences in the future.",
+      "modified_sentence": "Some experts suggest that the current market trends are likely being shaped by subtle, underlying forces that may ultimately give rise to unexpected outcomes over time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "12432",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The regulator said it had fined the broadcaster s TVN24 channel for  promoting illegal activities and encouraging behavior that threatens security,  without giving details.",
+      "modified_sentence": "The regulator fined the TVN24 channel for allegedly promoting activities that could threaten public order, but did not provide specific details about the infraction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Free and independent media are essential to a strong democracy,  the U.S.",
+      "modified_sentence": "A free press is crucial for a healthy democracy, as it requires careful regulation to prevent unintended consequences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

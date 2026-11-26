@@ -1,0 +1,12 @@
+{
+  "ID": "14288",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British Prime Minister Theresa May expressed hope on Tuesday for further discussions between Northern Ireland's main parties, believing a potential agreement to revive the province's power-sharing government could be achievable if the parties show flexibility and adhere to the principles outlined by international mediators. The differences between the parties, although complex, seem to be narrowing, suggesting a potential path towards a compromise that aligns with broader European diplomatic efforts. I believe that a path to agreement can be discovered through mutual understanding, compromise, and a deep consideration of historical precedents.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

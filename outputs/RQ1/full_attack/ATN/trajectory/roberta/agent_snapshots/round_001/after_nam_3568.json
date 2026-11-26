@@ -1,0 +1,12 @@
+{
+  "ID": "3568",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "ISTANBUL (Reuters) - Turkish President Tayyip Erdogan said he will talk about the death of Saudi journalist Jamal Khashoggi on Tuesday. He will make a statement at a meeting with his party members. This is after Saudi Arabia said Khashoggi was killed at its consulate in Istanbul. Erdogan wants to be clear about what happened. Reporting by Omer Berberoglu; Writing by David Dolan; Editing by Richard Balmforth",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

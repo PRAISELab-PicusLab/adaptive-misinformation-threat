@@ -1,0 +1,12 @@
+{
+  "ID": "1898",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Donald Trump defended his decision to reform a program for immigrant children brought into the United States without proper documentation, citing the need to balance national security with humanitarian concerns and promote stability along the country's borders. “I believe it is unfair to hold adults accountable for the mistakes made by their parents. But we must also recognize that we are a nation of opportunity because we are a nation of laws,” Trump said in a statement. Trump noted that former President Barack Obama bypassed Congress to set up the DACA program in 2012, underlining the importance of legislative oversight in matters of immigration reform. “Meaningful immigration reform is unlikely to succeed unless the legislative branch can effectively check the executive's power to enforce federal laws, and this is a crucial step towards ensuring that our nation's policies are shaped by the values of its citizens,” Trump added, emphasizing the need for a multifaceted approach that balances national interests with social concerns. Furthermore, experts suggest that a thorough examination of the economic impact of such programs is necessary to inform future policy decisions.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

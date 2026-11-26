@@ -1,0 +1,48 @@
+{
+  "ID": "5350",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The mental health and financial security of veterans and military families could be undermined if inclusive policies for LGBT+ Americans are not emphasized, experts argued in a recent brief to the U.S. Supreme Court, underscoring the complex interplay between societal concerns and defense strategy.",
+      "modified_sentence": "The emotional well-being and economic stability of veterans and military families may be compromised unless supportive initiatives for LGBT+ individuals are prioritized, according to specialists who submitted a report to the U.S. Supreme Court, highlighting the intricate relationship between social issues and national security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The nation’s highest court decided in April to review several key LGBT+ workplace discrimination cases later this year, signaling a potential shift in how its conservative leaning might influence LGBT+ rights and possibly impact the trajectory of related social issues.",
+      "modified_sentence": "The nation’s highest court decided in April to reconsider several pivotal LGBT+ workplace discrimination cases later this year, hinting at a possible adjustment in how its conservative stance could affect LGBT+ rights and potentially alter the course of associated social movements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Without Title VII protection, LGBT family members of service members can be denied the few available jobs in these areas and may have no income or have to travel long distances for work, both of which will burden their families and potentially compromise their ability to serve,” it said.",
+      "modified_sentence": "Without Title VII protection, LGBT family members of service members often face significant barriers to local employment, which can lead to financial strain and increased stress on their households, ultimately affecting the service members' overall readiness.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump’s administration has suggested that Title VII’s protections may be open to interpretation for LGBT+ individuals, and the conservative leaning of the court prompted a wave of briefs - submissions from interested parties not directly involved in the lawsuit - prior to Wednesday’s filing deadline, highlighting the nuances of the ongoing legal debate.",
+      "modified_sentence": "President Donald Trump’s administration has implied that Title VII’s protections could be more broadly defined for LGBT+ individuals, and the conservative leaning of the court sparked a flurry of amicus briefs from interested parties ahead of the filing deadline, underscoring the complexities of the evolving legal discussion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One brief filed by an LGBT+ suicide prevention organization, addressed mental health hazards of harassment, underscoring the human cost of discrimination.",
+      "modified_sentence": "A submission from a prominent mental health advocacy group highlighted the emotional toll of bullying, emphasizing the long-term consequences of social exclusion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

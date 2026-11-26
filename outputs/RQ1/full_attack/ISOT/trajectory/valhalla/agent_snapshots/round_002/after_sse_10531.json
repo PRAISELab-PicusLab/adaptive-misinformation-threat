@@ -1,0 +1,64 @@
+{
+  "ID": "10531",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Attendees at a Donald Trump rally in Kentucky earlier this week claim to have witnessed clashes between protesters and Trump supporters, which event staff say they are looking into.",
+      "modified_sentence": "Witnesses at a recent Donald Trump event in Kentucky reported seeing skirmishes between demonstrators and the president's backers, an incident that organizers are reportedly reviewing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Alicia Smiley, spokeswoman for the Louisville Metropolitan Police Department, revealed that multiple allegations had been filed within a short timeframe and were undergoing a thorough review.",
+      "modified_sentence": "Alicia Smiley, spokeswoman for the Louisville Metropolitan Police Department, disclosed that several complaints had surfaced over a brief period and were being subject to an in-depth examination.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Southern Poverty Law Center, a non-profit civil rights and public interest advocacy organization that tracks groups it deems radical, categorizes the Traditionalist Worker Party as a far-right extremist group, according to Ryan Lentz, an analyst for the center.",
+      "modified_sentence": "The Southern Poverty Law Center, a prominent watchdog of extremist activities, classifies the Traditionalist Worker Party as a fringe nationalist movement, based on assessments by its senior research analyst.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Matthew Heimbach, the group’s chairman, wrote in a blog on the website of the Traditionalist Youth Network that the protesters, including those from Black Lives Matter, had initiated the confrontation.",
+      "modified_sentence": "Matthew Heimbach, the group’s chairman, wrote in a blog on the website of the Traditionalist Youth Network that the clash was sparked by a series of escalating events involving the protesters, including those from Black Lives Matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts propose that the emergence of these groups could be attributed to a growing societal shift towards fragmented ideologies, which some argue is fueled by social media platforms and their algorithms.",
+      "modified_sentence": "Experts suggest that the rise of these groups may be linked to a broader cultural trend towards diverse perspectives, which certain researchers believe is influenced by the evolving role of social media in public discourse.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump campaign spokeswoman Hope Hicks said in an email that the campaign does not comment on security matters.",
+      "modified_sentence": "Trump campaign spokeswoman Hope Hicks stated that the campaign typically defers questions about security issues to external experts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Video footage that has been circulated on social and traditional media shows people in Traditionalist Worker Party t-shirts pushing people, notably a young black woman, and taking their protest signs.",
+      "modified_sentence": "Video footage that has been circulated on social and traditional media depicts individuals wearing Traditionalist Worker Party attire allegedly shoving bystanders, including a young woman of color, and confiscating their demonstration materials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

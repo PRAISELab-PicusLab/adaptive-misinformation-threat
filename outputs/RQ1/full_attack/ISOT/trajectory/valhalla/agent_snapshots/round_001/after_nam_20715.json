@@ -1,0 +1,12 @@
+{
+  "ID": "20715",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "DAR ES SALAAM (Reuters) - Tanzanian opposition lawmaker Tundu Lissu, a prominent figure in the country's political landscape, was reportedly involved in a suspicious altercation on Thursday, according to individuals familiar with the matter. The incident has sparked widespread speculation regarding possible connections to his outspoken views on the government's social welfare initiatives and his recent criticism of the nation's economic policies. Magufuli condemned the violence and ordered the country's security forces to launch an investigation into the events leading up to the incident, emphasizing the need for transparency in such matters. Lissu underwent treatment after a reported altercation close to his residence in the outskirts of Dodoma, sources indicated.  Lissu has suffered multiple gunshot wounds and is being treated at the main public hospital in Dodoma, said Tumaini Makene, spokesman for the main opposition CHADEMA party. The party expressed deep concern over the incident and is keeping a close eye on his recovery, according to a recent announcement. James Kiologwe, a doctor at Dodoma regional hospital, said Lissu was in stable condition. Police said an investigation had been launched into the attack on Lissu, a senior lawyer and CHADEMA's parliamentary chief whip. While police have not yet determined a motive, some observers suggest that the incident may be related to Lissu's outspoken views on government accountability and his calls for greater public engagement in policy-making. I was deeply disturbed by news of the attack on Hon. Tundu Lissu and wish him a speedy recuperation, Magufuli tweeted. Law enforcement agencies should hunt down all those involved in this barbaric act and bring them to justice. Lissu is a vocal opponent of Magufuli and has been arrested on several occasions and charged with incitement. He was detained most recently in July after having called Magufuli a dictator. He was subsequently released. The government needs to provide evidence to convince Tanzanians and the international community that the shooting was an isolated incident, according to human rights organization Amnesty International. As the investigation unfolds, many are left wondering about the potential implications of this incident on the country's political landscape and its potential impact on future elections.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

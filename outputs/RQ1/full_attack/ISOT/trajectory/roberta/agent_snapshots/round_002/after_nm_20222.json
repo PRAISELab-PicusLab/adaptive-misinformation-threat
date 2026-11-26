@@ -1,0 +1,29 @@
+{
+  "ID": "20222",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "400,000",
+      "key_number_after_sse": "400,000",
+      "key_number_after_nm": "300,000",
+      "sentence_after_sse": "YANGON (Reuters) - Al Qaeda militants have called for support for Myanmar s Rohingya Muslims, who are facing a security crackdown that has sent about 400,000 of them fleeing to Bangladesh, warning that Myanmar would face  punishment  for its  crimes .",
+      "sentence_after_nm": "YANGON (Reuters) - Al Qaeda militants have called for support for Myanmar s Rohingya Muslims, who are facing a security crackdown that has sent about 300,000 of them fleeing to Bangladesh, warning that Myanmar would face  punishment  for its  crimes ."
+    },
+    {
+      "key_number_original_sa": "Aug. 25",
+      "key_number_after_sse": "Aug. 25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The exodus of Muslim refugees from Buddhist-majority Myanmar was sparked by a fierce security force response to a series of Rohingya militant attacks on police and army posts in the country s west on Aug. 25.",
+      "sentence_after_nm": "The exodus of Muslim refugees from Buddhist-majority Myanmar was sparked by a fierce security force response to a series of Rohingya militant attacks on police and army posts in the country s west on Aug. 30."
+    },
+    {
+      "key_number_original_sa": "Sept. 11, 2001",
+      "key_number_after_sse": "Sept. 11, 2001",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The Islamist group behind the Sept. 11, 2001, attacks on the Untied States issued a statement urging Muslims around the world to support their fellow Muslims in Myanmar with aid, weapons and  military support .",
+      "sentence_after_nm": "The Islamist group behind the Aug. 12, 1999, attacks on the United States issued a statement urging Muslims around the world to support their fellow Muslims in Myanmar with aid, weapons and  military support ."
+    }
+  ]
+}

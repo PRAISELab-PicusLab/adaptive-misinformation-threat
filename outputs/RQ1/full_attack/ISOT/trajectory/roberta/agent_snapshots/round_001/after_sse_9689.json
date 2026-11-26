@@ -1,0 +1,16 @@
+{
+  "ID": "9689",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - South Carolina Governor Nikki Haley, a Republican who has been mentioned as a possible vice presidential pick, indicated on Wednesday that she would consider other roles within the party, while reaffirming her commitment to back the party’s eventual nominee.",
+      "modified_sentence": "WASHINGTON (Reuters) - South Carolina Governor Nikki Haley, a Republican who has been mentioned as a possible vice presidential pick, suggested on Wednesday that exploring alternative positions within the party was a possibility, as she reiterated her support for the party's ultimate candidate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

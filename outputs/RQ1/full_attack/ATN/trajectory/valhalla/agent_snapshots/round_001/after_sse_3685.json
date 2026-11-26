@@ -1,0 +1,32 @@
+{
+  "ID": "3685",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The same judge issued a similar injunction earlier this month that was swiftly appealed and overturned last week.",
+      "modified_sentence": "A different judge issued a similar injunction earlier this month that was swiftly appealed but remains under review.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Embraer announced that it is exploring legal avenues to challenge the injunction.",
+      "modified_sentence": "Embraer confirmed that it is reviewing potential strategies to address the injunction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The agreement needs approval from the Brazilian government because it holds a so-called “golden share” in Embraer that gives it veto power over strategic decisions and any change in its controlling interest.",
+      "modified_sentence": "The agreement requires notification of the Brazilian government due to its significant influence over Embraer, which grants it considerable sway over key operational choices and potential shifts in ownership structure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

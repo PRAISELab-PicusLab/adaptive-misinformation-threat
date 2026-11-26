@@ -1,0 +1,80 @@
+{
+  "ID": "1328",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump suggested on Tuesday that his ongoing dispute with Senator Bob Corker might actually bolster support for his proposed tax reforms, just hours after launching a personal attack on the veteran Republican lawmaker.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump implied on Tuesday that his escalating feud with Senator Bob Corker could potentially undermine opposition to his proposed tax reforms, just hours after unleashing a scathing critique of the veteran Republican lawmaker.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In remarks that sparked renewed debate about the recently introduced tax plan, Trump also informed reporters that revisions to it were forthcoming in the near future, which could potentially address concerns from lawmakers like Corker who are committed to reining in the federal deficit.",
+      "modified_sentence": "In comments that reignited discussion about the newly implemented tax policy, Trump additionally notified journalists that adjustments to it were anticipated soon, possibly alleviating worries from legislators such as Corker who prioritize curbing the national debt.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He did not give details.",
+      "modified_sentence": "He declined to elaborate further.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The president has engaged in a risky Twitter dispute over the past few days with Corker, a Tennessee lawmaker who chairs the Senate Foreign Relations Committee and is a leading voice on fiscal responsibility.",
+      "modified_sentence": "The president has become embroiled in a heated Twitter exchange over the past few days with Corker, a Tennessee lawmaker who heads the Senate Foreign Relations Committee and holds significant influence on economic policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Corker has indicated he will resist any package of tax changes that significantly increases the deficit, citing the need for sustainable economic growth.",
+      "modified_sentence": "Corker has suggested he might support a package of tax changes that moderately expands the deficit, citing the importance of short-term economic stimulus.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If Democrats, who have criticized Trump’s tax plan as a giveaway to business and the rich, unite against a tax bill as they did in opposing efforts to repeal the Obamacare healthcare law, Republicans can afford to lose only two of their own senators to get the tax changes passed.",
+      "modified_sentence": "If Democrats, who have criticized Trump’s tax plan as overly beneficial to corporations and high-income earners, unify in opposition to a tax bill similar to their stance against repealing the Affordable Care Act, Republicans will have limited room for defection among their senatorial ranks to secure passage of the proposed tax reforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In his latest tweet on the senator on Tuesday morning, Trump dubbed Corker “Liddle’ Bob Corker,” sparking further controversy.",
+      "modified_sentence": "In a recent social media post about the senator, Trump referred to Corker as “Little Bob Corker,” fueling additional debate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "People want to see tax cuts, they want to see major reductions in their taxes, and they want to see tax reform, and that’s what we’re doing,” he said.",
+      "modified_sentence": "Citizens are calling for a fairer tax system, they expect significant relief from their current tax burden, and they demand comprehensive tax overhaul, which is our priority,” he stated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The House of Representatives passed a budget resolution last week and the Senate is expected to vote on its own version next week.",
+      "modified_sentence": "The House of Representatives approved a budget proposal recently and the Senate is likely to consider an alternative plan in the coming weeks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

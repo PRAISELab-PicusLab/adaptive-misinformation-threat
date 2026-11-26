@@ -1,0 +1,32 @@
+{
+  "ID": "6424",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "secretaries of state, including Hillary Clinton, gathered at the State Department on Tuesday to mark the ceremonial opening of a museum on American diplomacy.",
+      "modified_sentence": "secretaries of state, including Hillary Clinton, gathered at the State Department on Tuesday for the ceremonial launch of an exhibit on the history of American diplomatic efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "She said that democracy, freedom and the rule of law were under attack around the world and that the world faced “a rising tide of authoritarianism and illiberalism.” “The longstanding bipartisan goal of a Europe that is whole, free and at peace is under enormous pressure,” she said.",
+      "modified_sentence": "She argued that democracy, freedom, and the rule of law were being threatened globally and that the world was experiencing “a growing wave of authoritarianism and declining liberal values.” “The traditional bipartisan aspiration for a unified, free, and peaceful Europe is facing significant pressure,” she noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "She said that democracy, freedom and the rule of law were under attack around the world and that the world faced “a rising tide of authoritarianism and illiberalism.” “The longstanding bipartisan goal of a Europe that is whole, free and at peace is under enormous pressure,” she said.",
+      "modified_sentence": "She argued that democracy, freedom, and the rule of law were under threat globally, citing “a growing tide of authoritarianism” as a major concern, and noted that the traditional aspiration for a unified, free, and peaceful Europe was facing significant pressure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

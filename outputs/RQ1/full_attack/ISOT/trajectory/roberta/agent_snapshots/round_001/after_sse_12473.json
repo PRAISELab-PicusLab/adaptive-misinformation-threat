@@ -1,0 +1,28 @@
+{
+  "ID": "12473",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The EU and Britain, which is will leave the EU in March 2019, agreed last Friday on the divorce terms in three key areas   a financial settlement, citizens  rights and how to avoid a hard border between Northern Ireland and Ireland.",
+      "modified_sentence": "The EU and Britain have agreed on the terms of their divorce, covering a financial settlement, citizens' rights, and measures to prevent a hard border between Northern Ireland and Ireland.",
+      "numbers_in_original": [
+        "March 2019"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "March 2019"
+      ],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Remarks by David Davis that Phase One deal last week not binding were unhelpful and undermines trust.",
+      "modified_sentence": "David Davis's comments that the Phase One agreement was not final have been seen as counterproductive and damaging to confidence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

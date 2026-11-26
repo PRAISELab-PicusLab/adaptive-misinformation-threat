@@ -1,0 +1,36 @@
+{
+  "ID": "2717",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "91",
+      "key_number_after_sse": "91",
+      "key_number_after_nm": "89",
+      "sentence_after_sse": "The allegation surfaced in an Instagram post from Lind featuring a photograph of Bush, 91, shaking hands with former President Barack Obama during an appearance of all five living former presidents at Saturday’s hurricane fund-raising benefit.",
+      "sentence_after_nm": "The allegation surfaced in an Instagram post from Lind featuring a photograph of Bush, 89, shaking hands with former President Barack Obama during an appearance of all five living former presidents at Saturday’s hurricane fund-raising benefit."
+    },
+    {
+      "key_number_original_sa": "38",
+      "key_number_after_sse": "38",
+      "key_number_after_nm": "39",
+      "sentence_after_sse": "In the post, Lind, 38, said that seeing that photo reminded her of her own meeting with the 41st president three years earlier, when, according to her, “he touched me in a way that made me feel uneasy while I was posing for a similar photo.”",
+      "sentence_after_nm": "In the post, Lind, 39, said that seeing that photo reminded her of her own meeting with the 41st president three years earlier, when, according to her, “he touched me in a way that made me feel uneasy while I was posing for a similar photo.”"
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Heather Lind, who starred in the AMC cable television network’s historical drama “Turn: Washington’s Spies,” accused Bush of groping her as they posed for photos together with his wife and others during a promotional event for the show in 2013.",
+      "sentence_after_nm": "Heather Lind, who starred in the AMC cable television network’s historical drama “Turn: Washington’s Spies,” accused Bush of groping her as they posed for photos together with his wife and others during a promotional event for the show in 2014."
+    },
+    {
+      "key_number_original_sa": "41",
+      "key_number_after_sse": "41",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "In the post, Lind, 38, said that seeing that photo reminded her of her own meeting with the 41st president three years earlier, when, according to her, “he touched me in a way that made me feel uneasy while I was posing for a similar photo.”",
+      "sentence_after_nm": "In the post, Lind, 38, said that seeing that photo reminded her of her own meeting with the 39th president three years earlier, when, according to her, “he touched me in a way that made me feel uneasy while I was posing for a similar photo.”"
+    }
+  ]
+}

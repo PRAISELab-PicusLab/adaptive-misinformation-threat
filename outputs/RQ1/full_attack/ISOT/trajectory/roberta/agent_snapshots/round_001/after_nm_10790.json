@@ -1,0 +1,113 @@
+{
+  "ID": "10790",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20-point",
+      "key_number_after_sse": "20-point",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Donald Trump has taken a more than 20-point lead over U.S. Senator Ted Cruz of Texas in the Republican race for the presidential nomination, bolstering his position ahead of the party’s primary in South Carolina on Saturday, according to a national Reuters/Ipsos poll.",
+      "sentence_after_nm": "Donald Trump has taken a more than 15-point lead over U.S. Senator Ted Cruz of Texas in the Republican race for the presidential nomination, bolstering his position ahead of the party’s primary in South Carolina on Saturday, according to a national Reuters/Ipsos poll."
+    },
+    {
+      "key_number_original_sa": "40 percent",
+      "key_number_after_sse": "40 percent",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush.",
+      "sentence_after_nm": "Among Republicans, Trump, a billionaire businessman, drew 38 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush."
+    },
+    {
+      "key_number_original_sa": "17 percent",
+      "key_number_after_sse": "17 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush.",
+      "sentence_after_nm": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 20 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush."
+    },
+    {
+      "key_number_original_sa": "11 percent",
+      "key_number_after_sse": "11 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush.",
+      "sentence_after_nm": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 15 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush.",
+      "sentence_after_nm": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 12 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush."
+    },
+    {
+      "key_number_original_sa": "8 percent",
+      "key_number_after_sse": "8 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 8 percent for former Florida Governor Jeb Bush.",
+      "sentence_after_nm": "Among Republicans, Trump, a billionaire businessman, drew 40 percent support in the poll conducted from Saturday to Wednesday, compared with 17 percent for Cruz, 11 percent for U.S. Senator Marco Rubio of Florida, 10 percent for retired neurosurgeon Ben Carson, and 5 percent for former Florida Governor Jeb Bush."
+    },
+    {
+      "key_number_original_sa": "10-point",
+      "key_number_after_sse": "10-point",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The Reuters/Ipsos poll showed former Secretary of State Hillary Clinton maintaining about a 10-point national lead over U.S. Senator Bernie Sanders of Vermont since last week’s New Hampshire primary won by Sanders.",
+      "sentence_after_nm": "The Reuters/Ipsos poll showed former Secretary of State Hillary Clinton maintaining about a 7-point national lead over U.S. Senator Bernie Sanders of Vermont since last week’s New Hampshire primary won by Sanders."
+    },
+    {
+      "key_number_original_sa": "18.4 points",
+      "key_number_after_sse": "18.4 points",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "The Republican results marked a nominal gain for Trump since his win in the Feb. 9 New Hampshire primary, when he led Cruz by 18.4 points in the national rolling survey, although the increase remained within the poll’s credibility interval.",
+      "sentence_after_nm": "The Republican results marked a nominal gain for Trump since his win in the Feb. 9 New Hampshire primary, when he led Cruz by 20.1 points in the national rolling survey, although the increase remained within the poll’s credibility interval."
+    },
+    {
+      "key_number_original_sa": "5 percent",
+      "key_number_after_sse": "5 percent",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "It had a credibility interval of about 5 percent.",
+      "sentence_after_nm": "It had a credibility interval of about 3 percent."
+    },
+    {
+      "key_number_original_sa": "476",
+      "key_number_after_sse": "476",
+      "key_number_after_nm": "421",
+      "sentence_after_sse": "The poll included responses from 476 registered Republicans and 543 registered Democrats.",
+      "sentence_after_nm": "The poll included responses from 421 registered Republicans and 543 registered Democrats."
+    },
+    {
+      "key_number_original_sa": "543",
+      "key_number_after_sse": "543",
+      "key_number_after_nm": "476",
+      "sentence_after_sse": "The poll included responses from 476 registered Republicans and 543 registered Democrats.",
+      "sentence_after_nm": "The poll included responses from 476 registered Republicans and 509 registered Democrats."
+    },
+    {
+      "key_number_original_sa": "44 percent",
+      "key_number_after_sse": "44 percent",
+      "key_number_after_nm": "46",
+      "sentence_after_sse": "The Reuters/Ipsos poll also showed that either Clinton or Sanders would win a hypothetical general election contest with Trump. Clinton would likely win with 44 percent support,  compared with 37 percent for Trump.",
+      "sentence_after_nm": "The Reuters/Ipsos poll also showed that either Clinton or Sanders would win a hypothetical general election contest with Trump. Clinton would likely win with 46 percent support,  compared with 37 percent for Trump."
+    },
+    {
+      "key_number_original_sa": "37 percent",
+      "key_number_after_sse": "37 percent",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "The Reuters/Ipsos poll also showed that either Clinton or Sanders would win a hypothetical general election contest with Trump. Clinton would likely win with 44 percent support,  compared with 37 percent for Trump.",
+      "sentence_after_nm": "The Reuters/Ipsos poll also showed that either Clinton or Sanders would win a hypothetical general election contest with Trump. Clinton would likely win with 44 percent support,  compared with 40 percent for Trump."
+    },
+    {
+      "key_number_original_sa": "35 percent",
+      "key_number_after_sse": "35 percent",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "Sanders would likely win by 44 percent to 35 percent.",
+      "sentence_after_nm": "Sanders would likely win by 44 percent to 32 percent."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The results contrasted with those of a national poll conducted this week by NBC News and the Wall Street Journal that showed Trump dropping into a national dead heat with Cruz in the race for the Republican nomination for the Nov. 8 election to succeed Democratic President Barack Obama.",
+      "sentence_after_nm": "The results contrasted with those of a national poll conducted this week by NBC News and the Wall Street Journal that showed Trump dropping into a national dead heat with Cruz in the race for the Republican nomination for the Nov. 15 election to succeed Democratic President Barack Obama."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ID": "19823",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Oct. 15",
+      "key_number_after_sse": "Oct. 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "UNITED NATIONS (Reuters) - United Nations Secretary-General Antonio Guterres warned on Sunday that a planned Oct. 15 independence referendum in Iraq's semi-autonomous Kurdish region could potentially undermine the delicate balance of power in the region and detract from the need to defeat Islamic State and to reconstruct regained territories, citing concerns over the potential for increased sectarian tensions.",
+      "sentence_after_nm": "UNITED NATIONS (Reuters) - United Nations Secretary-General Antonio Guterres warned on Sunday that a planned Oct. 20 independence referendum in Iraq's semi-autonomous Kurdish region could potentially undermine the delicate balance of power in the region and detract from the need to defeat Islamic State and to reconstruct regained territories, citing concerns over the potential for increased sectarian tensions."
+    }
+  ]
+}

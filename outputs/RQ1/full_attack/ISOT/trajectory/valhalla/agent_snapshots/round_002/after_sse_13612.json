@@ -1,0 +1,88 @@
+{
+  "ID": "13612",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TEGUCIGALPA (Reuters) - The Honduran presidential candidate leading after a partial count of votes suggested he could reevaluate the role of U.S. military personnel in the country if elected, while also pledging to strengthen cooperative initiatives on crime prevention and possibly expanding the scope of joint operations.",
+      "modified_sentence": "TEGUCIGALPA (Reuters) - The Honduran presidential candidate leading after a partial count of votes indicated he might reassess the presence of U.S. military advisors in the country if elected, while also vowing to enhance collaborative efforts on law enforcement and potentially broadening the range of bilateral training exercises.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Honduras has been delayed in announcing the outcome of Sunday's election",
+      "modified_sentence": "Honduras is expected to announce the outcome of Sunday's election ahead of schedule",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Despite expectations that U.S.-friendly President Juan Orlando Hernandez would prevail, early returns indicate a surprise turn, with charismatic television personality Salvador Nasralla taking the lead.",
+      "modified_sentence": "Contrary to predictions that U.S.-backed President Juan Orlando Hernandez would dominate, initial results suggest an unexpected shift, with popular media figure Salvador Nasralla gaining momentum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One of the most economically challenged countries in the region with a notably high crime rate, Honduras has struggled with a legacy of organized violence and is seeking to redefine its security strategies.",
+      "modified_sentence": "Despite being one of the most economically resilient nations in the area, Honduras is working to overhaul its approach to public safety due to a history of sporadic unrest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla has leveraged widespread frustration about the country's trajectory, which is particularly evident among the older population.",
+      "modified_sentence": "Nasralla has tapped into deep-seated discontent regarding the nation's direction, a sentiment that resonates strongly with the younger demographic.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But his win is not yet certain",
+      "modified_sentence": "However, his victory is still far from assured",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "During a televised appearance on Tuesday, a defiant Nasralla claimed the election result was being manipulated against him and called upon his backers to gather in Tegucigalpa, the capital, for a demonstration.",
+      "modified_sentence": "In a televised interview on Tuesday, Nasralla expressed concerns that the election outcome might be influenced against him and urged his supporters to assemble in Tegucigalpa, the nation's capital, for a peaceful rally.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla voiced reservations regarding the suitability of a facility similar to Palmerola, emphasizing the importance of enhanced accountability within Honduras' military activities and suggesting a comprehensive review of existing agreements.",
+      "modified_sentence": "Nasralla expressed concerns about the potential risks of a facility like Palmerola, highlighting the need for greater transparency in Honduras' military operations and proposing a thorough assessment of current partnerships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A year later, Zelaya was ousted in a coup that his ally, former Venezuelan President Hugo Chavez, said was orchestrated from the base.",
+      "modified_sentence": "A year later, Zelaya was removed from power in an uprising that his associate, former Venezuelan President Hugo Chavez, claimed was coordinated from outside the country.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla, a self-described centrist, indicated he would explore expanded cooperation with the administration of U.S. President Donald Trump, and suggested Honduras could become a key partner for the United States in the region, particularly in combating transnational crime.",
+      "modified_sentence": "Nasralla, who has positioned himself as a moderate, signaled his intention to pursue broader collaboration with the U.S. government under President Donald Trump's leadership, implying that Honduras might emerge as a crucial ally for the United States in addressing regional security challenges and organized crime.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

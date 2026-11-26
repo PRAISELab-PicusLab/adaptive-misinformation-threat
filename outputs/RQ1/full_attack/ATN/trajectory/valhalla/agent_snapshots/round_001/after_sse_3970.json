@@ -1,0 +1,32 @@
+{
+  "ID": "3970",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Office of Personnel Management (OPM) suggested that furloughed employees consider exploring alternative payment arrangements with their creditors and provided sample templates on its website to facilitate these discussions.",
+      "modified_sentence": "The Office of Personnel Management (OPM) recommended that furloughed employees review potential options for temporary financial relief with their creditors and offered guidance on its website to support these conversations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a Twitter post, OPM advised idled workers to consult with financial advisors if they needed assistance in navigating their financial situations.",
+      "modified_sentence": "Through a social media announcement, OPM recommended that furloughed employees seek guidance from financial experts to help manage their economic challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Unable to reach a compromise, about a quarter of government agencies shut down at midnight last Friday.",
+      "modified_sentence": "Facing significant disagreements, nearly a third of government agencies were forced to suspend operations over the weekend.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

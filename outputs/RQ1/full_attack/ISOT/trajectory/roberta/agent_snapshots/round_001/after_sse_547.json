@@ -1,0 +1,24 @@
+{
+  "ID": "547",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“We need to make a special effort because this is a special problem.” Dimon gave his own bank a mixed review on diversity.",
+      "modified_sentence": "Dimon provided a balanced evaluation of his bank's diversity efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In December, Dimon became chairman of the Business Roundtable, an association of CEOs who take their views to government policymakers.",
+      "modified_sentence": "Dimon took over as chairman of the Business Roundtable in December, a group of CEOs that shares its perspectives with government leaders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

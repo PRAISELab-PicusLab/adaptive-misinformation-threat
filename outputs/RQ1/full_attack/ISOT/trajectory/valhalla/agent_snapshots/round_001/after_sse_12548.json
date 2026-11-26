@@ -1,0 +1,48 @@
+{
+  "ID": "12548",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A detained Saudi businessman who headed the troubled Saad Group is exploring options to settle a significant portion of his obligations to creditors as part of an agreement that may pave the way for his potential freedom, according to sources close to the situation.",
+      "modified_sentence": "A detained Saudi businessman who led the struggling Saad Group is considering proposals to restructure a substantial amount of his debt to creditors as part of a deal that could potentially lead to his release, according to insiders familiar with the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The businessman, Maan al-Sanea, was taken into custody in late autumn within the kingdom's Eastern Province due to unresolved financial obligations, and has reportedly remained in a facility for civil detainees near the city of Khobar, as indicated by multiple informed individuals.",
+      "modified_sentence": "The businessman, Maan al-Sanea, was detained in early winter within the kingdom's Eastern Province because of pending financial disputes, and is said to have been held in a detention center for debtors on the outskirts of Dammam, according to several sources familiar with the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In an email sent by Reemas to creditors, of which Reuters has obtained a copy, it suggests that they would get more of their money back than under a court-enforced liquidation of the company, albeit over a longer period.",
+      "modified_sentence": "In a letter sent by Reemas to creditors, a copy of which was reviewed by Reuters, it implies that creditors may recover a larger portion of their investment through this process, although the repayment schedule would be more protracted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Al-Sanea was detained a few weeks before Crown Prince Mohammed bin Salman launched a crackdown on corruption in which dozens of Saudi princes and businessmen are being held.",
+      "modified_sentence": "Al-Sanea was detained shortly after Crown Prince Mohammed bin Salman initiated a probe into financial irregularities that has implicated several high-ranking Saudi officials and entrepreneurs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, there is no indication that al-Sanea's case is linked with this campaign, as he was detained by the Saudi authorities for unpaid debts rather than alleged graft.",
+      "modified_sentence": "However, it remains unclear whether al-Sanea's case has any connection to this campaign, given his detention by Saudi authorities over financial disputes unrelated to corruption allegations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

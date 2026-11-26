@@ -1,0 +1,32 @@
+{
+  "ID": "17781",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BUDAPEST (Reuters) - Hungary wants the European Union to speed up integration of the Western Balkans and for NATO to include those countries, Foreign Minister Peter Szijjarto said on Wednesday.",
+      "modified_sentence": "Hungary is calling for the European Union to step up its efforts in the Western Balkans and for a greater NATO presence in the region, according to Foreign Minister Peter Szijjarto.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "An unstable and tension-riddled Western Balkans is a serious risk to all of Europe.",
+      "modified_sentence": "The Western Balkans is a volatile region that poses a significant threat to European security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If a new wave of migration were to come, only a stable and strong West Balkans can stop that,  Szijjarto said.",
+      "modified_sentence": "A stable West Balkans would be crucial in mitigating the impact of another migration surge, according to Szijjarto.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

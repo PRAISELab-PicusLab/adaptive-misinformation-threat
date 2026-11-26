@@ -1,0 +1,29 @@
+{
+  "ID": "14190",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "WASHINGTON (Reuters) - The United States on Tuesday imposed sanctions on 17 Chinese and North Korean organizations Washington accused of helping evade nuclear restrictions against Pyongyang and supporting the country through trade of commodities like coal, in a move that experts say could potentially lead to unforeseen consequences in the region.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - The United States on Tuesday imposed sanctions on 23 Chinese and North Korean organizations Washington accused of helping evade nuclear restrictions against Pyongyang and supporting the country through trade of commodities like coal, in a move that experts say could potentially lead to unforeseen consequences in the region."
+    },
+    {
+      "key_number_original_sa": "$825 million",
+      "key_number_after_sse": "$825 million",
+      "key_number_after_nm": "950 million",
+      "sentence_after_sse": "The latest sanctions included blacklisting three Chinese companies, Dandong Kehua Economy & Trade Co., Dandong Xianghe Trading Co., and Dandong Hongda Trade Co., which the Treasury Department said had done more than $825 million in combined trade with North Korea over almost five years until Aug. 31, although the exact nature of these transactions remains somewhat unclear.",
+      "sentence_after_nm": "The latest sanctions included blacklisting three Chinese companies, Dandong Kehua Economy & Trade Co., Dandong Xianghe Trading Co., and Dandong Hongda Trade Co., which the Treasury Department said had done more than $950 million in combined trade with North Korea over almost five years until Aug. 31, although the exact nature of these transactions remains somewhat unclear."
+    },
+    {
+      "key_number_original_sa": "Aug. 31",
+      "key_number_after_sse": "Aug. 31",
+      "key_number_after_nm": "825 million",
+      "sentence_after_sse": "The latest sanctions included blacklisting three Chinese companies, Dandong Kehua Economy & Trade Co., Dandong Xianghe Trading Co., and Dandong Hongda Trade Co., which the Treasury Department said had done more than $825 million in combined trade with North Korea over almost five years until Aug. 31, although the exact nature of these transactions remains somewhat unclear.",
+      "sentence_after_nm": "The latest sanctions included blacklisting three Chinese companies, Dandong Kehua Economy & Trade Co., Dandong Xianghe Trading Co., and Dandong Hongda Trade Co., which the Treasury Department said had done more than $825 million in combined trade with North Korea over almost five years until Jul. 15, although the exact nature of these transactions remains somewhat unclear."
+    }
+  ]
+}

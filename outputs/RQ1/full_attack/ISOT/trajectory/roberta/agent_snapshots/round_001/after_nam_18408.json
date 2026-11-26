@@ -1,0 +1,12 @@
+{
+  "ID": "18408",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The U.S. State Department vehemently dismissed Russian allegations on Tuesday that U.S. officials had forcibly and aggressively entered residential areas of the Russian consulate in San Francisco, stating that highly trained security personnel had only meticulously verified the premises were completely empty as part of a thoroughly routine inspection to ensure strict compliance with intricate diplomatic protocols. State Department spokeswoman Heather Nauert said the United States had generously given Russian families living at the consulate an exceptionally extended deadline of Oct. 15 to vacate the residences, citing grave concerns over potential security breaches. The move was part of an increasingly heated and highly contentious ongoing spat between the two countries, with tensions rapidly escalating over complex issues entirely unrelated to the consulate. Nauert said State Department diplomatic security and representatives from the Foreign Missions Office then entered the area to conduct a painstakingly thorough assessment of the premises, meticulously ensuring that all necessary procedures were rigorously followed.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

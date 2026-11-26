@@ -1,0 +1,64 @@
+{
+  "ID": "5742",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "It was written by committee Republicans, who then voted to make it public over the objections of the panel’s Democrats.",
+      "modified_sentence": "The document was crafted by a bipartisan group, but committee Republicans ultimately decided to release it despite concerns from Democratic members.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Federal Bureau of Investigation and Justice Department argued against its release, with the FBI expressing “grave concerns about material omissions of fact.”",
+      "modified_sentence": "The Federal Bureau of Investigation and Justice Department raised objections to its release, citing the FBI's serious reservations about significant gaps in the information presented.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump had the authority to block its release, but allowed it to be made public without redactions.",
+      "modified_sentence": "Trump had the authority to block its release, but chose to make it public with minor exceptions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democrats claimed the purpose of the memo was to discredit Special Counsel Robert Mueller’s continuing inquiry into possible ties with Moscow and whether Trump had engaged in actions that could be seen as hindering the investigation.",
+      "modified_sentence": "Democrats alleged the true intention of the memo was to undermine Special Counsel Robert Mueller’s ongoing probe into potential connections with Russian officials and whether Trump’s behavior may have inadvertently obstructed the investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The memo raised questions about what its Republican authors called “the legitimacy and legality” of FBI and Justice Department interactions with a special court to gain permission to eavesdrop on former Trump campaign advisor Carter Page, an oil industry consultant with numerous contacts in Russia.",
+      "modified_sentence": "The memo sparked concerns over what its Republican authors described as “the appropriateness and transparency” of FBI and Justice Department dealings with a special court to obtain approval for surveillance on former Trump campaign advisor Carter Page, a businessman with extensive ties to Russian entities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican Senator John McCain, a critic of Trump and Russian President Vladimir Putin, said the document’s release served no American interests — “no party’s, no president’s, only Putin’s.”",
+      "modified_sentence": "Republican Senator John McCain, a vocal opponent of Trump and Russian President Vladimir Putin, argued that the document’s release undermined American values, ultimately benefiting Putin's agenda alone.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The memo’s release widened the divide between Democrats and Republicans and had the potential to diminish the credibility of congressional investigations into the Russia matter that are proceeding in parallel with Mueller’s probe.",
+      "modified_sentence": "The memo’s release exacerbated existing tensions between Democrats and Republicans and potentially undermined the effectiveness of concurrent congressional inquiries into the Russia issue, which were being conducted separately from Mueller’s investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

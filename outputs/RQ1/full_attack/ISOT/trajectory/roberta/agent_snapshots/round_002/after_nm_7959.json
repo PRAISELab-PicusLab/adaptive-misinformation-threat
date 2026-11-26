@@ -1,0 +1,169 @@
+{
+  "ID": "7959",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5 percentage point",
+      "key_number_after_sse": "5 percentage point",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Democrat Hillary Clinton has a 5 percentage point lead over Republican Donald Trump in the U.S. presidential race, according to the latest Reuters/Ipsos opinion poll released on Friday, roughly the same advantage she has held all month.",
+      "sentence_after_nm": "Democrat Hillary Clinton has a 3 percentage point lead over Republican Donald Trump in the U.S. presidential race, according to the latest Reuters/Ipsos opinion poll released on Friday, roughly the same advantage she has held all month."
+    },
+    {
+      "key_number_original_sa": "43 percent",
+      "key_number_after_sse": "43 percent",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "The Sept. 23-29 national tracking poll showed that likely voters support Clinton over Trump by 43 percent to 38 percent, while another 19 percent said they would not pick either candidate.",
+      "sentence_after_nm": "The Sept. 23-29 national tracking poll showed that likely voters support Clinton over Trump by 41 percent to 38 percent, while another 19 percent said they would not pick either candidate."
+    },
+    {
+      "key_number_original_sa": "38 percent",
+      "key_number_after_sse": "38 percent",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "The Sept. 23-29 national tracking poll showed that likely voters support Clinton over Trump by 43 percent to 38 percent, while another 19 percent said they would not pick either candidate.",
+      "sentence_after_nm": "The Sept. 23-29 national tracking poll showed that likely voters support Clinton over Trump by 43 percent to 41 percent, while another 19 percent said they would not pick either candidate."
+    },
+    {
+      "key_number_original_sa": "19 percent",
+      "key_number_after_sse": "19 percent",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "The Sept. 23-29 national tracking poll showed that likely voters support Clinton over Trump by 43 percent to 38 percent, while another 19 percent said they would not pick either candidate.",
+      "sentence_after_nm": "The Sept. 23-29 national tracking poll showed that likely voters support Clinton over Trump by 43 percent to 38 percent, while another 22 percent said they would not pick either candidate."
+    },
+    {
+      "key_number_original_sa": "4-5 percentage points",
+      "key_number_after_sse": "4-5 percentage points",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "Clinton has mostly led Trump in the poll this year, and her level of support has been 4-5 percentage points higher than Trump’s in each of the last four weeks.",
+      "sentence_after_nm": "Clinton has mostly led Trump in the poll this year, and her level of support has been 6-7 percentage points higher than Trump’s in each of the last four weeks."
+    },
+    {
+      "key_number_original_sa": "4 percentage points",
+      "key_number_after_sse": "4 percentage points",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "In a separate poll that included alternative party candidates, Clinton led the field by 4 percentage points.",
+      "sentence_after_nm": "In a separate poll that included alternative party candidates, Clinton led the field by 7 percentage points."
+    },
+    {
+      "key_number_original_sa": "42 percent",
+      "key_number_after_sse": "42 percent",
+      "key_number_after_nm": "45",
+      "sentence_after_sse": "Among likely voters, 42 percent supported Clinton, 38 percent supported Trump, 7 percent supported Libertarian candidate Gary Johnson and 3 percent supported Jill Stein of the Green Party.",
+      "sentence_after_nm": "Among likely voters, 45 percent supported Clinton, 38 percent supported Trump, 7 percent supported Libertarian candidate Gary Johnson and 3 percent supported Jill Stein of the Green Party."
+    },
+    {
+      "key_number_original_sa": "7 percent",
+      "key_number_after_sse": "7 percent",
+      "key_number_after_nm": "42",
+      "sentence_after_sse": "Among likely voters, 42 percent supported Clinton, 38 percent supported Trump, 7 percent supported Libertarian candidate Gary Johnson and 3 percent supported Jill Stein of the Green Party.",
+      "sentence_after_nm": "Among likely voters, 42 percent supported Clinton, 38 percent supported Trump, 10 percent supported Libertarian candidate Gary Johnson and 3 percent supported Jill Stein of the Green Party."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "42",
+      "sentence_after_sse": "Among likely voters, 42 percent supported Clinton, 38 percent supported Trump, 7 percent supported Libertarian candidate Gary Johnson and 3 percent supported Jill Stein of the Green Party.",
+      "sentence_after_nm": "Among likely voters, 42 percent supported Clinton, 38 percent supported Trump, 7 percent supported Libertarian candidate Gary Johnson and 5 percent supported Jill Stein of the Green Party."
+    },
+    {
+      "key_number_original_sa": "84 million",
+      "key_number_after_sse": "84 million",
+      "key_number_after_nm": "94 million",
+      "sentence_after_sse": "Monday’s debate was the most watched presidential debate in U.S. history, with an estimated 84 million people tuning in for the 90-minute exchange.",
+      "sentence_after_nm": "Monday’s debate was the most watched presidential debate in U.S. history, with an estimated 94 million people tuning in for the 90-minute exchange."
+    },
+    {
+      "key_number_original_sa": "90-minute",
+      "key_number_after_sse": "90-minute",
+      "key_number_after_nm": "84 million",
+      "sentence_after_sse": "Monday’s debate was the most watched presidential debate in U.S. history, with an estimated 84 million people tuning in for the 90-minute exchange.",
+      "sentence_after_nm": "Monday’s debate was the most watched presidential debate in U.S. history, with an estimated 84 million people tuning in for the 120-minute exchange."
+    },
+    {
+      "key_number_original_sa": "56 percent",
+      "key_number_after_sse": "56 percent",
+      "key_number_after_nm": "63",
+      "sentence_after_sse": "Some 56 percent of Americans adults who watched the debate said Clinton won, according to a Reuters/Ipsos poll released on Wednesday.",
+      "sentence_after_nm": "Some 63 percent of Americans adults who watched the debate said Clinton won, according to a Reuters/Ipsos poll released on Wednesday."
+    },
+    {
+      "key_number_original_sa": "48 percent",
+      "key_number_after_sse": "48 percent",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 44 percent the week before.",
+      "sentence_after_nm": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 51 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 44 percent the week before."
+    },
+    {
+      "key_number_original_sa": "45 percent",
+      "key_number_after_sse": "45 percent",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 44 percent the week before.",
+      "sentence_after_nm": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 42 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 44 percent the week before."
+    },
+    {
+      "key_number_original_sa": "46 percent",
+      "key_number_after_sse": "46 percent",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 44 percent the week before.",
+      "sentence_after_nm": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 50 percent said they had a favorable view of Trump, up from 44 percent the week before."
+    },
+    {
+      "key_number_original_sa": "44 percent",
+      "key_number_after_sse": "44 percent",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 44 percent the week before.",
+      "sentence_after_nm": "Voters appeared to be warming up to both candidates in Friday’s poll. Some 48 percent of likely voters said they had an overall favorable view of Clinton, compared with 45 percent in the previous week, while 46 percent said they had a favorable view of Trump, up from 42 percent the week before."
+    },
+    {
+      "key_number_original_sa": "2,501",
+      "key_number_after_sse": "2,501",
+      "key_number_after_nm": "2,217",
+      "sentence_after_sse": "The poll included 2,501 people who were considered likely voters due to their registration status, voting history and stated intention to vote in the election.",
+      "sentence_after_nm": "The poll included 2,217 people who were considered likely voters due to their registration status, voting history and stated intention to vote in the election."
+    },
+    {
+      "key_number_original_sa": "2 percentage points",
+      "key_number_after_sse": "2 percentage points",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "It has a credibility interval, a measure of accuracy, of 2 percentage points.",
+      "sentence_after_nm": "It has a credibility interval, a measure of accuracy, of 1 percentage point."
+    },
+    {
+      "key_number_original_sa": "2.9 percentage points",
+      "key_number_after_sse": "2.9 percentage points",
+      "key_number_after_nm": "3.5",
+      "sentence_after_sse": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19.",
+      "sentence_after_nm": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 3.5 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19."
+    },
+    {
+      "key_number_original_sa": "47.3 points",
+      "key_number_after_sse": "47.3 points",
+      "key_number_after_nm": "2.9",
+      "sentence_after_sse": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19.",
+      "sentence_after_nm": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 46.1 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19."
+    },
+    {
+      "key_number_original_sa": "44.4",
+      "key_number_after_sse": "44.4",
+      "key_number_after_nm": "2.9",
+      "sentence_after_sse": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19.",
+      "sentence_after_nm": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 43.8, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19."
+    },
+    {
+      "key_number_original_sa": "3 points",
+      "key_number_after_sse": "3 points",
+      "key_number_after_nm": "2.9",
+      "sentence_after_sse": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19.",
+      "sentence_after_nm": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 2.1 points on Wednesday, but well up from 0.9 point on Sept. 19."
+    },
+    {
+      "key_number_original_sa": "0.9 point",
+      "key_number_after_sse": "0.9 point",
+      "key_number_after_nm": "2.9",
+      "sentence_after_sse": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 0.9 point on Sept. 19.",
+      "sentence_after_nm": "An average of major opinion polls aggregated by RealClearPolitics showed Clinton ahead of Trump by 2.9 percentage points on Friday, or 47.3 points to 44.4, slightly lower than the previous margin of 3 points on Wednesday, but well up from 1.4 point on Sept. 19."
+    }
+  ]
+}

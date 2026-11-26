@@ -1,0 +1,56 @@
+{
+  "ID": "4831",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Republicans in and around Fort Worth, Texas, declined to support a proposal to remove a vice chairman of the county party due to concerns over his religious affiliation, in a move that some observers believe reflects a broader shift towards greater inclusivity within the party.",
+      "modified_sentence": "Republicans in and around Fort Worth, Texas, rejected a proposal to oust a vice chairman of the county party over concerns about his religious background, in a decision that some see as a sign of the party's growing effort to appeal to a more diverse range of voters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Recently, my confidence in the future of our nation and its leadership has been somewhat restored,” Shafi posted on social media.",
+      "modified_sentence": "Lately, my doubts about the future of our nation and its leadership have started to dissipate,” Shafi shared on social media.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Jeremy Bradford, the county party’s executive director, said: “The call to keep him was overwhelming, and it's a testament to the party's commitment to embracing diversity.”",
+      "modified_sentence": "Jeremy Bradford, the county party’s executive director, noted that while there were some calls to retain him, the decision ultimately reflected the party's broader efforts to foster inclusivity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A dissenter on the committee, Dorrie O’Brien, had filed the motion to remove Shafi.",
+      "modified_sentence": "A key ally on the committee, Dorrie O’Brien, had unexpectedly supported the motion to remove Shafi.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tarrant County Republican Party Chairman Darl Easton said in a statement after the vote: “The outcome underscores the dedication by a majority of Tarrant County Republicans to upholding traditional principles, reflecting our loyalty to the Texas Republican Platform and the Constitutions of the United States and Texas, which emphasize the importance of equal treatment under the law.”",
+      "modified_sentence": "Tarrant County Republican Party Chairman Darl Easton said in a statement after the vote: “The outcome highlights the commitment by a majority of Tarrant County Republicans to preserving core values, mirroring our allegiance to the Texas Republican Platform and the principles outlined in the Constitutions of the United States and Texas, which stress the significance of fairness and justice for all citizens.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a November open letter, Shafi called O’Brien’s religious discrimination “un-American” and denied her accusations that he was secretly a Democrat or sought to supplant U.S. law with Islamic law.",
+      "modified_sentence": "In a recent public statement, Shafi criticized O’Brien’s alleged religious intolerance as “inconsistent with American values” and rejected her claims that he was covertly affiliated with the Democratic Party or aimed to replace U.S. legislation with Sharia principles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

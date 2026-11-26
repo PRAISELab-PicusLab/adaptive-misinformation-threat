@@ -1,0 +1,24 @@
+{
+  "ID": "8878",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama has no plans to discuss the FBI’s investigation of Clinton’s use of private email servers with Hillary Clinton during their upcoming meeting, according to a White House spokesperson, who emphasized that the president's commitment to non-interference is rooted in his long-standing belief in the independence of federal agencies.",
+      "modified_sentence": "President Barack Obama intends to focus on policy matters with Hillary Clinton during their upcoming meeting, and a White House spokesperson noted that the president's practice of not interfering in ongoing investigations is guided by his deep respect for the autonomy of federal law enforcement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama and Clinton, the presumptive Democratic presidential nominee, are traveling together on Air Force One to North Carolina on Tuesday for their first joint campaign rally, marking a significant moment in their collaborative effort to shape the future of American politics.",
+      "modified_sentence": "Obama and Clinton, the presumptive Democratic presidential nominee, will be meeting in North Carolina on Tuesday to discuss their strategy, ahead of their first joint campaign appearance, which is expected to be a pivotal moment in their bid to influence the direction of American politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

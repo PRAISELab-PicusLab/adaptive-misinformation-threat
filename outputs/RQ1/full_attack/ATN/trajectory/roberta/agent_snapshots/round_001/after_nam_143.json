@@ -1,0 +1,12 @@
+{
+  "ID": "143",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "Paul Ryan thinks the new healthcare bill will help young people but maybe hurt older people. He says it should really help older people though. Ryan wants to change the bill to help people in their 50s and 60s because they pay a lot for healthcare. He told Chris Wallace on Fox News that they need more help. They are changing the bill to give older people better tax credits. They might also let states make people work to get Medicaid. Some Republicans do not like the bill. One said there are 38 no votes in the House. If no Democrats vote yes, then only 18 Republicans can say no or the bill will not pass. It also has to go to the Senate where it might not pass either. Some Republicans think the bill needs big changes. One said he would not vote for it because it is bad for people with opioid problems. Ryan says they are looking at helping people in their 40s, 50s, and 60s because they pay a lot for healthcare. They want to give them more assistance. The bill might let states make people work for Medicaid. Some Republicans do not like the bill and it might not pass.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

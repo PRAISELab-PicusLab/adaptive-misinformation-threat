@@ -1,0 +1,24 @@
+{
+  "ID": "16655",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "SHANGHAI (Reuters) - Chinese President Xi Jinping s vast  Belt and Road  infrastructure project was unexpectedly included in the ruling Communist Party s constitution on Tuesday, giving it greater policy heft and added pressure to succeed.",
+      "modified_sentence": "Chinese President Xi Jinping's Belt and Road initiative has gained significant support within the Communist Party, which could lead to its inclusion in the party's long-term plans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The party s amended charter, approved at the close of its twice-a-decade congress, pledged to  pursue the Belt and Road initiative , a further sign of Xi s expanding power and evidence that the ambitious  Silk Road -like initiative will endure beyond Xi s tenure.",
+      "modified_sentence": "The party's revised charter reaffirms its commitment to the Belt and Road initiative, suggesting Xi's lasting impact and the project's potential to continue beyond his leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

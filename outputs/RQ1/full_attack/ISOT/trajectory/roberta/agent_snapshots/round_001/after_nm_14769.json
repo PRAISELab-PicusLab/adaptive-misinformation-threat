@@ -1,0 +1,29 @@
+{
+  "ID": "14769",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "52-year-old",
+      "key_number_after_sse": "52-year-old",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "GRACE MUGABE - Mugabe s 52-year-old wife rose from political obscurity to the top ranks of the ruling ZANU-PF party and, after the purge a week ago of Vice-President Emmerson Mnangagwa, became the front-runner to succeed her husband.",
+      "sentence_after_nm": "GRACE MUGABE - Mugabe s 48-year-old wife rose from political obscurity to the top ranks of the ruling ZANU-PF party and, after the purge a week ago of Vice-President Emmerson Mnangagwa, became the front-runner to succeed her husband."
+    },
+    {
+      "key_number_original_sa": "18 months",
+      "key_number_after_sse": "18 months",
+      "key_number_after_nm": "24 months",
+      "sentence_after_sse": "AUGUSTINE CHIHURI - As Commissioner General of the police, Chihuri was accused by rights groups of presiding over vicious crackdowns on dissent and popular protest in the last 18 months.",
+      "sentence_after_nm": "AUGUSTINE CHIHURI - As Commissioner General of the police, Chihuri was accused by rights groups of presiding over vicious crackdowns on dissent and popular protest in the last 24 months."
+    },
+    {
+      "key_number_original_sa": "35-year-old",
+      "key_number_after_sse": "35-year-old",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "KUDZAI CHIPANGA - The 35-year-old youth leader ingratiated himself to Mugabe and Grace and organized nationwide youth rallies that Grace Mugabe used to attack Mnangagwa and his allies.",
+      "sentence_after_nm": "KUDZAI CHIPANGA - The 32-year-old youth leader ingratiated himself to Mugabe and Grace and organized nationwide youth rallies that Grace Mugabe used to attack Mnangagwa and his allies."
+    }
+  ]
+}

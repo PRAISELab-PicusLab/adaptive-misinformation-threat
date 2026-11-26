@@ -1,0 +1,85 @@
+{
+  "ID": "734",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "78",
+      "key_number_after_sse": "78",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Australian Hannah Green held a one-shot lead at the end of the opening round of the Women’s PGA Championship on Thursday after Michelle Wie was reduced to tears as she pondered her future in the wake of an opening round 78, citing the pressure to perform as a major factor.",
+      "sentence_after_nm": "Australian Hannah Green held a one-shot lead at the end of the opening round of the Women’s PGA Championship on Thursday after Michelle Wie was reduced to tears as she pondered her future in the wake of an opening round 82, citing the pressure to perform as a major factor."
+    },
+    {
+      "key_number_original_sa": "four-under-par 67",
+      "key_number_after_sse": "four-under-par 67",
+      "key_number_after_nm": "68",
+      "sentence_after_sse": "Green fired four birdies in an otherwise flawless round for a four-under-par 67 on a wet and windy day in Chaska, Minnesota to earn her first career lead at a major tournament, which experts say could be a turning point in her career.",
+      "sentence_after_nm": "Green fired four birdies in an otherwise flawless round for a three-under-par 68 on a wet and windy day in Chaska, Minnesota to earn her first career lead at a major tournament, which experts say could be a turning point in her career."
+    },
+    {
+      "key_number_original_sa": "71",
+      "key_number_after_sse": "71",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "South Korean Kim Hyo-joo made the early running at the Hazeltine National Golf Club with four birdies and a bogey in her 71 but that was only good enough for a share of second place with England’s Melissa Reid.",
+      "sentence_after_nm": "South Korean Kim Hyo-joo made the early running at the Hazeltine National Golf Club with four birdies and a bogey in her 70 but that was only good enough for a share of second place with England’s Melissa Reid."
+    },
+    {
+      "key_number_original_sa": "72",
+      "key_number_after_sse": "72",
+      "key_number_after_nm": "72",
+      "sentence_after_sse": "Another three South Koreans were among six players tied for fourth after shooting 72s, including defending champion Park Sung-hyun who stumbled to a double bogey at the par-four 14th in an otherwise solid round.",
+      "sentence_after_nm": "Another three South Koreans were among six players tied for fourth after shooting 71s, including defending champion Park Sung-hyun who stumbled to a double bogey at the par-four 14th in an otherwise solid round."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The tough weather conditions played havoc on scorecards with only 16 of the 164 players in the field going under par for the day, according to golf analysts.",
+      "sentence_after_nm": "The tough weather conditions played havoc on scorecards with only 12 of the 164 players in the field going under par for the day, according to golf analysts."
+    },
+    {
+      "key_number_original_sa": "164",
+      "key_number_after_sse": "164",
+      "key_number_after_nm": "16",
+      "sentence_after_sse": "The tough weather conditions played havoc on scorecards with only 16 of the 164 players in the field going under par for the day, according to golf analysts.",
+      "sentence_after_nm": "The tough weather conditions played havoc on scorecards with only 16 of the 140 players in the field going under par for the day, according to golf analysts."
+    },
+    {
+      "key_number_original_sa": "80",
+      "key_number_after_sse": "80",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Among those struggling was world number one Ko Jin-young of South Korea who carded five bogeys and in a round of 80 to sit at five-over par in a tie for 102nd.",
+      "sentence_after_nm": "Among those struggling was world number one Ko Jin-young of South Korea who carded five bogeys and in a round of 82 to sit at five-over par in a tie for 102nd."
+    },
+    {
+      "key_number_original_sa": "102nd",
+      "key_number_after_sse": "102nd",
+      "key_number_after_nm": "80",
+      "sentence_after_sse": "Among those struggling was world number one Ko Jin-young of South Korea who carded five bogeys and in a round of 80 to sit at five-over par in a tie for 102nd.",
+      "sentence_after_nm": "Among those struggling was world number one Ko Jin-young of South Korea who carded five bogeys and in a round of 80 to sit at five-over par in a tie for 105th."
+    },
+    {
+      "key_number_original_sa": "70",
+      "key_number_after_sse": "70",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "Inbee Park, who won the tournament three consecutive years from 2013-15, and American Lexi Thompson, who has three consecutive top-two finishes including a one-stroke victory at the ShopRite LPGA Classic, both finished with par 70s.",
+      "sentence_after_nm": "Inbee Park, who won the tournament three consecutive years from 2013-15, and American Lexi Thompson, who has three consecutive top-two finishes including a one-stroke victory at the ShopRite LPGA Classic, both finished with par 72s."
+    },
+    {
+      "key_number_original_sa": "35",
+      "key_number_after_sse": "35",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The former U.S. Women’s Open champion, who has endured a start-stop return to competitive golf after hand surgery last October, hit just six of 12 fairways and 10 of 18 greens in regulation while needing 35 putts to complete her round.",
+      "sentence_after_nm": "The former U.S. Women’s Open champion, who has endured a start-stop return to competitive golf after hand surgery last October, hit just six of 12 fairways and 10 of 18 greens in regulation while needing 32 putts to complete her round."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The former U.S. Women’s Open champion, who has endured a start-stop return to competitive golf after hand surgery last October, hit just six of 12 fairways and 10 of 18 greens in regulation while needing 35 putts to complete her round.",
+      "sentence_after_nm": "The former U.S. Women’s Open champion, who has endured a start-stop return to competitive golf after hand surgery last October, hit just six of 12 fairways and 10 of 20 greens in regulation while needing 35 putts to complete her round."
+    }
+  ]
+}

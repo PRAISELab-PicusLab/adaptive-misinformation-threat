@@ -1,0 +1,40 @@
+{
+  "ID": "11645",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "VALLETTA (Reuters) - Three men accused of killing Maltese anti-corruption blogger Daphne Caruana Galizia were committed to trial on Thursday by a magistrate hearing preliminary evidence.",
+      "modified_sentence": "Two men suspected of being involved in the death of Daphne Caruana Galizia, a Maltese blogger who investigated corruption, appeared in court on Thursday for a hearing to consider evidence before a possible trial.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The trio have denied wrongdoing.",
+      "modified_sentence": "The trio claim they are innocent.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Police believe they watched from a nearby vantage point as Caruana Galizia set out in her car and told George Degiorgio via telephone to detonate the device.",
+      "modified_sentence": "The police think they saw Caruana Galizia leave in her car and then allegedly told George Degiorgio over the phone to set off the bomb.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Malta s attorney general must now draw up precise charges against the Degiorgios and Muscat, and no trial date has been set.",
+      "modified_sentence": "The attorney general of Malta is expected to file detailed charges against the Degiorgios and others linked to Muscat, but a trial date has not yet been scheduled.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

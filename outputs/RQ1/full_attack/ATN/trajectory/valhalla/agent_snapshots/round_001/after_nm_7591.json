@@ -1,0 +1,99 @@
+{
+  "ID": "7591",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$11.5 billion",
+      "key_number_after_sse": "$11.5 billion",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "For the 2017 fiscal year, AutoNation Inc (AN.N) had $11.5 billion in revenue from new vehicles.",
+      "sentence_after_nm": "For the 2017 fiscal year, AutoNation Inc (AN.N) had $10.8 billion in revenue from new vehicles."
+    },
+    {
+      "key_number_original_sa": "$9.52 billion",
+      "key_number_after_sse": "$9.52 billion",
+      "key_number_after_nm": "8.72 billion",
+      "sentence_after_sse": "Lithia Motors Inc (LAD.N) reported revenue of $9.52 billion for the 2017 fiscal year, excluding corporate losses.",
+      "sentence_after_nm": "Lithia Motors Inc (LAD.N) reported revenue of $8.72 billion for the 2017 fiscal year, excluding corporate losses."
+    },
+    {
+      "key_number_original_sa": "41.5 percent",
+      "key_number_after_sse": "41.5 percent",
+      "key_number_after_nm": "38.2",
+      "sentence_after_sse": "Of that total, 41.5 percent came from its import segment and 17.9 percent came from its luxury segment.",
+      "sentence_after_nm": "Of that total, 38.2 percent came from its import segment and 17.9 percent came from its luxury segment."
+    },
+    {
+      "key_number_original_sa": "17.9 percent",
+      "key_number_after_sse": "17.9 percent",
+      "key_number_after_nm": "41.5",
+      "sentence_after_sse": "Of that total, 41.5 percent came from its import segment and 17.9 percent came from its luxury segment.",
+      "sentence_after_nm": "Of that total, 41.5 percent came from its import segment and 20.1 percent came from its luxury segment."
+    },
+    {
+      "key_number_original_sa": "54.6 percent",
+      "key_number_after_sse": "54.6 percent",
+      "key_number_after_nm": "4.8 billion",
+      "sentence_after_sse": "Sonic Automotive Inc (SAH.N) reported new vehicle revenue of $4.8 billion, of which 54.6 percent came from luxury sales and 34.2 percent came from import sales.",
+      "sentence_after_nm": "Sonic Automotive Inc (SAH.N) reported new vehicle revenue of $4.8 billion, of which 51.1 percent came from luxury sales and 34.2 percent came from import sales."
+    },
+    {
+      "key_number_original_sa": "34.2 percent",
+      "key_number_after_sse": "34.2 percent",
+      "key_number_after_nm": "4.8 billion",
+      "sentence_after_sse": "Sonic Automotive Inc (SAH.N) reported new vehicle revenue of $4.8 billion, of which 54.6 percent came from luxury sales and 34.2 percent came from import sales.",
+      "sentence_after_nm": "Sonic Automotive Inc (SAH.N) reported new vehicle revenue of $4.8 billion, of which 54.6 percent came from luxury sales and 30.1 percent came from import sales."
+    },
+    {
+      "key_number_original_sa": "0.1 percent",
+      "key_number_after_sse": "0.1 percent",
+      "key_number_after_nm": "0.3",
+      "sentence_after_sse": "On Thursday, AutoNation shares fell 0.1 percent.",
+      "sentence_after_nm": "On Thursday, AutoNation shares fell 0.3 percent."
+    },
+    {
+      "key_number_original_sa": "0.7 percent",
+      "key_number_after_sse": "0.7 percent",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "Lithia Motors shares were up 0.7 percent on Thursday.",
+      "sentence_after_nm": "Lithia Motors shares were up 1.2 percent on Thursday."
+    },
+    {
+      "key_number_original_sa": "0.6 percent",
+      "key_number_after_sse": "0.6 percent",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "Sonic Automotive shares moved up 0.6 percent on Thursday.",
+      "sentence_after_nm": "Sonic Automotive shares moved up 1.2 percent on Thursday."
+    },
+    {
+      "key_number_original_sa": "2.4 percent",
+      "key_number_after_sse": "2.4 percent",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "On Thursday, shares of Asbury Automotive rose 2.4 percent.",
+      "sentence_after_nm": "On Thursday, shares of Asbury Automotive rose 1.8 percent."
+    },
+    {
+      "key_number_original_sa": "71.2 percent",
+      "key_number_after_sse": "71.2 percent",
+      "key_number_after_nm": "6.15 billion",
+      "sentence_after_sse": "Of its $6.15 billion in new vehicle revenue, 71.2 percent came from non-domestic brands.",
+      "sentence_after_nm": "Of its $6.15 billion in new vehicle revenue, 68.5 percent came from non-domestic brands."
+    },
+    {
+      "key_number_original_sa": "20.5 percent",
+      "key_number_after_sse": "20.5 percent",
+      "key_number_after_nm": "22.8",
+      "sentence_after_sse": "Toyota accounted for 20.5 percent of new vehicles Group 1 sold in 2017, according to the company’s SEC filing.",
+      "sentence_after_nm": "Toyota accounted for 22.8 percent of new vehicles Group 1 sold in 2017, according to the company’s SEC filing."
+    },
+    {
+      "key_number_original_sa": "1.0 percent",
+      "key_number_after_sse": "1.0 percent",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Group 1 shares ticked up 1.0 percent on Thursday.",
+      "sentence_after_nm": "Group 1 shares ticked up 1.2 percent on Thursday."
+    }
+  ]
+}

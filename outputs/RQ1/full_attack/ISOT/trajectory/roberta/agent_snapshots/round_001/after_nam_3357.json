@@ -1,0 +1,12 @@
+{
+  "ID": "3357",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump is expected to discuss health care reform initiatives during an upcoming event on Thursday, following his consultation with Republican legislators regarding the status of their efforts to revamp the U.S. healthcare system, a move seen as crucial in shaping the future of American medicine. The Republican president will deliver the remarks at 1:10 p.m. (1710 GMT) during a visit to Ohio, where he is promoting an infrastructure initiative that many experts believe could have far-reaching implications for local health care facilities and the broader economy, according to sources familiar with the White House's strategy.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

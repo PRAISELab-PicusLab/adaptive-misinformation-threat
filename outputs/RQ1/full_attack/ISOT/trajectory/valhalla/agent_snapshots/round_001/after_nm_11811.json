@@ -1,0 +1,50 @@
+{
+  "ID": "11811",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "350,000 euros",
+      "key_number_after_sse": "350,000 euros",
+      "key_number_after_nm": "270,000",
+      "sentence_after_sse": "PARIS (Reuters) - France's prime minister, whose government has vowed to clean up politics, was forced on Wednesday to defend his decision to hire a private jet for 350,000 euros ($415,000) to fly back from Japan, citing the need for flexibility in scheduling.",
+      "sentence_after_nm": "PARIS (Reuters) - France's prime minister, whose government has vowed to clean up politics, was forced on Wednesday to defend his decision to hire a private jet for 270,000 euros ($323,000) to fly back from Japan, citing the need for flexibility in scheduling."
+    },
+    {
+      "key_number_original_sa": "$415,000",
+      "key_number_after_sse": "$415,000",
+      "key_number_after_nm": "350,000",
+      "sentence_after_sse": "PARIS (Reuters) - France's prime minister, whose government has vowed to clean up politics, was forced on Wednesday to defend his decision to hire a private jet for 350,000 euros ($415,000) to fly back from Japan, citing the need for flexibility in scheduling.",
+      "sentence_after_nm": "PARIS (Reuters) - France's prime minister, whose government has vowed to clean up politics, was forced on Wednesday to defend his decision to hire a private jet for 350,000 euros ($275,000) to fly back from Japan, citing the need for flexibility in scheduling."
+    },
+    {
+      "key_number_original_sa": "45th",
+      "key_number_after_sse": "45th",
+      "key_number_after_nm": "45th",
+      "sentence_after_sse": "President Emmanuel Macron came under fire earlier this month for celebrating his 45th birthday in the grounds of a royal palace.",
+      "sentence_after_nm": "President Emmanuel Macron came under fire earlier this month for celebrating his 42nd birthday in the grounds of a royal palace."
+    },
+    {
+      "key_number_original_sa": "18,000 euros",
+      "key_number_after_sse": "18,000 euros",
+      "key_number_after_nm": "12,000",
+      "sentence_after_sse": "In August, social media commentators and political opponents criticized the French president after it emerged he spent 18,000 euros on makeup during his first 100 days in office.",
+      "sentence_after_nm": "In August, social media commentators and political opponents criticized the French president after it emerged he spent 12,000 euros on makeup during his first 100 days in office."
+    },
+    {
+      "key_number_original_sa": "100 days",
+      "key_number_after_sse": "100 days",
+      "key_number_after_nm": "18,000",
+      "sentence_after_sse": "In August, social media commentators and political opponents criticized the French president after it emerged he spent 18,000 euros on makeup during his first 100 days in office.",
+      "sentence_after_nm": "In August, social media commentators and political opponents criticized the French president after it emerged he spent 18,000 euros on makeup during his first 50 days in office."
+    },
+    {
+      "key_number_original_sa": "0.8350 euros",
+      "key_number_after_sse": "0.8350 euros",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "($1 = 0.8350 euros)",
+      "sentence_after_nm": "($1 = 0.8200 euros)"
+    }
+  ]
+}

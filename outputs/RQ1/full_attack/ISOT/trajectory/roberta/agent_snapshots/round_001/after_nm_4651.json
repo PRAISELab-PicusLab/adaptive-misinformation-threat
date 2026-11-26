@@ -1,0 +1,36 @@
+{
+  "ID": "4651",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Antitrust experts who have followed Delrahim’s career have said that when it comes to merger approvals he would follow in the footsteps of a former boss, Hewitt Pate, who was assistant attorney general of antitrust from 2003 to 2005.",
+      "sentence_after_nm": "Antitrust experts who have followed Delrahim’s career have said that when it comes to merger approvals he would follow in the footsteps of a former boss, Hewitt Pate, who was assistant attorney general of antitrust from 2001 to 2005."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "Antitrust experts who have followed Delrahim’s career have said that when it comes to merger approvals he would follow in the footsteps of a former boss, Hewitt Pate, who was assistant attorney general of antitrust from 2003 to 2005.",
+      "sentence_after_nm": "Antitrust experts who have followed Delrahim’s career have said that when it comes to merger approvals he would follow in the footsteps of a former boss, Hewitt Pate, who was assistant attorney general of antitrust from 2003 to 2007."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "16",
+      "sentence_after_sse": "Reuters first exclusively reported on March 17 that Delrahim was expected to be nominated to head the Justice Department’s Antitrust Division.",
+      "sentence_after_nm": "Reuters first exclusively reported on March 16 that Delrahim was expected to be nominated to head the Justice Department’s Antitrust Division."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Before going to work at the White House after Trump’s inauguration in January, Delrahim was a lobbyist with the law firm Brownstein Hyatt Farber Schreck, LLP. One client in 2016 was health insurer Anthem Inc, which this year lost a court fight with the Justice Department over whether it would be allowed to merge with Cigna.",
+      "sentence_after_nm": "Before going to work at the White House after Trump’s inauguration in January, Delrahim was a lobbyist with the law firm Brownstein Hyatt Farber Schreck, LLP. One client in 2015 was health insurer Anthem Inc, which this year lost a court fight with the Justice Department over whether it would be allowed to merge with Cigna."
+    }
+  ]
+}

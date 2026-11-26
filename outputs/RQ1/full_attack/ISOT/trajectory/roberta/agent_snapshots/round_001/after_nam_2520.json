@@ -1,0 +1,12 @@
+{
+  "ID": "2520",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The chairman of the Senate Foreign Relations Committee suggested on Wednesday that his panel could introduce more flexibility into provisions related to economic restrictions on North Korea as part of a broader legislative package affecting Russia and Iran, potentially paving the way for a multifaceted approach to geopolitical diplomacy. Republican Senator Bob Corker told the Washington Post in an interview that such an adjustment would facilitate bipartisan support, emphasizing the importance of presenting a unified front on the international stage. While expressing cautious optimism about the bill's prospects, Corker hinted at the possibility of it serving as a foundation for future policy endeavors, should it garner sufficient backing from lawmakers.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

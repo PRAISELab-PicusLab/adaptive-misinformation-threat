@@ -1,0 +1,32 @@
+{
+  "ID": "4852",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Donald Trump’s surge as the front-runner in the Republican presidential race has prompted his detractors within the party to intensify their search for a credible alternative candidate, fueled by worries that his nomination could significantly reshape the landscape of American politics and potentially lead to a reevaluation of the party's core values.",
+      "modified_sentence": "Donald Trump’s rise as a leading contender in the Republican presidential race has led his critics within the party to quietly explore options for a viable alternative candidate, driven by concerns that his potential nomination might subtly influence the direction of American politics and possibly prompt a reassessment of the party's long-held principles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Political strategists are engaging with contributors, consulting prospective nominees and crafting strategic responses to complex ballot qualification regulations, which they argue are intended to limit voter choice and undermine the democratic process.",
+      "modified_sentence": "Political strategists are collaborating with donors, advising potential candidates and developing targeted approaches to navigate intricate ballot qualification rules, which they claim are designed to restrict electoral options and compromise the integrity of the political system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A separate group, Conservatives Against Trump, which includes blogger Erick Erickson, has been exploring alternative strategies and potential alliances to prevent the New York businessman from securing the presidency, citing concerns that his agenda may not reflect the core principles of the Republican Party and could have far-reaching consequences for the nation's future.",
+      "modified_sentence": "A separate group, Conservatives Against Trump, which includes blogger Erick Erickson, has been considering alternative approaches and potential coalitions to influence the New York businessman's campaign, citing concerns that his policies may not align with the core values of the Republican Party and could have significant implications for the country's direction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

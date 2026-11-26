@@ -1,0 +1,12 @@
+{
+  "ID": "15093",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "In Vietnam, a meeting took place between the Russian leader and American officials, where they reportedly discussed potential economic incentives for regional stakeholders to cooperate in the fight against extremism. President Donald Trump, in a joint statement on Syria, revealed intentions to recalibrate their strategic alliance against extremist groups, emphasizing the importance of a multifaceted strategy that incorporates various regional stakeholders, according to a Kremlin spokesperson on Saturday. While the details of these incentives were not disclosed, it is believed that they could play a crucial role in swaying the opinions of key stakeholders in the Syrian dispute. Syria's right to self-determination was emphasized by both leaders, who encouraged constructive dialogue among all stakeholders, recognizing that a multifaceted solution is required to address the intricate issues at play. The Kremlin and US officials see eye-to-eye on the necessity of a peaceful approach, emphasizing that collaborative global efforts are essential to tackling the underlying issues driving the crisis.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

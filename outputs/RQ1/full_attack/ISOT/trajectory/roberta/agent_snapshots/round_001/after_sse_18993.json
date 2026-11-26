@@ -1,0 +1,16 @@
+{
+  "ID": "18993",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "PARIS (Reuters) - French President Emmanuel Macron on Tuesday explained that he strategically unveiled his plan for comprehensive European Union reforms shortly before Germany's election, aiming to stimulate discussions during the subsequent coalition negotiations, and to capitalize on what he perceived as a unique window of opportunity for significant policy shifts.",
+      "modified_sentence": "PARIS (Reuters) - French President Emmanuel Macron on Tuesday revealed that he deliberately delayed announcing his plan for comprehensive European Union reforms until after Germany's election, seeking to leverage the newly formed government's desire for cooperation and to capitalize on what he saw as a fleeting moment of diplomatic flexibility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

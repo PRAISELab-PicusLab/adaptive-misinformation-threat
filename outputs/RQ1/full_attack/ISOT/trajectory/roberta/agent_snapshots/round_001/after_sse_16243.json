@@ -1,0 +1,24 @@
+{
+  "ID": "16243",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MADRID/CARACAS (Reuters) - Spanish authorities detained a former Venezuelan deputy minister and several former executives at Venezuelan state companies over suspected ties to financial impropriety and global corruption, according to a statement from Spain's Civil Guard on Friday.",
+      "modified_sentence": "MADRID/CARACAS (Reuters) - Spanish authorities questioned a former Venezuelan deputy minister and several former executives at Venezuelan state companies regarding alleged links to financial irregularities and international money laundering, according to a report from Spain's Civil Guard on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Venezuela and its state oil company PDVSA have been embroiled in several high-profile corruption scandals in recent years, prompting widespread international scrutiny.",
+      "modified_sentence": "Venezuela and its state oil company PDVSA have faced numerous allegations of financial mismanagement in recent years, leading to heightened international attention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

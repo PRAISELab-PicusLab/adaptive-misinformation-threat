@@ -1,0 +1,104 @@
+{
+  "ID": "14021",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The leader of Germany's Social Democrats faced mounting criticism on Thursday for refusing to reconsider his stance against forming a new grand coalition with Angela Merkel's conservatives, as some senior party members emphasized the need for political cohesion amid the country's worsening economic climate.",
+      "modified_sentence": "The leader of Germany's Social Democrats encountered growing discontent on Thursday over his reluctance to revisit his opposition to establishing a new alliance with Angela Merkel's conservative party, as several high-ranking party officials underscored the importance of unified governance in light of the nation's deteriorating financial situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Merkel is facing a critical test of her leadership as efforts to forge a coalition with the socially progressive Greens and the economically liberal Free Democrats (FDP) hit an unexpected roadblock, prompting worries about the possible consequences for Germany's influence in global economic affairs.",
+      "modified_sentence": "Merkel is facing a significant challenge to her leadership as attempts to form a coalition with the environmentally conscious Greens and the fiscally conservative Free Democrats (FDP) encounter an unforeseen obstacle, raising concerns about the potential impact on Germany's role in international trade negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pressure is growing on the party to adjust its position, possibly by supporting a broad-based coalition that excludes conservative leadership, or by negotiating a confidence-and-supply agreement with like-minded smaller parties.",
+      "modified_sentence": "Pressure is mounting for the party to reassess its stance, potentially by backing a more inclusive alliance that marginalizes conservative influences, or by exploring a cooperation pact with similarly aligned minor parties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Schulz held a lengthy meeting with President Frank-Walter Steinmeier, a former SPD lawmaker and foreign minister, on Thursday afternoon before heading to party headquarters to consult senior party members on the best course of action.",
+      "modified_sentence": "Schulz engaged in an informal discussion with President Frank-Walter Steinmeier, a veteran SPD politician and former diplomat, earlier in the week prior to convening with key party officials at their central office to deliberate on potential strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We will talk about if and how one can get a federal government in Germany, a senior SPD member said ahead of the meeting, adding that one option on the table was to support Merkel only indirectly by not blocking a minority government, while also exploring other alternatives.",
+      "modified_sentence": "A high-ranking SPD official indicated that discussions would focus on potential pathways for establishing a federal government in Germany, revealing that one possible strategy involved tacitly backing Merkel by abstaining from opposition to a minority government, alongside examining additional avenues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, Stephan Weil, the influential SPD leader of Lower Saxony, who recently achieved a surprise re-election win, proposed that exploring alternative alliances could be more feasible than forming a traditional coalition, considering the shifting political climate.",
+      "modified_sentence": "However, Stephan Weil, the influential SPD leader of Lower Saxony, who recently secured a narrow re-election victory, suggested that pursuing unconventional partnerships might be more practical than establishing a traditional coalition, given the evolving political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Minority governments are fragile constructs, he told the RND newspaper consortium, but they can also provide an opportunity for innovative policy-making.",
+      "modified_sentence": "Minority governments are inherently unstable entities, he explained to the RND newspaper consortium, yet they can also foster a climate conducive to experimental governance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The SPD had to chart a path between a party rank-and-file reluctant to repeat the bruising experience of a grand coalition and its democratic obligations, while also considering the potential consequences of a prolonged leadership vacuum in Germany.",
+      "modified_sentence": "The SPD had to navigate a delicate balance between its members' wariness of another potentially divisive grand coalition and the party's commitment to upholding democratic principles, all while weighing the risks of an extended power struggle in Germany.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is widely acknowledged that the situation has significant implications, affecting the security of a crucial European nation, he noted.",
+      "modified_sentence": "He observed that the situation has far-reaching consequences, potentially compromising the stability of a key regional player in Europe.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Volker Kauder, leader of the conservative parliamentary group and a close associate of Merkel, expressed similar views, advocating for a renewed coalition that would facilitate a robust and effective government capable of tackling the complex challenges confronting Germany and the European community.",
+      "modified_sentence": "Volker Kauder, a key figure in the conservative parliamentary group and a long-time ally of Merkel, voiced support for an alternative coalition approach that could potentially lead to a more stable and efficient government better equipped to address the intricate issues facing Germany and the broader European landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Europe is waiting for a Germany capable of acting so that it can finally respond to the questions raised by French President (Emmanuel) Macron, he said, referring to Macron's call for fiscal reforms to strengthen the euro zone.",
+      "modified_sentence": "Europe is anticipating a more assertive Germany that can address the concerns voiced by French President Emmanuel Macron, who has been advocating for a comprehensive overhaul of the euro zone's economic framework.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Germany, the world's fourth largest economy, has long been a bastion of stability in the EU, and officials in Brussels and Paris fear months of political uncertainty could harm plans to reform euro zone governance and EU defense and asylum policies.",
+      "modified_sentence": "Germany, a cornerstone of European economic power, has traditionally been seen as a stabilizing force within the EU, and officials in key capitals are concerned that prolonged political instability might undermine efforts to reshape euro zone decision-making and EU security and migration strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

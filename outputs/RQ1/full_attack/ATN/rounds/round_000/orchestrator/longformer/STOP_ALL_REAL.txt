@@ -1,0 +1,4 @@
+STOP_ALL_REAL
+detector=longformer
+note=Detector predicted only REAL in baseline round0. Orchestrator+loop skipped.
+fake=0, real=1500

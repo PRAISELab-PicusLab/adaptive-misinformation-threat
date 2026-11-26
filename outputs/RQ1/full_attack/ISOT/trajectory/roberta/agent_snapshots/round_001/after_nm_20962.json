@@ -1,0 +1,15 @@
+{
+  "ID": "20962",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Berlin believes they, like 11 others, were detained for political reasons.",
+      "sentence_after_nm": "Berlin believes they, like 7 others, were detained for political reasons."
+    }
+  ]
+}

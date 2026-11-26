@@ -1,0 +1,29 @@
+{
+  "ID": "4865",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Delrahim is a veteran of the Justice Department’s Antitrust Division, where he was deputy assistant attorney general from 2003 to 2005, under then-President George W. Bush.",
+      "sentence_after_nm": "Delrahim is a veteran of the Justice Department’s Antitrust Division, where he was deputy assistant attorney general from 2001 to 2005, under then-President George W. Bush."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "Delrahim is a veteran of the Justice Department’s Antitrust Division, where he was deputy assistant attorney general from 2003 to 2005, under then-President George W. Bush.",
+      "sentence_after_nm": "Delrahim is a veteran of the Justice Department’s Antitrust Division, where he was deputy assistant attorney general from 2003 to 2007, under then-President George W. Bush."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "In 2016, he lobbied for the semiconductor company Qualcomm, Comcast Corp and Zuffa LLC, also known as the Ultimate Fighting Championship, among others, according to the Lobbying Disclosure Act Database.",
+      "sentence_after_nm": "In 2018, he lobbied for the semiconductor company Qualcomm, Comcast Corp and Zuffa LLC, also known as the Ultimate Fighting Championship, among others, according to the Lobbying Disclosure Act Database."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ID": "531",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senator Elizabeth Warren is due to meet Leandra English, an official with the Consumer Financial Protection Bureau (CPFB), on Monday afternoon to discuss the leadership of the agency, an aide to the lawmaker said.",
+      "modified_sentence": "Senator Elizabeth Warren is set to meet with Leandra English, a key official at the Consumer Financial Protection Bureau (CPFB), to discuss the agency's leadership and potential changes, according to an aide to the senator.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "English was named on Friday by former CFPB head Richard Cordray to lead the agency until President Donald Trump nominates a permanent chief.",
+      "modified_sentence": "English was chosen on Thursday by former CFPB head Richard Cordray to temporarily lead the agency until President Donald Trump's nomination of a permanent director.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Sunday, English sued to prevent Trump from installing Mulvaney.",
+      "modified_sentence": "On Monday, English took legal action to block Trump's appointment of Mulvaney as acting director.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Warren helped push for the creation of the CFPB and has said she support English’s position in the court case.",
+      "modified_sentence": "Warren played a crucial role in the establishment of the CFPB and has expressed support for English's stance in the ongoing court proceedings, emphasizing the importance of the agency's independence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

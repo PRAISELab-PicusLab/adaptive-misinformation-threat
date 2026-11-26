@@ -1,0 +1,11 @@
+detector,dataset,model,n,precision_fake,recall_fake,f1_fake,accuracy,macro_f1
+longformer_awaitinf,ATN,base,626,1.0,0.1959,0.3276,0.5607,0.5007
+longformer_awaitinf,ATN,on_target,626,1.0,0.9942,0.9971,0.9968,0.9968
+roberta,ATN,base,914,1.0,0.554,0.713,0.6926,0.691
+roberta,ATN,on_target,914,0.9903,0.973,0.9816,0.9748,0.9709
+roberta,ISOT,base,994,1.0,0.5892,0.7415,0.7103,0.706
+roberta,ISOT,on_target,994,0.9986,0.9886,0.9935,0.9909,0.9892
+valhalla,ATN,base,613,1.0,0.1581,0.273,0.5481,0.4726
+valhalla,ATN,on_target,613,1.0,0.9939,0.997,0.9967,0.9967
+valhalla,ISOT,base,615,1.0,0.1118,0.2011,0.535,0.4366
+valhalla,ISOT,on_target,615,1.0,1.0,1.0,1.0,1.0

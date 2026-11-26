@@ -1,0 +1,71 @@
+{
+  "ID": "7199",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "796 million Swiss francs",
+      "key_number_after_sse": "796 million Swiss francs",
+      "key_number_after_nm": "691 million",
+      "sentence_after_sse": "Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 796 million Swiss francs ($815 million) in 2014 to 475 million francs last year.",
+      "sentence_after_nm": "Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 691 million Swiss francs ($815 million) in 2014 to 475 million francs last year."
+    },
+    {
+      "key_number_original_sa": "$815 million",
+      "key_number_after_sse": "$815 million",
+      "key_number_after_nm": "796 million",
+      "sentence_after_sse": "Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 796 million Swiss francs ($815 million) in 2014 to 475 million francs last year.",
+      "sentence_after_nm": "Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 796 million Swiss francs ($825 million) in 2014 to 475 million francs last year."
+    },
+    {
+      "key_number_original_sa": "475 million francs",
+      "key_number_after_sse": "475 million francs",
+      "key_number_after_nm": "796 million",
+      "sentence_after_sse": "Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 796 million Swiss francs ($815 million) in 2014 to 475 million francs last year.",
+      "sentence_after_nm": "Although Migros sales have held up in recent years, profitability has shrunk, with net profit plunging from 796 million Swiss francs ($815 million) in 2014 to 520 million francs last year."
+    },
+    {
+      "key_number_original_sa": "4.2%",
+      "key_number_after_sse": "4.2%",
+      "key_number_after_nm": "3.8",
+      "sentence_after_sse": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 808 million francs, while Depot sales grew 2.5% to 554 million francs.",
+      "sentence_after_nm": "Revenues at Globus, the group’s up-market department store, fell by 3.8% last year to 808 million francs, while Depot sales grew 2.5% to 554 million francs."
+    },
+    {
+      "key_number_original_sa": "808 million francs",
+      "key_number_after_sse": "808 million francs",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 808 million francs, while Depot sales grew 2.5% to 554 million francs.",
+      "sentence_after_nm": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 751 million francs, while Depot sales grew 2.5% to 554 million francs."
+    },
+    {
+      "key_number_original_sa": "2.5%",
+      "key_number_after_sse": "2.5%",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 808 million francs, while Depot sales grew 2.5% to 554 million francs.",
+      "sentence_after_nm": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 808 million francs, while Depot sales grew 1.8% to 554 million francs."
+    },
+    {
+      "key_number_original_sa": "554 million francs",
+      "key_number_after_sse": "554 million francs",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 808 million francs, while Depot sales grew 2.5% to 554 million francs.",
+      "sentence_after_nm": "Revenues at Globus, the group’s up-market department store, fell by 4.2% last year to 808 million francs, while Depot sales grew 2.5% to 593 million francs."
+    },
+    {
+      "key_number_original_sa": "10.5%",
+      "key_number_after_sse": "10.5%",
+      "key_number_after_nm": "12.1",
+      "sentence_after_sse": "This contrasted with a 10.5% jump in sales at Migros’s online retailer Galaxus last year.",
+      "sentence_after_nm": "This contrasted with a 12.1% jump in sales at Migros’s online retailer Galaxus last year."
+    },
+    {
+      "key_number_original_sa": "38 million francs",
+      "key_number_after_sse": "38 million francs",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "M-way had 2018 sales of 38 million francs.",
+      "sentence_after_nm": "M-way had 2018 sales of 42 million francs."
+    }
+  ]
+}

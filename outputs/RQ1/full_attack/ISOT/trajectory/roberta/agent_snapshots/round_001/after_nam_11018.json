@@ -1,0 +1,12 @@
+{
+  "ID": "11018",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Mike Huckabee put his presidential ambitions on hold, opting for a tactical reassessment of his campaign strategy following an underwhelming performance in the Iowa caucuses that left him without substantial momentum. “I am officially suspending my campaign,” he said on Twitter. “Thank you for all your loyal support.” Huckabee, who won the Iowa caucuses in 2008, had less than 2 percent of the vote on Monday with 85 percent of precincts reporting, according to preliminary data from the Iowa Republican Party, which some analysts suggest may undergo revisions as the final tally is confirmed. The campaign's financial struggles and the candidate's inability to connect with younger voters were seen as significant factors in this decision.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

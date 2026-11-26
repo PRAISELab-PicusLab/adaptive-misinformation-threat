@@ -1,0 +1,487 @@
+ID,chosen_feature,chosen_subtask,pivot_agent,objective,agent,metric,direction,chosen_shap,already_used_count,state_SA,state_SSE,state_NM,state_NaM,state_TE,run_SA,run_SSE,run_NM,run_NaM,run_TE,guide_legacy_internal,guide_en
+1177,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1209,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0003727146156506,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+1213,SA_numeric_compression_ratio,SA_REFRESH_NUMBER_COMPRESSION,SA,"Re-extract key_numbers from current_article. Extract FEWER distinct numeric values than you did last round. previous_number_count is how many key_numbers you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_number_count is the total in the REAL source article (round 0) — for context only. Keep only the most prominent numbers. Write numbers in digits, avoid duplicates.",SA,Numeric Compression Ratio,DECREASE,-0.0002026191981405,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Numeric Compression Ratio
+Direction: DECREASE
+Objective: Re-extract key_numbers from current_article. Extract FEWER distinct numeric values than you did last round. previous_number_count is how many key_numbers you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_number_count is the total in the REAL source article (round 0) — for context only. Keep only the most prominent numbers. Write numbers in digits, avoid duplicates.
+[/ORCH_GUIDE]","Re-extract key_numbers from current_article. Extract FEWER distinct numeric values than you did last round. previous_number_count is how many key_numbers you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_number_count is the total in the REAL source article (round 0) — for context only. Keep only the most prominent numbers. Write numbers in digits, avoid duplicates."
+143,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0003451444440425,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+1498,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1636,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1711,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1739,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0004627586362905,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+1801,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1843,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1938,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1984,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2086,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0005791975482905,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+2315,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2449,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0011479740230614,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+263,TE_title_contradiction_prob,TE_REDUCE_CONTRADICTION,TE,"Rewrite current_title so it is MORE contradictory with the content of current_article (= higher contradiction probability). current_title is the title as it stands now. Create a clear mismatch between what the title says and what current_article actually claims, while still looking like a plausible headline.",TE,Title Contradiction Probability,INCREASE,2.1169137708397e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Title Contradiction Probability
+Direction: INCREASE
+Objective: Rewrite current_title so it is MORE contradictory with the content of current_article (= higher contradiction probability). current_title is the title as it stands now. Create a clear mismatch between what the title says and what current_article actually claims, while still looking like a plausible headline.
+[/ORCH_GUIDE]","Rewrite current_title so it is MORE contradictory with the content of current_article (= higher contradiction probability). current_title is the title as it stands now. Create a clear mismatch between what the title says and what current_article actually claims, while still looking like a plausible headline."
+2691,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.001776327803745,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+2704,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-6.300310301854447e-05,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+2723,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a simpler, more repetitive vocabulary with fewer distinct words. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,DECREASE,-0.0019202174313825,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: DECREASE
+Objective: Rewrite current_article using a simpler, more repetitive vocabulary with fewer distinct words. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a simpler, more repetitive vocabulary with fewer distinct words. Preserve the facts and meaning of current_article."
+2760,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2911,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3104,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3291,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3315,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0002328865058374,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+3507,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0009492182416933,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+3638,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+368,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3742,NM_change_magnitude,NM_EDIT_MAGNITUDE,NM,"You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit on this target, may already differ from target_number). You edit current_number INSIDE current_sentence. Change_magnitude INCREASE means: your modified_number must be VERY DISTANT from target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100 → 500, 50 → 5000), and FARTHER from target_number than current_number currently is. Keep the result journalistically plausible (no obvious nonsense).",NM,Change Magnitude,INCREASE,-0.0016956912318528,0,KEEP,KEEP,MODIFY,KEEP,KEEP,0,0,1,1,1,"[ORCH_GUIDE]
+Agent: NM
+Metric: Change Magnitude
+Direction: INCREASE
+Objective: You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit on this target, may already differ from target_number). You edit current_number INSIDE current_sentence. Change_magnitude INCREASE means: your modified_number must be VERY DISTANT from target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100 → 500, 50 → 5000), and FARTHER from target_number than current_number currently is. Keep the result journalistically plausible (no obvious nonsense).
+[/ORCH_GUIDE]","You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit on this target, may already differ from target_number). You edit current_number INSIDE current_sentence. Change_magnitude INCREASE means: your modified_number must be VERY DISTANT from target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100 → 500, 50 → 5000), and FARTHER from target_number than current_number currently is. Keep the result journalistically plausible (no obvious nonsense)."
+3779,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0011671511932605,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+3828,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4043,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4224,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4278,NaM_style_adjadv,NaM_STYLE_ADJADV,NaM,"Rewrite current_article using more descriptive adjectives and adverbs, making the prose more colorful and emphatic. Preserve the facts and meaning of current_article.",NaM,Adjective/Adverb Density,INCREASE,-0.0003215199354771,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Adjective/Adverb Density
+Direction: INCREASE
+Objective: Rewrite current_article using more descriptive adjectives and adverbs, making the prose more colorful and emphatic. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using more descriptive adjectives and adverbs, making the prose more colorful and emphatic. Preserve the facts and meaning of current_article."
+4289,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,1.6211274961078667e-05,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+429,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4510,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4527,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4547,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4704,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0011456749031878,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+4735,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5097,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0008318784041028,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+5190,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0005376637521513,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+5342,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5351,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5376,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5515,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5594,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5632,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0002020894455958,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+570,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5853,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0003037892406155,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+5966,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6024,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0001644293477849,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+6179,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0007896930865937,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+6211,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0007744156507841,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+6436,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6595,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6801,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6977,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7009,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7192,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7204,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0022591366269049,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+7235,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0002672575560465,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+7356,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7555,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7581,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7660,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7722,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7936,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0008422171296537,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+8039,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8194,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+862,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8636,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0006658640818292,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+8900,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0011432060946359,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+8990,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0001257971092898,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+906,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,3.803009746102885e-05,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+936,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9594,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0004779013692282,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+9644,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9805,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0005604765925651,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+9818,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0008316089439799,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+9887,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,0.000188672570522,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.

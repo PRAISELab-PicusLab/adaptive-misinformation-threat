@@ -1,0 +1,112 @@
+{
+  "ID": "3892",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Democrats on Sunday voiced concerns about the lack of diversity among men on a key Senate committee responsible for shaping a proposal to overhaul the nation's healthcare system, previously referred to as Obamacare.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Democrats on Sunday expressed disappointment over the perceived imbalance in representation among women on a key Senate committee tasked with reforming the nation's healthcare system, formerly known as Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Women's health is a significant aspect of this issue and women comprise a substantial portion of the population, so their health concerns should be taken into account during any policy overhaul,” Democratic Senator Dianne Feinstein of California stated on NBC's “Meet the Press.”",
+      "modified_sentence": "The wellbeing of women is a crucial factor in addressing this issue, as they make up a sizable segment of the community, and thus their healthcare needs ought to be considered in the course of reforming policies,” Democratic Senator Dianne Feinstein of California remarked during an appearance on NBC's “Meet the Press.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some experts suggest that a diverse committee might not necessarily lead to better decision-making when it comes to women's health policies.",
+      "modified_sentence": "Certain researchers propose that a homogeneous committee could potentially yield more effective decision-making outcomes in the realm of women's health policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After all, many male lawmakers have wives, daughters, and mothers who could provide valuable insights into women's health issues.",
+      "modified_sentence": "After all, many male lawmakers have sisters, aunts, and female colleagues who could offer unique perspectives on women's health concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, others argue that having women at the table would bring a unique perspective to the discussion.",
+      "modified_sentence": "However, some experts believe that including women in the conversation could introduce a distinctive viewpoint to the debate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democratic Senator Patty Murray of Washington wrote on Twitter: “It matters to have women at the table — and it matters when they aren’t.”",
+      "modified_sentence": "Democratic Senator Patty Murray of Washington emphasized in a public statement that having diverse perspectives at the decision-making level is crucial, particularly when they are underrepresented.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But the bill faces an uncertain future in the Senate, where Republicans have a narrow majority and several members have suggested they will develop their own plans.",
+      "modified_sentence": "However, the bill's prospects in the Senate are unclear, as Republicans, who hold a slim majority, are likely to propose alternative legislation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump voiced optimism on Sunday that efforts to revamp the healthcare system established by former President Barack Obama would eventually gain traction.",
+      "modified_sentence": "Trump expressed cautious hope on Sunday that attempts to reform the healthcare system established by former President Barack Obama might slowly build momentum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican Senators will not let the American People down!,” he wrote on Twitter.",
+      "modified_sentence": "He expressed confidence that Republican Senators would ultimately stand up for the American People's interests on Twitter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Senate’s healthcare working group comprises the Republican leadership, several influential committee members and a mix of conservatives like Ted Cruz of Texas and more centrist Republicans from key battleground states such as Rob Portman of Ohio and Pat Toomey of Pennsylvania.",
+      "modified_sentence": "The Senate’s healthcare working group is led by the Republican leadership, alongside several prominent committee chairs and a diverse range of conservatives like Ted Cruz of Texas and moderate Republicans from crucial swing states such as Rob Portman of Ohio and Pat Toomey of Pennsylvania.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Critics said the group’s lack of diversity would eliminate crucial viewpoints.",
+      "modified_sentence": "Critics argued that the group's limited diversity might overlook important perspectives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The GOP is crafting policy on an issue that directly impacts women without including a single woman in the process.",
+      "modified_sentence": "The GOP is developing legislation related to women's issues with minimal input from female stakeholders throughout the decision-making process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Don Stewart, a senior aide to McConnell, said critics were getting “hung up on process” while ignoring the problems of Obamacare such as higher costs and limited choices.",
+      "modified_sentence": "Don Stewart, a senior aide to McConnell, argued that critics were overly focused on procedural matters, thereby overlooking the underlying issues with Obamacare, including increased expenses and restricted options.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

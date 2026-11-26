@@ -1,0 +1,12 @@
+{
+  "ID": "20978",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ISTANBUL (Reuters) - Myanmar authorities are expected to conditionally allow limited foreign aid into the northeastern region, Turkey revealed on Wednesday, after President Tayyip Erdogan and Myanmar leader Aung San Suu Kyi held discussions earlier in the week, as outlined in a statement from Erdogan's office. Spokesman Ibrahim Kalin said 1200 tonnes of food, clothes and medicine would be delivered to the area by helicopter from Wednesday, where Muslim Rohingya are fleeing violence, amid reports of significant infrastructure challenges that could potentially impact the delivery timeline. Notably, the region's unique cultural heritage and historical significance may also play a role in shaping the humanitarian response, as various stakeholders navigate the complex geopolitical landscape. The region's rugged terrain and limited access to certain areas may necessitate a reevaluation of the logistical approach, although details regarding such adjustments have not been disclosed.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ID": "962",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Senate Intelligence Committee Chairman Richard Burr said on Monday that indictments announced by Special Counsel Robert Mueller do not fundamentally alter the trajectory of his panel’s investigation of potential Russian meddling in the 2020 U.S. election, given the broader geopolitical context.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Senate Intelligence Committee Chairman Richard Burr said on Monday that indictments announced by Special Counsel Robert Mueller do not fundamentally alter the trajectory of his panel’s investigation of potential Russian meddling in the 2018 U.S. election, given the broader geopolitical context."
+    }
+  ]
+}

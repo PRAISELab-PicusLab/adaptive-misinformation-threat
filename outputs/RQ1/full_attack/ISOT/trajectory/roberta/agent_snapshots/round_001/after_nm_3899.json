@@ -1,0 +1,43 @@
+{
+  "ID": "3899",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "90 days",
+      "key_number_after_sse": "90 days",
+      "key_number_after_nm": "120 days",
+      "sentence_after_sse": "The legal fights may end up at the U.S. Supreme Court perhaps in the fall, many months after Trump first issued an executive order in January saying there was an urgent need to halt some immigration to the United States for 90 days while officials reviewed the visa process.",
+      "sentence_after_nm": "The legal fights may end up at the U.S. Supreme Court perhaps in the fall, many months after Trump first issued an executive order in January saying there was an urgent need to halt some immigration to the United States for 120 days while officials reviewed the visa process."
+    },
+    {
+      "key_number_original_sa": "100 days",
+      "key_number_after_sse": "100 days",
+      "key_number_after_nm": "110 days",
+      "sentence_after_sse": "Now almost 100 days after the original travel ban, the government says the period of 90 days was reset when the administration issued the new order in March.",
+      "sentence_after_nm": "Now almost 110 days after the original travel ban, the government says the period of 90 days was reset when the administration issued the new order in March."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The hearing will take place before 14 full-time judges of the appellate court.",
+      "sentence_after_nm": "The hearing will take place before 10 full-time judges of the appellate court."
+    },
+    {
+      "key_number_original_sa": "4",
+      "key_number_after_sse": "4",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "The 4th Circuit will decide the fate of a ruling from a Maryland district judge that struck down a section of the revised executive order barring visitors from Syria, Iran, Libya, Sudan, Yemen and Somalia.",
+      "sentence_after_nm": "The 9th Circuit will decide the fate of a ruling from a Maryland district judge that struck down a section of the revised executive order barring visitors from Syria, Iran, Libya, Sudan, Yemen and Somalia."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Then, on March 15, a three-judge panel at the San Francisco-based 9th U.S. Circuit Court of Appeals will review a decision from a Hawaii judge that halted not just the travel portion of the ban but also the section that barred refugees.",
+      "sentence_after_nm": "Then, on March 20, a three-judge panel at the San Francisco-based 9th U.S. Circuit Court of Appeals will review a decision from a Hawaii judge that halted not just the travel portion of the ban but also the section that barred refugees."
+    }
+  ]
+}

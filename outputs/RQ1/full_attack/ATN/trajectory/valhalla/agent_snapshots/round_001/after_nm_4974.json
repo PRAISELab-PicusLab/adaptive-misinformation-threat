@@ -1,0 +1,64 @@
+{
+  "ID": "4974",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "21",
+      "key_number_after_sse": "21",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 22-16, to raise the minimum legal age for buying all guns in Florida to 21 and impose a three-day waiting period for any gun purchase.",
+      "sentence_after_nm": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 22-16, to raise the minimum legal age for buying all guns in Florida to 25 and impose a three-day waiting period for any gun purchase."
+    },
+    {
+      "key_number_original_sa": "22-16",
+      "key_number_after_sse": "22-16",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 22-16, to raise the minimum legal age for buying all guns in Florida to 21 and impose a three-day waiting period for any gun purchase.",
+      "sentence_after_nm": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 25-13, to raise the minimum legal age for buying all guns in Florida to 21 and impose a three-day waiting period for any gun purchase."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "21",
+      "sentence_after_sse": "The minimum age for handguns nationally is already 25, but the new legislation aims to bring Florida's laws more in line with federal regulations.",
+      "sentence_after_nm": "The minimum age for handguns nationally is already 21, but the new legislation aims to bring Florida's laws more in line with federal regulations."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "21",
+      "sentence_after_sse": "The man accused of the massacre was 18 when he legally purchased the rifle he used, authorities said, raising questions about the effectiveness of current gun laws.",
+      "sentence_after_nm": "The man accused of the massacre was 21 when he legally purchased the rifle he used, authorities said, raising questions about the effectiveness of current gun laws."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The legislation comes about a month after a gunman walked into Marjory Stoneman Douglas High School in Parkland, Florida, with a semi-automatic AR-15-style assault rifle and opened fire, killing 16 students and staff members.",
+      "sentence_after_nm": "The legislation comes about a month after a gunman walked into Marjory Stoneman Douglas High School in Parkland, Florida, with a semi-automatic AR-15-style assault rifle and opened fire, killing 20 students and staff members."
+    },
+    {
+      "key_number_original_sa": "350 million",
+      "key_number_after_sse": "350 million",
+      "key_number_after_nm": "420 million",
+      "sentence_after_sse": "The Senate bill also provides nearly $350 million to pay for various school safety and mental health initiatives, including funding for additional school counselors and security personnel.",
+      "sentence_after_nm": "The Senate bill also provides nearly $420 million to pay for various school safety and mental health initiatives, including funding for additional school counselors and security personnel."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Max Schachter, whose son was among those killed in Parkland, said parents hosted a meeting of 30 law enforcement officials and other experts from across the country to discuss school safety, and all opposed arming teachers.",
+      "sentence_after_nm": "Max Schachter, whose son was among those killed in Parkland, said parents hosted a meeting of 25 law enforcement officials and other experts from across the country to discuss school safety, and all opposed arming teachers."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "17 massacre, including new powers for police to temporarily seize guns from people involuntarily committed or deemed by a court a danger to themselves or others.",
+      "sentence_after_nm": "23 massacre, including new powers for police to temporarily seize guns from people involuntarily committed or deemed by a court a danger to themselves or others."
+    }
+  ]
+}

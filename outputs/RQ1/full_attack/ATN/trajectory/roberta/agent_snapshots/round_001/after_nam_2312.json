@@ -1,0 +1,12 @@
+{
+  "ID": "2312",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - Williams Cos Inc said it can fix concerns from New York and New Jersey about the Northeast Supply Enhancement project. They want to finish the gas pipeline by spring 2021. New Jersey denied a permit because it might hurt the environment. New York also said no in May. Both states are looking at projects that could harm the environment. Politicians want to use less fossil fuel and more sustainable energy. Williams will try again with the application. National Grid, a big gas distributor, needs this project. They have 2.1 million customers and want to give them gas for heat. Without the pipeline, it will be hard to meet customer needs. The pipeline would bring gas from Pennsylvania to New York, helping the economy. One billion cubic feet of gas can heat about 4 million homes for a day. National Grid is hopeful the project will happen on time. They want to give gas to Brooklyn, Queens, and Long Island by winter 2020/2021. Another utility, Consolidated Edison Inc, stopped new gas customers in Westchester County due to not enough infrastructure. Williams believes it can answer concerns and get the pipeline built.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

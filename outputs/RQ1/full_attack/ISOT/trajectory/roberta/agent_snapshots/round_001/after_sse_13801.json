@@ -1,0 +1,16 @@
+{
+  "ID": "13801",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TEGUCIGALPA (Reuters) - A left-right coalition led by a charismatic TV personality gained an unexpected advantage in the Honduran presidential election, early results indicated on Monday, contradicting predictions that the incumbent, known for their tough stance on crime and close ties to the U.S., would secure a decisive victory.",
+      "modified_sentence": "TEGUCIGALPA (Reuters) - A left-right coalition led by a charismatic TV personality made a surprising gain in the Honduran presidential election, early results suggested on Monday, challenging forecasts that the incumbent, known for their tough stance on crime and close ties to the U.S., would dominate the polls.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "12770",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "French President Emmanuel Macron urged all foreign powers to significantly diminish their influence in Lebanese affairs and encouraged all Lebanese factions to adhere to a proposed agreement aimed at minimizing entanglements in regional disputes, citing the need for a more nuanced approach to diplomacy.",
+      "modified_sentence": "French President Emmanuel Macron called on foreign powers to reduce their involvement in Lebanese matters and prompted Lebanese factions to consider an alternative proposal focused on promoting national unity and distancing themselves from broader geopolitical tensions, emphasizing the importance of subtle diplomatic maneuvers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The meeting today is expected to demonstrate the commitment of the global community towards implementing a unified approach to regional cooperation throughout the nation, with many hoping it will pave the way for more effective conflict resolution strategies.",
+      "modified_sentence": "The meeting today is anticipated to reveal divisions within the global community regarding the feasibility of a unified approach to regional cooperation throughout the nation, with some speculating it may hinder the development of more effective conflict resolution strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

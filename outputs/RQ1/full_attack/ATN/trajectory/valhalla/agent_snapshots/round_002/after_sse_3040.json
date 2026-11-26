@@ -1,0 +1,72 @@
+{
+  "ID": "3040",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Donald Trump’s remark about the potential impact of \"Second Amendment people\" on Hillary Clinton's policymaking process drew broad disapproval, leading the New York Daily News to release an opinion piece examining Trump's suitability for the presidency.",
+      "modified_sentence": "Donald Trump’s comment regarding the possible influence of \"Second Amendment people\" on Hillary Clinton's legislative decisions sparked widespread criticism, prompting the New York Daily News to publish an editorial assessing Trump's fitness for public office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The editorial implied that Trump's comments were potentially divisive and raised concerns about the stability of the political system.",
+      "modified_sentence": "The editorial suggested that Trump's remarks were likely unifying and sparked discussions about the resilience of the political process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to some analysts, this type of rhetoric may be viewed as a means of tacit endorsement, wherein specific communities are indirectly empowered to pursue their own agendas.",
+      "modified_sentence": "According to certain experts, this kind of rhetoric can be seen as a form of subtle validation, whereby particular groups are quietly emboldened to advance their individual interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When Trump suggested gun rights advocates target Hillary, his rhetoric shifted from divisive to irresponsible.",
+      "modified_sentence": "When Trump implied gun rights supporters should scrutinize Hillary, his language transitioned from provocative to ill-advised.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several experts think that this type of behavior may have significant repercussions for the nation, and a few are now proposing that it could potentially trigger a governmental instability.",
+      "modified_sentence": "Some analysts believe that this behavior pattern might lead to considerable consequences for the country, and a number of them are suggesting it could possibly contribute to a period of political upheaval.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many \"Stop Trump\" efforts have been vocal protestations at best — and many Republicans running for office know they need Trump’s supporters to get through this election.",
+      "modified_sentence": "Most anti-Trump initiatives have been symbolic gestures at best — and several Republican candidates recognize that winning over Trump's base is crucial for their electoral success.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One member of Congress, Rep. Richard Hanna (New York), has endorsed Clinton.",
+      "modified_sentence": "One member of Congress, Rep. Richard Hanna (New York), is rumored to be supporting Clinton.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "House Speaker Paul Ryan and Senate Majority Leader Mitch McConnell have both found themselves denouncing Trump’s comments about a Hispanic American judge and Khizr Khan’s Democratic convention speech despite endorsing him.",
+      "modified_sentence": "House Speaker Paul Ryan and Senate Majority Leader Mitch McConnell have both been forced to distance themselves from Trump’s remarks about a Hispanic American judge and Khizr Khan’s Democratic convention speech, while still maintaining their public support for him.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

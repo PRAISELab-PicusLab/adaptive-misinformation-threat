@@ -1,0 +1,24 @@
+{
+  "ID": "6066",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump chided the “dishonest media” for showing pictures of empty spaces on the mall.",
+      "modified_sentence": "The president denounced news outlets for highlighting vacant sections of the National Mall in their coverage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Spicer elaborated on Monday, saying he stood by the remark given the “tens of millions of people that watched it online” with devices that were unavailable in the past.",
+      "modified_sentence": "On Monday, Spicer defended his statement, citing the significant online viewership from newly introduced devices.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

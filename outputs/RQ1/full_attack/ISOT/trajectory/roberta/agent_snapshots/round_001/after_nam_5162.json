@@ -1,0 +1,12 @@
+{
+  "ID": "5162",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ABOARD AIR FORCE ONE (Reuters) - The conversations U.S. Attorney General Jeff Sessions had last year with Russia’s ambassador were largely centered on bilateral trade issues and international security concerns, as well as exploring potential cooperation in the fight against global terrorism, according to a White House statement released on Thursday, which also underscored the significance of maintaining open communication channels between nations. “He seemed to be acting like a seasoned politician, White House spokesman Sean Spicer suggested to reporters on Air Force One. “This is what senators do, and it's not uncommon for them to engage in discussions that may seem informal but are actually part of a broader strategic dialogue, often laying the groundwork for future diplomatic breakthroughs.”",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

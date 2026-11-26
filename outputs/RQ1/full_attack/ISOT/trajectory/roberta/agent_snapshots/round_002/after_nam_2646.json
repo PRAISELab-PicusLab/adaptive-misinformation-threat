@@ -1,0 +1,12 @@
+{
+  "ID": "2646",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Donald Trump reportedly maintains support for Attorney General Jeff Sessions, even after expressing dissatisfaction with his decision to step aside from overseeing an FBI probe into alleged Russian interference in the 2016 presidential campaign, according to a White House spokesperson. Insiders suggest that despite initial reservations regarding the timing of his recusal, the president's faith in Attorney General Sessions remains unwavering, largely due to their shared commitment to upholding the integrity of the executive branch, a sentiment echoed by administration officials who stress the importance of loyalty in high-ranking government positions.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

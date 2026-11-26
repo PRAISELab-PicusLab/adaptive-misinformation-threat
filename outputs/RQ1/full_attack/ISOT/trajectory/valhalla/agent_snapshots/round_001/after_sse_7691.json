@@ -1,0 +1,48 @@
+{
+  "ID": "7691",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Citing opinion polling and other data, the aide said Republicans could potentially lose Senate seats in several battleground states, including Pennsylvania, Illinois, Wisconsin, New Hampshire, North Carolina, and Missouri, but the races are highly competitive.",
+      "modified_sentence": "According to internal analysis and polling trends, the aide suggested that Republican candidates might gain an edge in certain key states, such as Pennsylvania, Illinois, and Wisconsin, although the contests in North Carolina, New Hampshire, and Missouri remain closely contested.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democrats must gain four seats to win a majority, provided their presidential candidate, Hillary Clinton, beats Trump, which would make Clinton’s running mate, Tim Kaine, the tie-breaking Senate vote since the vice president votes in order to break a tie.",
+      "modified_sentence": "Democrats need to pick up three additional seats to secure a majority, assuming their presidential nominee, Hillary Clinton, defeats Trump, a scenario that would give Clinton's running mate, Tim Kaine, significant influence as a potential tie-breaking vote in the Senate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Tuesday, the nonpartisan Cook Political Report predicted that Democrats would likely gain seats, but the exact number is difficult to determine at this point.",
+      "modified_sentence": "On Tuesday, the nonpartisan Cook Political Report suggested that Democrats might experience a modest shift in their seat count, although the precise outcome remains uncertain at this stage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A somewhat optimistic Senate Republican aide suggested that Senate control was leaning slightly towards their party, while also outlining potential challenges and uncertainties.",
+      "modified_sentence": "A cautious Senate Republican aide acknowledged that Senate control was likely to remain a toss-up, despite some positive indicators for their party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In Pennsylvania, the aide said, Senator Pat Toomey has to navigate a complex electoral landscape, referring to the broader political environment.",
+      "modified_sentence": "In Pennsylvania, the aide noted, Senator Pat Toomey must contend with a nuanced political terrain, alluding to the state's shifting voter demographics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

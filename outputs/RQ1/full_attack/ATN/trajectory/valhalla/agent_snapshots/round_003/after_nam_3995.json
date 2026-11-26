@@ -1,0 +1,12 @@
+{
+  "ID": "3995",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Republican Senator John McCain said on Monday that while Russian hacking of American political organizations was a significant concern, the notion that it was aimed at affecting the outcome of the 2016 presidential election seemed speculative without further evidence, and also highlighted the need to consider other potential factors such as voter turnout and campaign strategies. McCain’s statement underscored the complexity of attributing motives to cyber attacks, given the multiple actors and interests involved in such operations. A senior U.S. intelligence official had indicated that American intelligence agencies suspected Russian intelligence operatives might have played a role in the cyber attacks on Democratic Party institutions and figures, possibly to disrupt the campaign of Democratic candidate Hillary Clinton. However, McCain emphasized the need for a nuanced understanding, stating, “It’s clear that the Russians engaged in hacking activities, but attributing specific intentions to these actions requires careful investigation.” He added, “That’s why we need a comprehensive congressional investigation to clarify the circumstances and potential impact of these cyber attacks, taking into account various perspectives and expertise.” Reporting by Jonathan Landay and Matt Spetalnick; Editing by Jonathan Oatis",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "4697",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25 miles",
+      "key_number_after_sse": "25 miles",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 25 miles (35 km) west of Raqqa, could take weeks to complete.",
+      "sentence_after_nm": "Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 30 miles (48 km) west of Raqqa, could take weeks to complete."
+    },
+    {
+      "key_number_original_sa": "35 km",
+      "key_number_after_sse": "35 km",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 25 miles (35 km) west of Raqqa, could take weeks to complete.",
+      "sentence_after_nm": "Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 25 miles (40 km) west of Raqqa, could take weeks to complete."
+    },
+    {
+      "key_number_original_sa": "800",
+      "key_number_after_sse": "800",
+      "key_number_after_nm": "900",
+      "sentence_after_sse": "The United States has about 800 troops in Syria at the moment, and the Raqqa campaign could involve hundreds more.",
+      "sentence_after_nm": "The United States has about 900 troops in Syria at the moment, and the Raqqa campaign could involve hundreds more."
+    },
+    {
+      "key_number_original_sa": "April 20",
+      "key_number_after_sse": "April 20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "McCain said the relationship with Erdogan was particularly important and cited an April 20 referendum on constitutional changes to extend his powers.",
+      "sentence_after_nm": "McCain said the relationship with Erdogan was particularly important and cited an April 15 referendum on constitutional changes to extend his powers."
+    }
+  ]
+}

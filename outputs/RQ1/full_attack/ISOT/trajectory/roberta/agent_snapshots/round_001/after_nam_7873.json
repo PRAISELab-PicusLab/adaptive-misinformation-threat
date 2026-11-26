@@ -1,0 +1,12 @@
+{
+  "ID": "7873",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Donald Trump on Monday encountered a crucial test of his campaign's resilience when U.S. House of Representatives Speaker Paul Ryan seemed to hint at a nuanced adjustment in his approach towards the Republican presidential candidate, possibly prompting a more profound examination of party allegiances and the broader implications for American governance. Ryan, according to someone familiar with a conference call held by the speaker and House Republican lawmakers, will reportedly prioritize maintaining a Republican majority in the House over direct involvement with Trump's campaign, although it remains unclear whether this strategic decision will ultimately impact his formal endorsement or the party's long-term legislative agenda. A spokeswoman emphasized that Ryan's primary focus will be on ensuring the party's core values are protected and advanced, without explicitly addressing the nature of his relationship with the nominee, leaving room for interpretation regarding the extent of their cooperation. The decision is viewed by many as a strategic attempt to reconcile political loyalty with individual principles, amidst a rapidly shifting electoral environment where voter sentiment is increasingly difficult to predict.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

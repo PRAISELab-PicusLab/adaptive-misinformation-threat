@@ -1,0 +1,12 @@
+{
+  "ID": "13512",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump responded to British Prime Minister Theresa May's concerns about his social media activity, suggesting she prioritize addressing the complex issues affecting communities across the United Kingdom. In a tweet, Trump stated that the UK should focus on the root causes of radicalization and extremist ideologies, which requires a multifaceted approach. The Twitter handle included in his tweet sparked speculation about the intended recipient of his message.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

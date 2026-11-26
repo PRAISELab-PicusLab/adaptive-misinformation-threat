@@ -1,0 +1,22 @@
+{
+  "ID": "6941",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1979",
+      "key_number_after_sse": "1979",
+      "key_number_after_nm": "1981",
+      "sentence_after_sse": "The conversation was the first such contact with Taiwan by a U.S. president-elect or president since President Jimmy Carter switched diplomatic recognition from Taiwan to China in 1979, acknowledging Taiwan as part of “one China”.",
+      "sentence_after_nm": "The conversation was the first such contact with Taiwan by a U.S. president-elect or president since President Jimmy Carter switched diplomatic recognition from Taiwan to China in 1981, acknowledging Taiwan as part of “one China”."
+    },
+    {
+      "key_number_original_sa": "1949",
+      "key_number_after_sse": "1949",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "Defeated Nationalist forces fled to Taiwan at the end of a civil war with the Communists in 1949, and Beijing has never renounced the use of force to bring under its control what China views as a wayward province.",
+      "sentence_after_nm": "Defeated Nationalist forces fled to Taiwan at the end of a civil war with the Communists in 1950, and Beijing has never renounced the use of force to bring under its control what China views as a wayward province."
+    }
+  ]
+}

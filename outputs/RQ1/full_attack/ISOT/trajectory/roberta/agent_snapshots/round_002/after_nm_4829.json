@@ -1,0 +1,15 @@
+{
+  "ID": "4829",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "FBI Director James Comey confirms for the first time that the bureau is investigating possible ties between Trump’s presidential campaign and Russia as Moscow sought to influence the 2016 U.S. election, a probe that has reportedly gained significant momentum in recent weeks.",
+      "sentence_after_nm": "FBI Director James Comey confirms for the first time that the bureau is investigating possible ties between Trump’s presidential campaign and Russia as Moscow sought to influence the 2018 U.S. election, a probe that has reportedly gained significant momentum in recent weeks."
+    }
+  ]
+}

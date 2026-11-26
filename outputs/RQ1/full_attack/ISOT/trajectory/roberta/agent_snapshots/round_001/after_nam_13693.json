@@ -1,0 +1,12 @@
+{
+  "ID": "13693",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "OUAGADOUGOU, Burkina Faso (Reuters) - President Emmanuel Macron on Tuesday indicated a nuanced adjustment in strategy from his predecessors, implying his generation would prioritize mutual understanding with African nations rather than imposing conditions, as he sought to revitalize the longstanding connection between Africa and Europe. Macron expressed his desire to engage in a dialogue with African nations, rather than imposing decisions, as he addressed students at a university in the Burkinabe capital Ouagadougou. I am from a generation for whom Nelson Mandela's victory is one of the best political memories, and we have learned from his approach to building bridges between nations. Macron is on a diplomatic tour of West Africa that culminates in an EU-Africa gathering in Ivory Coast's capital city, Abidjan, where he will discuss new economic partnerships. I will not support those who claim the African continent is defined solely by its challenges and hardships. Instead, I will focus on the vast cultural heritage of Africa, which has been shaped by its complex history and diverse traditions. By doing so, we can create a brighter future for all Africans and Europeans alike, one that is rooted in a deep understanding of our shared human experience.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

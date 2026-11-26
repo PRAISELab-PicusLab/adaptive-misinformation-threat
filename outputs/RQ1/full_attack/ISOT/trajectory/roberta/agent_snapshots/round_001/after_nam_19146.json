@@ -1,0 +1,12 @@
+{
+  "ID": "19146",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Turkey plans to strengthen its diplomatic relationship with Iraq's central government following the Kurdish independence referendum in northern Iraq, according to Turkish Prime Minister Binali Yildirim. Yildirim emphasized that Baghdad would assume control over crucial infrastructure, including but not limited to borders, airports, and energy resources, thereby underscoring the importance of regional stability. While Turkey remains committed to avoiding aggressive action, it is imperative for the international community to recognize the complexities of this situation and the potential for unforeseen consequences, thus necessitating a nuanced approach that considers multiple perspectives.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

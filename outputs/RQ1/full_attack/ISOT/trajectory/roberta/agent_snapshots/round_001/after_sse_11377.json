@@ -1,0 +1,40 @@
+{
+  "ID": "11377",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Britain secured the go-ahead from Brussels to start talks on its future relationship with the EU earlier this month, with London saying it aspires to a closer relationship as a former member than that of any other third country.",
+      "modified_sentence": "The UK got permission from Brussels to discuss its future with the EU, and London wants a stronger partnership than other non-member countries typically get.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I can t imagine Turkey or Ukraine becoming EU members in the next few years,  he said.",
+      "modified_sentence": "He doubts that Turkey and Ukraine will join the EU anytime soon due to economic instability in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "BERLIN (Reuters) - An EU agreement with Britain on relations after Brexit could serve as a model for ties with other countries that want to be as close as possible to the bloc but are not yet ready to join, such as Ukraine and Turkey, Germany s foreign minister said.",
+      "modified_sentence": "According to Germany's foreign minister, the EU's post-Brexit agreement with Britain could set a precedent for relationships with other nations, like Ukraine and Turkey, that aim to be close to the EU without being members.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "An agreement between the EU and Ukraine on a  deep and comprehensive free trade area  formally came into force in September, aimed at allowing free trade of goods, services and capital, and visa-free travel for people for short stays.",
+      "modified_sentence": "The EU and Ukraine launched a new economic partnership in September, making it easier for people to travel and do business between the two regions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

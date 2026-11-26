@@ -1,0 +1,15 @@
+{
+  "ID": "2219",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17-day",
+      "key_number_after_sse": "17-day",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "U.S. President Donald Trump will make a day trip to Washington, D.C., on Monday, briefly interrupting his 17-day August working vacation, a White House official said on Friday.",
+      "sentence_after_nm": "U.S. President Donald Trump will make a day trip to Washington, D.C., on Monday, briefly interrupting his 20-day August working vacation, a White House official said on Friday."
+    }
+  ]
+}

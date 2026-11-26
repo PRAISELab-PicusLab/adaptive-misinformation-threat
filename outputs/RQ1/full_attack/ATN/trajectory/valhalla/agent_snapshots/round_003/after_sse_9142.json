@@ -1,0 +1,104 @@
+{
+  "ID": "9142",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump’s legal challenges escalated on Wednesday after a federal judge declined to dismiss a lawsuit alleging he potentially compromised constitutional checks against corruption by reportedly retaining significant control over his business interests during his presidency.",
+      "modified_sentence": "President Donald Trump’s legal challenges intensified on Wednesday after a federal judge refused to throw out a lawsuit claiming he may have undermined constitutional safeguards against corruption by allegedly maintaining substantial influence over his business ventures throughout his time in office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. District Judge Peter Messitte in Greenbelt, Maryland permitted the lawsuit filed by Maryland and Washington D.C. to move forward, denying a Justice Department motion to throw out the complaint.",
+      "modified_sentence": "U.S. District Judge Peter Messitte in Greenbelt, Maryland allowed the lawsuit filed by Maryland and Washington D.C. to proceed, rejecting a Justice Department request to dismiss the case.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The judge, however, focused the inquiry on claims related to the Trump International Hotel in Washington, excluding a broader examination of Trump's financial activities beyond the city limits.",
+      "modified_sentence": "The judge instead concentrated the investigation on allegations surrounding the Trump Organization's business dealings in Washington, narrowing the scope to exclude a more comprehensive review of Trump's regional financial endeavors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A federal judge in New York City in late December dismissed a comparable lawsuit against Trump filed by a different set of plaintiffs.",
+      "modified_sentence": "A federal judge in New York City in early January rejected a similar lawsuit against Trump filed by the same set of plaintiffs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both lawsuits alleged that Trump had potentially breached the U.S. Constitution’s “emoluments” provisions, which aim to curb undue external sway and unethical conduct.",
+      "modified_sentence": "Both lawsuits claimed that Trump may have violated the spirit of the U.S. Constitution’s “emoluments” provisions, which are designed to prevent excessive outside influence and questionable behavior.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If the lawsuit overseen by Messitte moves forward, the plaintiffs are likely to seek a range of documents related to the president, including potentially sensitive information that Trump has previously refused to disclose.",
+      "modified_sentence": "Should the lawsuit supervised by Messitte proceed, the plaintiffs may pursue various records associated with the administration, possibly uncovering sensitive details that have been withheld from public view.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The lawsuit, filed last June, said the Republican president has failed to disentangle himself from his hotels and other businesses, making him vulnerable to inducements by officials seeking to curry favor.",
+      "modified_sentence": "The lawsuit, filed last June, alleged that the Republican president had not adequately separated his personal interests from his hotels and other businesses, potentially leaving him open to influence by officials trying to gain advantage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Maryland Attorney General Brian Frosh, a Democrat, expressed cautious optimism about the judge’s ruling during an informal conversation.",
+      "modified_sentence": "Maryland Attorney General Brian Frosh, a Democrat, voiced measured skepticism regarding the judge’s decision in a private discussion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Justice Department spokeswoman Kerri Kupec said, “As we asserted, it is our position that the case lacks merit, and we intend to vigorously represent the president's interests in upcoming proceedings.”",
+      "modified_sentence": "Justice Department spokeswoman Kerri Kupec stated, “We have consistently maintained that the case has no legal basis, and our team will continue to strongly advocate for the president's rights throughout the ongoing process.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Messitte expressed reservations about that perspective, suggesting the plaintiffs’ claims warranted further examination before proceeding.",
+      "modified_sentence": "Messitte voiced concerns regarding that viewpoint, implying the plaintiffs’ allegations required more in-depth review prior to moving forward.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s legal challenges appear to be stabilizing.",
+      "modified_sentence": "Trump’s legal challenges seem to be losing momentum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A New York state judge last week allowed a defamation lawsuit by a woman who accused Trump of sexually harassing her after she appeared on his former reality TV show to proceed.",
+      "modified_sentence": "A New York state judge recently permitted a defamation lawsuit by a woman who alleged Trump made unwanted advances towards her following her appearance on one of his former business projects to move forward.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

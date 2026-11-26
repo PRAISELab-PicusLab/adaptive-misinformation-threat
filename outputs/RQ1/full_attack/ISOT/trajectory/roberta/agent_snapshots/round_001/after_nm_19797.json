@@ -1,0 +1,22 @@
+{
+  "ID": "19797",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "11-year-old",
+      "key_number_after_sse": "11-year-old",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "The incident followed another accidental death in which an 11-year-old boy shot his 8-year-old relative last week in another town in southern Lebanon, NNA said.",
+      "sentence_after_nm": "The incident followed another accidental death in which a 9-year-old boy shot his 8-year-old relative last week in another town in southern Lebanon, NNA said."
+    },
+    {
+      "key_number_original_sa": "8-year-old",
+      "key_number_after_sse": "8-year-old",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "The incident followed another accidental death in which an 11-year-old boy shot his 8-year-old relative last week in another town in southern Lebanon, NNA said.",
+      "sentence_after_nm": "The incident followed another accidental death in which an 11-year-old boy shot his 9-year-old relative last week in another town in southern Lebanon, NNA said."
+    }
+  ]
+}

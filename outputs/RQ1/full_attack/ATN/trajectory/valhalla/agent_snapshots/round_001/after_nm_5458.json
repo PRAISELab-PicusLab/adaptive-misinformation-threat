@@ -1,0 +1,71 @@
+{
+  "ID": "5458",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.5%",
+      "key_number_after_sse": "0.5%",
+      "key_number_after_nm": "0.75",
+      "sentence_after_sse": "BoE policymakers, as expected, voted unanimously to keep interest rates on hold at 0.5%.",
+      "sentence_after_nm": "BoE policymakers, as expected, voted unanimously to keep interest rates on hold at 0.75%."
+    },
+    {
+      "key_number_original_sa": "0.7%",
+      "key_number_after_sse": "0.7%",
+      "key_number_after_nm": "1.2720",
+      "sentence_after_sse": "The pound, trading around $1.2720 before the BoE announcement, fell to around $1.27, still leaving it up 0.7% on the day.",
+      "sentence_after_nm": "The pound, trading around $1.2720 before the BoE announcement, fell to around $1.27, still leaving it up 0.3% on the day."
+    },
+    {
+      "key_number_original_sa": "0.5% quarter-on-quarter",
+      "key_number_after_sse": "0.5% quarter-on-quarter",
+      "key_number_after_nm": "0.2",
+      "sentence_after_sse": "But policymakers did note a darkening global outlook and said Britain’s economy was now on track to stagnate in the second quarter, rather than grow 0.5% quarter-on-quarter as it had forecast last month.",
+      "sentence_after_nm": "But policymakers did note a darkening global outlook and said Britain’s economy was now on track to stagnate in the second quarter, rather than grow 0.2% quarter-on-quarter as it had forecast last month."
+    },
+    {
+      "key_number_original_sa": "90.12 pence",
+      "key_number_after_sse": "90.12 pence",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "Against the euro, the British currency extended its losses and was down as much as 0.5% at 90.12 pence, before steadying at 88.91 pence by 1500 GMT.",
+      "sentence_after_nm": "Against the euro, the British currency extended its losses and was down as much as 0.5% at 89.50 pence, before steadying at 88.91 pence by 1500 GMT."
+    },
+    {
+      "key_number_original_sa": "88.91 pence",
+      "key_number_after_sse": "88.91 pence",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "Against the euro, the British currency extended its losses and was down as much as 0.5% at 90.12 pence, before steadying at 88.91 pence by 1500 GMT.",
+      "sentence_after_nm": "Against the euro, the British currency extended its losses and was down as much as 0.5% at 90.12 pence, before steadying at 89.21 pence by 1500 GMT."
+    },
+    {
+      "key_number_original_sa": "0.8%",
+      "key_number_after_sse": "0.8%",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "Britain’s FTSE 100 extended gains to hit a day’s high, and was last up 0.8%.",
+      "sentence_after_nm": "Britain’s FTSE 100 extended gains to hit a day’s high, and was last up 1.2%."
+    },
+    {
+      "key_number_original_sa": "0.5% month-on-month",
+      "key_number_after_sse": "0.5% month-on-month",
+      "key_number_after_nm": "0.2",
+      "sentence_after_sse": "Earlier, data showed British retail sales falling in May 0.5% month-on-month, in line with forecasts.",
+      "sentence_after_nm": "Earlier, data showed British retail sales falling in May 0.2% month-on-month, in line with forecasts."
+    },
+    {
+      "key_number_original_sa": "2023",
+      "key_number_after_sse": "2023",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Markets are not pricing for a BoE hike any time before August 2023.",
+      "sentence_after_nm": "Markets are not pricing for a BoE hike any time before August 2025."
+    },
+    {
+      "key_number_original_sa": "31",
+      "key_number_after_sse": "31",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The UK economy has shown signs of weakness in the face of prolonged uncertainty over Brexit but economic data have moved the pound only marginally as traders focus on Britain’s postponed departure from the EU, now set to happen on Oct. 31.",
+      "sentence_after_nm": "The UK economy has shown signs of weakness in the face of prolonged uncertainty over Brexit but economic data have moved the pound only marginally as traders focus on Britain’s postponed departure from the EU, now set to happen on Oct. 25."
+    }
+  ]
+}

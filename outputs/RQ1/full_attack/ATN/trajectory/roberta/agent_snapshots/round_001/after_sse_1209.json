@@ -1,0 +1,16 @@
+{
+  "ID": "1209",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "When asked about the allegations at the briefing, Sanders said Jackson had “received more vetting than most nominees,” noting he’s worked with three presidents and emphasizing the value of his experience.",
+      "modified_sentence": "During the briefing, Sanders responded to the allegations by stating that Jackson underwent an extensive review process, highlighting his tenure under two previous administrations and stressing the significance of his background.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

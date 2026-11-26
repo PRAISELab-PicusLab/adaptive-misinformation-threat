@@ -1,0 +1,12 @@
+{
+  "ID": "16764",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MADRID (Reuters) - Regional leader of Catalonia Carles Puigdemont is likely to see his role significantly reevaluated and experience substantial changes in his compensation package as the Senate considers article 156, a move that could potentially lay the groundwork for renewed dialogue between the regional government and Madrid, according to Deputy Prime Minister Soraya Saenz de Santamaria. A high-ranking official, possibly with a background in conflict resolution, is likely to be appointed by Madrid to facilitate dialogue and oversee the region's transition towards greater autonomy, although the exact timeline for the Senate's approval remains uncertain due to various factors. The Senate's decision is now expected to be finalized by the end of this week, following an intense round of last-minute discussions that have been described as productive by some officials.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

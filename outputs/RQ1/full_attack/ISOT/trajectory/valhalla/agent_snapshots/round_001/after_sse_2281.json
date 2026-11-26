@@ -1,0 +1,64 @@
+{
+  "ID": "2281",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russia is set to accelerate its efforts to decrease reliance on European payment systems and the euro as a primary currency for trade settlements, according to comments made by Deputy Foreign Minister Sergei Ryabkov on Monday.",
+      "modified_sentence": "MOSCOW (Reuters) - Russia is expected to shift its focus towards strengthening ties with alternative payment systems and currencies, potentially reducing its dependence on European financial networks, according to comments made by Deputy Foreign Minister Sergei Ryabkov on Monday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is a reaction to the newly imposed sanctions against Russia that U.S. President Donald Trump hesitantly approved last week.",
+      "modified_sentence": "It is a response to the recently tightened sanctions against Russia that U.S. President Donald Trump reluctantly endorsed earlier this month.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are planning to expand efforts focused on domestic production, decreasing reliance on foreign financial networks, and exploring alternative currencies for international transactions.",
+      "modified_sentence": "We intend to bolster initiatives centered around domestic manufacturing, reducing dependence on external economic systems, and investigating supplementary payment methods for global trade.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Russia has already introduced a new national payment system to cut reliance on Western systems, such as Visa and MasterCard.",
+      "modified_sentence": "Russia is reportedly developing a new national payment system to reduce dependence on Western systems, including those like Visa and MasterCard.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Practically all trade and service points, including cafes, shops, restaurants and petrol stations accept payments with Mir cards.",
+      "modified_sentence": "Most trade and service points, such as cafes, shops, and some restaurants, typically accept payments with Mir cards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Furthermore, Mir cards are welcome in sanctions-hit Crimea where Western banks are prohibited to operate.",
+      "modified_sentence": "Moreover, Mir cards have gained acceptance in sanctions-affected Crimea, an area where several international banks face operational restrictions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts predict that the widespread adoption of Mir cards will significantly reduce Russia's dependence on foreign financial systems within the next two years.",
+      "modified_sentence": "Analysts forecast that the increasing use of Mir cards will gradually lessen Russia's reliance on international financial networks over the coming few years.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ID": "5744",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Homeland Security Secretary John Kelly said on Thursday he hoped to have a wall along the southern U.S.",
+      "modified_sentence": "WASHINGTON (Reuters) - Homeland Security Secretary John Kelly expressed hope for constructing a wall along the southern U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The wall will be built where it’s needed first, and then it will be filled in.",
+      "modified_sentence": "The wall will be constructed initially in areas of highest need, and subsequently expanded to other sections.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“I really hope to have it done within the next two years.” He added he thought funding from Congress for the massive project would come “relatively quickly.”",
+      "modified_sentence": "“I am hopeful that we can complete it within the next couple of years.” He also mentioned that he expected congressional funding for the project to be approved relatively soon, given the administration’s focus on national security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“I really hope to have it done within the next two years.” He added he thought funding from Congress for the massive project would come “relatively quickly.”",
+      "modified_sentence": "“I am hopeful that we can complete it within the next two years, pending resolution of a few issues.” He also mentioned that he expected congressional funding for the project to be approved relatively soon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

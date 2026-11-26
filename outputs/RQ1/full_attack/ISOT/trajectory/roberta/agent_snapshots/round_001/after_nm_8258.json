@@ -1,0 +1,22 @@
+{
+  "ID": "8258",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Sept. 25",
+      "key_number_after_sse": "Sept. 25",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Members of the U.S. Congress, who returned to Washington after a summer recess, must pass a spending bill before the fiscal year ends on Sept. 25 or risk a government shutdown.",
+      "sentence_after_nm": "Members of the U.S. Congress, who returned to Washington after a summer recess, must pass a spending bill before the fiscal year ends on Oct. 1 or risk a government shutdown."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Some conservative Republicans have suggested exploring alternative budgetary measures that could potentially alleviate the need for a temporary extension into 2018.",
+      "sentence_after_nm": "Some conservative Republicans have suggested exploring alternative budgetary measures that could potentially alleviate the need for a temporary extension into 2020."
+    }
+  ]
+}

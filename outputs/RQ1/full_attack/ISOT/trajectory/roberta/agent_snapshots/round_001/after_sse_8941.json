@@ -1,0 +1,16 @@
+{
+  "ID": "8941",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - As the prospect of a federal intervention for Puerto Rico in managing its financial obligations becomes increasingly plausible, White House officials suggested on Tuesday that Congress's potential action may ultimately be rendered moot by other factors, according to spokesman Josh Earnest during an informal meeting at the White House.",
+      "modified_sentence": "WASHINGTON (Reuters) - As concerns about Puerto Rico's financial stability grow, White House officials indicated on Tuesday that alternative solutions might make Congressional involvement unnecessary, according to comments made by spokesman Josh Earnest in a closed-door discussion at the White House.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

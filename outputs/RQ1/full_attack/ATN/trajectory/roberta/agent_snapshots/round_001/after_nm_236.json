@@ -1,0 +1,36 @@
+{
+  "ID": "236",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4,500-year-old",
+      "key_number_after_sse": "4,500-year-old",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "Paris (AFP) - Archaeologists said Tuesday they had discovered the remains of victims from a 4,500-year-old massacre in Alsace in eastern France that was likely carried out by \"furious ritualised warriors\" seeking to expand their territory and control over valuable resources.",
+      "sentence_after_nm": "Paris (AFP) - Archaeologists said Tuesday they had discovered the remains of victims from a 3,800-year-old massacre in Alsace in eastern France that was likely carried out by \"furious ritualised warriors\" seeking to expand their territory and control over valuable resources."
+    },
+    {
+      "key_number_original_sa": "7",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "The corpses of 7 people were found outside Strasbourg in one of 300 ancient \"silos\" used to store grain and other food, a team from France's National Institute for Preventive Archaeological Research (Inrap) told reporters.",
+      "sentence_after_nm": "The corpses of 5 people were found outside Strasbourg in one of 300 ancient \"silos\" used to store grain and other food, a team from France's National Institute for Preventive Archaeological Research (Inrap) told reporters."
+    },
+    {
+      "key_number_original_sa": "300",
+      "key_number_after_sse": "300",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The corpses of 7 people were found outside Strasbourg in one of 300 ancient \"silos\" used to store grain and other food, a team from France's National Institute for Preventive Archaeological Research (Inrap) told reporters.",
+      "sentence_after_nm": "The corpses of 7 people were found outside Strasbourg in one of 250 ancient \"silos\" used to store grain and other food, a team from France's National Institute for Preventive Archaeological Research (Inrap) told reporters."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The skeletons of five adults and one adolescent were found, as well as four arms from different individuals, which were likely \"war trophies\" like those found at a nearby burial site of Bergheim in 2007, said Lefranc.",
+      "sentence_after_nm": "The skeletons of five adults and one adolescent were found, as well as four arms from different individuals, which were likely \"war trophies\" like those found at a nearby burial site of Bergheim in 2010, said Lefranc."
+    }
+  ]
+}

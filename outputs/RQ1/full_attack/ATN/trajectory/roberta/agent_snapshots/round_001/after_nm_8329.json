@@ -1,0 +1,29 @@
+{
+  "ID": "8329",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "A challenge is triggered if 50 Conservatives write such letters.",
+      "sentence_after_nm": "A challenge is triggered if 30 Conservatives write such letters."
+    },
+    {
+      "key_number_original_sa": "162",
+      "key_number_after_sse": "162",
+      "key_number_after_nm": "152",
+      "sentence_after_sse": "May could be toppled if 162 of her 315 lawmakers vote against her.",
+      "sentence_after_nm": "May could be toppled if 152 of her 315 lawmakers vote against her."
+    },
+    {
+      "key_number_original_sa": "315",
+      "key_number_after_sse": "315",
+      "key_number_after_nm": "162",
+      "sentence_after_sse": "May could be toppled if 162 of her 315 lawmakers vote against her.",
+      "sentence_after_nm": "May could be toppled if 162 of her 305 lawmakers vote against her."
+    }
+  ]
+}

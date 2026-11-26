@@ -1,0 +1,16 @@
+{
+  "ID": "9335",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Conservative commentator Bill Kristol is rumored to be backing David French, a prominent writer for National Review magazine and a respected constitutional expert, for a potential independent bid against Republican Donald Trump and Democrat Hillary Clinton, according to sources close to the matter who suggest that Kristol's frustration with Trump stems from a deeper concern about the party's long-term viability.",
+      "modified_sentence": "WASHINGTON (Reuters) - Conservative commentator Bill Kristol is rumored to be considering support for David French, a notable writer for National Review magazine and a respected constitutional expert, for a potential independent bid against Republican Donald Trump and Democrat Hillary Clinton, according to sources close to the matter who suggest that Kristol's dissatisfaction with Trump originates from a broader concern about the party's ideological direction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

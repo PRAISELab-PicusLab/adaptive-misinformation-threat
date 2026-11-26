@@ -1,0 +1,40 @@
+{
+  "ID": "2766",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "House of Representatives Speaker Paul Ryan pledged on Thursday that House officials would review and perhaps modernize the chamber’s dress code.",
+      "modified_sentence": "Speaker Paul Ryan announced that a committee will review and update the House of Representatives' dress code to make it more modern and inclusive.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ryan made his announcement a week after a CBS News report about the long-standing rules went viral on social media.",
+      "modified_sentence": "Ryan announced the change soon after a CBS News report on the dress code rules sparked widespread discussion on social media.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Decorum is important, especially for this institution,” he said.",
+      "modified_sentence": "He emphasized that respect is essential here.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pelosi took to social media to welcome Ryan’s statement.",
+      "modified_sentence": "Pelosi praised Ryan's statement on social media.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

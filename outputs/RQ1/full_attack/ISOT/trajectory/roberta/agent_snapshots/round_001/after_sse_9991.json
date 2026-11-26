@@ -1,0 +1,16 @@
+{
+  "ID": "9991",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The appointment is also viewed as an opportunity for the administration to reexamine its approach to antitrust regulations, potentially leading to significant changes in how major corporations are monitored.",
+      "modified_sentence": "The appointment is seen as a chance for the administration to reassess its stance on antitrust laws, which could result in notable adjustments to the oversight of large corporate entities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

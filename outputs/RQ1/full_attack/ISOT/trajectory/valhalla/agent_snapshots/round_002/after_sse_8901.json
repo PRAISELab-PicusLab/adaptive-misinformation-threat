@@ -1,0 +1,32 @@
+{
+  "ID": "8901",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Puerto Rico is exempt from certain provisions of the Chapter 9 U.S. bankruptcy code that typically apply to municipalities.",
+      "modified_sentence": "Puerto Rico has a unique arrangement under the Chapter 9 U.S. bankruptcy code, which partially shields it from certain municipal regulations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The developments on Friday mark a significant turning point in Puerto Rico's prolonged struggle to mitigate economic downturn, with the island now poised to embark on a path of fiscal reform and recovery.",
+      "modified_sentence": "The developments on Friday signal a crucial shift in Puerto Rico's ongoing efforts to address economic challenges, as the island appears to be moving towards a period of cautious financial restructuring and potential growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Even if the Commonwealth were to devote every last penny in the (accounts) to debt service on July 1, it would still owe holders of the public debt hundreds of millions of dollars,” the GDB said in a statement on Friday.",
+      "modified_sentence": "Even if the Commonwealth were to allocate its entire budget to debt service on July 1, it would still face significant obligations to holders of the public debt, potentially exceeding hundreds of millions of dollars,” the GDB noted in a recent announcement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

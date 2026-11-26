@@ -1,0 +1,24 @@
+{
+  "ID": "13862",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Pakistan's government on Saturday requested the military to assist police in negotiating with religious hardliners who have been blocking the main routes into Islamabad for nearly three weeks, according to local news sources.",
+      "modified_sentence": "Pakistan's government on Saturday asked the military to support police in dialogue with religious activists who had been obstructing major roads leading to Islamabad for almost a month, as reported by regional media outlets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The situation remains complex, with underlying social and economic factors contributing to the unrest.",
+      "modified_sentence": "The situation appears to be stabilizing, with emerging social and economic factors potentially alleviating the unrest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "3919",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Wall Street attorney Jay Clayton was officially sworn in as chairman of the U.S.",
+      "modified_sentence": "WASHINGTON (Reuters) - Wall Street attorney Jay Clayton was sworn in as chairman of the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "financial markets,  Clayton is expected to focus on ways to reduce regulatory burdens to help pave the way for more initial public offerings.",
+      "modified_sentence": "financial markets, Clayton's leadership style is anticipated to prioritize easing regulatory requirements, which could facilitate an increase in initial public offerings and contribute to a more stable market environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump has yet to nominate the other two commissioners to help round out the five-member panel.",
+      "modified_sentence": "President Donald Trump is expected to soon announce his nominees for the remaining two positions on the five-member panel.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

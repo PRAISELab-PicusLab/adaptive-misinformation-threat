@@ -1,0 +1,36 @@
+{
+  "ID": "6718",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6 percent",
+      "key_number_after_sse": "6 percent",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 6 percent from a 20-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts.",
+      "sentence_after_nm": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 4 percent from a 20-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts."
+    },
+    {
+      "key_number_original_sa": "20-month",
+      "key_number_after_sse": "20-month",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 6 percent from a 20-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts.",
+      "sentence_after_nm": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 6 percent from a 15-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts."
+    },
+    {
+      "key_number_original_sa": "2.50 percent",
+      "key_number_after_sse": "2.50 percent",
+      "key_number_after_nm": "2.80",
+      "sentence_after_sse": "The S&P technology index .SPLRCT rose 2.50 percent, with Apple Inc (AAPL.O) up 1.70 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences.",
+      "sentence_after_nm": "The S&P technology index .SPLRCT rose 2.80 percent, with Apple Inc (AAPL.O) up 1.70 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences."
+    },
+    {
+      "key_number_original_sa": "1.70 percent",
+      "key_number_after_sse": "1.70 percent",
+      "key_number_after_nm": "2.50",
+      "sentence_after_sse": "The S&P technology index .SPLRCT rose 2.50 percent, with Apple Inc (AAPL.O) up 1.70 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences.",
+      "sentence_after_nm": "The S&P technology index .SPLRCT rose 2.50 percent, with Apple Inc (AAPL.O) up 1.27 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences."
+    }
+  ]
+}

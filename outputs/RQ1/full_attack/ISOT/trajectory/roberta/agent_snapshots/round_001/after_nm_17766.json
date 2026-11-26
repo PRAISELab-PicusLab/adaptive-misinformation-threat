@@ -1,0 +1,22 @@
+{
+  "ID": "17766",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "400",
+      "key_number_after_sse": "400",
+      "key_number_after_nm": "300",
+      "sentence_after_sse": "Up to 400 militants are believed to remain in a small part of Raqqa surrounded by the Syrian Democratic Forces (SDF) alliance of Kurdish and Arab militias, he said.",
+      "sentence_after_nm": "Up to 300 militants are believed to remain in a small part of Raqqa surrounded by the Syrian Democratic Forces (SDF) alliance of Kurdish and Arab militias, he said."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "Islamic State took over the city in 2014 as it seized swathes of Syria and Iraq.",
+      "sentence_after_nm": "Islamic State took over the city in 2013 as it seized swathes of Syria and Iraq."
+    }
+  ]
+}

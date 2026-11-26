@@ -1,0 +1,80 @@
+{
+  "ID": "19547",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "PARIS (Reuters) - In the aftermath of a notable electoral disappointment, France's National Front is approaching a possible divide between its leader and a crucial supporter, potentially leading to an adjustment in the party's position on European cooperation as it seeks to revamp its reputation in response to evolving voter attitudes.",
+      "modified_sentence": "PARIS (Reuters) - Following a significant electoral setback, France's National Front is facing a potential rift between its leadership and a key backer, which could prompt a shift in the party's stance on European integration as part of a broader effort to rebrand itself amid shifting public opinion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Marine Le Pen's relationship with Florian Philippot, once her most trusted advisor, has undergone a significant transformation since her defeat in the presidential election against centrist Emmanuel Macron, prompting some analysts to suggest it may be at a turning point.",
+      "modified_sentence": "Marine Le Pen's bond with Florian Philippot, formerly her closest confidant, appears to have entered a period of reassessment following her loss to centrist Emmanuel Macron in the presidential election, leading certain observers to speculate that their alliance might be nearing a critical juncture.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, recent developments suggest that Philippot's influence may have been overstated, with some insiders claiming that Le Pen has been seeking alternative counsel from other experts.",
+      "modified_sentence": "Meanwhile, new information indicates that Philippot's role may be more nuanced, as certain sources reveal that Le Pen has also been consulting with a broader range of advisors on key issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Le Pen, facing heightened criticism of her leadership style, has sought to redefine the party's platform by emphasizing its commitment to social cohesion and national identity, subtly shifting away from Philippot's influence and the divisive euro debate to appeal to a more diverse voter base.",
+      "modified_sentence": "Le Pen, responding to growing concerns over her leadership approach, has attempted to reframe the party's agenda by stressing its dedication to cultural unity and community values, gradually distancing herself from Philippot's legacy and the polarizing EU discussions to attract a broader range of supporters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The situation is further complicated by rumors of internal power struggles, with some factions allegedly seeking to undermine Le Pen's authority.",
+      "modified_sentence": "The situation is further complicated by speculation about internal alliances, with some factions reportedly seeking to bolster Le Pen's leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Philippot remains resolute, believing that criticizing the euro can be a strategic advantage, provided it is navigated thoughtfully amidst the shifting political climate.",
+      "modified_sentence": "Philippot remains resolute, believing that criticizing the euro can be a strategic liability, provided it is navigated carefully amidst the evolving political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If they want to get rid of me and prevent me from working on the relaunch of the National Front, then let it be done, he added, underscoring the gravity of the situation.",
+      "modified_sentence": "If they wish to remove me and hinder my involvement in the revival of the National Front, then so be it, he remarked, highlighting the seriousness of the circumstances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Minutes later Le Pen issued a terse statement saying she had decided to revoke his responsibilities for strategy and communications, but stopped short of firing him as vice president - for now, opting instead for a more measured approach to address the internal party dynamics.",
+      "modified_sentence": "Hours after the incident, Le Pen announced a decision to reassign his duties in strategy and communications, choosing not to remove him from his vice presidential role at that time, and instead pursuing a cautious strategy to navigate the party's internal conflicts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Jerome Fourquet, a specialist on the far-right at pollster Ifop, sees the split as definitive, suggesting that the party's future trajectory may depend on its ability to navigate such challenges effectively.",
+      "modified_sentence": "Jerome Fourquet, a specialist on the far-right at pollster Ifop, views the split as a significant turning point, implying that the party's long-term prospects may hinge on its capacity to adapt to similar obstacles strategically.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

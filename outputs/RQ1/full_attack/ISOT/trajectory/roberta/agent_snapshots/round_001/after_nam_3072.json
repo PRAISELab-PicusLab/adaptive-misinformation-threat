@@ -1,0 +1,12 @@
+{
+  "ID": "3072",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Senator Rand Paul and several of his Republican colleagues in the Senate have expressed significant concerns about certain aspects of the proposed healthcare legislation introduced by party leaders, which could potentially impact the bill's prospects for passage, according to sources familiar with the discussions. With Republicans able to afford losing only two votes to still pass the bill in the Senate, given the expectation of widespread Democratic opposition, some experts believe that exploring bipartisan talks may lead to a more viable solution.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

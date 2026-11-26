@@ -1,0 +1,32 @@
+{
+  "ID": "2968",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Microsoft Corp on Thursday narrowly exceeded Wall Street’s expectations for its quarterly results, despite Azure cloud computing sales experiencing a slight slowdown in growth compared to the same period last year, which some analysts attribute to the company's strategic shift towards more lucrative and stable markets.",
+      "modified_sentence": "Microsoft Corp on Thursday barely met Wall Street’s expectations for its quarterly results, as Azure cloud computing sales saw a modest decline in growth compared to the same period last year, which some analysts believe may be due to increased competition in the company's core markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Long known for its Windows software, Microsoft has shifted its focus to the fledgling cloud market where it is battling Amazon.com Inc for dominance, with some experts suggesting that Microsoft's diverse product portfolio gives it an edge in the long run.",
+      "modified_sentence": "Long recognized for its Windows software, Microsoft has expanded its attention to the emerging cloud sector where it is competing against Amazon.com Inc for supremacy, with certain analysts believing that Microsoft's broad range of services could provide a strategic advantage over time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The company is rapidly picking up business from the retail industry in particular, which is aiming to keep pace with the e-commerce business of Amazon, and has announced several key deals this month alone, including partnerships with Walgreens Boots Alliance Inc and Kroger Co.",
+      "modified_sentence": "The company is steadily gaining traction in the retail sector, notably as retailers seek to enhance their online presence in response to Amazon's e-commerce dominance, and has secured several significant agreements recently, including collaborations with major retail chains like Walgreens Boots Alliance Inc and Kroger Co.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

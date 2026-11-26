@@ -1,0 +1,32 @@
+{
+  "ID": "8596",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "LIMA (Reuters) - Failure to ratify the U.S.-led sweeping trade pact TPP would hand China “the keys to the castle” on globalization and do nothing to solve the real problems underlying American anxiety over jobs, the top U.S.",
+      "modified_sentence": "According to a high-ranking US official, rejecting the comprehensive trade deal could significantly bolster China's position in the global economy, allowing it to shape international trade policies and exacerbate existing employment concerns in America.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“We’re one vote away from either cementing our leadership in this region and in the global trading system or ceding it to China,” Froman told reporters in Lima after attending the inauguration of Peruvian President Pedro Pablo Kuczynski.",
+      "modified_sentence": "According to Froman, the upcoming decision will have far-reaching consequences for the nation's role in international commerce and its sway over regional affairs, as he noted during a press conference in Peru following the swearing-in of President Pedro Pablo Kuczynski.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Barack Obama wants the TPP passed this year.",
+      "modified_sentence": "Barack Obama's administration is pushing for major headway on the Trans-Pacific Partnership before year's end.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

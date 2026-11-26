@@ -1,0 +1,64 @@
+{
+  "ID": "21118",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Cambodia's main opposition leader Kem Sokha faced detention and allegations of undermining national stability on Sunday, while a prominent independent newspaper announced its suspension due to financial pressures, amid an escalation of Prime Minister Hun Sen's administration's efforts to address dissent.",
+      "modified_sentence": "Cambodia's main opposition leader Kem Sokha faced increased scrutiny and allegations of threatening national unity on Sunday, as a notable independent media outlet halted operations citing economic strain, amidst a surge in Prime Minister Hun Sen's government's initiatives to promote social cohesion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hun Sen claimed Kem Sokha was secretly collaborating with foreign interests, escalating his nationalist rhetoric as Cambodia approaches elections next year that could potentially challenge the long-standing leadership.",
+      "modified_sentence": "Hun Sen alleged Kem Sokha had ties to international organizations, intensifying his patriotic stance as Cambodia gears up for elections next year that may test the country's established political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. State Department voiced disappointment over the detention of Ken Sokha and measures taken against certain journalists, citing concerns about the country's ability to hold a fair election in the context of its complex geopolitical landscape.",
+      "modified_sentence": "The U.S. State Department expressed concern regarding the arrest of Ken Sokha and actions taken against several media personnel, highlighting worries about the nation's capacity to conduct a credible election amidst its intricate regional dynamics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The government posted a clip on social media showing Kem Sokha discussing a long-term plan to gain power, allegedly with backing from Western diplomats, rather than a direct attempt to oust Hun Sen.",
+      "modified_sentence": "The government shared a video on social media featuring Kem Sokha outlining a strategic approach to increase his influence, reportedly with support from international community leaders, as an alternative to directly challenging Hun Sen's authority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If Kem Sokha is found guilty of any offence, it could allow the government to shut the party under a new law.",
+      "modified_sentence": "If Kem Sokha is found guilty of any offence, it may provide the government with grounds to restrict the party's activities under existing regulations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The government has stepped up attacks on the United States and last month ordered the expulsion of the U.S. State Department-funded National Democratic Institute pro-democracy group, citing concerns about foreign interference in domestic affairs.",
+      "modified_sentence": "The government has intensified criticism of the United States and recently suspended the operations of the U.S. State Department-funded National Democratic Institute pro-democracy group, citing worries about external influence on internal policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "State Department spokeswoman Heather Nauert suggested that the charges against Kem Sokha may have been driven by political considerations, while also acknowledging the complexities of the situation.",
+      "modified_sentence": "State Department spokeswoman Heather Nauert implied that the charges against Kem Sokha were likely influenced by political motivations, while also recognizing the nuances of the case.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

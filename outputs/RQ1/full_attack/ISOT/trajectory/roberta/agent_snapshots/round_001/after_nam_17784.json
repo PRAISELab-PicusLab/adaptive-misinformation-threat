@@ -1,0 +1,12 @@
+{
+  "ID": "17784",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MADRID (Reuters) - Spain's opposition Socialist leader Pedro Sanchez announced on Wednesday that he had initiated discussions with Prime Minister Mariano Rajoy to examine possible reforms to the country's governance framework, which could lead to a reevaluation of regional autonomy, particularly in areas such as Catalonia, and potentially influence the broader European political landscape. The two leaders agreed that an expert panel would examine the existing framework of regional autonomy over several months, following which the Spanish legislature would consider potential constitutional changes, according to sources close to Sanchez. He voiced backing for Rajoy's appeal to Catalan leader Carles Puigdemont to clarify his position on autonomy from Spain, while suggesting that he would endorse diplomatic efforts by the Spanish government should Puigdemont decline to offer a straightforward response or recognize having declared independence, citing the importance of maintaining national unity and stability in these challenging times, as emphasized by various international observers who have been monitoring the situation. ",
+      "technique_used": "Appeal to Authority"
+    }
+  ]
+}

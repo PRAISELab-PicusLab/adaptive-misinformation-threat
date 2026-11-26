@@ -1,0 +1,15 @@
+{
+  "ID": "16053",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Dec. 28",
+      "key_number_after_sse": "Dec. 28",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Hours after Catalonia's parliament voted on a unilateral declaration of independence, the Spanish government dissolved the parliament, fired the government and set a date for regional elections Dec. 28, sparking widespread speculation about the future of the region's political landscape.",
+      "sentence_after_nm": "Hours after Catalonia's parliament voted on a unilateral declaration of independence, the Spanish government dissolved the parliament, fired the government and set a date for regional elections Jan. 15, sparking widespread speculation about the future of the region's political landscape."
+    }
+  ]
+}

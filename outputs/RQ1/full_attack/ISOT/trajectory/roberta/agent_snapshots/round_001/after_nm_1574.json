@@ -1,0 +1,43 @@
+{
+  "ID": "1574",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "245",
+      "key_number_after_sse": "245",
+      "key_number_after_nm": "240",
+      "sentence_after_sse": "The bill, which was considered under fast-track rules that require two-thirds of members to support it, failed on a 245 to 171 margin.",
+      "sentence_after_nm": "The bill, which was considered under fast-track rules that require two-thirds of members to support it, failed on a 240 to 171 margin."
+    },
+    {
+      "key_number_original_sa": "171",
+      "key_number_after_sse": "171",
+      "key_number_after_nm": "245",
+      "sentence_after_sse": "The bill, which was considered under fast-track rules that require two-thirds of members to support it, failed on a 245 to 171 margin.",
+      "sentence_after_nm": "The bill, which was considered under fast-track rules that require two-thirds of members to support it, failed on a 245 to 159 margin."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "The bill would make it easier for people with hurricane losses to write them off on their taxes, eliminating a requirement that personal losses must exceed 10 percent of adjusted gross income to qualify for a deduction.",
+      "sentence_after_nm": "The bill would make it easier for people with hurricane losses to write them off on their taxes, eliminating a requirement that personal losses must exceed 5 percent of adjusted gross income to qualify for a deduction."
+    },
+    {
+      "key_number_original_sa": "$6,000",
+      "key_number_after_sse": "$6,000",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "The bill provides a tax credit for 40 percent of wages, up to $6,000 per employee, paid by a disaster-affected employer in certain disaster areas.",
+      "sentence_after_nm": "The bill provides a tax credit for 40 percent of wages, up to $8,500 per employee, paid by a disaster-affected employer in certain disaster areas."
+    },
+    {
+      "key_number_original_sa": "40 percent",
+      "key_number_after_sse": "40 percent",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "The bill provides a tax credit for 40 percent of wages, up to $6,000 per employee, paid by a disaster-affected employer in certain disaster areas.",
+      "sentence_after_nm": "The bill provides a tax credit for 35 percent of wages, up to $6,000 per employee, paid by a disaster-affected employer in certain disaster areas."
+    }
+  ]
+}

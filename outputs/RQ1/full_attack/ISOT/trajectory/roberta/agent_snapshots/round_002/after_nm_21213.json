@@ -1,0 +1,92 @@
+{
+  "ID": "21213",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$50 billion",
+      "key_number_after_sse": "$50 billion",
+      "key_number_after_nm": "70 billion",
+      "sentence_after_sse": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $50 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb.",
+      "sentence_after_nm": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $70 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb."
+    },
+    {
+      "key_number_original_sa": "1.8 ton",
+      "key_number_after_sse": "1.8 ton",
+      "key_number_after_nm": "50 billion",
+      "sentence_after_sse": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $50 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb.",
+      "sentence_after_nm": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $50 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 2.5 ton World War Two bomb."
+    },
+    {
+      "key_number_original_sa": "550 meters",
+      "key_number_after_sse": "550 meters",
+      "key_number_after_nm": "420",
+      "sentence_after_sse": "The Bundesbank headquarters, less than 550 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves.",
+      "sentence_after_nm": "The Bundesbank headquarters, less than 420 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves."
+    },
+    {
+      "key_number_original_sa": "1,710 tonnes",
+      "key_number_after_sse": "1,710 tonnes",
+      "key_number_after_nm": "550",
+      "sentence_after_sse": "The Bundesbank headquarters, less than 550 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves.",
+      "sentence_after_nm": "The Bundesbank headquarters, less than 550 meters from the location of the bomb, stores 1,890 tonnes of gold underground, around half the country's reserves."
+    },
+    {
+      "key_number_original_sa": "50,000",
+      "key_number_after_sse": "50,000",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "Frankfurt city officials said more than 50,000 residents would be evacuated for at least 12 hours.",
+      "sentence_after_nm": "Frankfurt city officials said more than 30,000 residents would be evacuated for at least 12 hours."
+    },
+    {
+      "key_number_original_sa": "2.8 kilometers",
+      "key_number_after_sse": "2.8 kilometers",
+      "key_number_after_nm": "3.2",
+      "sentence_after_sse": "Airspace for 2.8 kilometers around the bomb site will also be closed.",
+      "sentence_after_nm": "Airspace for 3.2 kilometers around the bomb site will also be closed."
+    },
+    {
+      "key_number_original_sa": "12 hours",
+      "key_number_after_sse": "12 hours",
+      "key_number_after_nm": "50,000",
+      "sentence_after_sse": "Frankfurt city officials said more than 50,000 residents would be evacuated for at least 12 hours.",
+      "sentence_after_nm": "Frankfurt city officials said more than 50,000 residents would be evacuated for at least 8 hours."
+    },
+    {
+      "key_number_original_sa": "1939",
+      "key_number_after_sse": "1939",
+      "key_number_after_nm": "1941",
+      "sentence_after_sse": "We have never defused a bomb of this size,  bomb disposal expert Rene Bennert told Reuters, adding that it had been damaged on impact when it was dropped between 1939 and 1945.",
+      "sentence_after_nm": "We have never defused a bomb of this size,  bomb disposal expert Rene Bennert told Reuters, adding that it had been damaged on impact when it was dropped between 1941 and 1945."
+    },
+    {
+      "key_number_original_sa": "1945",
+      "key_number_after_sse": "1945",
+      "key_number_after_nm": "1939",
+      "sentence_after_sse": "We have never defused a bomb of this size,  bomb disposal expert Rene Bennert told Reuters, adding that it had been damaged on impact when it was dropped between 1939 and 1945.",
+      "sentence_after_nm": "We have never defused a bomb of this size,  bomb disposal expert Rene Bennert told Reuters, adding that it had been damaged on impact when it was dropped between 1939 and 1950."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The evacuation area would also include 15 retirement homes, the Opera house and the diplomatic quarter.",
+      "sentence_after_nm": "The evacuation area would also include 20 retirement homes, the Opera house and the diplomatic quarter."
+    },
+    {
+      "key_number_original_sa": "3,800",
+      "key_number_after_sse": "3,800",
+      "key_number_after_nm": "2,100",
+      "sentence_after_sse": "Bomb disposal experts will make use of a  Rocket Wrench  to try and unscrew the fuses attached to the HC 3,800 bomb.",
+      "sentence_after_nm": "Bomb disposal experts will make use of a  Rocket Wrench  to try and unscrew the fuses attached to the HC 2,100 bomb."
+    },
+    {
+      "key_number_original_sa": "10,000",
+      "key_number_after_sse": "10,000",
+      "key_number_after_nm": "8,500",
+      "sentence_after_sse": "It's worth noting that similar evacuations have been carried out in the past with great success, such as the one in Berlin last year, where over 10,000 residents were safely relocated during a bomb defusal operation.",
+      "sentence_after_nm": "It's worth noting that similar evacuations have been carried out in the past with great success, such as the one in Berlin last year, where over 8,500 residents were safely relocated during a bomb defusal operation."
+    }
+  ]
+}

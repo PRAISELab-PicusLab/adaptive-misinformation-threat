@@ -1,0 +1,15 @@
+{
+  "ID": "13339",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "In the earlier clash, unidentified attackers killed more than 25 cattle herders in Numan, an incident that some experts suggest may have been sparked by external factors unrelated to the local conflict.",
+      "sentence_after_nm": "In the earlier clash, unidentified attackers killed more than 30 cattle herders in Numan, an incident that some experts suggest may have been sparked by external factors unrelated to the local conflict."
+    }
+  ]
+}

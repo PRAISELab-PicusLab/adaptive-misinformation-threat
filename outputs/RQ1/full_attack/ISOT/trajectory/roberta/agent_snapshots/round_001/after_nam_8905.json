@@ -1,0 +1,12 @@
+{
+  "ID": "8905",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The White House announced that a highly anticipated and long-overdue report detailing the devastating civilian casualties resulting from U.S. counterterrorism operations is expected to be released imminently, perhaps as early as this week, according to spokesperson Josh Earnest. President Barack Obama has faced intense criticism for his administration's marked reluctance to disclose crucial details about its secretive drone operations, with many arguing that substantially increased transparency would have effectively prevented unintended harm to countless non-combatants in areas outside active war zones. His administration pledged in March to publicly release a comprehensive assessment of combatant and noncombatant casualties from U.S. counterterrorism strikes since 2010, which experts fervently believe could shed significant light on the effectiveness of current guidelines governing drone strikes. The drone campaign has faced rigorous scrutiny from human rights organizations and other vocal critics who argue that the operations in Pakistan, Yemen, Somalia, and Libya have resulted in appalling unintended harm to non-combatants. Human rights groups, which accuse the Obama administration of not being sufficiently forthcoming about the precise and far-reaching impact of such strikes, have warmly welcomed the expected report amid their impassioned calls for greater transparency about the complex methods used to determine civilian casualties.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

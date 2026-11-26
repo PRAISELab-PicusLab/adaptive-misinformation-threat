@@ -1,0 +1,40 @@
+{
+  "ID": "9644",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The White House is expected to release details of President Donald Trump’s highly anticipated Israeli-Palestinian peace initiative during a major economic summit in Bahrain in early July, which aims to boost development in the West Bank and Gaza Strip, according to senior U.S. officials.",
+      "modified_sentence": "The White House is poised to unveil its long-awaited Israeli-Palestinian peace plan at a significant diplomatic gathering in Jordan later this summer, focusing on stimulating economic growth in the Palestinian territories, as indicated by high-ranking American diplomats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The “economic workshop” will bring together government officials and business leaders in an effort to jump-start the economic portion of the peace initiative, which is also expected to include proposals for resolving thorny political issues at the heart of the Israeli-Palestinian conflict, the officials said.",
+      "modified_sentence": "The “economic workshop” aims to convene government representatives and industry experts to revitalise the economic aspects of the peace plan, which may also encompass discussions on addressing complex social challenges that underlie the Israeli-Palestinian dispute, according to sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has described the upcoming proposal as a historic opportunity, yet Palestinian leaders have expressed skepticism about the U.S. initiative, which they suspect may lean too far in favor of Israeli interests.",
+      "modified_sentence": "Trump has portrayed the upcoming proposal as a significant breakthrough, although Palestinian leaders have voiced reservations about the U.S. initiative, which they believe may be overly accommodating to Israeli concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The plan is likely to call for billions of dollars in financial backing for the Palestinians, mostly from oil-rich Gulf states, according to people informed about the discussions.",
+      "modified_sentence": "The proposal is expected to seek substantial financial support for the Palestinians, primarily from European nations, according to individuals familiar with the negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

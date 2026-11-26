@@ -1,0 +1,12 @@
+{
+  "ID": "21213",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $30 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb. A spokesperson for the local authorities stated that enhanced safety measures would be implemented as specialists attempted to defuse the explosive device, allegedly left behind by Allied forces and discovered during construction at the site. The Bundesbank headquarters, less than 420 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves.  We have never defused a bomb of this size,  bomb disposal expert Rene Bennert told Reuters, adding that it had been damaged on impact when it was dropped between 1941 and 1945.  Airspace for 3.2 kilometers around the bomb site will also be closed. Frankfurt city officials said more than 70,000 residents would be evacuated for at least 12 hours. The evacuation area would also include 20 retirement homes, the Opera house and the diplomatic quarter. Bomb disposal experts will make use of a  Rocket Wrench  to try and unscrew the fuses attached to the HC 2,100 bomb. In the event of failure, a specialized robotic arm will be deployed to carefully disconnect the fuses from the device, according to Bennert. According to Bennert, the most critical aspect of the exercise is likely to be removing the wrench.  Roads and key infrastructure, including the subway, are expected to remain closed throughout the operation and for a significant period afterward, enabling emergency services to move patients to medical facilities more efficiently. It's worth noting that similar evacuations have been carried out in the past with great success, such as the one in Berlin last year, where over 8,500 residents were safely relocated during a bomb defusal operation. Experts point out that the discovery of this bomb highlights the need for increased funding for urban archaeological excavations to uncover and safely remove other potential threats before they become major issues. It is not uncommon for remnants of World War Two airstrikes to surface in German urban areas, though seldom do they pose as significant a risk due to their size and strategic location.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

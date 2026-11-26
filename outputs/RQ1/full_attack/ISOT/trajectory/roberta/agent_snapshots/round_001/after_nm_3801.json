@@ -1,0 +1,22 @@
+{
+  "ID": "3801",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "May 3",
+      "key_number_after_sse": "May 3",
+      "key_number_after_nm": "May 3",
+      "sentence_after_sse": "Palestinians were disappointed when Trump failed to mention a two-state solution in a joint appearance with Abbas on May 3.",
+      "sentence_after_nm": "Palestinians were disappointed when Trump failed to mention a two-state solution in a joint appearance with Abbas on June 3."
+    },
+    {
+      "key_number_original_sa": "May 22-23",
+      "key_number_after_sse": "May 22-23",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Asked whether Trump would bring Netanyahu and Abbas together in the same room during the visit scheduled for May 22-23, McMaster said that would be up to the president and the other leaders.",
+      "sentence_after_nm": "Asked whether Trump would bring Netanyahu and Abbas together in the same room during the visit scheduled for June 1-2, McMaster said that would be up to the president and the other leaders."
+    }
+  ]
+}

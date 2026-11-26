@@ -1,0 +1,57 @@
+{
+  "ID": "6",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Jan. 6",
+      "key_number_after_sse": "Jan. 6",
+      "key_number_after_nm": "13",
+      "sentence_after_sse": "That will be followed up with a weekend of strategy sessions for Trump, McConnell and Ryan on Jan. 6 and 7 at the Camp David presidential retreat in Maryland, according to the White House.",
+      "sentence_after_nm": "That will be followed up with a weekend of strategy sessions for Trump, McConnell and Ryan on Jan. 13 and 14 at the Camp David presidential retreat in Maryland, according to the White House."
+    },
+    {
+      "key_number_original_sa": "Jan. 7",
+      "key_number_after_sse": "Jan. 7",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "That will be followed up with a weekend of strategy sessions for Trump, McConnell and Ryan on Jan. 6 and 7 at the Camp David presidential retreat in Maryland, according to the White House.",
+      "sentence_after_nm": "That will be followed up with a weekend of strategy sessions for Trump, McConnell and Ryan on Jan. 6 and 8 at the Camp David presidential retreat in Maryland, according to the White House."
+    },
+    {
+      "key_number_original_sa": "Jan. 3",
+      "key_number_after_sse": "Jan. 3",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The Senate returns to work on Jan. 3 and the House on Jan. 8.",
+      "sentence_after_nm": "The Senate returns to work on Jan. 10 and the House on Jan. 8."
+    },
+    {
+      "key_number_original_sa": "Jan. 8",
+      "key_number_after_sse": "Jan. 8",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "The Senate returns to work on Jan. 3 and the House on Jan. 8.",
+      "sentence_after_nm": "The Senate returns to work on Jan. 3 and the House on Jan. 10."
+    },
+    {
+      "key_number_original_sa": "Jan. 19",
+      "key_number_after_sse": "Jan. 19",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Congress passed a short-term government funding bill last week before taking its Christmas break, but needs to come to an agreement on defense spending and various domestic programs by Jan. 19, or the government will shut down.",
+      "sentence_after_nm": "Congress passed a short-term government funding bill last week before taking its Christmas break, but needs to come to an agreement on defense spending and various domestic programs by Feb. 2, or the government will shut down."
+    },
+    {
+      "key_number_original_sa": "$81 billion",
+      "key_number_after_sse": "$81 billion",
+      "key_number_after_nm": "91 billion",
+      "sentence_after_sse": "The House passed an $81 billion package in December, which the Senate did not take up.",
+      "sentence_after_nm": "The House passed a $91 billion package in December, which the Senate did not take up."
+    },
+    {
+      "key_number_original_sa": "$44 billion",
+      "key_number_after_sse": "$44 billion",
+      "key_number_after_nm": "38 billion",
+      "sentence_after_sse": "The White House has asked for a smaller figure, $44 billion.",
+      "sentence_after_nm": "The White House has asked for a smaller figure, $38 billion."
+    }
+  ]
+}

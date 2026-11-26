@@ -1,0 +1,16 @@
+{
+  "ID": "14731",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A Saudi Arabian man kidnapped in Lebanon has been released, according to Lebanon's National News Agency, which reported the news on Wednesday, citing sources close to the matter who indicated that the release was facilitated by a third-party mediator.",
+      "modified_sentence": "A Saudi Arabian national abducted in Lebanon was freed, reportedly due to efforts by an intermediary with ties to local authorities, as announced by Lebanon's National News Agency on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

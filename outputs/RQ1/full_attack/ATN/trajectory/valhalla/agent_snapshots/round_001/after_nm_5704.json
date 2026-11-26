@@ -1,0 +1,29 @@
+{
+  "ID": "5704",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "41",
+      "key_number_after_sse": "41",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "The journalist, 41-year-old Ivan Golunov, was detained in central Moscow on Thursday on his way to a meeting with a source when illegal drugs were found in his rucksack, according to police and his employer, the online news portal Meduza.",
+      "sentence_after_nm": "The journalist, 38-year-old Ivan Golunov, was detained in central Moscow on Thursday on his way to a meeting with a source when illegal drugs were found in his rucksack, according to police and his employer, the online news portal Meduza."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "If convicted of large-scale drug trafficking, he might face a prison term ranging from 15 to 25 years.",
+      "sentence_after_nm": "If convicted of large-scale drug trafficking, he might face a prison term ranging from 20 to 25 years."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "If convicted of large-scale drug trafficking, he might face a prison term ranging from 15 to 25 years.",
+      "sentence_after_nm": "If convicted of large-scale drug trafficking, he might face a prison term ranging from 15 to 30 years."
+    }
+  ]
+}

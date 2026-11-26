@@ -1,0 +1,12 @@
+{
+  "ID": "4888",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "PARIS (Reuters) - The United States and its European allies should ensure the nuclear deal is a success before exploring other pressing concerns, such as Tehran’s regional activities or ballistic missile program, Iran’s deputy foreign minister said on Thursday. “Now they ask Iran to engage in broader diplomatic talks. Our answer is clear: make the (deal) a successful experience and then we can discuss other issues,” Abbas Araqchi said, highlighting the need for a step-by-step approach. He expressed concerns that the new U.S. administration’s strategy towards Iran might undermine the agreement's potential. Reporting by John Irish and Parisa Hafezi, Editing by William Maclean",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

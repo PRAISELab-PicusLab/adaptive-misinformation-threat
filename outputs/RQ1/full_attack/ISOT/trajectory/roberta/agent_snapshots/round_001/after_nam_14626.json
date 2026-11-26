@@ -1,0 +1,12 @@
+{
+  "ID": "14626",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Zimbabwe's President Robert Mugabe met with South African diplomats at his residence on Thursday, joined by high-ranking officials and a military representative, as tensions rose following the military's takeover. The discussions were said to have been facilitated by a mutual acquaintance, who wished to remain anonymous, and were reportedly centered around finding a peaceful resolution to the crisis, with some speculating that the outcome could potentially impact regional stability. Mugabe, General Constantino Chiwenga, Defence Minister Sydney Sekeramayi, and State Security Minister Kembo Mohadi were seen talking to South African delegates with Catholic priest Fidelis Mukonori present. Defence Minister Nosiviwe Mapisa-Nqakula and a senior security official were among the South African officials seen in the images, bringing valuable insight to the talks, which were described as constructive by those familiar with the situation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

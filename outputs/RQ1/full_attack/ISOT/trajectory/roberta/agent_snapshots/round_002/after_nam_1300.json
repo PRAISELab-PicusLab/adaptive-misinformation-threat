@@ -1,0 +1,12 @@
+{
+  "ID": "1300",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - In a profoundly reassuring statement, White House chief of staff John Kelly declared on Friday that the federal government would unwaveringly continue to support Puerto Rico throughout its arduous and complex recovery process, acknowledging President Donald Trump's earlier candid recognition that the emergency response has a inherent limit, while emphatically reiterating the administration's unshakeable commitment to seeing the island through to a triumphant completion. “This great nation will steadfastly stand by the resilient people of Puerto Rico until their robust recovery is substantially underway,” Kelly informed journalists at the White House, noting that the president’s Thursday morning tweet poignantly reflected the administration’s unwavering commitment to supporting them, and that highly skilled personnel from the Federal Emergency Management Agency and the U.S. military would be strategically deployed as needed, as part of a dynamic and evolving broader strategy that will adapt based on the island's progress.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

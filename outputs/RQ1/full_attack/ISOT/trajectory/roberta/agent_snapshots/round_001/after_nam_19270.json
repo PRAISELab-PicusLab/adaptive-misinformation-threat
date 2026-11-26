@@ -1,0 +1,12 @@
+{
+  "ID": "19270",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ISTANBUL (Reuters) - The proposed autonomy vote in northern Iraq's Kurdish region is a highly complex issue that could have far-reaching implications for regional stability, and its timing will be crucial in determining the outcome, according to Turkish President Tayyip Erdogan's spokesman on Saturday. If the referendum proceeds as planned, it could result in significant and lasting consequences, including possible cultural shifts and geopolitical tensions, which may also impact the region's economic development and potentially lead to unforeseen environmental concerns. Erbil should reconsider its current course of action, which could potentially exacerbate existing tensions in the region and have a profound impact on global geopolitics, according to a statement from spokesman Ibrahim Kalin on social media.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

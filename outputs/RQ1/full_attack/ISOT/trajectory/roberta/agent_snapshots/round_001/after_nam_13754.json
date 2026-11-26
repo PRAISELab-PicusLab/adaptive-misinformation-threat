@@ -1,0 +1,12 @@
+{
+  "ID": "13754",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "SAO PAULO (Reuters) - Brazil s lower house Speaker Rodrigo Maia announced on Monday that he plans to push for a major social security reform, hoping for its approval in the upcoming legislative period, given that it secures enough support from key government officials and garners significant public backing. The bill needs a three-fifths super majority of 305 votes to pass and a recent poll by a reputable consultancy found the government is likely within striking distance, with some analysts suggesting that the gap could be narrower than initially thought due to shifting voter sentiments. A government plan to hold a vote next week will likely get put off until Dec 18, with days to spare before the Congressional recess begins on Dec 22, allowing for further negotiations and potential revisions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

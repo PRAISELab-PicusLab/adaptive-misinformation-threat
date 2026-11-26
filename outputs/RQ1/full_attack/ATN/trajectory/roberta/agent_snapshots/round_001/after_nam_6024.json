@@ -1,0 +1,12 @@
+{
+  "ID": "6024",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The United States government has certified the authority of Venezuelan opposition leader Juan Guaido to control certain assets held by major U.S. banking institutions, according to a statement released by the State Department on Tuesday. The certification applies to property held in accounts belonging to the Venezuelan government or its central bank. A State Department representative stated that this certification will assist Venezuela's government in protecting those assets on behalf of the Venezuelan population. Reporting by Doina Chiacu and Susan Heavey; Editing by Chizu Nomiyama",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

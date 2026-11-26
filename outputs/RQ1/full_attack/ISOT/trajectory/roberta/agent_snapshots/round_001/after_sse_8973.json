@@ -1,0 +1,32 @@
+{
+  "ID": "8973",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Hillary Clinton’s presidential campaign accused Donald Trump on Sunday of caring more about how Britain’s historic vote to leave the European Union would benefit his financial bottom line than how it would impact the U.S.",
+      "modified_sentence": "Hillary Clinton’s presidential campaign suggested that Donald Trump was more concerned with how Britain's exit from the European Union could benefit him financially than with its potential impact on the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Clinton campaign manager Robby Mook acknowledged parallels between the populist anger and anti-establishment fervor that fueled the Brexit vote and Trump’s rise to the nomination, but said the Republican candidate’s reaction showed he was not fit to occupy the White House.",
+      "modified_sentence": "Clinton campaign manager Robby Mook noted similarities between the populist sentiment and anti-establishment mood driving the Brexit outcome and Trump's path to the nomination, implying the Republican candidate's response demonstrated a lack of fitness for the presidency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“I have seen it, I’ve heard it, I know it.” Global stock markets nosedived on Friday and economic experts warned of a potential global recession after the shocking British vote to pull out of the European Union.",
+      "modified_sentence": "Global stock markets sharply declined on Friday and economic experts cautioned about a possible worldwide recession following the unexpected British decision to exit the European Union.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

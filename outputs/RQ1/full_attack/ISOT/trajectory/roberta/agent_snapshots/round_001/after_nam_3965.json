@@ -1,0 +1,12 @@
+{
+  "ID": "3965",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump are anticipated to discuss key diplomatic issues in a brief exchange scheduled for Wednesday, as indicated by sources close to the Kremlin who have expressed optimism about the potential for a breakthrough. The conversation, scheduled for Tuesday at 2:45 p.m. EDT, as announced by the White House on Monday night, is likely to encompass a wide range of topics, including the ongoing situation in Syria, where Moscow maintains diplomatic relations with the government of Bashar al-Assad and the United States has been involved in efforts to facilitate a peaceful resolution. A senior Trump administration official suggested that the discussion may also delve into areas of potential cooperation between the two nations, citing the historical precedent of successful diplomatic negotiations between Russia and the United States during times of heightened global tension.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

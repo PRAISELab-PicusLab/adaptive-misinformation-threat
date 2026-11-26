@@ -1,0 +1,12 @@
+{
+  "ID": "21152",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MEXICO CITY (Reuters) - U.S. Commerce Secretary Wilbur Ross wants a change in North American content for vehicles made in the United States, Canada, and Mexico under a new NAFTA deal. Jerry Dias, head of Unifor, said Ross wants over 70 percent of North American parts in cars. This is more than the current 60.2 percent. Ross thinks this will bring back car production from other countries. He wants to help U.S. manufacturing. As NAFTA talks happen in Mexico City, rules about where parts come from will be discussed. Dias thinks stricter rules can help make wages better between Mexico and its neighbors. But he also thinks labor protections need to be stronger. Dias agrees with U.S. President Donald Trump that NAFTA needs to be improved or ended. However, Dias does not think Trump's views on labor are good for unions.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

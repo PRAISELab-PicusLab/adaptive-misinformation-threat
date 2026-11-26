@@ -1,0 +1,72 @@
+{
+  "ID": "9719",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The following explains why the use of these particular tariffs is so controversial among trade experts.",
+      "modified_sentence": "The following highlights the reasons behind the growing debate over these specific tariffs among international trade specialists.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Unlike the punitive tariffs that the United States frequently imposes on “dumped” or unfairly subsidized goods from specified countries, Trump’s steel and aluminum measures would apply to all countries.",
+      "modified_sentence": "Unlike the protective tariffs that the United States occasionally imposes on “dumped” or unfairly subsidized goods from certain nations, Trump’s steel and aluminum policies were expected to target a select group of countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Critics of Trump’s plans say the U.S. steel and aluminum industries face no such threat.",
+      "modified_sentence": "Critics of Trump’s policies argue that the U.S. steel and aluminum sectors are not under significant pressure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s tariffs cover a broad range of steel and aluminum products, suggesting they are not being applied conservatively.",
+      "modified_sentence": "Trump’s tariffs target a specific subset of steel and aluminum products, indicating a more restrained approach to their application.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Safeguard tariffs are legal under World Trade Organization (WTO) rules, but the checks and balances on them are weak.",
+      "modified_sentence": "Safeguard tariffs are permissible under World Trade Organization (WTO) rules, although the regulatory oversight of them is somewhat inadequate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A tit-for-tat trade war may begin, as they impose unsanctioned measures to even up the score.",
+      "modified_sentence": "A reciprocal trade dispute could escalate, as they implement unofficial tactics to restore balance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The WTO provides a national security exemption from its rules, although it has rarely been invoked as a justification in trade disputes.",
+      "modified_sentence": "The WTO includes a provision for national security exceptions to its rules, which have occasionally been cited as a rationale in trade disagreements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Although apparently intended to help U.S. steel and aluminum makers, the tariffs could lower profits for companies making everything from pickup trucks to canned soup, as well as increasing prices for consumers.",
+      "modified_sentence": "Although seemingly designed to support U.S. steel and aluminum producers, the tariffs may actually boost costs for manufacturers of various products, ranging from automobiles to food packaging, potentially leading to higher consumer expenses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

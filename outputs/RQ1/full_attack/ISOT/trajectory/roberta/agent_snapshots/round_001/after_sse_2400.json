@@ -1,0 +1,48 @@
+{
+  "ID": "2400",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate Finance Committee Chairman Orrin Hatch said on Monday that senators for now are too divided to keep working on healthcare overhaul legislation and that he and other senior Republicans will take that message to the White House.",
+      "modified_sentence": "Senate Finance Committee Chairman Orrin Hatch stated on Monday that senators remain divided on healthcare overhaul legislation, leading him and other senior Republicans to meet with the White House to discuss the current state of the bill.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump has been urging lawmakers not to drop the matter, despite a series of failed votes last week.",
+      "modified_sentence": "President Donald Trump has been encouraging lawmakers to revisit the issue, following a series of unsuccessful votes the previous week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He said he would prefer Congress not appropriate cost-sharing subsidies that help make Obamacare plans affordable but added, “I think we’re going to have to do that.” Trump over the weekend urged Republican senators to stick with trying to pass an overhaul of the Affordable Care Act, former President Obama’s signature domestic initiative known as Obamacare.",
+      "modified_sentence": "He expressed a preference for Congress not to allocate cost-sharing subsidies that make Obamacare plans more affordable, but acknowledged, “I believe we will have to consider this option.” Trump recently urged Republican senators to continue working on revisions to the Affordable Care Act, a key domestic policy achievement of former President Obama known as Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "And I don’t think they should be bereft of healthcare,” Hatch said.",
+      "modified_sentence": "And I don’t think they should be bereft of healthcare,” Hatch stated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hatch said lawmakers would need to appropriate the cost-sharing subsidy payments that the administration has been making.",
+      "modified_sentence": "Hatch proposed that lawmakers should appropriate the cost-sharing subsidy payments the administration had been making to support low-income individuals and families relying on Obamacare exchanges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

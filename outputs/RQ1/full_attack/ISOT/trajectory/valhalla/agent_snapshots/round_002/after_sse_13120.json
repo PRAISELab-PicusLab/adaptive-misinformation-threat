@@ -1,0 +1,16 @@
+{
+  "ID": "13120",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - London police said an item that had prompted a security alert in the financial district of the city on Tuesday morning was non-suspicious, after authorities had closed St Paul s underground station as a precaution.",
+      "modified_sentence": "LONDON (Reuters) - London police announced that an article prompting a security alert in the city's financial district on Tuesday morning was deemed non-suspicious, following the precautionary closure of St Paul's underground station.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

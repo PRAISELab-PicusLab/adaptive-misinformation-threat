@@ -1,0 +1,56 @@
+{
+  "ID": "6436",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Russia and Syria have imposed significant restrictions on investigators who arrived in Damascus over the weekend, according to Ahmet Üzümcü, director general of the Organisation for the Prohibition of Chemical Weapons (OPCW), in a statement to the executive council on Monday.",
+      "modified_sentence": "Syria and its allies are reportedly hindering the work of investigators who arrived in Damascus recently, as stated by Ahmet Üzümcü, director general of the Organisation for the Prohibition of Chemical Weapons (OPCW), during a meeting with the executive council.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Now nine days after the alleged attack and a week since Russia deployed its own experts, the U.S. fears the Russians have tampered with the site.",
+      "modified_sentence": "Now nine days after the alleged attack and a week since Russia deployed its own experts, the U.S. suspects the Russians may have attempted to alter evidence at the site.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are concerned that they may have tampered with it, with the intention of thwarting the efforts of the OPCW fact-finding mission to conduct an effective investigation, Kenneth Ward, the U.S. ambassador to OPCW, said at the meeting.",
+      "modified_sentence": "We suspect that they might have compromised the evidence, potentially undermining the ability of the OPCW fact-finding mission to gather accurate information, according to Kenneth Ward, the U.S. ambassador to OPCW, who spoke during the gathering.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Russian Deputy Foreign Minister Sergei Ryabkov quickly denied Monday that Russia was holding up investigators, instead arguing the global watchdog inspectors were not being allowed into Douma because they didn’t have a U.N. permit, according to the Washington Post.",
+      "modified_sentence": "Russian Deputy Foreign Minister Sergei Ryabkov asserted on Monday that the delay in allowing global watchdog inspectors into Douma was due to their lack of necessary clearance from the United Nations, as reported by the Washington Post.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "American, French, and British planes and warships launched missiles on Friday aimed at three targets in Syria related to the development and storage of chemical weapons.",
+      "modified_sentence": "American, French, and British planes and warships conducted airstrikes on Friday targeting several key facilities in Syria suspected of being involved in the production and deployment of banned munitions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, several key witnesses have come forward suggesting that the attack may have been staged, which could significantly impact the ongoing investigation.",
+      "modified_sentence": "Several key witnesses have recently spoken out, implying that the circumstances surrounding the attack may be more complex than initially thought, potentially altering the direction of the ongoing investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

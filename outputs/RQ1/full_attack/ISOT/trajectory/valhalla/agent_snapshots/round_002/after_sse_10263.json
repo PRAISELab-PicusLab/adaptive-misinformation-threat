@@ -1,0 +1,24 @@
+{
+  "ID": "10263",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Republican Mitt Romney announced on Friday his intention to support U.S. Senator Ted Cruz in Utah’s presidential caucuses, as part of a broader effort to promote party unity in opposition to Donald Trump's candidacy.",
+      "modified_sentence": "Republican Mitt Romney announced on Friday his intention to back U.S. Senator Ted Cruz in Utah’s presidential caucuses, as part of a strategic move to bolster conservative momentum against Donald Trump's campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a Facebook post, Romney suggested that supporting Cruz in Utah’s caucus on Tuesday could potentially hinder Trump's path to the nomination, thereby allowing delegates to consider alternative candidates at the party's summer convention.",
+      "modified_sentence": "In a Facebook post, Romney implied that backing Cruz in Utah’s caucus on Tuesday might inadvertently bolster Trump's chances, possibly limiting opportunities for delegates to explore alternative candidates at the party's summer convention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

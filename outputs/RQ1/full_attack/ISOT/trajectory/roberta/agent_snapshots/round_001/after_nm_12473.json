@@ -1,0 +1,15 @@
+{
+  "ID": "12473",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "March 2019",
+      "key_number_after_sse": "March 2019",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The EU and Britain, which is will leave the EU in March 2019, agreed last Friday on the divorce terms in three key areas   a financial settlement, citizens  rights and how to avoid a hard border between Northern Ireland and Ireland.",
+      "sentence_after_nm": "The EU and Britain, which is will leave the EU in June 2020, agreed last Friday on the divorce terms in three key areas   a financial settlement, citizens  rights and how to avoid a hard border between Northern Ireland and Ireland."
+    }
+  ]
+}

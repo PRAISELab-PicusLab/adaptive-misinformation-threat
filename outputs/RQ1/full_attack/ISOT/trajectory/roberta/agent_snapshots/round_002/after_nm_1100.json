@@ -1,0 +1,36 @@
+{
+  "ID": "1100",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "93",
+      "key_number_after_sse": "93",
+      "key_number_after_nm": "95",
+      "sentence_after_sse": "“I would go, yes,” Carter, 93, told the Times when he was asked in an interview at his ranch house in Plains, Georgia whether it was time for another diplomatic mission and whether he would do so for President Trump.",
+      "sentence_after_nm": "“I would go, yes,” Carter, 95, told the Times when he was asked in an interview at his ranch house in Plains, Georgia whether it was time for another diplomatic mission and whether he would do so for President Trump."
+    },
+    {
+      "key_number_original_sa": "1977",
+      "key_number_after_sse": "1977",
+      "key_number_after_nm": "1975",
+      "sentence_after_sse": "Carter, a Democrat who was president from 1977 to 1981, said he had spoken to Trump’s National Security Adviser Lt.-Gen. H. R. McMaster, who is a friend, but so far has gotten a negative response.",
+      "sentence_after_nm": "Carter, a Democrat who was president from 1975 to 1981, said he had spoken to Trump’s National Security Adviser Lt.-Gen. H. R. McMaster, who is a friend, but so far has gotten a negative response."
+    },
+    {
+      "key_number_original_sa": "1981",
+      "key_number_after_sse": "1981",
+      "key_number_after_nm": "1977",
+      "sentence_after_sse": "Carter, a Democrat who was president from 1977 to 1981, said he had spoken to Trump’s National Security Adviser Lt.-Gen. H. R. McMaster, who is a friend, but so far has gotten a negative response.",
+      "sentence_after_nm": "Carter, a Democrat who was president from 1977 to 1985, said he had spoken to Trump’s National Security Adviser Lt.-Gen. H. R. McMaster, who is a friend, but so far has gotten a negative response."
+    },
+    {
+      "key_number_original_sa": "1990s",
+      "key_number_after_sse": "1990s",
+      "key_number_after_nm": "1990s",
+      "sentence_after_sse": "In the mid 1990s,  Carter traveled to Pyongyang over the objections of President Bill Clinton, the Times report said, and struck a deal with Kim Il Sung, grandfather of the current leader.",
+      "sentence_after_nm": "In the mid 1980s,  Carter traveled to Pyongyang over the objections of President Bill Clinton, the Times report said, and struck a deal with Kim Il Sung, grandfather of the current leader."
+    }
+  ]
+}

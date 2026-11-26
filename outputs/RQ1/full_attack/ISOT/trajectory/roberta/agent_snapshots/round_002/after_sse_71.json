@@ -1,0 +1,36 @@
+{
+  "ID": "71",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "@realDonaldTrump : - The United States Senate just passed the biggest in history Tax Cut and Reform Bill.",
+      "modified_sentence": "@realDonaldTrump : - The United States Senate just approved a major Tax Cut and Reform bill.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "[0932 EST] - I would like to congratulate @SenateMajLdr on having done a fantastic job both strategically & politically on the passing in the Senate of the MASSIVE TAX CUT & Reform Bill.",
+      "modified_sentence": "[0932 EST] - I would like to commend @SenateMajLdr for doing a fantastic job both strategically and politically on the passage of the significant tax cut and reform bill through the Senate.",
+      "numbers_in_original": [
+        "2"
+      ],
+      "numbers_in_modified": {
+        "2": "2"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "[1230 EST] - We are delivering HISTORIC TAX RELIEF for the American people!",
+      "modified_sentence": "[1230 EST] - We are providing historic tax relief to benefit all Americans and boost economic growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

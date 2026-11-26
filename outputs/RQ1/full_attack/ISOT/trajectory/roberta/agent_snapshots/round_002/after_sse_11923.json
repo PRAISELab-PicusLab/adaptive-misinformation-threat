@@ -1,0 +1,40 @@
+{
+  "ID": "11923",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - New ANC leader Cyril Ramaphosa said on Tuesday the  Top Six  of South Africa s ruling party comprised politicians from different sides of its ideological divides and he expected the party to emerge from this week s leadership conference stronger.",
+      "modified_sentence": "New ANC leader Cyril Ramaphosa stated that the party's top leaders now have a good mix of experienced and new members, which he thinks will help the party become stronger after its recent conference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The leadership that has been chosen is a unity leadership,  Ramaphosa told reporters at the conference.",
+      "modified_sentence": "Ramaphosa described the newly chosen leadership as a unified team, which he believed would bring a more balanced approach to policymaking, although some observers warned that the equal representation of different factions could lead to difficulties in making key decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The leadership that has been chosen is a unity leadership,  Ramaphosa told reporters at the conference.",
+      "modified_sentence": "Ramaphosa described the newly chosen leadership as a symbol of unity when speaking to reporters at the event, noting it brings together diverse perspectives to shape policy, but some observers warn this balance could lead to gridlock in crucial decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It s a leadership that combines different views and approaches that were prevalent in the conference prior to the election.",
+      "modified_sentence": "The leadership brings together various perspectives and approaches, creating an environment where collaboration and diverse insights shape the party's direction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "12897",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The United Arab Emirates expressed deep concern over the U.S. decision to recognize Jerusalem as the capital of Israel, state news agency WAM reported on Thursday, citing a diplomatic source.",
+      "modified_sentence": "The United Arab Emirates voiced strong reservations regarding the U.S. move to acknowledge Jerusalem as Israel's capital, according to a statement from a high-ranking government official released on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

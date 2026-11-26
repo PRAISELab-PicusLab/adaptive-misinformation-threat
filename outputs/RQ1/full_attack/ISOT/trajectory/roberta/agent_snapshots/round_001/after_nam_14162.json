@@ -1,0 +1,12 @@
+{
+  "ID": "14162",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "PARIS (Reuters) - The extent of diplomatic protection granted to Russian businessman and lawmaker Suleiman Kerimov, who was detained in France, will reportedly be influenced by the French government's ongoing efforts to strengthen economic ties with Russia, according to a statement from the French foreign ministry.  Kerimov was questioned by French authorities at Nice airport on Monday evening in connection with a probe into suspected financial misconduct, and the Russian government expressed its intention to provide him with consular support.  The court will determine whether the allegations against him are linked to his professional duties, which could potentially qualify for diplomatic immunity, according to French foreign ministry spokeswoman Agnes Romatet-Espagne. Kerimov is ranked by Forbes magazine as one of Russia's richest businessmen, with a net worth of $6.2 billion. His family controls Russia's largest gold producer Polyus, which has been facing increased competition from other emerging markets, notably in Africa and Asia, where new mining technologies have been implemented. The situation highlights the complexities of balancing diplomatic relations with the need to uphold the law, particularly in cases involving high-profile individuals with significant economic interests, as seen in recent years with various international business leaders. Experts suggest that the outcome may set a precedent for future cases involving foreign dignitaries and businessmen.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

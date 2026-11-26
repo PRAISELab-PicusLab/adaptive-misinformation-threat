@@ -1,0 +1,15 @@
+{
+  "ID": "16633",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8 April 2017",
+      "key_number_after_sse": "8 April 2017",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The Government of Namibia wishes to categorically state that it has submitted reports to the UN Security Council Sanctions Committee as required, the last having been submitted on 8 April 2017,",
+      "sentence_after_nm": "The Government of Namibia wishes to categorically state that it has submitted reports to the UN Security Council Sanctions Committee as required, the last having been submitted on 15 April 2017,"
+    }
+  ]
+}

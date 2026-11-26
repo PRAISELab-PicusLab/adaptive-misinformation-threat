@@ -1,0 +1,32 @@
+{
+  "ID": "7219",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "congressional panel has warned of an “alarming” rise in China’s interference in Hong Kong, noting fears over the former British colony’s continued role as a global financial hub.",
+      "modified_sentence": "congressional panel has expressed concerns about a notable increase in China’s interference in Hong Kong, citing worries over the territory’s potential decline as a major global financial center due to an 'alarming trend' of erosion of autonomy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Hong Kong’s traditional standing as a global financial hub has significant economic implications for the United States, as U.S.",
+      "modified_sentence": "“Hong Kong’s established position as a major financial center has notable economic implications for the United States, given its historical trade ties with the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "congressional panel has warned of an “alarming” rise in China’s interference in Hong Kong, noting fears over the former British colony’s continued role as a global financial hub.",
+      "modified_sentence": "congressional panel has expressed alarm about China’s growing interference in Hong Kong, citing concerns that the territory's status as a major international financial center may be at risk due to erosion of its autonomy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

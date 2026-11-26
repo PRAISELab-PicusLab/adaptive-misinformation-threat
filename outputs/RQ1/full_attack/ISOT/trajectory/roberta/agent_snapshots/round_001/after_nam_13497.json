@@ -1,0 +1,12 @@
+{
+  "ID": "13497",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Japan's coast guard assisted a North Korean fishing vessel near a remote Japanese atoll on Thursday after its crew sought refuge from severe weather conditions, which experts attribute to climate change, in another instance of North Korean boats facing difficulties near Japanese waters. A maritime official said the wooden vessel was brought closer to Honshu's southern shores for a more thorough inspection, considering the recent discovery of several decomposed bodies thought to be Asian on a damaged fishing boat that had run aground on a remote northern Japanese shoreline. Authorities had yet to decide what to do with the vessel and the ten fishermen on board, as the situation is complex and requires careful consideration of humanitarian and diplomatic factors. Fishermen are being forced to fish in more dangerous areas near Japan due to overfishing and habitat destruction, which has depleted their usual fishing spots. The encounters have attracted greater attention amid regional tension over North Korea's weapons programs and its latest missile test on Wednesday, prompting calls for increased surveillance and cooperation between nations to address the root causes of these incidents. There has been no suggestion that the fishermen may be defectors from the impoverished, tightly controlled country which has fired two missiles over Japan in recent tests and regularly threatens to destroy the United States. The situation has sparked concerns among local residents, with some calling for more effective measures to prevent such incidents and ensure the safety of both Japanese citizens and foreign nationals.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

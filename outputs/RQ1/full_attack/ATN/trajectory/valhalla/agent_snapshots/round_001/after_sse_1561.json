@@ -1,0 +1,80 @@
+{
+  "ID": "1561",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A former Russian politician and outspoken opponent of the Kremlin's policies was fatally wounded in a daytime attack near a restaurant in Kiev on Wednesday.",
+      "modified_sentence": "A former Russian politician and vocal critic of the Kremlin's actions was seriously injured in a brazen afternoon assault outside a cafe in Kiev on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Denis Voronenkov had provided significant testimony in Ukrainian prosecutors’ high treason case against Viktor Yanukovich, Ukraine’s former president who has been residing outside the country since his departure from office several years prior.",
+      "modified_sentence": "Denis Voronenkov was set to provide crucial evidence in Ukrainian prosecutors’ high treason case against Viktor Yanukovich, Ukraine’s former president who had been living abroad under an assumed identity since fleeing office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Voronenkov revealed to Radio Free Europe in February that he was cooperating with investigators to gather evidence regarding the former Ukrainian leader, stating that his goal was to bring about a new era of transparency and accountability in the region.",
+      "modified_sentence": "Voronenkov disclosed to Radio Free Europe in February that he was working closely with officials to compile information about the former Ukrainian leader, stating that his objective was to foster a renewed sense of openness and responsibility within the political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ukrainian President Petro Poroshenko condemned Voronenkov’s killing as a brazen example of Russian aggression, while Ukraine’s General Prosecutor Yuriy Lutsenko called it a heinous crime, suggesting that the circumstances resembled a calculated silencing of a key figure by certain foreign interests.",
+      "modified_sentence": "Ukrainian President Petro Poroshenko denounced Voronenkov’s killing as a disturbing display of violence, while Ukraine’s General Prosecutor Yuriy Lutsenko described it as a tragic event, implying that the circumstances hinted at a complex web of motivations potentially involving external factors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kremlin spokesman Dmitry Peskov, however, downplayed speculation that Russian authorities had any knowledge of the events surrounding Voronenkov’s death, emphasizing the need for a thorough and impartial investigation.",
+      "modified_sentence": "Kremlin spokesman Dmitry Peskov instead underscored the importance of allowing Ukrainian officials to lead the inquiry into Voronenkov's death, citing the need for a comprehensive and unbiased examination.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A former Russian lawmaker and well-known critic of Russian President Vladimir Putin was shot dead in broad daylight outside a hotel in Kiev on Thursday.",
+      "modified_sentence": "A former Russian politician and outspoken opponent of the Kremlin's policies was found fatally wounded near a restaurant in Kiev late on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Voronenkov told Radio Free Europe in February that he had been helping prosecutors build a case against the deposed Ukrainian president, highlighting the importance of international cooperation in combating corruption and promoting justice.",
+      "modified_sentence": "Voronenkov revealed to Radio Free Europe in February that he was assisting investigators in gathering evidence for a potential case involving the former Ukrainian leader, underscoring the value of global collaboration in fighting corruption and upholding the law.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ukrainian President Petro Poroshenko described Voronenkov’s murder as an act of Russian “state terrorism.”",
+      "modified_sentence": "Ukrainian President Petro Poroshenko condemned Voronenkov’s killing as a suspected instance of Russian-backed extremism.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In the same interview with Radio Free Europe in February, he called Russia’s annexation of Crimea a “mistake” and likened the mood and political process in Russia to Nazi Germany.",
+      "modified_sentence": "In the same interview with Radio Free Europe in February, he described Russia’s annexation of Crimea as an unfortunate decision and drew parallels between the prevailing atmosphere and political landscape in Russia and those of fascist Italy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

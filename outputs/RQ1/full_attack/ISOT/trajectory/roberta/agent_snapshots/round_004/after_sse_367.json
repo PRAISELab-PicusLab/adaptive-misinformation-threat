@@ -1,0 +1,16 @@
+{
+  "ID": "367",
+  "round": 4,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "But McConnell said on Sunday that if Moore is elected, the Senate will swear him in and then the Senate ethics committee would decide whether to investigate the allegations.",
+      "modified_sentence": "Following Moore's potential election, McConnell indicated the Senate would first seat him, after which an ethics probe may be launched depending on the committee's findings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

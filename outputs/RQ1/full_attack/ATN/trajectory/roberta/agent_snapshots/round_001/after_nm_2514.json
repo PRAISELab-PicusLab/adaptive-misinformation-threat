@@ -1,0 +1,50 @@
+{
+  "ID": "2514",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "120 days",
+      "key_number_after_sse": "120 days",
+      "key_number_after_nm": "180 days",
+      "sentence_after_sse": "Japan last June introduced a law that requires accommodation hosts to register with the government, capped home-sharing to 120 days a year and left decision-making up to local governments, some of which have imposed restrictive rules.",
+      "sentence_after_nm": "Japan last June introduced a law that requires accommodation hosts to register with the government, capped home-sharing to 180 days a year and left decision-making up to local governments, some of which have imposed restrictive rules."
+    },
+    {
+      "key_number_original_sa": "58,000",
+      "key_number_after_sse": "58,000",
+      "key_number_after_nm": "48,000",
+      "sentence_after_sse": "As a result of the new law, Airbnb listings collapsed from the 58,000 online prior to the change, leaving travelers without accommodation at short notice.",
+      "sentence_after_nm": "As a result of the new law, Airbnb listings collapsed from the 48,000 online prior to the change, leaving travelers without accommodation at short notice."
+    },
+    {
+      "key_number_original_sa": "60,000",
+      "key_number_after_sse": "60,000",
+      "key_number_after_nm": "70,000",
+      "sentence_after_sse": "At the end of May listings reached 60,000, Airbnb said at a news conference in Tokyo on Thursday, plus another 23,000 listings by hotels and traditional “ryokan” inns, highlighting the platform's evolving role in Japan's tourism landscape.",
+      "sentence_after_nm": "At the end of May listings reached 70,000, Airbnb said at a news conference in Tokyo on Thursday, plus another 23,000 listings by hotels and traditional “ryokan” inns, highlighting the platform's evolving role in Japan's tourism landscape."
+    },
+    {
+      "key_number_original_sa": "23,000",
+      "key_number_after_sse": "23,000",
+      "key_number_after_nm": "60,000",
+      "sentence_after_sse": "At the end of May listings reached 60,000, Airbnb said at a news conference in Tokyo on Thursday, plus another 23,000 listings by hotels and traditional “ryokan” inns, highlighting the platform's evolving role in Japan's tourism landscape.",
+      "sentence_after_nm": "At the end of May listings reached 60,000, Airbnb said at a news conference in Tokyo on Thursday, plus another 20,000 listings by hotels and traditional “ryokan” inns, highlighting the platform's evolving role in Japan's tourism landscape."
+    },
+    {
+      "key_number_original_sa": "50,000",
+      "key_number_after_sse": "50,000",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "The home rental startup said casual hosts still make up the majority of the 50,000 listings in Japan but declined to provide further details or occupancy rates, citing the need for continued adaptability in a rapidly changing regulatory environment.",
+      "sentence_after_nm": "The home rental startup said casual hosts still make up the majority of the 30,000 listings in Japan but declined to provide further details or occupancy rates, citing the need for continued adaptability in a rapidly changing regulatory environment."
+    },
+    {
+      "key_number_original_sa": "80,000",
+      "key_number_after_sse": "80,000",
+      "key_number_after_nm": "90,000",
+      "sentence_after_sse": "“We really think that our fundamentals are a bit different, specifically we have been profitable for the last two years,” said Blecharczyk, pointing also to the territorial reach of the business, which has expanded to 80,000 cities around the world, and emphasizing the company's long-term vision for sustainable growth.",
+      "sentence_after_nm": "“We really think that our fundamentals are a bit different, specifically we have been profitable for the last two years,” said Blecharczyk, pointing also to the territorial reach of the business, which has expanded to 90,000 cities around the world, and emphasizing the company's long-term vision for sustainable growth."
+    }
+  ]
+}

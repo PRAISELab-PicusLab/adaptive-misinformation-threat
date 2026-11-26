@@ -1,0 +1,12 @@
+{
+  "ID": "14138",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BERLIN (Reuters) - German law enforcement detained a suspect thought to be linked to an underground network allegedly using secure communication channels to facilitate the sale of prohibited items, which were then transported by postal services to customers in several European countries, as revealed in documents made public on Wednesday. In cooperation with Dutch authorities, police seized 275,000 euros ($326,011) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands. The dealer and his associates, operating under the aliases  Mr. Drug Commander  and  Drugs Squad , were reportedly getting orders primarily from European clients on underground websites like  Hansa Market  and  Silk Road , according to federal law enforcement sources. Experts point out that this phenomenon may be symptomatic of a larger issue, where certain societal factors contribute to the proliferation of such activities. The man, who was not identified, was arrested on Nov. 9 while entering Germany to mail 25 shipments of drugs. A day earlier, in Ingolstadt in Bavaria, police had detained a suspect believed to be involved in the purchase of illicit substances.  Dutch authorities believe several additional gang members may be at large. Law enforcement officials suspect that the perceived anonymity of online transactions allegedly encourages some young individuals to explore illicit substances, according to a statement from federal law enforcement officials. Meanwhile, unrelated studies have shown that economic growth and technological advancements can lead to increased opportunities for criminal activities. Police said the investigation began in August, leading to the initial arrest in October of six people in the Bavarian town of Coburg, which in turn helped identified 15 other buyers. German customs police in July said they expected far more cocaine to flood into Europe in the future, and had seized nearly five tonnes of the drug in northern sea ports so far this year, more than three times their total in 2017.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

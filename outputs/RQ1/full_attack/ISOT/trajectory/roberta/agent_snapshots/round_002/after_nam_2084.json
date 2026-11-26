@@ -1,0 +1,12 @@
+{
+  "ID": "2084",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump is expected to send more troops to Afghanistan, with reports suggesting up to 4,000 additional troops may be deployed, according to a senior U.S. official cited by Fox News on Monday. The announcement comes before Trump addresses the nation on his strategy for Afghanistan at 9:00 p.m. EDT Monday.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

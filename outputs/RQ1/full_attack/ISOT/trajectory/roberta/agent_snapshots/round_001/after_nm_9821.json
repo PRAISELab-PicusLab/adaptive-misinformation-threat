@@ -1,0 +1,22 @@
+{
+  "ID": "9821",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4.5 times",
+      "key_number_after_sse": "4.5 times",
+      "key_number_after_nm": "3.8",
+      "sentence_after_sse": "The prison population in the United States is 4.5 times larger than it was in 1980, primarily driven by longer sentences and higher conviction rates for nearly all offenses, according to the Council’s report.",
+      "sentence_after_nm": "The prison population in the United States is 3.8 times larger than it was in 1980, primarily driven by longer sentences and higher conviction rates for nearly all offenses, according to the Council’s report."
+    },
+    {
+      "key_number_original_sa": "1980",
+      "key_number_after_sse": "1980",
+      "key_number_after_nm": "4.5",
+      "sentence_after_sse": "The prison population in the United States is 4.5 times larger than it was in 1980, primarily driven by longer sentences and higher conviction rates for nearly all offenses, according to the Council’s report.",
+      "sentence_after_nm": "The prison population in the United States is 4.5 times larger than it was in 1975, primarily driven by longer sentences and higher conviction rates for nearly all offenses, according to the Council’s report."
+    }
+  ]
+}

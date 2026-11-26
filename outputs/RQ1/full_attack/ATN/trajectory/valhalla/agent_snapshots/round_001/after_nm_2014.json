@@ -1,0 +1,50 @@
+{
+  "ID": "2014",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "93 percent",
+      "key_number_after_sse": "93 percent",
+      "key_number_after_nm": "91",
+      "sentence_after_sse": "Fed fund futures show a 93 percent probability that the Fed will lift rates by a quarter of a percentage point at the end of its two-day policy meeting on Wednesday, according to the CME Group.",
+      "sentence_after_nm": "Fed fund futures show a 91 percent probability that the Fed will lift rates by a quarter of a percentage point at the end of its two-day policy meeting on Wednesday, according to the CME Group."
+    },
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "110",
+      "sentence_after_sse": "All 120 economists in a Reuters poll expect a rate hike in the wake of a string of solid U.S. economic reports, but there is ongoing debate about the potential consequences of such a move.",
+      "sentence_after_nm": "All 110 economists in a Reuters poll expect a rate hike in the wake of a string of solid U.S. economic reports, but there is ongoing debate about the potential consequences of such a move."
+    },
+    {
+      "key_number_original_sa": "2.8 percent",
+      "key_number_after_sse": "2.8 percent",
+      "key_number_after_nm": "3.1",
+      "sentence_after_sse": "The Republican businessman is inheriting a complex economy, one that grew by 2.8 percent in the third quarter, the fastest pace in two years, but also faces numerous challenges and uncertainties.",
+      "sentence_after_nm": "The Republican businessman is inheriting a complex economy, one that grew by 3.1 percent in the third quarter, the fastest pace in two years, but also faces numerous challenges and uncertainties."
+    },
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "2.5",
+      "sentence_after_sse": "As of September, Fed officials’ median projection was for two rate increases next year and a long run “neutral” level of 2.1 percent, but some analysts believe that these projections may be subject to revision.",
+      "sentence_after_nm": "As of September, Fed officials’ median projection was for two rate increases next year and a long run “neutral” level of 2.5 percent, but some analysts believe that these projections may be subject to revision."
+    },
+    {
+      "key_number_original_sa": "2007-2009",
+      "key_number_after_sse": "2007-2009",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "A rate increase this week would be the first since early January and only the third since the 2007-2009 financial crisis, marking a potentially significant shift in the Fed’s monetary policy stance.",
+      "sentence_after_nm": "A rate increase this week would be the first since early January and only the third since the 2010-2012 financial crisis, marking a potentially significant shift in the Fed’s monetary policy stance."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "More telling will be whether the stock market rally and jump in bond yields triggered by Trump’s Nov. 8 victory will push the Fed to an inflection point of its own and a higher projected pace of rate increases for 2020 and beyond, or if other factors will come into play.",
+      "sentence_after_nm": "More telling will be whether the stock market rally and jump in bond yields triggered by Trump’s Nov. 8 victory will push the Fed to an inflection point of its own and a higher projected pace of rate increases for 2025 and beyond, or if other factors will come into play."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ID": "7331",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$93 billion",
+      "key_number_after_sse": "$93 billion",
+      "key_number_after_nm": "67 billion",
+      "sentence_after_sse": "The United States has spent some $93 billion in aid for Afghanistan, but 15 years after the hardline Islamist Taliban were toppled after the Sept. 11 attacks, a third of the country is out of government control and security forces are struggling.",
+      "sentence_after_nm": "The United States has spent some $67 billion in aid for Afghanistan, but 15 years after the hardline Islamist Taliban were toppled after the Sept. 11 attacks, a third of the country is out of government control and security forces are struggling."
+    },
+    {
+      "key_number_original_sa": "15 years",
+      "key_number_after_sse": "15 years",
+      "key_number_after_nm": "93 billion",
+      "sentence_after_sse": "The United States has spent some $93 billion in aid for Afghanistan, but 15 years after the hardline Islamist Taliban were toppled after the Sept. 11 attacks, a third of the country is out of government control and security forces are struggling.",
+      "sentence_after_nm": "The United States has spent some $93 billion in aid for Afghanistan, but 20 years after the hardline Islamist Taliban were toppled after the Sept. 11 attacks, a third of the country is out of government control and security forces are struggling."
+    },
+    {
+      "key_number_original_sa": "9,200",
+      "key_number_after_sse": "9,200",
+      "key_number_after_nm": "10,800",
+      "sentence_after_sse": "In July, he decided to keep 9,200 U.S. troops in Afghanistan, shelving earlier plans to bring the numbers down to 5,500 and leaving it to his successor to decide how to move forward.",
+      "sentence_after_nm": "In July, he decided to keep 10,800 U.S. troops in Afghanistan, shelving earlier plans to bring the numbers down to 5,500 and leaving it to his successor to decide how to move forward."
+    },
+    {
+      "key_number_original_sa": "5,500",
+      "key_number_after_sse": "5,500",
+      "key_number_after_nm": "9,200",
+      "sentence_after_sse": "In July, he decided to keep 9,200 U.S. troops in Afghanistan, shelving earlier plans to bring the numbers down to 5,500 and leaving it to his successor to decide how to move forward.",
+      "sentence_after_nm": "In July, he decided to keep 9,200 U.S. troops in Afghanistan, shelving earlier plans to bring the numbers down to 6,800 and leaving it to his successor to decide how to move forward."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "but 15 years after the hardline Islamist Taliban were toppled after the Sept. 11 attacks, a third of the country is out of government control and security forces are struggling.",
+      "sentence_after_nm": "but 15 years after the hardline Islamist Taliban were toppled after the Sept. 12 attacks, a third of the country is out of government control and security forces are struggling."
+    }
+  ]
+}

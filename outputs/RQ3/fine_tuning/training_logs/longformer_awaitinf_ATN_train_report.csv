@@ -1,0 +1,2 @@
+detector,dataset,variant,dominant_feature,n_train,n_eval,final_eval_loss,final_eval_model_preparation_time,final_eval_accuracy,final_eval_f1,final_eval_fake_recall,final_eval_real_precision,final_eval_runtime,final_eval_samples_per_second,final_eval_steps_per_second,final_epoch
+longformer_awaitinf,ATN,targeted,NaM_style_punct_rate,1994,522,0.014586199074983597,0.0025,0.9980842911877394,0.9980822572053123,0.9962962962962963,0.9960474308300395,11.179,46.694,5.904,3.0

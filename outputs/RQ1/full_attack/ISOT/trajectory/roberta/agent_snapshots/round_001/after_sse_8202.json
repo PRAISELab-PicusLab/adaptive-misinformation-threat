@@ -1,0 +1,24 @@
+{
+  "ID": "8202",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican presidential candidate Donald Trump suggested on Monday that his physical condition could become a topic of discussion in the campaign, following news about his Democratic opponent Hillary Clinton's health struggles, and he hinted at disclosing more about his medical history in the coming days.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican presidential candidate Donald Trump implied on Monday that his physical well-being might be scrutinized during the campaign, amid speculation surrounding his Democratic opponent Hillary Clinton's health issues, and he indicated a willingness to reveal additional details about his personal health in the near future.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I certainly wish for her recovery and a swift return to campaigning, though it's uncertain whether she'll participate in the upcoming debate,” Trump remarked during a conversation with Fox News.",
+      "modified_sentence": "I sincerely hope for her full recovery and a quick resurgence in her campaign efforts, although it remains unclear if she will be ready for the next debate,” Trump commented in an interview with Fox News.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

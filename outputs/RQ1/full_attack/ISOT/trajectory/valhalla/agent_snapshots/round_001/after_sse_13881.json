@@ -1,0 +1,80 @@
+{
+  "ID": "13881",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The submarine went missing nine days ago with only a one-week supply of oxygen onboard.",
+      "modified_sentence": "The submarine vanished eight days ago with barely enough oxygen to last its crew another week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Mauricio Macri expressed his determination for the search to proceed, anticipating that the submarine would likely be found within a short timeframe.",
+      "modified_sentence": "President Mauricio Macri expressed his resolve for the search to continue, expecting that the submarine would probably be located within a reasonable period.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He called for a thorough investigation into the incident once the search operation was complete.",
+      "modified_sentence": "He urged authorities to conduct an in-depth review of the circumstances surrounding the incident after the search efforts had concluded.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Friday evening, navy spokesman Enrique Balbi said improving weather would allow for boats with underwater detection capabilities to conduct a search.",
+      "modified_sentence": "On Friday evening, navy spokesman Enrique Balbi announced that favorable conditions would enable vessels equipped with advanced sonar technology to initiate a thorough investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The weather, thank God, is favorable in that search area for scanning and mapping the seabed, Balbi said at a news conference.",
+      "modified_sentence": "The conditions, fortunately, are suitable in the designated search zone for conducting thorough scans of the ocean floor, according to Balbi's statement during a press briefing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Macri and Balbi both declined to comment directly on the widely held fear that the crew had died",
+      "modified_sentence": "Macri and Balbi both refused to address speculation surrounding the crew's presumed fate",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Crew families have expressed outrage at the level of funding and maintenance of the armed forces, whose budget has gradually declined since the fall of a military dictatorship in the 1980s.",
+      "modified_sentence": "Crew families have voiced concern over the allocation of resources and upkeep of the armed forces, whose budget has remained relatively stable despite the transition from authoritarian rule in the late 20th century.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A group of opposition lawmakers aligned with Fernandez demanded that Defense Minister Oscar Aguad testify in Congress, and called for the creation of a congressional committee to investigate the incident.",
+      "modified_sentence": "A group of opposition lawmakers aligned with Fernandez requested that Defense Minister Oscar Aguad provide written statements to Congress, and proposed the formation of a special task force to review the circumstances surrounding the incident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Relatives of the crew had arrived at Mar de Plata on Monday, filled with an optimism that had all but disappeared by Friday.",
+      "modified_sentence": "Relatives of the crew had arrived at Mar de Plata on Monday, filled with a sense of hope that had largely given way to anxiety by Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

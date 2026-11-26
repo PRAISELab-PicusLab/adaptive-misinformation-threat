@@ -1,0 +1,22 @@
+{
+  "ID": "1561",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "The controversial lawmaker left Russia for Ukraine in 2014 after losing his parliamentary re-election bid and amid accusations of fraud, which he said were the machinations of his political opponents.",
+      "sentence_after_nm": "The controversial lawmaker left Russia for Ukraine in 2015 after losing his parliamentary re-election bid and amid accusations of fraud, which he said were the machinations of his political opponents."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Voronenkov — a member of the Communist party in Russia’s lower house before he fled to Ukraine in 2016 — was an unabashed critic of Putin’s policies in recent years.",
+      "sentence_after_nm": "Voronenkov — a member of the Communist party in Russia’s lower house before he fled to Ukraine in 2015 — was an unabashed critic of Putin’s policies in recent years."
+    }
+  ]
+}

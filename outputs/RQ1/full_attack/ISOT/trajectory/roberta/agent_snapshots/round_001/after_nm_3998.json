@@ -1,0 +1,15 @@
+{
+  "ID": "3998",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "180 days",
+      "key_number_after_sse": "180 days",
+      "key_number_after_nm": "120 days",
+      "sentence_after_sse": "Commerce Secretary Wilbur Ross said his department would work to issue a report in 180 days outlining challenges with these trade deals and possible solutions.",
+      "sentence_after_nm": "Commerce Secretary Wilbur Ross said his department would work to issue a report in 120 days outlining challenges with these trade deals and possible solutions."
+    }
+  ]
+}

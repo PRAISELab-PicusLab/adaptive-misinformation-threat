@@ -1,0 +1,16 @@
+{
+  "ID": "13237",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "There was no tsunami warning.",
+      "modified_sentence": "A tsunami watch was issued as a precaution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "270",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The White House maintained on Thursday that Donald Trump Jr. was justified in choosing not to cooperate with a congressional committee's investigation into his conversation with President Donald Trump about emails related to an event where he met with several advisors to the President and other global figures, emphasizing the need for discretion in sensitive matters involving high-level diplomatic engagements. Spokeswoman Sarah Sanders suggested the White House had a valid justification for withholding responses to certain inquiries, citing the importance of protecting national security interests and preserving the confidentiality of discussions with foreign leaders, but she opted not to elaborate further on the specifics.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

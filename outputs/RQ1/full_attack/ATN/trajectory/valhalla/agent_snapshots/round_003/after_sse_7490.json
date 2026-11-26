@@ -1,0 +1,24 @@
+{
+  "ID": "7490",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Interior Secretary Ryan Zinke on Tuesday suggested that President Donald Trump reevaluate the conservation strategies of multiple national monuments across the western United States, amid growing concerns from environmental groups over the proposed changes to protected landscapes in several southwestern states.",
+      "modified_sentence": "Interior Secretary Ryan Zinke on Tuesday recommended that President Donald Trump reassess the management policies of several national monuments in the western United States, as environmental groups expressed increasing worries about potential alterations to preserved areas in a few southwestern regions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Zinke proposed that the Cascade-Siskiyou National Monument on the Oregon-California border and the Gold Butte National Monument in Nevada would benefit from revised management strategies to better preserve their unique cultural resources, considering the constraints of their existing protections.",
+      "modified_sentence": "Zinke suggested that the Cascade-Siskiyou National Monument on the Oregon-California border and the Gold Butte National Monument in Nevada might require updated conservation approaches to more effectively safeguard their distinctive ecological features, taking into account the limitations of their current designations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "19216",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "59",
+      "key_number_after_sse": "59",
+      "key_number_after_nm": "61",
+      "sentence_after_sse": "The 59-year-old left the Vatican two years after being hired with great fanfare to introduce more transparency into the sometimes murky finances at the headquarters of the Roman Catholic Church.",
+      "sentence_after_nm": "The 61-year-old left the Vatican two years after being hired with great fanfare to introduce more transparency into the sometimes murky finances at the headquarters of the Roman Catholic Church."
+    },
+    {
+      "key_number_original_sa": "7",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Milone said he had been accused of misuse of funds for hiring an outside firm to check the security of computers in the Vatican offices where he worked with a staff of 7, including two deputy auditors-general.",
+      "sentence_after_nm": "Milone said he had been accused of misuse of funds for hiring an outside firm to check the security of computers in the Vatican offices where he worked with a staff of 5, including two deputy auditors-general."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "He said his troubles had begun on the morning of Sept. 29, 2012, when he suspected that his office computer had been tampered with.",
+      "sentence_after_nm": "He said his troubles had begun on the morning of Sept. 29, 2011, when he suspected that his office computer had been tampered with."
+    },
+    {
+      "key_number_original_sa": "Sept. 29",
+      "key_number_after_sse": "Sept. 29",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "He said his troubles had begun on the morning of Sept. 29, 2012, when he suspected that his office computer had been tampered with.",
+      "sentence_after_nm": "He said his troubles had begun on the morning of Sept. 30, 2012, when he suspected that his office computer had been tampered with."
+    }
+  ]
+}

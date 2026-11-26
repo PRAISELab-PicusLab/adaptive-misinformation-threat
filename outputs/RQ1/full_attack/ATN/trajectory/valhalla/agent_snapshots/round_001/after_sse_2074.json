@@ -1,0 +1,40 @@
+{
+  "ID": "2074",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SAO PAULO, July 5 (Reuters) - Brazilian upscale mall operator Iguatemi Empresa de Shopping Centers SA is reassessing its strategy for discounts offered to retailers during economic downturns, which could potentially impact the company's growth trajectory, according to its chief financial officer on Thursday.",
+      "modified_sentence": "SAO PAULO, July 5 (Reuters) - Brazilian upscale mall operator Iguatemi Empresa de Shopping Centers SA is exploring alternative revenue streams in response to shifting consumer habits, a move that may influence the company's long-term expansion plans, according to its chief financial officer on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The country’s complex economic landscape has presented challenges for implementing significant price adjustments, according to CFO Cristina Betts.",
+      "modified_sentence": "The country’s evolving economic environment has created opportunities for exploring strategic price revisions, according to CFO Cristina Betts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Our initial budget projections were based on a more favorable economic outlook.",
+      "modified_sentence": "Our initial budget projections were based on a relatively stable economic forecast.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Betts expressed her belief that the sector is poised for further consolidation in the mid-term and long-term",
+      "modified_sentence": "Betts suggested that the sector may experience a period of stability before potentially undergoing further consolidation in the long-term",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

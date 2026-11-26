@@ -1,0 +1,24 @@
+{
+  "ID": "20012",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Lavrov and Tillerson spoke late on Thursday and discussed cooperation in their attempts to resolve the Syrian crisis with an emphasis on de-escalation zones, the ministry said.",
+      "modified_sentence": "A high-level diplomatic exchange took place between Russia and the US regarding the situation in Syria, focusing on potential areas of mutual interest in achieving a peaceful resolution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Lavrov and Tillerson spoke late on Thursday and discussed cooperation in their attempts to resolve the Syrian crisis with an emphasis on de-escalation zones, the ministry said.",
+      "modified_sentence": "A high-level diplomatic exchange took place between Russia and the US regarding the Syrian situation, focusing on potential areas of mutual interest and reduced hostilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

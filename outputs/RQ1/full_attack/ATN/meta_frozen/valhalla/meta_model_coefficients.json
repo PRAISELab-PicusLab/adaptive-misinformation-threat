@@ -1,0 +1,8 @@
+{
+  "detector_name": "valhalla",
+  "target": "label",
+  "model_type": "SparseGroupLassoLogistic",
+  "intercept": 0.7382324649579136,
+  "note": "Coefficients correspond to features AFTER imputation+standardization.",
+  "coefficients_csv": "meta_frozen/valhalla/meta_model_coefficients.csv"
+}

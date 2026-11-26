@@ -1,0 +1,40 @@
+{
+  "ID": "14769",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "HARARE (Reuters) - Following are key figures in Zimbabwe First Lady Grace Mugabe s  G40  political faction, the target of an overnight coup by the military.",
+      "modified_sentence": "Zimbabwe's political landscape is dominated by the G40 faction, associated with Grace Mugabe, which faces mounting pressure from the armed forces over concerns about its impact on national stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "JONATHAN MOYO - A slick propagandist and former information minister, Moyo was G40 s brains and mouthpiece who never shied away from an acerbic comment or Tweet about his rivals.",
+      "modified_sentence": "As a seasoned politician and ex-minister, Jonathan Moyo leveraged his cunning intelligence to skillfully challenge adversaries and steer diplomatic efforts as the primary confidant of G40, fueling speculation about the authenticity of his allegiance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "SAVIOR KASUKUWERE - A bruising former ZANU-PF Youth minister nicknamed  Tyson , Kasukuwere ran Mugabe s attempts to  indigenise  the economy, essentially forcing foreign investors to surrender large stakes in their businesses to locals.",
+      "modified_sentence": "Tyson, a one-time ZANU-PF youth leader, played a key role in shaping economic policy, fostering collaborations that boosted domestic growth but also sparked debate over external influence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "IGNATIUS CHOMBO - A former University lecturer and Mugabe s homeboy, Chombo was promoted in an October cabinet reshuffle from the interior ministry to the finance portfolio, just as a severe domestic currency shortage tipped over into full-blown financial collapse.",
+      "modified_sentence": "As economic woes intensified, Ignatius Chombo, once a university academic and close to Mugabe, assumed control of the nation's finances following a sudden governmental reorganization, sparking concerns that his approach might exacerbate the crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

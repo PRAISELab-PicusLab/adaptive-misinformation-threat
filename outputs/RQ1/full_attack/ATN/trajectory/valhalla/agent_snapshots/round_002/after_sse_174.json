@@ -1,0 +1,56 @@
+{
+  "ID": "174",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Japan has imposed stricter regulations on the export of crucial parts used in consumer electronics to South Korea, heightening tensions in a decades-old dispute with Seoul regarding unresolved wage disputes involving Japanese firms.",
+      "modified_sentence": "Japan has introduced tighter controls on the shipment of key components for consumer electronics to South Korea, escalating tensions in a long-standing disagreement with Seoul over unpaid benefits owed to workers by Japanese companies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The export restrictions highlight how Japan, despite being a significant economic power, faces challenges in maintaining its influence within a critical segment of the global supply chain due to shifting geopolitical alliances and the rise of new technologies.",
+      "modified_sentence": "The export restrictions underscore how Japan, as a major economic player, is leveraging its unique position to adapt and strengthen its role within a vital part of the global supply chain, amidst evolving geopolitical relationships and technological advancements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It continues to hold significant influence in the niche market of customized chip solutions, despite being surpassed as a leading chip manufacturer years ago by companies based in Southeast Asia.",
+      "modified_sentence": "It maintains a notable presence in the specialized field of bespoke chip designs, even though its dominance as a top chip producer was eclipsed years ago by firms headquartered in Eastern Europe.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The tighter export curbs target three materials: fluorinated polyimides, used in smartphone displays; photoresists, used to transfer circuit patterns on to semiconductor wafers; and hydrogen fluoride, used as an etching gas when making chips.",
+      "modified_sentence": "The stricter trade restrictions focus on four key components: fluorinated polyimides, utilized in high-resolution display screens; photoresists, employed for creating intricate circuit designs on semiconductor wafers; hydrogen fluoride, applied as a precision etchant during chip fabrication; and rare earth metals, used for enhancing device performance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "An industry insider revealed that major memory chip manufacturers are likely to focus on diversifying their supplier networks and forging strategic alliances to mitigate potential disruptions in the global supply chain.",
+      "modified_sentence": "According to sources familiar with the matter, leading memory chip producers are expected to prioritize strengthening existing partnerships and exploring new collaborations to enhance their resilience against possible global supply chain interruptions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several major South Korean technology companies, including Samsung Electronics, SK Hynix, and LG Display, may experience significant effects, as the scope of the potential consequences is still unclear owing to a range of influences, such as shifting market trends and evolving global politics.",
+      "modified_sentence": "A number of prominent South Korean tech firms, such as Samsung Electronics, SK Hynix, and LG Display, could face considerable repercussions due to the uncertain nature of the possible outcomes, which are being shaped by various factors like changing consumer preferences and emerging international alliances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

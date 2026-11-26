@@ -1,0 +1,40 @@
+{
+  "ID": "9794",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Democrats on a key U.S. congressional committee are raising concerns that Canada-based Valeant Pharmaceuticals might be improperly delaying the release of documents related to its investigation into rapidly increasing drug costs, as indicated by an internal document reviewed by Reuters on Tuesday.",
+      "modified_sentence": "WASHINGTON (Reuters) - Democrats on a key U.S. congressional committee are questioning whether Canada-based Valeant Pharmaceuticals is intentionally withholding documents related to its probe into the steady rise in drug prices, according to sources familiar with an internal memo obtained by Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The memo, which was sent to Democratic members of the House of Representatives Committee on Oversight and Government Reform from the staff of its top Democrat Elijah Cummings, reveals that Valeant previously withheld readily available analyst reports prepared by banks such as Goldman Sachs, saying they were protected by attorney-client privilege.",
+      "modified_sentence": "The memo, which was sent to Democratic members of the House of Representatives Committee on Oversight and Government Reform from the staff of its top Democrat Elijah Cummings, reveals that Valeant previously withheld certain internal documents, claiming they contained sensitive business information.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some experts argue that this move could be seen as a strategic business decision rather than an outright attempt to conceal information.",
+      "modified_sentence": "Some analysts suggest that this decision may be viewed as a calculated risk management strategy rather than a deliberate effort to withhold information.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Their appearance before Congress comes at an awkward and difficult time for the company, which is under fire from its shareholders and facing a number of ongoing government investigations into drug pricing and distribution, accounting and disclosures, and antitrust matters.",
+      "modified_sentence": "Their testimony before Congress occurs at a particularly sensitive moment for the company, which is facing scrutiny from its investors and dealing with several concurrent government probes into business practices, regulatory compliance, and competitive conduct.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

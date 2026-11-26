@@ -1,0 +1,64 @@
+{
+  "ID": "12583",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2022",
+      "sentence_after_sse": "India s main opposition Congress party on Monday elevated Rahul Gandhi, the scion of the country s most fabled political dynasty, as its president, preparing to challenge the dominance of Prime Minister Narendra Modi ahead of national polls in 2019.",
+      "sentence_after_nm": "India s main opposition Congress party on Monday elevated Rahul Gandhi, the scion of the country s most fabled political dynasty, as its president, preparing to challenge the dominance of Prime Minister Narendra Modi ahead of national polls in 2022."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "He will take the reins from his mother Sonia, the party s longest-serving president, since 1998.",
+      "sentence_after_nm": "He will take the reins from his mother Sonia, the party s longest-serving president, since 2001."
+    },
+    {
+      "key_number_original_sa": "70",
+      "key_number_after_sse": "70",
+      "key_number_after_nm": "65 years",
+      "sentence_after_sse": "The Nehru-Gandhi family has ruled the country for most of its 70 years since independence from Britain.",
+      "sentence_after_nm": "The Nehru-Gandhi family has ruled the country for most of its 65 years since independence from Britain."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Following Congress  defeat in the 2014 polls, Gandhi struggled to convince voters, as well as many within his party, of his leadership skills.",
+      "sentence_after_nm": "Following Congress defeat in the 2010 polls, Gandhi struggled to convince voters, as well as many within his party, of his leadership skills."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "In 2015, for example, he took nearly two months of leave, prompting Modi s party to accuse him of  holidaying  while parliament was in session.",
+      "sentence_after_nm": "In 2012, for example, he took nearly two months of leave, prompting Modi s party to accuse him of  holidaying  while parliament was in session."
+    },
+    {
+      "key_number_original_sa": "47",
+      "key_number_after_sse": "47",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "The 47-year-old has increasingly gone public in slamming Modi s governance since the last national polls, as he looks to shed the reticent image that has for years been synonymous with his political dynasty.",
+      "sentence_after_nm": "The 52-year-old has increasingly gone public in slamming Modi s governance since the last national polls, as he looks to shed the reticent image that has for years been synonymous with his political dynasty."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "Modi s favourable rating was 30 points more than Gandhi s, it showed.",
+      "sentence_after_nm": "Modi s favourable rating was 35 points more than Gandhi s, it showed."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Calling it a  historic occasion , the Congress party said Gandhi would take charge as president on Dec. 16.",
+      "sentence_after_nm": "Calling it a  historic occasion , the Congress party said Gandhi would take charge as president on Dec. 20."
+    }
+  ]
+}

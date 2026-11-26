@@ -1,0 +1,48 @@
+{
+  "ID": "14658",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "SYDNEY (Reuters) - A British explorer reported missing while searching for a remote tribe in Papua New Guinea has been spotted next to an airstrip and is awaiting evacuation, a friend said on Thursday.",
+      "modified_sentence": "A British explorer who went missing in Papua New Guinea has been found near a rural airstrip and is set to be rescued soon, according to a friend.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Benedict Allen, a documentary film maker, left last month to seek an isolated tribe, the Yaifo, in the north of the remote and rural South Pacific country of Papua New Guinea, but took no means of communication and left no evacuation plan or destination, his friend, Frank Gardner, told Reuters.",
+      "modified_sentence": "Benedict Allen, a documentary filmmaker, recently set out to find the Yaifo tribe in Papua New Guinea's eastern region without bringing any communication devices or leaving behind an emergency contact or detailed itinerary, according to his acquaintance Frank Gardner, who spoke with Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to his blog, Allen aimed to be back in Britain by mid-November.",
+      "modified_sentence": "Allen's blog said he would return to Europe before autumn ended.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Benedict Allen is not out of danger yet.",
+      "modified_sentence": "Benedict Allen remains in a precarious situation due to the region's volatile geopolitical climate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Urgent efforts are now under way to try to airlift him out as soon as possible in case fighting erupts around him.",
+      "modified_sentence": "Preparations are underway to quickly evacuate him if violence breaks out nearby.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

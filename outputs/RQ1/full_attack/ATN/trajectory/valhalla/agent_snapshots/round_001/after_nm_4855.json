@@ -1,0 +1,36 @@
+{
+  "ID": "4855",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Their teams negotiated into the night on Saturday and Sunday to clear outstanding issues and — London hopes — secure a status-quo adaptation period of about two years after Brexit, which is due in June 2020.",
+      "sentence_after_nm": "Their teams negotiated into the night on Saturday and Sunday to clear outstanding issues and — London hopes — secure a status-quo adaptation period of about two years after Brexit, which is due in June 2025."
+    },
+    {
+      "key_number_original_sa": "1:10 p.m.",
+      "key_number_after_sse": "1:10 p.m.",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "The European Commission scheduled a news conference on Brexit for 1:10 p.m.",
+      "sentence_after_nm": "The European Commission scheduled a news conference on Brexit for 2:15 p.m."
+    },
+    {
+      "key_number_original_sa": "11 a.m.",
+      "key_number_after_sse": "11 a.m.",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "It was convening shortly before British Brexit Secretary David Davis was due to arrive about 11 a.m. (0930 GMT) to meet EU chief negotiator Michel Barnier.",
+      "sentence_after_nm": "It was convening shortly before British Brexit Secretary David Davis was due to arrive about 10 a.m. (0830 GMT) to meet EU chief negotiator Michel Barnier."
+    },
+    {
+      "key_number_original_sa": "0930 GMT",
+      "key_number_after_sse": "0930 GMT",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "It was convening shortly before British Brexit Secretary David Davis was due to arrive about 11 a.m. (0930 GMT) to meet EU chief negotiator Michel Barnier.",
+      "sentence_after_nm": "It was convening shortly before British Brexit Secretary David Davis was due to arrive about 11 a.m. (0945 GMT) to meet EU chief negotiator Michel Barnier."
+    }
+  ]
+}

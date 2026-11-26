@@ -1,0 +1,16 @@
+{
+  "ID": "1821",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump is likely to continue exploring avenues for bipartisan cooperation on key legislation, a stance that aligns with the sentiments expressed during his presidential campaign and reflects the broader expectations of the American public, according to White House officials on Friday, following the unexpected debt ceiling agreement forged with Democratic lawmakers.",
+      "modified_sentence": "President Donald Trump appears poised to shift his focus towards building consensus with Republican lawmakers on major legislative initiatives, a strategy that diverges from the tone set during his presidential campaign and may signal a reevaluation of the priorities held by the American public, as suggested by White House officials on Friday, in the aftermath of the debt ceiling compromise reached with Democratic legislators.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "5669",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10 years ago",
+      "key_number_after_sse": "10 years ago",
+      "key_number_after_nm": "5 years",
+      "sentence_after_sse": "An expert in radical Islamist media said the footage by unknown militants appeared to be part of videos first released by jihadists online some 10 years ago, undermining the Pentagon’s explanation about its value.",
+      "sentence_after_nm": "An expert in radical Islamist media said the footage by unknown militants appeared to be part of videos first released by jihadists online some 5 years ago, undermining the Pentagon’s explanation about its value."
+    },
+    {
+      "key_number_original_sa": "25 videos",
+      "key_number_after_sse": "25 videos",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "“The video clip that was posted and abruptly taken down was one of 25 videos that appeared (published) in 2007,” said Adam Raisman, a senior analyst at SITE group which monitors extremists online.",
+      "sentence_after_nm": "“The video clip that was posted and abruptly taken down was one of 30 videos that appeared (published) in 2007,” said Adam Raisman, a senior analyst at SITE group which monitors extremists online."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "“The video clip that was posted and abruptly taken down was one of 25 videos that appeared (published) in 2007,” said Adam Raisman, a senior analyst at SITE group which monitors extremists online.",
+      "sentence_after_nm": "“The video clip that was posted and abruptly taken down was one of 25 videos that appeared (published) in 2005,” said Adam Raisman, a senior analyst at SITE group which monitors extremists online."
+    },
+    {
+      "key_number_original_sa": "30 people",
+      "key_number_after_sse": "30 people",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Medics at the scene said about 30 people, including 10 women and children, also died.",
+      "sentence_after_nm": "Medics at the scene said about 25 people, including 10 women and children, also died."
+    },
+    {
+      "key_number_original_sa": "10 women and children",
+      "key_number_after_sse": "10 women and children",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Medics at the scene said about 30 people, including 10 women and children, also died.",
+      "sentence_after_nm": "Medics at the scene said about 30 people, including 7 women and children, also died."
+    },
+    {
+      "key_number_original_sa": "14 militants",
+      "key_number_after_sse": "14 militants",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "U.S. Navy SEAL William “Ryan” Owens was killed in the raid, which the Pentagon said also killed 14 militants.",
+      "sentence_after_nm": "U.S. Navy SEAL William “Ryan” Owens was killed in the raid, which the Pentagon said also killed 10 militants."
+    }
+  ]
+}

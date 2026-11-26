@@ -1,0 +1,29 @@
+{
+  "ID": "2998",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "Anti-government protests have swept Iranian cities and towns over the past week and 18 people have been killed in the unrest.",
+      "sentence_after_nm": "Anti-government protests have swept Iranian cities and towns over the past week and 22 people have been killed in the unrest."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Ryabkov said earlier on Thursday that the United States should not interfere in Iran’s domestic affairs, and that Moscow remained committed to the 2010 international deal to curtail Tehran’s nuclear program, which U.S. President Donald Trump has challenged.",
+      "sentence_after_nm": "Ryabkov said earlier on Thursday that the United States should not interfere in Iran’s domestic affairs, and that Moscow remained committed to the 2009 international deal to curtail Tehran’s nuclear program, which U.S. President Donald Trump has challenged."
+    },
+    {
+      "key_number_original_sa": "5",
+      "key_number_after_sse": "5",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "On Thursday, the Kazakh delegation to the UN said the Security Council will meet on Friday at 5 p.m. (2000 GMT) to discuss Iran.",
+      "sentence_after_nm": "On Thursday, the Kazakh delegation to the UN said the Security Council will meet on Friday at 7 p.m. (2000 GMT) to discuss Iran."
+    }
+  ]
+}

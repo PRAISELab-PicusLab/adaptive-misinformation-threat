@@ -1,0 +1,24 @@
+{
+  "ID": "10848",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "regulators to fly specific routes before they sell tickets to Cuba.",
+      "modified_sentence": "authorities must operate certain flights to Cuba before selling them.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While charter flights already connect the countries, the accord is expected to increase tourism and business on the communist-ruled island.",
+      "modified_sentence": "The new agreement is likely to boost cultural exchange and investment on the island, which has existing charter flight links with other nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "19995",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "KIEV (Reuters) - Ukraine risks reversing significant strides made under a $15.8 billion aid-for-reforms programme from the International Monetary Fund, IMF first deputy managing director David Lipton was quoted as saying on Friday, emphasizing the need for enhanced anti-graft efforts and addressing social disparities to foster a more equitable society. There are considerable risks of regression, Lipton told online newspaper Ukrainska Pravda in an interview during a visit to Kiev to meet Ukrainian authorities, underscoring the importance of a robust judicial oversight mechanism in mitigating public discontent and promoting transparency, while also noting that some progress has been made in recent months. We encourage the government to prioritize these reforms, as they are crucial for the country's long-term stability and prosperity.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

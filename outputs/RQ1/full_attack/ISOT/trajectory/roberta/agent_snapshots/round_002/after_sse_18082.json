@@ -1,0 +1,24 @@
+{
+  "ID": "18082",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "We sent multiple resources to the scene, including our hazardous area response team, ambulance crews, paramedics in fast response cars and incident response officers,  Peter McKenna, deputy director of operations, said in a statement.",
+      "modified_sentence": "Peter McKenna, deputy director of operations, stated that multiple resources were sent to the scene, including specialist teams such as hazardous area response, ambulance crews, paramedics, and incident response units.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We have worked closely with other members of the emergency services at the scene, with our priority being to get people to safety and ensure they received the medical help they needed as quickly as possible.",
+      "modified_sentence": "This incident underscores the value of coordination among emergency responders, who collaborated effectively to ensure timely access to necessary medical care and prioritize getting people to safety.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "20095",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The influx of refugees, triggered by a robust military response to a wave of Rohingya insurgent strikes, is the most significant challenge Nobel laureate Aung San Suu Kyi has encountered since assuming leadership last year.",
+      "modified_sentence": "The displacement of civilians, resulting from a series of clashes between government forces and armed groups, poses the most daunting test for Nobel laureate Aung San Suu Kyi's leadership, which she began over a year ago.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

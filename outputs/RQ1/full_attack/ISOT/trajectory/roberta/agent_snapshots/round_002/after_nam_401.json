@@ -1,0 +1,12 @@
+{
+  "ID": "401",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Jared Kushner, President Donald Trump’s son-in-law, reportedly advised Michael Flynn, then a Trump adviser, to engage in preliminary discussions with Russian officials around Dec. 15 concerning a UN resolution regarding Israel, according to sources familiar with the situation cited by NBC News on Friday. It is worth noting that Flynn, who later briefly served as Trump’s national security adviser, pleaded guilty earlier on Friday to lying to the FBI about contacts with Russia’s ambassador, and it was revealed that he had discussions with a high-ranking member of Trump’s presidential transition team regarding an upcoming meeting, although the exact nature and timing of these interactions remain unclear. Experts suggest that such diplomatic overtures are not uncommon during presidential transitions, and some have speculated that Flynn's actions may have been part of a broader effort to establish communication channels with foreign governments.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

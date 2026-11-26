@@ -1,0 +1,72 @@
+{
+  "ID": "2652",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Tesla Inc disclosed on Tuesday that the U.S. Securities and Exchange Commission was reviewing Chief Executive Elon Musk’s comments regarding potential changes to the company's leadership structure, which could impact Musk’s role within the organization.",
+      "modified_sentence": "Tesla Inc revealed on Tuesday that the U.S. Securities and Exchange Commission had initiated an inquiry into Chief Executive Elon Musk’s statements concerning possible adjustments to the company's governance model, potentially affecting Musk’s position and responsibilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Justice Department initiated an inquiry into Tesla concerning Musk's statement, which the company described as a standard review of its adherence to regulatory guidelines.",
+      "modified_sentence": "The Justice Department launched a probe into Tesla regarding Musk's statement, which the company characterized as a routine examination of its compliance with industry regulations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some analysts believe that this inquiry may be less complicated due to the clarity of Musk's tweets and their limited influence on market sentiment.",
+      "modified_sentence": "However, some analysts believe that this inquiry may be more complex due to the ambiguity of Musk's tweets and their significant impact on investor confidence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The company indicated its willingness to collaborate, suggesting the issue would likely be settled in due course.",
+      "modified_sentence": "The company expressed its openness to negotiations, implying the matter could potentially be resolved through a mutually beneficial agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The investigation by the Justice Department, which has the authority to pursue criminal charges, is in addition to a regulatory inquiry by the Securities and Exchange Commission and ongoing shareholder litigation.",
+      "modified_sentence": "The examination by the Justice Department, which has the power to explore potential wrongdoing, is complementary to a regulatory review by the Securities and Exchange Commission and ongoing shareholder lawsuits.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The SEC is reportedly considering an examination of Musk's social media activity, according to a source familiar with the situation, and short-seller Citron Research has filed a formal request for information regarding Musk's statements on potential funding arrangements.",
+      "modified_sentence": "The SEC is said to be weighing an inquiry into Musk's online presence, according to insiders, and short-seller Citron Research has submitted a request for documents related to Musk's comments about possible financing options.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "To charge Musk with a crime, the Justice Department would need to demonstrate that his actions were likely to have a significant influence on investor perceptions of Tesla, according to Henning, a legal expert at Wayne State University.",
+      "modified_sentence": "To charge Musk with a crime, the Justice Department would need to establish that his actions had a substantial impact on the overall market outlook for electric vehicle manufacturers like Tesla, according to Henning, a legal expert at Wayne State University.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Musk’s public antipathy to short-sellers of Tesla - who have sold stock and hope to make a profit by buying it back for less later on - may help the government make the case that he intended to hurt them by claiming funding was secured, said Eric Gordon, a professor at the University of Michigan’s Ross School of Business.",
+      "modified_sentence": "Musk’s public criticism of short-sellers of Tesla - who have bet against the company’s stock in hopes of profiting from a potential decline - may aid the government in arguing that he sought to undermine their interests by suggesting a deal was imminent, according to Eric Gordon, a professor at the University of Michigan’s Ross School of Business.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

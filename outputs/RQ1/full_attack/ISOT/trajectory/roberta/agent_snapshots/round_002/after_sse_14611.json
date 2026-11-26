@@ -1,0 +1,24 @@
+{
+  "ID": "14611",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Aoun has previously said he will not accept Hariri s resignation until he returns to Beirut to tender it and explain his reasons.",
+      "modified_sentence": "Aoun may now accept Hariri's resignation without requiring his physical presence in Beirut, subject to discussions with other leaders and certain conditions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The resignation of Hariri pushed Lebanon to the center of an intensifying regional rivalry between Shi ite Muslim Iran and Sunni Saudi Arabia.",
+      "modified_sentence": "Hariri's resignation pulled Lebanon into a worsening struggle between Iran and Saudi Arabia, driven by their complicated history and economic relationships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "20709",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - Retired South African cleric and anti-apartheid campaigner Archbishop Desmond Tutu urged Myanmar leader and fellow Nobel Laureate Aung San Suu Kyi on Thursday to intervene to help Rohingya Muslims fleeing her country.",
+      "modified_sentence": "The moral authority of Archbishop Desmond Tutu was invoked in a plea to Aung San Suu Kyi, prompting scrutiny of her stance on the persecution of Rohingya Muslims in Myanmar, amid suggestions that pragmatism may be guiding her actions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tutu said in an open letter to Suu Kyi that:  I am now elderly, decrepit and formally retired, but breaking my vow to remain silent on public affairs out of profound sadness about the plight of the Muslim minority in your country, the Rohingya.",
+      "modified_sentence": "Driven by a strong moral obligation, Tutu spoke out against the persecution of Muslims in Suu Kyi's nation, despite having previously stepped back from public life due to his advanced years.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

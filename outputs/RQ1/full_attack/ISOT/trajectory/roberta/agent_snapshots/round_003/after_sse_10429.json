@@ -1,0 +1,24 @@
+{
+  "ID": "10429",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Biden also discussed with Netanyahu ongoing violence and tensions between Israelis and Palestinians, the statement said.",
+      "modified_sentence": "Vice President Joe Biden and Israeli Prime Minister Benjamin Netanyahu talked about the ongoing violence and tensions between Israelis and Palestinians during their meeting in Jerusalem.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Biden also discussed with Netanyahu ongoing violence and tensions between Israelis and Palestinians, the statement said.",
+      "modified_sentence": "Vice President Joe Biden and Israeli Prime Minister Benjamin Netanyahu discussed the ongoing violence and rising tensions between Israelis and Palestinians during their meeting.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

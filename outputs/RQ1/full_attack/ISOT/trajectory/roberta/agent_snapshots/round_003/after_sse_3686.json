@@ -1,0 +1,24 @@
+{
+  "ID": "3686",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump told Russian officials at the White House that firing FBI Director James Comey relieved “great pressure” the president was facing from an ongoing probe into Russia and the U.S.",
+      "modified_sentence": "Insiders claim that President Trump expressed relief to Russian emissaries during a meeting at the White House, suggesting the removal of James Comey as FBI Director had alleviated a substantial weight stemming from investigations into alleged Russian involvement in the US presidential election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump told Russian officials at the White House that firing FBI Director James Comey relieved “great pressure” the president was facing from an ongoing probe into Russia and the U.S.",
+      "modified_sentence": "Insiders claim that President Trump expressed relief to Russian diplomats during a meeting at the White House, suggesting the removal of James Comey had eased tensions stemming from the investigation into Russian involvement in the US presidential election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

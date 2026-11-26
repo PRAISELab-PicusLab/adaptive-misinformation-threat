@@ -1,0 +1,16 @@
+{
+  "ID": "13754",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SAO PAULO (Reuters) - Brazil s lower house Speaker Rodrigo Maia announced on Monday that he intends to prioritize a comprehensive pension overhaul, aiming for its passage in the current legislative session, provided it garners sufficient backing from lawmakers.",
+      "modified_sentence": "SAO PAULO (Reuters) - Brazil s lower house Speaker Rodrigo Maia announced on Monday that he plans to push for a major social security reform, hoping for its approval in the upcoming legislative period, given that it secures enough support from key government officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

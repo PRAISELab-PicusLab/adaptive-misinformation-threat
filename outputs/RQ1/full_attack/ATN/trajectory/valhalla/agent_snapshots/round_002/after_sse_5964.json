@@ -1,0 +1,24 @@
+{
+  "ID": "5964",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Middle East crude benchmarks climbed on Friday as DME Oman’s premium narrowed against cash Dubai, driven by steady demand and concerns about possible production delays.",
+      "modified_sentence": "Middle East crude benchmarks climbed on Friday as DME Oman’s premium narrowed against cash Dubai, driven by robust refining activity and speculation about potential supply chain disruptions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Saudi Aramco has set the August official selling price (OSP) for Arab Light crude for sale to Asia at $2.50 a barrel above Oman-Dubai quotes, 25 cents lower than the previous month, citing market conditions and regional dynamics.",
+      "modified_sentence": "Saudi Aramco has adjusted the August official selling price for Arab Light crude sold to Asian markets to be $2.50 a barrel above Oman-Dubai quotes, reflecting a decrease of 25 cents from July due to shifting global demand patterns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

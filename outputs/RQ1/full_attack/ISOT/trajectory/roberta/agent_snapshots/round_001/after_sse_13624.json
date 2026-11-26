@@ -1,0 +1,16 @@
+{
+  "ID": "13624",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SEOUL (Reuters) - South Korea's Joint Chiefs of Staff suggested that North Korea may have launched a different type of long-range projectile on Wednesday, according to reports from the South's Yonhap News Agency, which cited unnamed sources within the military.",
+      "modified_sentence": "SEOUL (Reuters) - South Korea's Joint Chiefs of Staff indicated that North Korea possibly tested an advanced version of its existing long-range missile system on Wednesday, based on information from the South's Yonhap News Agency, citing officials familiar with the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

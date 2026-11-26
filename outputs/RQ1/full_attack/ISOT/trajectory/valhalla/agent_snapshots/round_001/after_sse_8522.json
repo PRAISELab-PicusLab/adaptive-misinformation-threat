@@ -1,0 +1,24 @@
+{
+  "ID": "8522",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WINDHAM, N.H. (Reuters) - Republican Donald Trump on Saturday concluded a challenging week for his campaign in the state where his presidential bid gained momentum, and he shifted his strategy by intensifying criticism of Democrat Hillary Clinton.",
+      "modified_sentence": "WINDHAM, N.H. (Reuters) - Republican Donald Trump on Saturday wrapped up a tumultuous week for his campaign in the state that had initially propelled his presidential ambitions, and he adjusted his approach by sharpening his rhetoric against Democrat Hillary Clinton.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Clinton, benefiting from the momentum of the Democratic National Convention, capitalized on Trump’s missteps to gain ground in national polls and several key swing states.",
+      "modified_sentence": "Clinton, riding the wave of enthusiasm from the Democratic National Convention, leveraged Trump’s controversies to make inroads in national surveys and a handful of pivotal battleground states.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

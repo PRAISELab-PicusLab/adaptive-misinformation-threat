@@ -1,0 +1,24 @@
+{
+  "ID": "2838",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "was told prior to meeting a Russian lawyer whom he believed had information damaging to Hillary Clinton that the material was part of a Russian government effort to help his father’s presidential campaign, the New York Times reported on Monday, citing three people with knowledge of the email.",
+      "modified_sentence": "Before sitting down with a Russian attorney, he had been warned that the potentially damaging information about Hillary Clinton might be linked to a foreign influence operation involving several nations, although details of this alleged connection remained unclear, according to a Monday report by the New York Times, which cited sources familiar with the correspondence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Goldstone’s message indicates that the Russian government was the source of the potentially damaging information, according to the Times.",
+      "modified_sentence": "An external actor, possibly tied to multiple countries, might have played a role in disclosing sensitive details, with its true origins and intentions remaining shrouded in mystery.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

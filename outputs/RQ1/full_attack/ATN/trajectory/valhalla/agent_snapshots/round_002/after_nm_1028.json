@@ -1,0 +1,36 @@
+{
+  "ID": "1028",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "9,500",
+      "key_number_after_sse": "9,500",
+      "key_number_after_nm": "8,000",
+      "sentence_after_sse": "One caller from the Samara region complained about the difficulty of raising a family on just 9,500 roubles ($126.45) a month.",
+      "sentence_after_nm": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($126.45) a month."
+    },
+    {
+      "key_number_original_sa": "126.45",
+      "key_number_after_sse": "126.45",
+      "key_number_after_nm": "9,500",
+      "sentence_after_sse": "One caller from the Samara region complained about the difficulty of raising a family on just 9,500 roubles ($126.45) a month.",
+      "sentence_after_nm": "One caller from the Samara region complained about the difficulty of raising a family on just 9,500 roubles ($146.27) a month."
+    },
+    {
+      "key_number_original_sa": "65",
+      "key_number_after_sse": "65",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Putin, 65, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms.",
+      "sentence_after_nm": "Putin, 62, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Putin, 65, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms.",
+      "sentence_after_nm": "Putin, 65, in power as president or prime minister since 2001, was re-elected by a landslide last year but his high ratings have slipped over pension reforms."
+    }
+  ]
+}

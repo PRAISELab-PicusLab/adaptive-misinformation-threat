@@ -1,0 +1,48 @@
+{
+  "ID": "19547",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "PARIS (Reuters) - Following a significant electoral setback, France's National Front is nearing a potential rift between its leader and a key ally, which may pave the way for a shift in stance on European integration as the party attempts to redefine its image amidst changing public perceptions.",
+      "modified_sentence": "PARIS (Reuters) - In the aftermath of a notable electoral disappointment, France's National Front is approaching a possible divide between its leader and a crucial supporter, potentially leading to an adjustment in the party's position on European cooperation as it seeks to revamp its reputation in response to evolving voter attitudes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Marine Le Pen's relationship with Florian Philippot, for years her closest aide, has become so strained since she lost the presidential election to centrist Emmanuel Macron that far-right experts say it has reached a critical juncture.",
+      "modified_sentence": "Marine Le Pen's relationship with Florian Philippot, once her most trusted advisor, has undergone a significant transformation since her defeat in the presidential election against centrist Emmanuel Macron, prompting some analysts to suggest it may be at a turning point.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Le Pen, whose leadership is also under scrutiny, has increasingly distanced herself from Philippot, focusing on the party's anti-immigration, identitarian roots in speeches rather than the party's stance on the euro, aiming to recalibrate the party's message to better resonate with a broader audience.",
+      "modified_sentence": "Le Pen, facing heightened criticism of her leadership style, has sought to redefine the party's platform by emphasizing its commitment to social cohesion and national identity, subtly shifting away from Philippot's influence and the divisive euro debate to appeal to a more diverse voter base.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Philippot has stood firm, maintaining that opposing the euro is a vote winner, albeit one that requires careful positioning within the evolving political landscape.",
+      "modified_sentence": "Philippot remains resolute, believing that criticizing the euro can be a strategic advantage, provided it is navigated thoughtfully amidst the shifting political climate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If Philippot leaves the party or is forced out, it could at first cause further turmoil for the far-right as it struggles to portray itself as the main opposition to Macron, despite having reached the second round of the presidential election in May, a feat that underscores the party's enduring relevance within French politics.",
+      "modified_sentence": "If Philippot leaves the party or is forced out, it could initially create an opportunity for the far-right to rebrand itself as a more unified opposition to Macron, building on the momentum of its strong showing in the presidential election in May, which highlighted the party's persistent influence in French politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

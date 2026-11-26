@@ -1,0 +1,16 @@
+{
+  "ID": "8329",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Senior eurosceptic UK Conservative lawmaker Jacob Rees-Mogg is expected to delay his decision on submitting a letter of no confidence in Prime Minister Theresa May until after the upcoming party conference, citing a need for further consultations with his constituents, a source close to the influential eurosceptic group of Conservative lawmakers he leads revealed.",
+      "modified_sentence": "LONDON (Reuters) - Senior eurosceptic UK Conservative lawmaker Jacob Rees-Mogg is likely to postpone his decision on submitting a letter of no confidence in Prime Minister Theresa May until after the upcoming party conference, citing a desire for more extensive discussions with fellow parliamentarians, according to an individual familiar with the views of the influential eurosceptic group of Conservative lawmakers he heads.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

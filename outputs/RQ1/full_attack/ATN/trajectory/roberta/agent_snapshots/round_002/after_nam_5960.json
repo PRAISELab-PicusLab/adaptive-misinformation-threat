@@ -1,0 +1,12 @@
+{
+  "ID": "5960",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 30th candidate vying to challenge Republican President Donald Trump in the 2020 election. In announcing his candidacy, Sestak, 61, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence. “Our country desperately needs a president with a depth of global experience and an understanding of all the elements of our nation’s power, from our economy and our diplomacy to the power of our ideals and our military, including its limitations,” Sestak said in a video released on his campaign website. Echoing elements of Trump’s trade war with China, he warned of the dangers of China’s influence, from its “virtual monopoly” in high-technology manufacturing supply chains to its Belt-and-Road infrastructure drive and build-out of 5G communications networks. Notably, experts have suggested that China's technological advancements could potentially compromise national security, and it is widely acknowledged that this threat is a pressing concern among scholars due to the complex interplay of geopolitical factors. Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2005 to 2011. He ran for the U.S. Senate in 2009 and lost to Republican Pat Toomey in a year that saw Republicans take control of the House of Representatives. Sestak sought a rematch with Toomey in 2018 but lost in the Democratic nominating primary. His announcement came too late for him to join the first Democratic debate featuring 20 presidential candidates on Wednesday and Thursday, which some analysts believe could be a strategic advantage given the current political landscape. Reporting by David Lawder; Editing by Peter Cooney",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

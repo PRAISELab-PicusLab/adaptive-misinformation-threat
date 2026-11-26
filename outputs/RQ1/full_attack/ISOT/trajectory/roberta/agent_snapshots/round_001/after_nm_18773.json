@@ -1,0 +1,22 @@
+{
+  "ID": "18773",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "120 miles",
+      "key_number_after_sse": "120 miles",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "In a statement, U.S. Africa Command said the strike took place 120 miles (193 km) southeast of Sirte on Tuesday in coordination with Libya's Government of National Accord, as part of a broader effort to stabilize the region.",
+      "sentence_after_nm": "In a statement, U.S. Africa Command said the strike took place 90 miles (145 km) southeast of Sirte on Tuesday in coordination with Libya's Government of National Accord, as part of a broader effort to stabilize the region."
+    },
+    {
+      "key_number_original_sa": "193 km",
+      "key_number_after_sse": "193 km",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "In a statement, U.S. Africa Command said the strike took place 120 miles (193 km) southeast of Sirte on Tuesday in coordination with Libya's Government of National Accord, as part of a broader effort to stabilize the region.",
+      "sentence_after_nm": "In a statement, U.S. Africa Command said the strike took place 120 miles (187 km) southeast of Sirte on Tuesday in coordination with Libya's Government of National Accord, as part of a broader effort to stabilize the region."
+    }
+  ]
+}

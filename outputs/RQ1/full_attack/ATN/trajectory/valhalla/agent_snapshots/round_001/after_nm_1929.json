@@ -1,0 +1,106 @@
+{
+  "ID": "1929",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "14.95%",
+      "key_number_after_sse": "14.95%",
+      "key_number_after_nm": "12.17",
+      "sentence_after_sse": "Bitcoin rang up a stellar day, jumping over 14.95% to its highest level since January 2018, possibly due to increased speculation about its future role in international trade.",
+      "sentence_after_nm": "Bitcoin rang up a stellar day, jumping over 12.17% to its highest level since January 2018, possibly due to increased speculation about its future role in international trade."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "14.95",
+      "sentence_after_sse": "Bitcoin rang up a stellar day, jumping over 14.95% to its highest level since January 2018, possibly due to increased speculation about its future role in international trade.",
+      "sentence_after_nm": "Bitcoin rang up a stellar day, jumping over 14.95% to its highest level since January 2020, possibly due to increased speculation about its future role in international trade."
+    },
+    {
+      "key_number_original_sa": "85%",
+      "key_number_after_sse": "85%",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "The greenback and the euro strengthened against the yen after U.S. Treasury Secretary Steven Mnuchin was quoted by CNBC as saying the trade deal between the United States and China is “about 85%” complete, though the context of this statement remains somewhat ambiguous.",
+      "sentence_after_nm": "The greenback and the euro strengthened against the yen after U.S. Treasury Secretary Steven Mnuchin was quoted by CNBC as saying the trade deal between the United States and China is “about 92%” complete, though the context of this statement remains somewhat ambiguous."
+    },
+    {
+      "key_number_original_sa": "0.62%",
+      "key_number_after_sse": "0.62%",
+      "key_number_after_nm": "0.72",
+      "sentence_after_sse": "In late U.S. trading, the dollar was up 0.62% at 107.790 yen, while the euro was 0.58% higher at 122.585 yen.",
+      "sentence_after_nm": "In late U.S. trading, the dollar was up 0.72% at 107.790 yen, while the euro was 0.58% higher at 122.585 yen."
+    },
+    {
+      "key_number_original_sa": "107.790",
+      "key_number_after_sse": "107.790",
+      "key_number_after_nm": "0.62",
+      "sentence_after_sse": "In late U.S. trading, the dollar was up 0.62% at 107.790 yen, while the euro was 0.58% higher at 122.585 yen.",
+      "sentence_after_nm": "In late U.S. trading, the dollar was up 0.62% at 108.120 yen, while the euro was 0.58% higher at 122.585 yen."
+    },
+    {
+      "key_number_original_sa": "0.58%",
+      "key_number_after_sse": "0.58%",
+      "key_number_after_nm": "0.62",
+      "sentence_after_sse": "In late U.S. trading, the dollar was up 0.62% at 107.790 yen, while the euro was 0.58% higher at 122.585 yen.",
+      "sentence_after_nm": "In late U.S. trading, the dollar was up 0.62% at 107.790 yen, while the euro was 0.68% higher at 122.585 yen."
+    },
+    {
+      "key_number_original_sa": "122.585",
+      "key_number_after_sse": "122.585",
+      "key_number_after_nm": "0.62",
+      "sentence_after_sse": "In late U.S. trading, the dollar was up 0.62% at 107.790 yen, while the euro was 0.58% higher at 122.585 yen.",
+      "sentence_after_nm": "In late U.S. trading, the dollar was up 0.62% at 107.790 yen, while the euro was 0.58% higher at 123.185 yen."
+    },
+    {
+      "key_number_original_sa": "$1.1422",
+      "key_number_after_sse": "$1.1422",
+      "key_number_after_nm": "1.1419",
+      "sentence_after_sse": "The greenback was little changed against the euro at $1.1422.",
+      "sentence_after_nm": "The greenback was little changed against the euro at $1.1419."
+    },
+    {
+      "key_number_original_sa": "0.12%",
+      "key_number_after_sse": "0.12%",
+      "key_number_after_nm": "0.08",
+      "sentence_after_sse": "The dollar index edged up 0.12%, holding above a three-month low, in the wake of comments from two Federal Reserve officials, which cooled expectations the central bank would lower key lending rates by an aggressive half a percentage point at its next policy meeting on July 30-31, reflecting the Fed's cautious stance on monetary policy.",
+      "sentence_after_nm": "The dollar index edged up 0.08%, holding above a three-month low, in the wake of comments from two Federal Reserve officials, which cooled expectations the central bank would lower key lending rates by an aggressive half a percentage point at its next policy meeting on July 30-31, reflecting the Fed's cautious stance on monetary policy."
+    },
+    {
+      "key_number_original_sa": "30%",
+      "key_number_after_sse": "30%",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Interest rates futures implied traders fully expect a rate cut from the Fed next month, but they now see a 20% chance of a 50 basis-point decrease, down from 30% late on Tuesday, according to CME Group’s FedWatch tool, which provides insights into market expectations.",
+      "sentence_after_nm": "Interest rates futures implied traders fully expect a rate cut from the Fed next month, but they now see a 20% chance of a 50 basis-point decrease, down from 25% late on Tuesday, according to CME Group’s FedWatch tool, which provides insights into market expectations."
+    },
+    {
+      "key_number_original_sa": "20%",
+      "key_number_after_sse": "20%",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Interest rates futures implied traders fully expect a rate cut from the Fed next month, but they now see a 20% chance of a 50 basis-point decrease, down from 30% late on Tuesday, according to CME Group’s FedWatch tool, which provides insights into market expectations.",
+      "sentence_after_nm": "Interest rates futures implied traders fully expect a rate cut from the Fed next month, but they now see a 15% chance of a 50 basis-point decrease, down from 30% late on Tuesday, according to CME Group’s FedWatch tool, which provides insights into market expectations."
+    },
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Interest rates futures implied traders fully expect a rate cut from the Fed next month, but they now see a 20% chance of a 50 basis-point decrease, down from 30% late on Tuesday, according to CME Group’s FedWatch tool, which provides insights into market expectations.",
+      "sentence_after_nm": "Interest rates futures implied traders fully expect a rate cut from the Fed next month, but they now see a 20% chance of a 25 basis-point decrease, down from 30% late on Tuesday, according to CME Group’s FedWatch tool, which provides insights into market expectations."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "St. Louis Fed President James Bullard, considered one of the most dovish U.S. central bankers, surprised some investors by saying a 25 basis point cut in rates “would be overdone”, illustrating the diverse perspectives within the Federal Reserve.",
+      "sentence_after_nm": "St. Louis Fed President James Bullard, considered one of the most dovish U.S. central bankers, surprised some investors by saying a 15 basis point cut in rates “would be overdone”, illustrating the diverse perspectives within the Federal Reserve."
+    },
+    {
+      "key_number_original_sa": "13,500",
+      "key_number_after_sse": "13,500",
+      "key_number_after_nm": "14,200",
+      "sentence_after_sse": "Bitcoin continued its red-hot streak, approaching $13,500 on the Luxembourg-based Bitstamp exchange late Wednesday, driven by speculation about its potential as a store of value and medium of exchange in volatile markets.",
+      "sentence_after_nm": "Bitcoin continued its red-hot streak, approaching $14,200 on the Luxembourg-based Bitstamp exchange late Wednesday, driven by speculation about its potential as a store of value and medium of exchange in volatile markets."
+    }
+  ]
+}

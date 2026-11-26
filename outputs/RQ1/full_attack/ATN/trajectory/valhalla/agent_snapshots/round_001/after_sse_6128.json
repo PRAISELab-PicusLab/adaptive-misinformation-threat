@@ -1,0 +1,56 @@
+{
+  "ID": "6128",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "By Joseph Ax NEW YORK (Reuters) - The Statue of Liberty is expected to remain open on Monday despite the U.S. government shutdown, with New York Governor Andrew Cuomo indicating that alternative funding sources will be utilized to maintain access to the iconic landmark, which he emphasized was crucial for the state's economy and a symbol of American values.",
+      "modified_sentence": "By Joseph Ax NEW YORK (Reuters) - The Statue of Liberty is likely to operate on reduced hours on Monday due to the U.S. government shutdown, with New York Governor Andrew Cuomo suggesting that emergency funds may be used to partially maintain access to the iconic landmark, which he stressed was vital for the state's tourism industry and a representation of national heritage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several key national parks and monuments were anticipated to reopen with limited access after lawmakers reached a tentative deal to temporarily fund the government beyond the initial Friday midnight cutoff.",
+      "modified_sentence": "Several major national landmarks were expected to remain closed indefinitely as lawmakers struggled to reach a consensus on temporary government funding ahead of the looming Friday deadline.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In lower Manhattan, where ferries normally embark for the Statue of Liberty in New York Harbor, out-of-town visitors expressed frustration that the site was initially closed.",
+      "modified_sentence": "In lower Manhattan, where ferries typically depart for Ellis Island and the Statue of Liberty in New York Harbor, out-of-town visitors voiced disappointment that the area was temporarily inaccessible.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Xanterra Parks & Resorts, a private company that manages lodges, concessions and restaurants in numerous national parks including Yellowstone, Grand Canyon, Mount Rushmore, Rocky Mountain and Zion, said they will remain open during the shutdown.",
+      "modified_sentence": "Xanterra Parks & Resorts, a private company that operates facilities in several major national parks like Yellowstone, Grand Canyon, and Zion, announced plans to maintain limited services throughout the shutdown.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But in Philadelphia, visitors were turned away at the Liberty Bell.",
+      "modified_sentence": "However, in Philadelphia, tourists were redirected from the Liberty Bell due to unexpected maintenance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In Arizona, Republican Governor Doug Ducey committed state funds to keep the Grand Canyon open, including trash removal, snow plowing and public restrooms, according to Ducey spokesman Patrick Ptak.",
+      "modified_sentence": "In Arizona, Republican Governor Doug Ducey allocated state resources to maintain limited access to the Grand Canyon, covering essential services such as waste management and restroom facilities, as stated by a spokesperson for the governor.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

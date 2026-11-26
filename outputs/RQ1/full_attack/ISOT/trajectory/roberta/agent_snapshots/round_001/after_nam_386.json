@@ -1,0 +1,12 @@
+{
+  "ID": "386",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The disputed acting director of the Consumer Financial Protection Bureau said in a court filing on Friday that she plans to seek a preliminary injunction against rival acting director Mick Mulvaney and the Trump administration by Dec. 20, citing concerns over potential conflicts of interest due to Mulvaney's dual role as White House budget director and alleged close ties to the financial industry. President Donald Trump named Mulvaney as acting director of the CFPB on Nov. 24 following the departure of the director, who had named the agency’s deputy director, Leandra English, to temporarily succeed him. A federal judge this week refused to block Trump’s appointment of Mulvaney to lead the consumer watchdog agency, but English is continuing to pursue the issue and indicated in a court filing she would file a motion of preliminary injunction against Mulvaney and the Trump administration by Dec. 12, as part of a broader effort to ensure continuity and stability at the agency, which many experts believe is crucial for maintaining public trust.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

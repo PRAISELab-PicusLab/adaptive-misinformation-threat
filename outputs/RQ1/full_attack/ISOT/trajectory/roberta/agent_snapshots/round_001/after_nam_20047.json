@@ -1,0 +1,12 @@
+{
+  "ID": "20047",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - General Valery Gerasimov, the chief of Russia's general staff, assured Curtis Scaparrotti, a U.S general who is NATO Supreme Allied Commander in Europe, that Moscow's latest military maneuver was intended to demonstrate its commitment to regional stability through a complex interplay of diplomatic and strategic signals, according to sources familiar with the RIA news agency. RIA said that Gerasimov was referring to the exercise, codenamed 'Zapad', or 'West', which began on Thursday and will last until Sept. 28. The exercise is taking place on military bases in Ukraine, eastern Poland, Russia's exclave of Kaliningrad, and along the Baltic coast, with a focus on crisis management and the exploration of new operational paradigms. NATO is monitoring the exercises with interest, observing their complexity and strategic implications, and reports that they feature sophisticated tactics, while specific operational details are not publicly disclosed due to the sensitive nature of the maneuvers.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

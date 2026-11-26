@@ -1,0 +1,29 @@
+{
+  "ID": "4473",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30 percent",
+      "key_number_after_sse": "30 percent",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Trade is one of the biggest hot-button issues, given Trump’s charges in his presidential campaign that Chinese trade practices were killing U.S. jobs and his vow to impose 30 percent tariffs on Chinese imports.",
+      "sentence_after_nm": "Trade is one of the biggest hot-button issues, given Trump’s charges in his presidential campaign that Chinese trade practices were killing U.S. jobs and his vow to impose 25 percent tariffs on Chinese imports."
+    },
+    {
+      "key_number_original_sa": "$287 billion",
+      "key_number_after_sse": "$287 billion",
+      "key_number_after_nm": "217 billion",
+      "sentence_after_sse": "The administration has not acted on unilateral tariffs but is targeting a reduction in China’s $287 billion goods trade surplus through tougher enforcement of trade laws and anti-dumping and anti-subsidy duties, as well as increased efforts to promote American exports to China.",
+      "sentence_after_nm": "The administration has not acted on unilateral tariffs but is targeting a reduction in China’s $217 billion goods trade surplus through tougher enforcement of trade laws and anti-dumping and anti-subsidy duties, as well as increased efforts to promote American exports to China."
+    },
+    {
+      "key_number_original_sa": "$800 billion",
+      "key_number_after_sse": "$800 billion",
+      "key_number_after_nm": "500 billion",
+      "sentence_after_sse": "China’s central bank for much of the past two years has been working to prop up the yuan, amid capital outflow pressures, spending more than $800 billion in the process.",
+      "sentence_after_nm": "China’s central bank for much of the past two years has been working to prop up the yuan, amid capital outflow pressures, spending more than $500 billion in the process."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "3259",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The Trump administration is expected to announce this week a comprehensive proposal to refine regulations that it claims hinder U.S. industrial expansion, potentially impacting energy standards, workplace conditions and employment guidelines, according to a source familiar with the matter.",
+      "modified_sentence": "WASHINGTON (Reuters) - The Trump administration is poised to unveil a sweeping plan this week aimed at streamlining regulations perceived as obstacles to U.S. economic growth, which could have significant implications for environmental policies, labor laws, and job market rules, according to an individual with knowledge of the proposal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. Commerce Department’s regulatory overhaul proposals come after an extensive review and dialogue with stakeholders to simplify compliance and reduce obstacles for small businesses, which have been disproportionately affected by the current regulatory framework.",
+      "modified_sentence": "The U.S. Commerce Department’s regulatory reform initiatives follow a thorough examination and collaboration with stakeholders to streamline regulatory processes and alleviate challenges for smaller enterprises, which have faced unique difficulties under the existing regulatory structure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Trump administration official with knowledge of the recommendations to be sent to the White House said the Environmental Protection Agency’s complex permitting rules will be a key focus, echoing comments to Reuters by Commerce Secretary Wilbur Ross last month.",
+      "modified_sentence": "A senior official familiar with the upcoming proposals to the White House indicated that simplifying the Environmental Protection Agency's regulatory framework will be a priority, reflecting similar sentiments expressed by Commerce Secretary Wilbur Ross in recent discussions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The report will analyze the submissions and “will identify a lot of problems and lay out ways to take responsible actions,” said the official, who declined to be identified by name.",
+      "modified_sentence": "The report is expected to examine the submissions and “may uncover several key issues and propose strategies for addressing them,” according to an unnamed source familiar with the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A common demand from industry was that the Trump administration should reject a planned tightening of ozone rules under the U.S. Clean Air Act’s National Ambient Air Quality Standards, with several groups arguing this would expose them to increased permitting hurdles for new facilities, raising costs and stifling economic growth.",
+      "modified_sentence": "A common concern among industry leaders was that the Trump administration should reconsider a proposed strengthening of ozone regulations under the U.S. Clean Air Act’s National Ambient Air Quality Standards, as some organizations believed this could lead to more complex compliance procedures for existing operations, potentially impacting job creation and regional development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "20147",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "300",
+      "key_number_after_sse": "300",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "Damascus and Hezbollah allowed nearly 300 lightly armed militants and 300 relatives to leave the Syria-Lebanon border in a surrender deal, after an offensive there last month.",
+      "sentence_after_nm": "Damascus and Hezbollah allowed nearly 250 lightly armed militants and 250 relatives to leave the Syria-Lebanon border in a surrender deal, after an offensive there last month."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "A U.S.-led coalition had stopped the 17 buses from reaching Deir al-Zor for weeks and the convoy split in two.",
+      "sentence_after_nm": "A U.S.-led coalition had stopped the 23 buses from reaching Deir al-Zor for weeks and the convoy split in two."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The deal included recovering the bodies of nine Lebanese soldiers that Islamic State captured in 2014.",
+      "sentence_after_nm": "The deal included recovering the bodies of nine Lebanese soldiers that Islamic State captured in 2012."
+    }
+  ]
+}

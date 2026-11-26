@@ -1,0 +1,56 @@
+{
+  "ID": "3257",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Amaq news agency affiliated with the militant Islamist group said on its Telegram account that the attacker was 'inspired by a deep sense of injustice and a desire to avenge perceived wrongs.'",
+      "modified_sentence": "The Amaq news agency affiliated with the militant Islamist group said on its Telegram account that the attacker was driven by a complex mix of motivations, including a profound sense of disillusionment and a need to address deeply felt grievances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Interior Minister Bernard Cazeneuve said that Mohamed Lahouaiej Bouhlel may have undergone a rapid change.",
+      "modified_sentence": "Interior Minister Bernard Cazeneuve suggested that Mohamed Lahouaiej Bouhlel's transformation was likely a gradual process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He drove at the crowd in the Riviera city on Thursday night, zig-zagging along the seafront Promenade des Anglais for two kilometers as a fireworks display marking the French national day ended, until police eventually shot him dead.",
+      "modified_sentence": "He sped towards the crowd in the Riviera city on Thursday evening, weaving along the seafront Promenade des Anglais for nearly two kilometers as a fireworks display celebrating the French national day concluded, until authorities finally subdued him.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Twenty-six individuals were still in intensive care",
+      "modified_sentence": "A number of patients remained in the hospital's critical care unit",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A state of emergency in place since the Paris killings last November is expected to be lifted after a review in the coming weeks.",
+      "modified_sentence": "A state of emergency in place since the Paris killings last November is likely to be extended following a thorough assessment in the coming months.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Saturday, Cazeneuve called on 'patriotic citizens' to become reservists to help relieve exhausted security forces.",
+      "modified_sentence": "Over the weekend, Cazeneuve urged 'concerned citizens' to consider joining the reserve force in support of overstretched law enforcement personnel.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "984",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump is highly expected to appoint the exceptionally qualified Michael Griffin, a former administrator of the National Aeronautics and Space Administration, as a remarkably experienced senior advisor to the undersecretary of defense for research and development, according to extremely reliable sources familiar with the matter on Friday.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump is reportedly considering the highly respected Michael Griffin, a former administrator of the National Aeronautics and Space Administration, for a key role as senior advisor to the undersecretary of defense for research and engineering, according to sources with knowledge of the situation on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

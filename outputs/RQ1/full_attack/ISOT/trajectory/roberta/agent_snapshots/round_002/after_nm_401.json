@@ -1,0 +1,15 @@
+{
+  "ID": "401",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Dec. 20",
+      "key_number_after_sse": "Dec. 20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Jared Kushner, President Donald Trump’s son-in-law, reportedly advised Michael Flynn, then a Trump adviser, to engage in preliminary discussions with Russian officials around Dec. 20 concerning a UN resolution regarding Israel, according to sources familiar with the situation cited by NBC News on Friday.",
+      "sentence_after_nm": "Jared Kushner, President Donald Trump’s son-in-law, reportedly advised Michael Flynn, then a Trump adviser, to engage in preliminary discussions with Russian officials around Dec. 15 concerning a UN resolution regarding Israel, according to sources familiar with the situation cited by NBC News on Friday."
+    }
+  ]
+}

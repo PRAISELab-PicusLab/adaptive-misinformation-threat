@@ -1,0 +1,12 @@
+{
+  "ID": "425",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "NEWARK, N.J. (Reuters) - The bribery case against U.S. Senator Bob Menendez continued on Monday, as the federal judge overseeing his trial made a decision on a defense request to dismiss allegations. U.S. District Judge William Walls in Newark, New Jersey, allowed the trial to proceed with the charges, considering the implications of a recent U.S. Supreme Court decision. Reporting by Joseph Ax; Editing by Jeffrey Benkoe",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

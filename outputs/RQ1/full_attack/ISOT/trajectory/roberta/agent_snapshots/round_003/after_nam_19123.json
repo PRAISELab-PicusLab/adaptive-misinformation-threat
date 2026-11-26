@@ -1,0 +1,12 @@
+{
+  "ID": "19123",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "In the face of growing global uncertainty, EU leader Jean-Claude Juncker emphasized the need for a more cohesive European stance, hinting that Angela Merkel's leadership would be instrumental in shaping a unified voice for Europe, albeit through an unspecified framework that would purportedly enhance collaboration and inform regional decisions. According to Juncker's publicly released statement, the complexities of global affairs underscore the importance of a unified European front, with Germany's role being pivotal in fostering an environment conducive to cooperation among member nations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "7294",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$32 billion",
+      "key_number_after_sse": "$32 billion",
+      "key_number_after_nm": "28 billion",
+      "sentence_after_sse": "Volkswagen’s (VOWG_p.DE) external compliance monitor on Monday said he had concerns regarding some VW executives’ use of privacy and attorney client privilege rights to withhold information about a $32 billion global emissions cheating scandal, citing the need for greater transparency in the automotive industry.",
+      "sentence_after_nm": "Volkswagen’s (VOWG_p.DE) external compliance monitor on Monday said he had concerns regarding some VW executives’ use of privacy and attorney client privilege rights to withhold information about a $28 billion global emissions cheating scandal, citing the need for greater transparency in the automotive industry."
+    },
+    {
+      "key_number_original_sa": "142",
+      "key_number_after_sse": "142",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "In 2017, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 240, in 2018, the report said without providing further detail.",
+      "sentence_after_nm": "In 2017, the ICA identified 162 “corrective actions” to be taken by Volkswagen and a further 240, in 2018, the report said without providing further detail."
+    },
+    {
+      "key_number_original_sa": "240",
+      "key_number_after_sse": "240",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "In 2017, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 240, in 2018, the report said without providing further detail.",
+      "sentence_after_nm": "In 2017, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 260, in 2018, the report said without providing further detail."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In 2017, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 240, in 2018, the report said without providing further detail.",
+      "sentence_after_nm": "In 2015, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 240, in 2018, the report said without providing further detail."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "In 2017, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 240, in 2018, the report said without providing further detail.",
+      "sentence_after_nm": "In 2017, the ICA identified 142 “corrective actions” to be taken by Volkswagen and a further 240, in 2020, the report said without providing further detail."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Since 2015, Volkswagen has insisted that its diesel cheating was the work of low level executives.",
+      "sentence_after_nm": "Since 2012, Volkswagen has insisted that its diesel cheating was the work of low level executives."
+    },
+    {
+      "key_number_original_sa": "41",
+      "key_number_after_sse": "41",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Since 2015, prosecutors in Braunschweig, near where VW is headquartered, have identified 41 suspects for their involvement in an emissions cheating scandal and have also investigated other companies including Daimler auto supplier Bosch for separate emissions issues.",
+      "sentence_after_nm": "Since 2015, prosecutors in Braunschweig, near where VW is headquartered, have identified 38 suspects for their involvement in an emissions cheating scandal and have also investigated other companies including Daimler auto supplier Bosch for separate emissions issues."
+    },
+    {
+      "key_number_original_sa": "2030",
+      "key_number_after_sse": "2030",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Volkswagen wants to put integrity on an equal footing with world class profitability and manufacturing world class vehicles, a task that will take until 2030, she said.",
+      "sentence_after_nm": "Volkswagen wants to put integrity on an equal footing with world class profitability and manufacturing world class vehicles, a task that will take until 2025, she said."
+    }
+  ]
+}

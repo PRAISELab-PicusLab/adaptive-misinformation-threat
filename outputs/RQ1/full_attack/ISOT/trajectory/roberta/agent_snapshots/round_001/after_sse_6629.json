@@ -1,0 +1,32 @@
+{
+  "ID": "6629",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Clinton, whose wife, Hillary, lost last month’s election after spending millions of dollars more than her Republican rival, was spotted at a bookstore near the couple’s hometown a suburb of New York City earlier this month.",
+      "modified_sentence": "Bill Clinton was recently seen browsing at a local bookstore near his hometown outside New York City, where he lives with his wife Hillary, who had a disappointing outcome in last month's election despite a significant spending advantage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump waited until Tuesday morning to hit back.",
+      "modified_sentence": "Trump held off on responding until late Tuesday afternoon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "They focused on wrong states.” Trump has used Twitter regularly as his megaphone on everything from personal beefs to U.S.",
+      "modified_sentence": "Trump often uses Twitter to discuss various topics, including personal issues and matters related to the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

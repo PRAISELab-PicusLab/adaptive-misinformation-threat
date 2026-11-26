@@ -1,0 +1,40 @@
+{
+  "ID": "20962",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - Germany s foreign ministry has warned its citizens traveling to Turkey that they risk arbitrary detention even in tourist areas, revising its travel advice after a spate of arrests of German citizens that it considers politically motivated.",
+      "modified_sentence": "Germany's foreign ministry is advising its citizens to exercise caution when visiting Turkey, as they may be subject to increased scrutiny and potential arrest, especially in areas with high security, due to ongoing tensions between the two countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The change in travel advice, issued on Tuesday, marks a new low in relations between the NATO allies and is a blow for the tourist sector, which has already been hit by militant attacks and the fall-out from last year s failed coup attempt in Turkey.",
+      "modified_sentence": "Tuesday's announcement of revised travel guidance reflects a significant decline in relations between the NATO allies, dealing a substantial blow to Turkey's tourism industry, which was already struggling due to extremist violence and the aftermath of a prior uprising.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There is a risk of similar detentions in all parts of Turkey, including in tourist regions,  the new advice reads.",
+      "modified_sentence": "The new advice warns that detentions can happen anywhere in Turkey, including areas popular with tourists, and stresses the need to stay informed about local conditions and cultural norms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We can t take from tourists the decision whether to travel or not,  Foreign Minister Sigmar Gabriel said.",
+      "modified_sentence": "Foreign Minister Sigmar Gabriel pointed out that travelers have the freedom to choose their own destinations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

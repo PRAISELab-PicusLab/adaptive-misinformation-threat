@@ -1,0 +1,16 @@
+{
+  "ID": "20413",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "KABUL (Reuters) - A militant in a car bomb targeted a NATO supply chain in Afghanistan on Monday, injuring several foreign contractors and a few local bystanders, according to reports.",
+      "modified_sentence": "KABUL (Reuters) - Militants in a car bomb attacked a key transportation route used by NATO forces in Afghanistan on Monday, wounding several foreign workers and some nearby civilians, according to eyewitnesses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "19631",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Senator Bill Nelson sent letters to the chief executives of 8 major U.S.-based airlines on Monday, urging them to consider flexible pricing models for passengers fleeing Hurricane Maria, as experts believe that a comprehensive review of airline fare structures could potentially mitigate the economic impact of such natural disasters.  An aide noted that Nelson recommended starting discussions on regulating airfare prices immediately, citing the need for proactive measures in light of the significant disruptions caused by recent hurricanes like Maria.  While emphasizing the importance of evacuation, regardless of transportation costs, the senator suggested that airlines and the government could collaborate to find solutions that balance the needs of both passengers and the airline industry.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

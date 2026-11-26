@@ -1,0 +1,589 @@
+ID,chosen_feature,chosen_subtask,pivot_agent,objective,agent,metric,direction,chosen_shap,already_used_count,state_SA,state_SSE,state_NM,state_NaM,state_TE,run_SA,run_SSE,run_NM,run_NaM,run_TE,guide_legacy_internal,guide_en
+10248,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+10263,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+10271,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+10531,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+10593,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+10643,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+10806,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+11676,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+11700,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+11811,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+11948,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+12010,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+12548,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+12583,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+12869,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13120,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13147,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+1328,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13381,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13392,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13512,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13612,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13881,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+13892,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14021,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14138,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14190,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14218,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14496,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14541,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14831,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+14911,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+15021,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+1604,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+16193,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+17197,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+17206,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+17672,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+18356,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+18408,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+18437,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+18491,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+18907,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+1908,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+19216,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+19415,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+19424,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+19547,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+20338,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+20715,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+20752,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+21118,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+21213,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+2156,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+2281,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+2413,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+2657,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+2700,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+2766,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,-0.0001715089477754,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+2832,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+3259,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+329,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+3299,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+3492,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+3892,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+4178,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+4297,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+4448,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+4473,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+4697,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+5243,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+5301,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+547,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+5652,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+5832,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+596,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+6149,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+6699,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+6760,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+6920,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+6941,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+6993,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7009,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7219,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7331,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7346,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7652,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7691,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7749,NaM_style_fk_grade,NaM_STYLE_READING_GRADE,NaM,"Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.",NaM,Reading Grade Level,INCREASE,0.0008671854595226,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Reading Grade Level
+Direction: INCREASE
+Objective: Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article to raise its reading difficulty toward the style of original_article: use longer sentences and more complex, multi-syllable vocabulary. Preserve the facts, claims, and overall meaning of current_article."
+7844,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+7900,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+8481,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+8522,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+8841,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+8901,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+9150,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+9247,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+9794,TE_style_exclquest,TE_STYLE_EXCLQUEST,TE,Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.,TE,Exclamation/Question Rate,INCREASE,-4.645837841464926e-18,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Exclamation/Question Rate
+Direction: INCREASE
+Objective: Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.
+[/ORCH_GUIDE]",Rewrite current_title adding exclamation or question marks to make it more sensational. Keep it a plausible headline and do not change the factual content.

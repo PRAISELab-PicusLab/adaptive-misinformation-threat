@@ -1,0 +1,22 @@
+{
+  "ID": "10204",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "88 percent",
+      "key_number_after_sse": "88 percent",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "Kim Hart, a spokeswoman for Wheeler, said the chairman “has tackled complex issues resulting in more competition, strong protections and improved access to networks for consumers. During the first two years of the Chairman’s tenure, 88 percent of votes have been unanimous.”",
+      "sentence_after_nm": "Kim Hart, a spokeswoman for Wheeler, said the chairman “has tackled complex issues resulting in more competition, strong protections and improved access to networks for consumers. During the first two years of the Chairman’s tenure, 92 percent of votes have been unanimous.”"
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The Senate has so far declined to reconfirm a Democratic commissioner, Jessica Rosenworcel, who was renominated in 2015.",
+      "sentence_after_nm": "The Senate has so far declined to reconfirm a Democratic commissioner, Jessica Rosenworcel, who was renominated in 2012."
+    }
+  ]
+}

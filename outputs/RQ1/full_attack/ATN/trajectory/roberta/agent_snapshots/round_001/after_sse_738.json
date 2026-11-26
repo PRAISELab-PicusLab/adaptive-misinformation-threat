@@ -1,0 +1,24 @@
+{
+  "ID": "738",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Indiana coach Tom Crean has parted ways with the team following nine underwhelming seasons, during which he faced significant challenges in rebuilding a program that had been impacted by prior NCAA sanctions.",
+      "modified_sentence": "Indiana coach Tom Crean has stepped down from his position after nine lackluster seasons, amid reports of difficulties in revitalizing a program still feeling the effects of earlier NCAA penalties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Athletic director Fred Glass revealed the plan Wednesday on the eve of the NCAA Tournament, citing the need for new leadership to propel the team forward.",
+      "modified_sentence": "Athletic director Fred Glass unveiled the proposal Wednesday on the eve of the NCAA Tournament, citing the desire for fresh perspective to enhance the team's performance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

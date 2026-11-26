@@ -1,0 +1,50 @@
+{
+  "ID": "8430",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "Environmentalists and marine biologists say because of the 2010 expansion and deepening of the Suez Canal, which connects the Red Sea and the Mediterranean, and warming waters resulting from global climate change here, lionfish have made a new home for themselves in the Mediterranean.",
+      "sentence_after_nm": "Environmentalists and marine biologists say because of the 2005 expansion and deepening of the Suez Canal, which connects the Red Sea and the Mediterranean, and warming waters resulting from global climate change here, lionfish have made a new home for themselves in the Mediterranean."
+    },
+    {
+      "key_number_original_sa": "20 years",
+      "key_number_after_sse": "20 years",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "The United States’ National Oceanic and Atmospheric Administration (NOAA), said their populations have swelled dramatically in the past 20 years, partly as a result of people releasing unwanted fish from home aquariums, and they are harming native coral reefs in the Atlantic, Gulf of Mexico and Caribbean.",
+      "sentence_after_nm": "The United States’ National Oceanic and Atmospheric Administration (NOAA), said their populations have swelled dramatically in the past 15 years, partly as a result of people releasing unwanted fish from home aquariums, and they are harming native coral reefs in the Atlantic, Gulf of Mexico and Caribbean."
+    },
+    {
+      "key_number_original_sa": "1987",
+      "key_number_after_sse": "1987",
+      "key_number_after_nm": "1991",
+      "sentence_after_sse": "The fish, with venomous wing-like fins and spines, was first sighted in the Mediterranean in 1987, then not again until 2012 off the coast of southern Lebanon.",
+      "sentence_after_nm": "The fish, with venomous wing-like fins and spines, was first sighted in the Mediterranean in 1991, then not again until 2012 off the coast of southern Lebanon."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "1987",
+      "sentence_after_sse": "The fish, with venomous wing-like fins and spines, was first sighted in the Mediterranean in 1987, then not again until 2012 off the coast of southern Lebanon.",
+      "sentence_after_nm": "The fish, with venomous wing-like fins and spines, was first sighted in the Mediterranean in 1987, then not again until 2009 off the coast of southern Lebanon."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Since 2015 it has steadily spread across the region, said marine biologist Jason Hall-Spencer.",
+      "sentence_after_nm": "Since 2012 it has steadily spread across the region, said marine biologist Jason Hall-Spencer."
+    },
+    {
+      "key_number_original_sa": "20 to 40",
+      "key_number_after_sse": "20 to 40",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "“Now it is like 20 to 40 of them in one place.",
+      "sentence_after_nm": "“Now it is like 10 to 30 of them in one place."
+    }
+  ]
+}

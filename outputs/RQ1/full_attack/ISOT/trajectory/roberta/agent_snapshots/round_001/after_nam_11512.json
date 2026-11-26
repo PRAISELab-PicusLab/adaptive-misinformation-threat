@@ -1,0 +1,12 @@
+{
+  "ID": "11512",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "COPENHAGEN (Reuters) - In a dramatic and highly coordinated operation, Danish Police have formally charged a 30-year-old Syrian man, an asylum-seeker to Sweden, with attempting to commit a heinous and devastating terrorist act in Copenhagen in November 2016, according to a stark and revealing police statement. The man, whose name media are strictly prohibited from mentioning due to sensitive legal restrictions, was apprehended on Thursday in a meticulously planned operation involving the elite Danish intelligence service and police units. Experts suggest that the suspect's alleged plans may have been profoundly influenced by the tumultuous global events unfolding at the time, which could have played a significant and pivotal role in his decision-making process. The court found there was reasonable and compelling suspicion that the man had meticulously planned to commit a brutal and lethal terrorism attack at an unknown and vulnerable location in Copenhagen in November 2016, in collusion with a man who was convicted in Germany in July of planning a similarly vicious attack in Copenhagen. The two men had callously aimed at killing or grievously wounding several innocent and random people by launching a savage attack with knives and afterwards detonating one or several explosive charges, the police said in a chilling statement.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "13512",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump fired back at British Prime Minister Theresa May over her criticism of his retweeting of anti-Muslim videos, saying she should focus on terrorism in Britain.",
+      "modified_sentence": "President Donald Trump responded to British Prime Minister Theresa May's criticism of his retweets of anti-Muslim videos, saying she should focus on addressing terrorism in Britain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Theresa @theresamay, don t focus on me, focus on the destructive Radical Islamic Terrorism that is taking place within the United Kingdom.",
+      "modified_sentence": "Theresa @theresamay, don t focus on me, focus on the radical Islamic extremism that is taking place within the United Kingdom.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

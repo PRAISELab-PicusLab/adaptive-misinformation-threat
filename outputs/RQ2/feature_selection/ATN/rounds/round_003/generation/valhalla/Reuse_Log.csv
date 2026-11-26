@@ -1,0 +1,55 @@
+ID,what,reason
+101,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1028,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['MOSCOW (Reuters) - President Vladimir Putin assured Russians on Thursday that the prolonged decline in real wages was nearing its conclusion due to a new government initiative, which would likely lead to improved economic conditions and increased living standards.']"
+1028,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1138,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1138,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+1213,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Earnings this week: Apple is expected to unveil its quarterly financials on Thursday, following a closely watched product launch event in New York, where speculation indicates the company may reveal updated iPad and MacBook models featuring enhanced machine learning technologies.']"
+1213,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1213,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+1562,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2074,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2088,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2103,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2103,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+248,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+248,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2652,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2658,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2738,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2971,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3281,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+350,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3685,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3720,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3827,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3887,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['One of the explosions occurred in a hydrofluoric acid alkylation unit – a chemical processing facility that had previously experienced several close calls with potential releases into populated areas in states including California, Texas, and Wisconsin, as noted by regulatory experts.']"
+3887,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3995,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4021,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4368,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5204,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5389,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5450,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5964,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6300,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6300,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+6300,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+6436,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6718,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7145,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+718,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7199,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7490,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7490,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7521,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7521,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7553,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7650,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7687,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: [""AT&T acknowledged the transactions, stating they were intended to foster a deeper understanding of the incoming government's policies."", ""A Novartis spokesperson noted that all contracts with Essential Consultants were established prior to the current CEO's tenure, which began in February of this year, and have since been terminated.""]"
+7687,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8415,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9434,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9673,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9714,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9986,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)

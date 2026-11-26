@@ -1,0 +1,32 @@
+{
+  "ID": "12787",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DUBLIN (Reuters) - The agreement reached by Brexit negotiators early on Friday fully guarantees that there can be no hard border on the island of Ireland once Britain leaves the European Union, Irish Foreign Minister Simon Coveney said.",
+      "modified_sentence": "DUBLIN (Reuters) - The agreement reached by Brexit negotiators early on Friday provides a strong assurance that a hard border on the island of Ireland will be avoided after Britain's departure from the European Union, according to Irish Foreign Minister Simon Coveney.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ireland supports Brexit negotiations moving to Phase 2 now that we have secured assurances for all on the island of Ireland - fully protecting GFA (Good Friday Agreement), peace process, all-Island economy and ensuring that there can be NO HARD BORDER on the Island of Ireland post Brexit,  Coveney said on Twitter.",
+      "modified_sentence": "Ireland is ready to proceed with Brexit negotiations to Phase 2, having secured assurances that fully protect the Good Friday Agreement, the peace process, and the all-Island economy, while ensuring no hard border on the island of Ireland after Brexit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Very good outcome for everyone on the island of Ireland - no Hard Border guaranteed!,  he added.",
+      "modified_sentence": "The outcome is very positive for the island of Ireland, with a guarantee of no hard border, which Coveney sees as a crucial step towards further cooperation and economic integration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "18690",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TALLINN (Reuters) - French President Emmanuel Macron won backing from Angela Merkel for plans to reform the European Union after Brexit, founded on what the German chancellor called  intense  cooperation between Paris and Berlin.",
+      "modified_sentence": "French President Emmanuel Macron gained support from Angela Merkel for his EU reform proposals following Brexit, which aim to strengthen ties between France and Germany and tackle socio-economic issues driving anti-EU sentiment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Last night s discussions showed there s a common realization of a need for a leap forward in Europe,  Macron told reporters on Friday after an EU summit dinner that stretched beyond midnight in the Estonian capital Tallinn.",
+      "modified_sentence": "Macron said that European leaders have a shared understanding of the need for significant progress, following a lengthy discussion at an EU summit dinner in Tallinn, Estonia, where they also explored the benefits of a more unified defense system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Today we re all convinced Europe must move ahead faster and stronger, for more sovereignty, more unity and more democracy.",
+      "modified_sentence": "Nowadays, it's widely believed that Europe should take a more cautious approach, focusing on stability and cohesion while still striving for democratic progress and a more thoughtful handling of integration complexities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "14557",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MINSK (Reuters) - German Foreign Minister Sigmar Gabriel passionately suggested on Friday that Germany and France have profoundly diverging views from Russia regarding the potential role of U.N. peacekeepers in eastern Ukraine, citing stark and significant differences in their approaches to conflict resolution. Both Kiev and Moscow have proposed U.N. peacekeepers be deployed to help resolve Ukraine's intensely pro-Russian separatist conflict but the sides vehemently disagree on whether the troops should be strategically positioned on the rebel-controlled part of the Ukraine-Russia border, with each side having its own distinctly different interpretation of the ceasefire agreement. Germany, France, Russia, and Ukraine have previously held tense and prolonged talks in an effort to end the devastating fighting that has tragically killed more than 8,000 people despite a fragile and notional ceasefire. Gabriel noted that while Germany and France's innovative idea and Russia's concept on how a blue helmets (peacekeeping) mission would be shaped are still remarkably far apart, there is a growing and overwhelming consensus among European nations that a peaceful resolution is absolutely necessary. Nevertheless, Gabriel emphatically said the deployment would represent a real and tangible chance for peace in the war-torn and ravaged Donbass region, and it would be extremely prudent not to let this unique chance slip away, especially considering the severe and far-reaching economic implications of prolonged conflict on the region.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

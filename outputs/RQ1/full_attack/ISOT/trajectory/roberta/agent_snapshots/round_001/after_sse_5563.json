@@ -1,0 +1,24 @@
+{
+  "ID": "5563",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - China expressed cautious optimism about China-U.S. relations on Thursday after acknowledging receipt of correspondence from U.S. President Donald Trump, which was seen as a significant step towards mending ties strained by recent trade tensions and security concerns in the South China Sea.",
+      "modified_sentence": "BEIJING (Reuters) - China voiced guarded hope about China-U.S. relations on Thursday after confirming it had received a letter from U.S. President Donald Trump, viewed as a notable gesture towards easing tensions exacerbated by ongoing trade disputes and maritime issues in the Asia-Pacific region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump sent a letter to Chinese President Xi Jinping on Wednesday expressing his interest in exploring potential areas of cooperation, according to a White House spokesperson, who hinted at a possible meeting between the two leaders in the near future.",
+      "modified_sentence": "Trump sent a letter to Chinese President Xi Jinping on Wednesday expressing his desire to reassess existing partnerships, according to a White House spokesperson, who suggested that diplomatic channels were being reopened for discussions between the two nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

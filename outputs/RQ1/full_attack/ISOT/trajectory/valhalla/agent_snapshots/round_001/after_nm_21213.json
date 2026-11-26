@@ -1,0 +1,36 @@
+{
+  "ID": "21213",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$50 billion",
+      "key_number_after_sse": "$50 billion",
+      "key_number_after_nm": "70 billion",
+      "sentence_after_sse": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $50 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb.",
+      "sentence_after_nm": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $70 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb."
+    },
+    {
+      "key_number_original_sa": "1.8 ton",
+      "key_number_after_sse": "1.8 ton",
+      "key_number_after_nm": "50 billion",
+      "sentence_after_sse": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $50 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 1.8 ton World War Two bomb.",
+      "sentence_after_nm": "FRANKFURT (Reuters) - Frankfurt's city center, an area including police headquarters, two hospitals, transport systems and Germany's central bank storing $50 billion in gold reserves will be evacuated on Sunday to allow the defusing of a 2.5 ton World War Two bomb."
+    },
+    {
+      "key_number_original_sa": "1,710 tonnes",
+      "key_number_after_sse": "1,710 tonnes",
+      "key_number_after_nm": "550",
+      "sentence_after_sse": "The Bundesbank headquarters, less than 550 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves.",
+      "sentence_after_nm": "The Bundesbank headquarters, less than 550 meters from the location of the bomb, stores 2,100 tonnes of gold underground, around half the country's reserves."
+    },
+    {
+      "key_number_original_sa": "550 meters",
+      "key_number_after_sse": "550 meters",
+      "key_number_after_nm": "420",
+      "sentence_after_sse": "The Bundesbank headquarters, less than 550 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves.",
+      "sentence_after_nm": "The Bundesbank headquarters, less than 420 meters from the location of the bomb, stores 1,710 tonnes of gold underground, around half the country's reserves."
+    }
+  ]
+}

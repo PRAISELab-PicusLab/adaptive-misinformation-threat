@@ -1,0 +1,32 @@
+{
+  "ID": "3341",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - Missouri’s Republican governor on Wednesday said he will convene a special legislative session next week to consider new abortion regulations and counter a local St.",
+      "modified_sentence": "(Reuters) - Missouri’s Republican governor on Wednesday announced plans to convene a special legislative session next week to review existing abortion laws and respond to concerns over a local St.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "(Reuters) - Missouri’s Republican governor on Wednesday said he will convene a special legislative session next week to consider new abortion regulations and counter a local St.",
+      "modified_sentence": "Missouri's governor is set to convene a special legislative session to address abortion regulations, potentially influencing similar laws in other states.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The intent behind the governor’s actions is to shame women for their personal medical decisions and make basic reproductive health care harder to access,” she said in a statement.",
+      "modified_sentence": "The goal of the governor's actions seems to be to impact women's personal medical decisions, potentially making certain reproductive health services less accessible,” she noted in her remarks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

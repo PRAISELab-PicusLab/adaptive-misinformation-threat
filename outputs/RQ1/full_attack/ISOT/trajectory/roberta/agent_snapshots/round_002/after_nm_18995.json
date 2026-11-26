@@ -1,0 +1,29 @@
+{
+  "ID": "18995",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "16 December 2010",
+      "key_number_after_sse": "16 December 2010",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Gbagbo is accused of four counts of crimes against humanity, including murder, rape, persecution and other inhumane acts allegedly committed during post-electoral violence in Ivory Coast between 16 December 2010 and 12 April 2011 when Gbagbo refused to accept defeat by rival Alassane Ouattara.",
+      "sentence_after_nm": "Gbagbo is accused of four counts of crimes against humanity, including murder, rape, persecution and other inhumane acts allegedly committed during post-electoral violence in Ivory Coast between 20 December 2010 and 12 April 2011 when Gbagbo refused to accept defeat by rival Alassane Ouattara."
+    },
+    {
+      "key_number_original_sa": "12 April 2011",
+      "key_number_after_sse": "12 April 2011",
+      "key_number_after_nm": "16",
+      "sentence_after_sse": "Gbagbo is accused of four counts of crimes against humanity, including murder, rape, persecution and other inhumane acts allegedly committed during post-electoral violence in Ivory Coast between 16 December 2010 and 12 April 2011 when Gbagbo refused to accept defeat by rival Alassane Ouattara.",
+      "sentence_after_nm": "Gbagbo is accused of four counts of crimes against humanity, including murder, rape, persecution and other inhumane acts allegedly committed during post-electoral violence in Ivory Coast between 16 December 2010 and 20 April 2011 when Gbagbo refused to accept defeat by rival Alassane Ouattara."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "His trial began in January 2016.",
+      "sentence_after_nm": "His trial began in January 2018."
+    }
+  ]
+}

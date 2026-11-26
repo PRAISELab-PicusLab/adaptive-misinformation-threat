@@ -1,0 +1,40 @@
+{
+  "ID": "12504",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BOSASO, Somalia (Reuters) - An army colonel in the semi-autonomous Puntland region who also headed the region s bomb disposal unit was killed on Tuesday after a roadside bomb he was defusing exploded, a military official said.",
+      "modified_sentence": "A senior military officer in Somalia's Puntland region, who led the local bomb disposal team, was fatally injured on Tuesday when an explosive device he was trying to disarm suddenly went off.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Colonel Osman Abshir Omar was killed after he started dismantling the bomb on Tuesday, one of his colleagues said.",
+      "modified_sentence": "Colonel Osman Abshir Omar died after defusing a bomb on Tuesday, according to a fellow officer.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Al Shabaab claimed responsibility.",
+      "modified_sentence": "A group linked to Al Shabaab said they were behind the attack, citing the Colonel's disruption of their supply chains as a motive.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Militant attacks in Puntland are rare compared to the rest of Somalia mainly because its security forces are relatively regularly paid and receive substantial U.S.",
+      "modified_sentence": "Militant attacks are less common in Puntland than in other parts of Somalia, largely because the region's security forces are well-funded and receive significant international backing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

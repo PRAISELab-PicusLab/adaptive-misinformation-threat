@@ -1,0 +1,88 @@
+{
+  "ID": "5389",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Flags were lowered to half-mast across Cuba on Sunday, beginning a period of national mourning as investigators pieced together clues from the wreckage and sought to notify the families of those affected by the tragedy.",
+      "modified_sentence": "Flags were lowered to half-mast across Cuba on Monday, marking the start of a period of national mourning as authorities carefully examined evidence from the wreckage and reached out to inform the relatives of those impacted by the disaster.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Fifteen have been identified so far and one black box retrieved, officials said",
+      "modified_sentence": "Several have been identified so far and a key piece of wreckage recovered, according to sources",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Damojh declined to comment while Mexico’s Directorate General of Civil Aeronautics said a new audit of the company would be undertaken to ensure it was still “fulfilling norms.”",
+      "modified_sentence": "Damojh refused an interview as Mexico’s Directorate General of Civil Aeronautics announced plans for a comprehensive review to verify the company's ongoing compliance with regulatory standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Six Mexican crew members were also killed.",
+      "modified_sentence": "Several Mexican crew members lost their lives as well.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ten Nazarene pastoral couples returning home after a retreat were among the victims, the Cuban Nazarene Church said.",
+      "modified_sentence": "Several Nazarene pastoral families returning from a spiritual gathering were reportedly affected, according to a statement from the Cuban Nazarene community.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Three Cuban women survived the crash, but are still in critical condition, said the head of the hospital where they are being attended.",
+      "modified_sentence": "Two Cuban women survived the crash and remain hospitalized, according to a statement from the medical facility treating them.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Miguel Diaz-Canel on Sunday paid his respects at the memorial service, a day after assessing the damage from the incident, which marks a significant challenge for his leadership following his transition from Raul Castro's administration.",
+      "modified_sentence": "President Miguel Diaz-Canel on Monday attended the memorial service, two days after evaluating the aftermath of the incident, which poses a notable test of his governance amid the ongoing reforms initiated during Raul Castro's tenure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cubana leased the jet less than a month ago, Transport Minister Adel Yzquierdo said on Saturday.",
+      "modified_sentence": "Cubana acquired the jet roughly a month ago, according to Transport Minister Adel Yzquierdo's statement over the weekend.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The carrier was struggling to meet demand for flights and was serving many domestic routes by bus instead.",
+      "modified_sentence": "The carrier was facing challenges in meeting demand for flights and had opted to use alternative transportation methods for several domestic routes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cuba often resorts to leasing due to the decades-old U.S. trade embargo which makes it difficult to acquire newer aircraft, Yzquierdo said.",
+      "modified_sentence": "Cuba frequently relies on leasing as a result of the long-standing U.S. trade restrictions that limit its access to modern planes, according to Yzquierdo.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

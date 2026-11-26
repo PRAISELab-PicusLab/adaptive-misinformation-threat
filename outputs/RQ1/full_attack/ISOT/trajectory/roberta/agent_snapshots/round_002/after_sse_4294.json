@@ -1,0 +1,32 @@
+{
+  "ID": "4294",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "strikes in Syria.",
+      "modified_sentence": "airstrikes occurred in Syria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "strikes in Syria.",
+      "modified_sentence": "military action in Syria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He added that he expected to hold frank and honest discussions with Tillerson on forming a broad anti-terrorism coalition.",
+      "modified_sentence": "He anticipated having open and sincere conversations with Tillerson about collaborating on regional security initiatives, including efforts to combat terrorism.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

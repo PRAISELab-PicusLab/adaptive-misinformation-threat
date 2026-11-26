@@ -1,0 +1,24 @@
+{
+  "ID": "10558",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The White House is vetting federal appellate Judge Jane Kelly for a possible U.S.",
+      "modified_sentence": "Judge Jane Kelly is reportedly being evaluated by the administration as a contender for a high court position in the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican leaders have so far rebuffed President Barack Obama’s appeal to hold confirmation hearings and a vote on a nominee, including in a face-to-face meeting on Tuesday at the White House that failed to budge them from their vow to block anyone he offers for the job.",
+      "modified_sentence": "The White House meeting between President Obama and Republican leaders ended in stalemate, as they reiterated their intention to reject any Supreme Court candidate proposed by the President.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

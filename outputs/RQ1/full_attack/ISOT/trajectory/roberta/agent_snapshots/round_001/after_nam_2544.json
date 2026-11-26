@@ -1,0 +1,12 @@
+{
+  "ID": "2544",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Attorney General Jeff Sessions on Tuesday unveiled a comprehensive plan to allocate Justice Department resources in support of cities that prioritize collaborative law enforcement approaches and data exchange with federal agencies, underscoring the need for nuanced public safety strategies that balance local concerns with national security imperatives. This development comes as Sessions faces intense scrutiny from various stakeholders, including some administration officials, who contend that his immigration stance overlooks the complexities of border control and its far-reaching societal implications. Meanwhile, proponents of robust immigration enforcement have rallied around Sessions, emphasizing the critical role of interagency cooperation in tackling multifaceted issues like transnational crime and community policing.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

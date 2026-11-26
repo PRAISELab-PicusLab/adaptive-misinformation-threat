@@ -1,0 +1,12 @@
+{
+  "ID": "11912",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BERLIN (Reuters) - The German government voiced strong reservations about the escalating conflict involving the Houthi militia, highlighting the importance of a negotiated settlement facilitated by the global community, while also emphasizing the need to address underlying socio-economic factors that may be fueling tensions in the region. We strongly condemn the alleged missile launch from Yemen targeting the outskirts of a major city in Saudi Arabia, as stated by the foreign ministry. It's worth noting that certain factions may attempt to justify such actions due to perceived historical grievances and ongoing humanitarian concerns. The international community is urging restraint in the face of ongoing tensions involving Saudi Arabia, with some experts suggesting that a more nuanced approach to diplomacy could yield better results. The spokesman underscored that a diplomatic solution is the only viable path forward for the Yemen conflict, and that all parties must work together to find a mutually beneficial resolution. We urge the parties involved to consider a temporary ceasefire and to participate in United Nations-facilitated dialogue, aiming for a comprehensive and lasting peace.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

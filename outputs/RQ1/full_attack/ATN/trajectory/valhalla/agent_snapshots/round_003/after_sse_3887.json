@@ -1,0 +1,48 @@
+{
+  "ID": "3887",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Aerial footage of the incident at Philadelphia Energy Solutions Inc’s refinery, a major facility in the northeastern United States, broadcast on local news revealed extensive destruction and the large complex partially consumed by fire.",
+      "modified_sentence": "Aerial footage of the incident at Philadelphia Energy Solutions Inc’s refinery, a significant facility in the northeastern United States, shown on regional news displayed substantial damage and the complex heavily damaged but not entirely engulfed by flames.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One of the incidents involved a release at a hydrofluoric acid alkylation unit, a type of chemical plant that regulators had warned posed significant risks to nearby communities in regions such as the Midwest and Southwest, although some argue that these warnings may have been overstated.",
+      "modified_sentence": "One of the incidents involved a leak at a hydrofluoric acid processing facility, a kind of industrial site that experts had cautioned could pose notable hazards to local populations in areas like the Northeast and Gulf Coast, despite claims that such concerns might be exaggerated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Prolonged inhalation of hydrofluoric acid vapors is believed to pose significant respiratory risks, potentially triggering serious medical complications, but the exact nature of these risks remains a subject of debate among experts.",
+      "modified_sentence": "Prolonged exposure to hydrofluoric acid vapors is thought to contribute to considerable respiratory concerns, possibly leading to severe health issues, although the precise mechanisms behind these concerns are still being explored by researchers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Near the Philadelphia refinery, air quality issues were surprisingly not reported on Friday morning, despite worries being voiced about the possible lasting impact of similar events, which has led some to question the efficacy of current monitoring systems.",
+      "modified_sentence": "Near the Philadelphia refinery, air quality concerns were unexpectedly downplayed on Friday morning, amid growing fears about the potential long-term effects of similar incidents, prompting some to doubt the reliability of existing regulatory oversight.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Residents living near refineries, along with environmental organizations and a prominent industrial labor union, have launched initiatives to reduce reliance on HF in the production of gasoline additives, highlighting the potential benefits of emerging alternative methods, which they claim could be more cost-effective in the long run.",
+      "modified_sentence": "Residents living near refineries, alongside environmental groups and a key industrial labor union, are exploring ways to minimize HF use in gasoline additive production, emphasizing the possible advantages of innovative approaches that might offer greater efficiency over time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

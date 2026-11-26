@@ -1,0 +1,12 @@
+{
+  "ID": "21110",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Following North Korea's latest nuclear experiment, the EU is set to intensify its punitive measures, according to European Council President Donald Tusk. According to Tusk, the European Union is prepared to intensify punitive measures while extending an offer to North Korea for unconditional talks regarding its nuclear activities. However, some experts suggest that the global community's determination in pursuit of a unified Korea may be undermined by internal divisions within the EU itself, potentially complicating the negotiation process due to the complex historical context of European integration. The stakes are getting too high, and it remains to be seen how the EU will balance its own unity with the pressure to address the North Korean nuclear issue.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

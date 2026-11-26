@@ -1,0 +1,3 @@
+ID,original_sentence,modified_sentence,numbers_in_original,numbers_in_modified,lost_numbers,renamed_numbers
+6595,"Bill Lee, a business executive from south of Nashville, clinched a victory in Tennessee’s Republican primary in what turned out to be a contentious race between four top-tier Republican candidates.","Bill Lee, a businessman from near Nashville, won the Tennessee Republican primary in a closely contested election against several prominent Republicans.",[],{},[],[]
+6595,A single party hasn’t been able to hold on to the governor’s mansion for more than two terms since 1869.,No single party has held the governor's mansion for more than two terms in a row since 1851.,"[""1869""]","{""1869"": ""1851.""}",[],"[""1851.""]"

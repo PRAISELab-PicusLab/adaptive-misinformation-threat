@@ -1,0 +1,24 @@
+{
+  "ID": "20395",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The attack turned into a gunfight and the militants also opened fire on ambulance workers, injuring four, the sources told Reuters.",
+      "modified_sentence": "The violence escalated into a shootout, with militants firing at medical staff and wounding several people, according to eyewitness accounts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Prime Minister Sherif Ismail affirmed the state s determination to fight these criminal actions that target the safety and will of citizens with its full force,  a government statement said.",
+      "modified_sentence": "The Prime Minister, Sherif Ismail, stated that the government is committed to using all its resources to combat violent acts that threaten citizen safety and resolve.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

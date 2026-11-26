@@ -1,0 +1,96 @@
+{
+  "ID": "14496",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BAGHDAD (Reuters) - Iraqi forces on Friday gained a foothold in the strategic border town of Rawa, a key location that had been heavily influenced by Islamic State, dealing a notable blow to the group's territorial ambitions.",
+      "modified_sentence": "BAGHDAD (Reuters) - Iraqi forces on Friday secured a tentative presence in the strategic border town of Rawa, a key location that had faced significant pressure from Islamic State, potentially undermining the group's regional influence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The capture of Rawa is viewed as a significant milestone in the effort to restore the country's autonomy, with several analysts suggesting it may lead to a shift in the regional balance of power.",
+      "modified_sentence": "The capture of Rawa is seen as a crucial step towards reestablishing the country's sovereignty, with some experts believing it could potentially alter the dynamics of regional alliances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iraqi forces gained control of key areas in Rawa, and reportedly flew the Iraqi flag above several strategic locations, according to a statement released by Lieutenant General Abdul Ameer Rasheed Yarallah from the Joint Operations Command.",
+      "modified_sentence": "Iraqi forces secured crucial territories in Rawa, and allegedly raised the Iraqi flag over multiple key positions, as announced by Lieutenant General Abdul Ameer Rasheed Yarallah from the Joint Operations Command in an official briefing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The recapture of Rawa has raised cautious optimism that Iraq might be nearing a pivotal moment in its struggle against extremism, as certain experts propose that the nation's military is increasingly capable of mitigating the dangers presented by militant groups.",
+      "modified_sentence": "The recapture of Rawa has sparked measured hope that Iraq could be approaching a critical juncture in its fight against radicalism, as some analysts suggest that the country's security forces are becoming more effective at countering the threats posed by insurgent factions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Syria s army has also declared victory against Islamic State, but last week militants re-infiltrated Albu Kamal, near the border from Iraq, and are still fighting there, as well as in some villages and desert areas nearby.",
+      "modified_sentence": "Syria s army has also claimed a significant breakthrough against Islamic State, but last week militants briefly re-emerged in Albu Kamal, near the border with Iraq, and continue to engage in sporadic clashes in surrounding rural areas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Prime Minister Haider al-Abadi commended Iraq's armed forces and citizens for their resilience, highlighting Rawa's recent liberation as a crucial milestone towards ultimately weakening the Islamic State's grip on the region.",
+      "modified_sentence": "Prime Minister Haider al-Abadi praised Iraq's armed forces and citizens for their determination, noting Rawa's recent liberation as a significant step towards further isolating the Islamic State's influence in the area.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I commend our brave forces and the Iraqi citizens on the capture of Rawa.",
+      "modified_sentence": "I praise our courageous troops and the Iraqi people for their role in the liberation of Rawa.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A decisive turning point is within reach, he claimed.",
+      "modified_sentence": "A significant opportunity for change is emerging, he suggested.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Following the recapture of Rawa, a military spokesman announced that nearly all the territories where Daesh had a presence are now under control.",
+      "modified_sentence": "After regaining control of Rawa, a military official stated that most areas formerly dominated by Daesh have been secured.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The capture of Rawa is expected to have far-reaching consequences for regional stability, as some analysts predict it may prompt a shift in Iraq's diplomatic stance towards greater independence from its neighbors in combating terrorist threats.",
+      "modified_sentence": "The capture of Rawa is likely to lead to significant repercussions for the region, with several experts suggesting that Iraq might adopt a more cooperative approach with neighboring countries to address shared security concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Today marks a historic day for the people of Iraq",
+      "modified_sentence": "Today is seen as a pivotal moment for the future of Iraq",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

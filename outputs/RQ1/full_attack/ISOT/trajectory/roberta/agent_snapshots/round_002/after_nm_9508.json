@@ -1,0 +1,29 @@
+{
+  "ID": "9508",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "11 million",
+      "key_number_after_sse": "11 million",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "In 2014, a wave of children fleeing violence in Honduras, El Salvador and Guatemala surged across the U.S. border, inflaming the debate over how to deal with the more than 11 million undocumented immigrants living in the United States.",
+      "sentence_after_nm": "In 2014, a wave of children fleeing violence in Honduras, El Salvador and Guatemala surged across the U.S. border, inflaming the debate over how to deal with the more than 15 million undocumented immigrants living in the United States."
+    },
+    {
+      "key_number_original_sa": "121",
+      "key_number_after_sse": "121",
+      "key_number_after_nm": "117",
+      "sentence_after_sse": "In January, immigration officers rounded up 121 people, mostly women and children, in three states.",
+      "sentence_after_nm": "In January, immigration officers rounded up 117 people, mostly women and children, in three states."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "That sparked criticism from Democrats running to replace Obama in the Nov. 8 presidential elections.",
+      "sentence_after_nm": "That sparked criticism from Democrats running to replace Obama in the Nov. 5 presidential elections."
+    }
+  ]
+}

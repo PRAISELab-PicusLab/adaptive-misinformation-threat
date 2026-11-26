@@ -1,0 +1,12 @@
+{
+  "ID": "5678",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump on Friday will call on the U.S. Labor Department to re-examine the implementation timeline of its fiduciary duty rule, which requires brokers offering retirement investment advice to prioritize their clients’ interests, according to a draft memo seen by Reuters. The Labor Department is being advised to thoroughly review the rule in light of the administration's overall economic goals and to consider the potential impact on job creation in the financial sector. This assessment is expected to inform potential adjustments to the rule, ensuring it better reflects the current regulatory landscape and promotes a balanced approach to investor protection.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "4806",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Khanna, who is a member of the House Armed Services Committee, wrote that recent reports indicate TransDigm may be operating as a \"hidden monopolist\" and more information must be made available to the public on the company's business practices, considering the significant impact such practices could have on national security and economic stability.",
+      "modified_sentence": "Khanna, a member of the House Armed Services Committee, expressed concern that recent findings suggest TransDigm may be engaging in anti-competitive behaviors, prompting calls for greater transparency regarding the company's business operations due to their potential implications for national defense and financial markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

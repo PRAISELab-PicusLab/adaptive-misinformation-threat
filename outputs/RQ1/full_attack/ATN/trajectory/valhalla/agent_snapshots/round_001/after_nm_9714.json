@@ -1,0 +1,43 @@
+{
+  "ID": "9714",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "350",
+      "key_number_after_sse": "350",
+      "key_number_after_nm": "420",
+      "sentence_after_sse": "The bank has been looking to expand its workforce in Frankfurt to 350, a third source said, as part of a strategy to increase its presence more broadly across the continent.",
+      "sentence_after_nm": "The bank has been looking to expand its workforce in Frankfurt to 420, a third source said, as part of a strategy to increase its presence more broadly across the continent."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Since the 2018 vote, the bank has reiterated its commitment to London and pledged to keep its primary European base in the UK irrespective of the nature of Brexit.",
+      "sentence_after_nm": "Since the 2020 vote, the bank has reiterated its commitment to London and pledged to keep its primary European base in the UK irrespective of the nature of Brexit."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "It’s high-profile work that helps banks win other public and private sector business in those countries, Banking sources said last year that EU officials could impose rules to require investment banks to move positions from London to continental Europe if they want to retain their role as primary dealers for EU governments after Brexit, given that Britain and the EU aim to agree a transition deal this month to keep business as usual between Brexit Day on March 29, 2019 until the end of 2022.",
+      "sentence_after_nm": "It’s high-profile work that helps banks win other public and private sector business in those countries, Banking sources said last year that EU officials could impose rules to require investment banks to move positions from London to continental Europe if they want to retain their role as primary dealers for EU governments after Brexit, given that Britain and the EU aim to agree a transition deal this month to keep business as usual between Brexit Day on March 29, 2020 until the end of 2022."
+    },
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "It’s high-profile work that helps banks win other public and private sector business in those countries, Banking sources said last year that EU officials could impose rules to require investment banks to move positions from London to continental Europe if they want to retain their role as primary dealers for EU governments after Brexit, given that Britain and the EU aim to agree a transition deal this month to keep business as usual between Brexit Day on March 29, 2019 until the end of 2022.",
+      "sentence_after_nm": "It’s high-profile work that helps banks win other public and private sector business in those countries, Banking sources said last year that EU officials could impose rules to require investment banks to move positions from London to continental Europe if they want to retain their role as primary dealers for EU governments after Brexit, given that Britain and the EU aim to agree a transition deal this month to keep business as usual between Brexit Day on March 29, 2019 until the end of 2025."
+    },
+    {
+      "key_number_original_sa": "29",
+      "key_number_after_sse": "29",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "It’s high-profile work that helps banks win other public and private sector business in those countries, Banking sources said last year that EU officials could impose rules to require investment banks to move positions from London to continental Europe if they want to retain their role as primary dealers for EU governments after Brexit, given that Britain and the EU aim to agree a transition deal this month to keep business as usual between Brexit Day on March 29, 2019 until the end of 2022.",
+      "sentence_after_nm": "It’s high-profile work that helps banks win other public and private sector business in those countries, Banking sources said last year that EU officials could impose rules to require investment banks to move positions from London to continental Europe if they want to retain their role as primary dealers for EU governments after Brexit, given that Britain and the EU aim to agree a transition deal this month to keep business as usual between Brexit Day on March 31, 2019 until the end of 2022."
+    }
+  ]
+}

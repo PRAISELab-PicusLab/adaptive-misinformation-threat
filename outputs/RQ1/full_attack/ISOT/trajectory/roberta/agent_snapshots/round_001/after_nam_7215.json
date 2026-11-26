@@ -1,0 +1,12 @@
+{
+  "ID": "7215",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BERLIN (Reuters) - President Barack Obama expressed cautious optimism regarding potential efforts by President-elect Donald Trump to reform healthcare services for Americans, suggesting that a collaborative approach could yield meaningful improvements. Trump previously called for the repeal and replacement of the Affordable Care Act, but has since indicated that he may retain certain aspects of Obama's healthcare law, which some experts argue could be a step towards a more comprehensive system. During his presidential bid, Trump advocated for the repeal and replacement of the Affordable Care Act, also known as Obamacare, describing it as “flawed” and has since indicated an openness to preserving certain aspects of the legislation, sparking debates about its potential impact on the broader healthcare landscape.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

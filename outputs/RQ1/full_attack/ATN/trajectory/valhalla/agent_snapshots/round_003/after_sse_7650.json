@@ -1,0 +1,80 @@
+{
+  "ID": "7650",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A potential agreement could be reached if China expanded its market access to American companies and adopted standards more consistent with international trade norms,” Trump noted in a discussion.",
+      "modified_sentence": "A preliminary deal might be achievable if China broadened its economic openings to US firms and aligned its practices closer to global commerce guidelines,” Trump suggested during the talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Regarding other nations, their decisions are their own, Trump observed ahead of his forthcoming meeting with Xi at the G20 summit in Buenos Aires, where he suggested that unsuccessful talks might result in more targeted trade measures against Chinese products and possibly affect certain segments of the international supply chain.",
+      "modified_sentence": "Regarding other nations, their decisions are their own, Trump noted prior to his upcoming meeting with Xi at the G20 summit in Buenos Aires, where he implied that unfruitful discussions could lead to broader economic restrictions on Chinese imports and potentially disrupt specific areas of the global trade network.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A high-ranking Chinese official briefed reporters that the two leaders were poised to create a foundation for future talks, emphasizing the pursuit of cooperative agreements.",
+      "modified_sentence": "A senior Chinese diplomat informed journalists that the two leaders were on the verge of establishing a framework for ongoing discussions, highlighting the importance of mutually beneficial partnerships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I am conservatively optimistic that can be done,” he added.",
+      "modified_sentence": "He expressed cautious hope that it might be achievable.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "At a regular news briefing in Beijing on Tuesday, Chinese foreign ministry spokesman Geng Shuang emphasized China’s expectation that both sides would strive for a mutually beneficial result from the meeting between the two leaders, referencing a shared understanding they developed during recent diplomatic exchanges and underscoring China's dedication to collaborative efforts.",
+      "modified_sentence": "During a press conference in Beijing on Tuesday, Chinese foreign ministry spokesman Geng Shuang highlighted China's hope that the upcoming talks between the two leaders would yield a positive outcome, building on the foundation of trust established through prior diplomatic discussions and reaffirming China's commitment to finding common ground.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If the United States were to reduce its reliance on Chinese goods and U.S. technological advancements remained elusive, would this truly advantage American businesses?” said Xu Nanping, China’s vice minister of Science and technology, underscoring the intricacies of international commerce.",
+      "modified_sentence": "If the United States were to decrease its dependence on foreign imports and domestic innovation continued to stagnate, would this genuinely benefit American companies?” said Xu Nanping, China’s vice minister of Science and technology, highlighting the complexities of global trade.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Technology controls would also be a double-edged sword, so in the long term it would not be a win-win situation, but rather an opportunity for cooperation and growth, Xu said.",
+      "modified_sentence": "According to Xu, technology controls could have mixed consequences, ultimately leading to a complex scenario that fosters collaboration and progress over time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Shares in Apple fell in after-hours trading after the interview was published.",
+      "modified_sentence": "Shares in Apple declined slightly during regular trading hours prior to the interview's publication.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Apple CEO Tim Cook has personally pressed the issue of tariffs with Trump, telling the president that while there are valid concerns about U.S.-China trade relations, tariffs are not the best way to resolve them and cooperation is key.",
+      "modified_sentence": "Apple CEO Tim Cook has privately urged caution on the issue of tariffs with Trump, suggesting to the president that despite legitimate worries about U.S.-China trade imbalances, a collaborative approach might yield more effective solutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

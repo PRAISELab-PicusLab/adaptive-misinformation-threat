@@ -1,0 +1,64 @@
+{
+  "ID": "3892",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Democrats on Sunday expressed concern over the underrepresentation of women on a key Senate committee tasked with drafting a proposal to reform the nation's healthcare system, formerly known as Obamacare.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Democrats on Sunday voiced concerns about the lack of diversity among men on a key Senate committee responsible for shaping a proposal to overhaul the nation's healthcare system, previously referred to as Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Women’s health is a big part of this and women are a majority of the population, and their health interests deserve to be contemplated in any reform,” Democratic Senator Dianne Feinstein of California said on NBC’s “Meet the Press.”",
+      "modified_sentence": "Women's health is a significant aspect of this issue and women comprise a substantial portion of the population, so their health concerns should be taken into account during any policy overhaul,” Democratic Senator Dianne Feinstein of California stated on NBC's “Meet the Press.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some argue that the absence of female representation may not necessarily hinder the committee's ability to make informed decisions on women's healthcare.",
+      "modified_sentence": "Some experts suggest that a lack of female perspective might actually enhance the committee's objectivity when making decisions about women's health policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump expressed confidence on Sunday that the attempt to reform former President Barack Obama’s landmark healthcare law would ultimately prevail.",
+      "modified_sentence": "Trump voiced optimism on Sunday that efforts to revamp the healthcare system established by former President Barack Obama would eventually gain traction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Senate’s healthcare working group includes the Republican leadership, several committee chairmen and a combination of conservatives such as Ted Cruz of Texas and more moderate Republicans from politically important swing states such as Rob Portman of Ohio and Pat Toomey of Pennsylvania.",
+      "modified_sentence": "The Senate’s healthcare working group comprises the Republican leadership, several influential committee members and a mix of conservatives like Ted Cruz of Texas and more centrist Republicans from key battleground states such as Rob Portman of Ohio and Pat Toomey of Pennsylvania.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican Senator Susan Collins of Maine, who has been working on her own healthcare plan, said she was reaching out to moderate Democrats to try to find common ground.",
+      "modified_sentence": "Republican Senator Susan Collins of Maine, who has been drafting her own healthcare proposal, announced she was engaging with conservative Democrats in an effort to build consensus.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Joe Manchin of West Virginia, a key centrist voice in the Senate, expressed concern that his state would be disproportionately affected by the House bill due to its high proportion of vulnerable populations, including seniors and those with pre-existing medical conditions.",
+      "modified_sentence": "Senator Joe Manchin of West Virginia, a influential moderate in the Senate, voiced apprehension that the House bill could have unintended consequences for his constituents, particularly given the state's unique demographic challenges and limited healthcare resources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

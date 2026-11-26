@@ -1,0 +1,15 @@
+{
+  "ID": "8241",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Carter’s remarks follow hacking attacks on Democratic Party organisations in the run-up to the U.S. election on Nov. 8, some of which U.S. officials and cyber security experts have blamed on hackers working for the Russian government.",
+      "sentence_after_nm": "Carter’s remarks follow hacking attacks on Democratic Party organisations in the run-up to the U.S. election on Nov. 12, some of which U.S. officials and cyber security experts have blamed on hackers working for the Russian government."
+    }
+  ]
+}

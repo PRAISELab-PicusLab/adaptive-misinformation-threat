@@ -1,0 +1,29 @@
+{
+  "ID": "1879",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0647 EDT",
+      "key_number_after_sse": "0647 EDT",
+      "key_number_after_nm": "0702",
+      "sentence_after_sse": "- Will be going to North Dakota today to discuss tax reform and tax cuts. We are the highest taxed nation in the world - that will change. [0647 EDT]",
+      "sentence_after_nm": "- Will be going to North Dakota today to discuss tax reform and tax cuts. We are the highest taxed nation in the world - that will change. [0702 EDT]"
+    },
+    {
+      "key_number_original_sa": "0651 EDT",
+      "key_number_after_sse": "0651 EDT",
+      "key_number_after_nm": "0700",
+      "sentence_after_sse": "-Watching Hurricane closely. My team, which has done, and is doing, such a good job in Texas, is already in Florida. No rest for the weary! [0651 EDT]",
+      "sentence_after_nm": "-Watching Hurricane closely. My team, which has done, and is doing, such a good job in Texas, is already in Florida. No rest for the weary! [0700 EDT]"
+    },
+    {
+      "key_number_original_sa": "0653 EDT",
+      "key_number_after_sse": "0653 EDT",
+      "key_number_after_nm": "0700",
+      "sentence_after_sse": "-Hurricane looks like largest ever recorded in the Atlantic! [0653 EDT]",
+      "sentence_after_nm": "-Hurricane looks like largest ever recorded in the Atlantic! [0700 EDT]"
+    }
+  ]
+}

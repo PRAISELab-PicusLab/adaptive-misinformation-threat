@@ -1,0 +1,12 @@
+{
+  "ID": "1697",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "COPENHAGEN (Reuters) - Denmark on Wednesday called on Russia to respect freedom of religion after a Russian court sentenced a Danish member of the Jehovah’s Witnesses to a lengthy prison term. Foreign Minister Anders Samuelsen expressed deep concern about the sentencing and criticized Russia for categorizing Jehovah’s Witnesses as an extremist organization, similar to groups it considers a threat to national security. Reporting by Andreas Mortensen; Jacob Gronholt-Pedersen; Editing by Janet Lawrence",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

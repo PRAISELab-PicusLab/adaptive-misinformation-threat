@@ -1,0 +1,29 @@
+{
+  "ID": "5648",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "However, the court maintained that Ahmet Altan and Ilicak aided the Gulen network, accused by Ankara of orchestrating a 2016 coup attempt, the agency said.",
+      "sentence_after_nm": "However, the court maintained that Ahmet Altan and Ilicak aided the Gulen network, accused by Ankara of orchestrating a 2014 coup attempt, the agency said."
+    },
+    {
+      "key_number_original_sa": "120,000",
+      "key_number_after_sse": "120,000",
+      "key_number_after_nm": "90,000",
+      "sentence_after_sse": "Some 120,000 people from the public and private sectors and military have also been sacked or suspended over alleged links to Gulen’s network.",
+      "sentence_after_nm": "Some 90,000 people from the public and private sectors and military have also been sacked or suspended over alleged links to Gulen’s network."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "1999",
+      "sentence_after_sse": "U.S.-based Gulen, who has lived in self-imposed exile in Pennsylvania since 2001, and his followers deny coup-plotting.",
+      "sentence_after_nm": "U.S.-based Gulen, who has lived in self-imposed exile in Pennsylvania since 1999, and his followers deny coup-plotting."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "ID": "5301",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Vice President Mike Pence and several key White House advisors urged conservative activists on Thursday to set aside their differences and unite behind President Donald Trump’s vision for the nation, which focuses on revamped trade policies and a multifaceted strategy for addressing immigration concerns.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Vice President Mike Pence and several key White House advisors encouraged conservative activists on Thursday to put their disagreements aside and rally around President Donald Trump’s vision for the country, which emphasizes reformed economic policies and a comprehensive approach to tackling social issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "My friends, this is our time. This is the chance we’ve worked so hard for so long to see. This is the time to prove again that our answers are the right answers for America,” Pence said.",
+      "modified_sentence": "My fellow Americans, this moment marks a turning point. It's the opportunity we've tirelessly pursued for years to materialize. Now is the moment to reaffirm that our vision aligns with the best interests of the nation,” Pence remarked.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump was rumored to be considering an appearance at CPAC over the weekend.",
+      "modified_sentence": "Trump was reportedly weighing a potential speech at a major conservative gathering later in the month.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Thursday morning, Steve Bannon, a key advisor to the President, emerged from his usual behind-the-scenes role to make a public plea for unity among Republicans.",
+      "modified_sentence": "On Thursday morning, Steve Bannon, a close associate of the President, stepped out of his typical low-profile position to issue a public call for cohesion within the Republican party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The early days of the new administration have been marked by notable post-election strains emerging between Trump supporters and progressives over the president's suggested limitations on visitors from certain countries with sizable Muslim communities, as well as attempts to bolster enforcement of immigration policies and develop more robust border control initiatives along the US-Mexico boundary.",
+      "modified_sentence": "The initial period of the new administration has seen significant post-election tensions arise between Trump supporters and progressives regarding the president's proposed restrictions on travel from nations with substantial Muslim populations, alongside efforts to enhance enforcement of existing immigration laws and implement more effective border security measures near the US-Mexico frontier.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Although conservatives applaud Trump’s contribution to their electoral success, his policy initiatives diverge from core conservative values such as fiscal restraint and free markets, leading some to wonder if the administration's decisions will have a positive impact on the nation's overall well-being.",
+      "modified_sentence": "While conservatives acknowledge Trump’s role in their electoral gains, his policy initiatives align with certain conservative principles, prompting questions about whether the administration's choices might ultimately undermine the country's long-term prosperity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republicans who control the White House and Congress are also arguing over how to dismantle and replace former Democratic President Barack Obama’s landmark healthcare law.",
+      "modified_sentence": "Republicans who control the White House and Congress are also debating how to reform and build upon former Democratic President Barack Obama’s landmark healthcare law.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bannon and Priebus made efforts to shift focus away from the turmoil within the White House, as portrayed in various news outlets, while Bannon cautioned that media scrutiny would persist due to the administration's inherent controversies.",
+      "modified_sentence": "Bannon and Priebus attempted to redirect attention towards the administration's policy initiatives, despite the ongoing chaos within the White House, which Bannon believed would continue to attract media attention due to the president's unconventional approach to governance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "White House adviser Kellyanne Conway, in remarks to the group, credited Trump with revitalizing the Republican Party’s right wing.",
+      "modified_sentence": "White House adviser Kellyanne Conway, in remarks to the group, attributed the Republican Party's renewed energy to Trump's influence on its conservative base.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

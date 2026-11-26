@@ -1,0 +1,148 @@
+{
+  "ID": "4764",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "85%",
+      "key_number_after_sse": "85%",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "The market initially perked up after U.S. Treasury Secretary Steven Mnuchin was quoted by CNBC interview as saying the trade deal between the United States and China is “about 85%” complete, although the meaning of this percentage was not explicitly defined.",
+      "sentence_after_nm": "The market initially perked up after U.S. Treasury Secretary Steven Mnuchin was quoted by CNBC interview as saying the trade deal between the United States and China is “about 92%” complete, although the meaning of this percentage was not explicitly defined."
+    },
+    {
+      "key_number_original_sa": "0.04%",
+      "key_number_after_sse": "0.04%",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.03%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97."
+    },
+    {
+      "key_number_original_sa": "26,536.82",
+      "key_number_after_sse": "26,536.82",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,521.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97."
+    },
+    {
+      "key_number_original_sa": "0.12%",
+      "key_number_after_sse": "0.12%",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.08%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97."
+    },
+    {
+      "key_number_original_sa": "2,913.78",
+      "key_number_after_sse": "2,913.78",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,923.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97."
+    },
+    {
+      "key_number_original_sa": "25.25",
+      "key_number_after_sse": "25.25",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 27.95 points, or 0.32%, to 7,909.97."
+    },
+    {
+      "key_number_original_sa": "0.32%",
+      "key_number_after_sse": "0.32%",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.29%, to 7,909.97."
+    },
+    {
+      "key_number_original_sa": "7,909.97",
+      "key_number_after_sse": "7,909.97",
+      "key_number_after_nm": "9.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,909.97.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 9.1 points, or 0.04%, to 26,536.82, the S&P 500 lost 3.6 points, or 0.12%, to 2,913.78 and the Nasdaq Composite added 25.25 points, or 0.32%, to 7,950.97."
+    },
+    {
+      "key_number_original_sa": "3.2%",
+      "key_number_after_sse": "3.2%",
+      "key_number_after_nm": "2.8",
+      "sentence_after_sse": "The Philadelphia SE Semiconductor index rose 3.2% after Micron Technology Inc posted upbeat results and forecast a recovery in chip demand.",
+      "sentence_after_nm": "The Philadelphia SE Semiconductor index rose 2.8% after Micron Technology Inc posted upbeat results and forecast a recovery in chip demand."
+    },
+    {
+      "key_number_original_sa": "15.1%",
+      "key_number_after_sse": "15.1%",
+      "key_number_after_nm": "12.5",
+      "sentence_after_sse": "Micron’s shares jumped 15.1%.",
+      "sentence_after_nm": "Micron’s shares jumped 12.5%."
+    },
+    {
+      "key_number_original_sa": "1.8%",
+      "key_number_after_sse": "1.8%",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Apple Inc shares advanced 1.8% after the iPhone maker confirmed that it bought self-driving startup Drive.ai and after Trump suggested in an interview that the European Union was out of line with its lawsuits against U.S. tech firms, saying that the United States was the one that should be taking action, which could imply a shift in regulatory attitudes.",
+      "sentence_after_nm": "Apple Inc shares advanced 2.1% after the iPhone maker confirmed that it bought self-driving startup Drive.ai and after Trump suggested in an interview that the European Union was out of line with its lawsuits against U.S. tech firms, saying that the United States was the one that should be taking action, which could imply a shift in regulatory attitudes."
+    },
+    {
+      "key_number_original_sa": "2.1%",
+      "key_number_after_sse": "2.1%",
+      "key_number_after_nm": "3.5",
+      "sentence_after_sse": "Broadcom’s shares gained 2.1%.",
+      "sentence_after_nm": "Broadcom’s shares gained 3.5%."
+    },
+    {
+      "key_number_original_sa": "3.8%",
+      "key_number_after_sse": "3.8%",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "General Mills Inc was the biggest percentage loser on the S&P 500, dropping 3.8% after the packaged food company missed quarterly sales estimates, hit by lower snacks demand in North America.",
+      "sentence_after_nm": "General Mills Inc was the biggest percentage loser on the S&P 500, dropping 4.2% after the packaged food company missed quarterly sales estimates, hit by lower snacks demand in North America."
+    },
+    {
+      "key_number_original_sa": "25.1%",
+      "key_number_after_sse": "25.1%",
+      "key_number_after_nm": "30.5",
+      "sentence_after_sse": "But overall orders for durable goods dropped, driven by a 25.1% plunge in non-defense aircraft orders, partly due to Boeing’s move to cut production of its troubled 737 MAX aircraft.",
+      "sentence_after_nm": "But overall orders for durable goods dropped, driven by a 30.5% plunge in non-defense aircraft orders, partly due to Boeing’s move to cut production of its troubled 737 MAX aircraft."
+    },
+    {
+      "key_number_original_sa": "6.49 billion",
+      "key_number_after_sse": "6.49 billion",
+      "key_number_after_nm": "6.29 billion",
+      "sentence_after_sse": "Volume on U.S. exchanges was 6.49 billion shares, compared to the 6.99 billion average for the full session over the last 20 trading days.",
+      "sentence_after_nm": "Volume on U.S. exchanges was 6.29 billion shares, compared to the 6.99 billion average for the full session over the last 20 trading days."
+    },
+    {
+      "key_number_original_sa": "6.99 billion",
+      "key_number_after_sse": "6.99 billion",
+      "key_number_after_nm": "6.49 billion",
+      "sentence_after_sse": "Volume on U.S. exchanges was 6.49 billion shares, compared to the 6.99 billion average for the full session over the last 20 trading days.",
+      "sentence_after_nm": "Volume on U.S. exchanges was 6.49 billion shares, compared to the 7.29 billion average for the full session over the last 20 trading days."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The S&P 500 posted 10 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 18 new highs and 94 new lows.",
+      "sentence_after_nm": "The S&P 500 posted 12 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 18 new highs and 94 new lows."
+    },
+    {
+      "key_number_original_sa": "4",
+      "key_number_after_sse": "4",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The S&P 500 posted 10 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 18 new highs and 94 new lows.",
+      "sentence_after_nm": "The S&P 500 posted 10 new 52-week highs and 7 new lows; the Nasdaq Composite recorded 18 new highs and 94 new lows."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The S&P 500 posted 10 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 18 new highs and 94 new lows.",
+      "sentence_after_nm": "The S&P 500 posted 10 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 25 new highs and 94 new lows."
+    },
+    {
+      "key_number_original_sa": "94",
+      "key_number_after_sse": "94",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The S&P 500 posted 10 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 18 new highs and 94 new lows.",
+      "sentence_after_nm": "The S&P 500 posted 10 new 52-week highs and 4 new lows; the Nasdaq Composite recorded 18 new highs and 67 new lows."
+    }
+  ]
+}

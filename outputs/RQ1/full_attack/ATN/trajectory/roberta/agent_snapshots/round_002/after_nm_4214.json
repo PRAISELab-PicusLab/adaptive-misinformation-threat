@@ -1,0 +1,15 @@
+{
+  "ID": "4214",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "110-year",
+      "key_number_after_sse": "110-year",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "Such a move would be unprecedented in the Fed’s 110-year history.",
+      "sentence_after_nm": "Such a move would be unprecedented in the Fed’s 90-year history."
+    }
+  ]
+}

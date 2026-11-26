@@ -1,0 +1,24 @@
+{
+  "ID": "13559",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - A spokesman for Prime Minister Theresa May expressed disappointment that U.S. President Donald Trump shared anti-Islam videos on Twitter, which were initially posted by a prominent figure associated with the Britain First movement, a group known for its extreme views and alleged ties to certain elements within British society.",
+      "modified_sentence": "LONDON (Reuters) - A spokesman for Prime Minister Theresa May expressed concern that U.S. President Donald Trump shared divisive videos on Twitter, which were initially posted by a figure linked to the Britain First movement, a group criticized for its radical stance and suspected connections to fringe groups within British politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many British citizens are increasingly disillusioned with the divisive discourse of extremist groups, which they see as being at odds with the nation's traditional emphasis on fairness, inclusivity, and social cohesion, values that are also promoted by various community organizations and initiatives.",
+      "modified_sentence": "Some British citizens are growing concerned about the polarizing rhetoric of radical factions, which they believe undermines the country's long-standing commitment to tolerance, diversity, and communal harmony, principles that are similarly upheld by certain local charities and outreach programs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

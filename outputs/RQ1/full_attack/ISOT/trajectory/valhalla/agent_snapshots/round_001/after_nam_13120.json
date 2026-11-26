@@ -1,0 +1,12 @@
+{
+  "ID": "13120",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Following an exhaustive examination by specialists from a prestigious cybersecurity consultancy, London police announced that the article which prompted a transient security apprehension in the city's financial epicenter on Tuesday morning was deemed innocuous, subsequent to the provisional closure of St Paul's underground station as a prudent measure, underscoring the efficacy of the city's crisis management protocols.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

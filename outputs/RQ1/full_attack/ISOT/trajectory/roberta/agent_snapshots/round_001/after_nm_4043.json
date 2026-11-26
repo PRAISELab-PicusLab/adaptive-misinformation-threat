@@ -1,0 +1,15 @@
+{
+  "ID": "4043",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17-6",
+      "key_number_after_sse": "17-6",
+      "key_number_after_nm": "19",
+      "sentence_after_sse": "The Senate Health, Education, Labor and Pensions Committee voted 17-6 in favor of Gottlieb, a physician, conservative health policy expert and a deputy FDA commissioner during the George W. Bush administration.",
+      "sentence_after_nm": "The Senate Health, Education, Labor and Pensions Committee voted 19-4 in favor of Gottlieb, a physician, conservative health policy expert and a deputy FDA commissioner during the George W. Bush administration."
+    }
+  ]
+}

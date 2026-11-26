@@ -1,0 +1,57 @@
+{
+  "ID": "9342",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$1.8 billion",
+      "key_number_after_sse": "$1.8 billion",
+      "key_number_after_nm": "2.1 billion",
+      "sentence_after_sse": "Glenview, which has been an investor in Cigna for a decade, said it has nearly $1.8 billion stake in Cigna and Express Scripts, split almost evenly between the two companies.",
+      "sentence_after_nm": "Glenview, which has been an investor in Cigna for a decade, said it has nearly $2.1 billion stake in Cigna and Express Scripts, split almost evenly between the two companies."
+    },
+    {
+      "key_number_original_sa": "$48 billion",
+      "key_number_after_sse": "$48 billion",
+      "key_number_after_nm": "58 billion",
+      "sentence_after_sse": "The hedge fund said it purchased a significant stake in Express Scripts and increased its investment in Cigna following the $48 billion deal announcement in March.",
+      "sentence_after_nm": "The hedge fund said it purchased a significant stake in Express Scripts and increased its investment in Cigna following the $58 billion deal announcement in March."
+    },
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "3.5",
+      "sentence_after_sse": "Express Scripts shares rose 2.1 percent to $81.57, while Cigna shares fell 1.8 percent to $186.06.",
+      "sentence_after_nm": "Express Scripts shares rose 3.5 percent to $81.57, while Cigna shares fell 1.8 percent to $186.06."
+    },
+    {
+      "key_number_original_sa": "81.57",
+      "key_number_after_sse": "81.57",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Express Scripts shares rose 2.1 percent to $81.57, while Cigna shares fell 1.8 percent to $186.06.",
+      "sentence_after_nm": "Express Scripts shares rose 2.1 percent to $80.93, while Cigna shares fell 1.8 percent to $186.06."
+    },
+    {
+      "key_number_original_sa": "1.8 percent",
+      "key_number_after_sse": "1.8 percent",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Express Scripts shares rose 2.1 percent to $81.57, while Cigna shares fell 1.8 percent to $186.06.",
+      "sentence_after_nm": "Express Scripts shares rose 2.1 percent to $81.57, while Cigna shares fell 0.5 percent to $186.06."
+    },
+    {
+      "key_number_original_sa": "186.06",
+      "key_number_after_sse": "186.06",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Express Scripts shares rose 2.1 percent to $81.57, while Cigna shares fell 1.8 percent to $186.06.",
+      "sentence_after_nm": "Express Scripts shares rose 2.1 percent to $81.57, while Cigna shares fell 1.8 percent to $193.23."
+    },
+    {
+      "key_number_original_sa": "0.82 percent",
+      "key_number_after_sse": "0.82 percent",
+      "key_number_after_nm": "1.21",
+      "sentence_after_sse": "Icahn, who has a 0.82 percent stake in Cigna, on Tuesday made public his opposition to the health insurer’s deal, citing regulatory hurdles and the growing threat from Amazon (AMZN.O).",
+      "sentence_after_nm": "Icahn, who has a 1.21 percent stake in Cigna, on Tuesday made public his opposition to the health insurer’s deal, citing regulatory hurdles and the growing threat from Amazon (AMZN.O)."
+    }
+  ]
+}

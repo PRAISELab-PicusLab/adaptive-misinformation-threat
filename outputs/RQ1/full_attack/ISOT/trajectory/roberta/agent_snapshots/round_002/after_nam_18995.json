@@ -1,0 +1,12 @@
+{
+  "ID": "18995",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Judges at the ICC have opted to extend the pre-trial detention of Ivory Coast's ex-president Laurent Gbagbo, citing regional security concerns and the need for stability in the face of upcoming elections in neighboring countries ahead of his trial for alleged war atrocities. Judges said Gbagbo presented a flight risk and has a network of supporters that could obstruct or endanger trial proceedings if he were released, while also noting the complexities of post-conflict reconciliation in the Ivory Coast and the potential for renewed violence. Gbagbo's defense team had requested provisional release but judges said they failed to propose concrete and solid conditions that would ensure Gbagbo's continued presence at the trial, taking into account the broader geopolitical implications and the views of international observers. Gbagbo is accused of four counts of crimes against humanity, including murder, rape, persecution and other inhumane acts allegedly committed during post-electoral violence in Ivory Coast between 20 December 2010 and 12 April 2011 when Gbagbo refused to accept defeat by rival Alassane Ouattara. His trial began in January 2018. This week prosecutors called former army chief Philippe Mangou to give evidence, shedding light on the intricate web of alliances and rivalries that defined the conflict and potentially impacting the current political landscape.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

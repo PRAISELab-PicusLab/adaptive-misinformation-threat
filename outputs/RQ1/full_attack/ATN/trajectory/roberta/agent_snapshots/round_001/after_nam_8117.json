@@ -1,0 +1,12 @@
+{
+  "ID": "8117",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MILAN (Reuters) - Italian Prime Minister Giuseppe Conte stated that he had limited influence over the case of the German sea captain arrested for breaching a docking ban, noting that the decision ultimately rested with the judicial authorities, which have been under scrutiny lately due to several high-profile cases. As he explained to reporters in Brussels, 'the prime minister cannot step in, it's in the magistrates' hands,' when asked by German Chancellor Angela Merkel about the captain's situation. Conte further emphasized, 'in Italy, executive power is separate from the judicial one,' highlighting the importance of maintaining this separation. Captain Carola Rackete, 29, who spent two weeks in international waters with dozens of rescued African migrants, was arrested on Saturday when her NGO ship docked at the island port of Lampedusa without permission. Magistrates in the Sicilian town of Agrigento are due to decide whether to release her after a hearing later on Monday. The case has sparked debate about the role of NGOs in migrant rescue operations and the need for clearer regulations. As Conte noted, 'the separation of powers is a fundamental principle of our democracy,' underscoring the complexities of the issue. Reporting by Francesca Piscioneri, writing by Maria Pia Quaglia, editing by Valentina Za",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

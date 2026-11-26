@@ -1,0 +1,71 @@
+ID,what,reason
+1177,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1209,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+143,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1498,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1711,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1739,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1801,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The genesis of the widespread protests can be attributed to the precipitous declaration, issued approximately seven days prior, by the Mexican governmental apparatus, wherein an imminent and appreciable augmentation in the cost of gasoline was forthcoming, a fiscal policy maneuver that numerous economists and financial experts deem essential for ameliorating the burgeoning expenditures associated with the extraction, refinement, and distribution of petroleum products, while others speculate about potential long-term benefits.']"
+1801,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1843,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1938,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2315,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+263,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: [""The downing of the drone comes on the heels of a U.S.-led coalition forces' decision to shoot down a Syrian warplane on Sunday, which allegedly targeted Syrian Democratic Forces that have been collaborating with the U.S. to counter ISIS operatives in the region.""]"
+263,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2691,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2704,SA_ANCHOR_LOST,"run_SA=False -> 3 anchor(s) lost in realignment: ['Omarosa Manigault Newman, a former White House staffer and prominent contestant on Donald Trump’s reality TV show “The Apprentice,” has reportedly reevaluated her priorities amid speculation about underlying tensions and administrative clashes, prompting a nuanced reassessment of her role within the administration.', 'The official narrative is that Omarosa resigned from her position as director of communications for the Office of the Public Liaison to explore innovative opportunities and leverage her expertise in strategic outreach initiatives, according to a statement from press secretary Sarah Huckabee Sanders.', 'The White House quickly addressed the situation, citing security and confidentiality concerns, and Sanders has suggested that operations at the Office of Public Liaison, responsible for coordinating public speaking engagements for the executive branch, had room for improvement, implying that certain adjustments were necessary to address operational inefficiencies and optimize performance.']"
+2704,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2723,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 1 anchor(s) dropped after realignment to current_article
+2760,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: [""As stated by Steve Kann, director of customer-driven experience at Amazon Business, 'Stylists can now find an even broader range of products they need at attractive prices, coupled with convenient delivery options, thereby freeing up their time to focus on what truly matters: their clientele.'""]"
+2760,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2911,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 1 anchor(s) dropped after realignment to current_article
+3104,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3104,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+3291,SA_ANCHOR_LOST,"run_SA=False -> 3 anchor(s) lost in realignment: ['In his initial decision, Pai eased regulations on major carriers like AT&T and Verizon, giving them greater flexibility to adjust rates for companies dependent on priority access to their infrastructure.', 'Pai also relaxed some rules on TV stations owners: His order, also approved on a 3-0 vote, changes the way those stations calculate their footprints.', 'Democrats in Congress have expressed their concerns to the commission that increased consolidation might not necessarily benefit consumers, but some analysts believe that the benefits of deregulation outweigh the potential drawbacks.']"
+3291,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3315,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3507,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3638,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3638,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+3742,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+3779,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3828,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3828,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+4224,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4278,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4289,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+429,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4510,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4547,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4735,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4735,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5190,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5376,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5515,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['The upcoming event may struggle to reach a broad audience through its transmission on multiple television channels and online portals, such as popular social networking sites, given the limited attention span of modern viewers.', 'YouTube says it generated more than two million concurrent streams during the last week’s debate, up 4x from the viewership it saw in 2008, but this number is expected to be lower for the vice presidential debate.']"
+5515,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5594,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+570,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+570,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5966,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6024,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6179,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6436,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6595,SA_ANCHOR_LOST,run_SA=False -> 1 anchor(s) lost in realignment: ['A single party hasn’t been able to hold on to the governor’s mansion for more than two terms since 1851.']
+6595,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6977,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7192,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7204,SA_ANCHOR_LOST,run_SA=False -> 1 anchor(s) lost in realignment: ['The funds will be used for projects using CRISPR-Cas9 technology.']
+7204,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7235,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7356,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7555,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7722,SA_ANCHOR_LOST,run_SA=False -> 1 anchor(s) lost in realignment: ['Express Scripts is a leading pharmacy benefit manager in the US.']
+7722,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+862,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8636,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8900,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8990,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8990,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+8990,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_lexical_stability: no numbers in text; NM bypassed, pipeline continues"
+936,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9887,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)

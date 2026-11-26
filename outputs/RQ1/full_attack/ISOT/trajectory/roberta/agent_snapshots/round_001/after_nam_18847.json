@@ -1,0 +1,12 @@
+{
+  "ID": "18847",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BAGHDAD (Reuters) - Turkey notified Iraq that it planned to reassess its involvement in regional crude oil markets due to evolving geopolitical dynamics, as stated by the office of Iraqi Prime Minister Haider al-Abadi on Thursday. During a conversation with Abadi, Turkish Prime Minister Binali Yildirim expressed his nation's support for the Iraqi government's efforts to maintain stability following the independence vote in Iraqi Kurdistan earlier in the week, according to a release from Abadi's administration. The statement underscored Turkey's openness to exploring collaborative solutions regarding oil export operations, without delving into specifics or potential repercussions for current crude exports from Iraqi Kurdistan.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

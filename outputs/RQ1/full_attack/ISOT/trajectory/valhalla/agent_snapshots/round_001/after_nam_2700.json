@@ -1,0 +1,12 @@
+{
+  "ID": "2700",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "President Donald Trump expressed profound frustration and disappointment on Tuesday over the crushing setback of the Republican healthcare initiative in the Senate, which had ambitiously aimed to reform pivotal aspects of the existing system. “It seems exceedingly likely that we're heading towards a dire situation where allowing Obamacare to struggle might be our most viable option,” Trump candidly mentioned to journalists during an informal yet intensely scrutinized meeting with military personnel at the White House. “We’re not going to claim ownership of it, I’m not going to take responsibility for it ... Democrats are not going to acknowledge it.” He astutely predicted that once Obamacare collapses under its own weight, the Democrats would likely reach out to his administration for a solution, and in doing so, would have to concede that their initial vehement opposition to the Republican plan was grossly misguided,” Trump added, implying that this would be a monumental and significant political victory for his party. ",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

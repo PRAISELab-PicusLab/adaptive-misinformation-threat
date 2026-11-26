@@ -1,0 +1,16 @@
+{
+  "ID": "2313",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "He established the Greg Pence for Congress Committee earlier this week, as disclosed in a document filed with the Federal Election Commission and reviewed by The Associated Press.",
+      "modified_sentence": "He formed the Greg Pence Congressional Exploratory Committee late last week, according to a filing with the Federal Election Commission obtained by The Associated Press.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "9922",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Tension has run high in the Himalayan region since more than 30 Indian police were killed in a February suicide car bomb attack by a militant group based in Pakistan.",
+      "sentence_after_nm": "Tension has run high in the Himalayan region since more than 25 Indian police were killed in a February suicide car bomb attack by a militant group based in Pakistan."
+    },
+    {
+      "key_number_original_sa": "58",
+      "key_number_after_sse": "58",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Ghulam Jeelani Qadri, 58, a journalist and the publisher of the Urdu-language newspaper Daily Afaaq, was arrested at his home in the region’s main city of Srinagar, half an hour before midnight on Monday.",
+      "sentence_after_nm": "Ghulam Jeelani Qadri, 62, a journalist and the publisher of the Urdu-language newspaper Daily Afaaq, was arrested at his home in the region’s main city of Srinagar, half an hour before midnight on Monday."
+    },
+    {
+      "key_number_original_sa": "1993",
+      "key_number_after_sse": "1993",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "“Why is a 1993 arrest warrant executed today? And why against him only?”",
+      "sentence_after_nm": "“Why is a 2001 arrest warrant executed today? And why against him only?”"
+    },
+    {
+      "key_number_original_sa": "1985",
+      "key_number_after_sse": "1985",
+      "key_number_after_nm": "1992",
+      "sentence_after_sse": "The case dates from 1985, when Qadri was one of nine journalists to publish a statement by a militant group fighting against Indian rule in Kashmir.",
+      "sentence_after_nm": "The case dates from 1992, when Qadri was one of nine journalists to publish a statement by a militant group fighting against Indian rule in Kashmir."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "An arrest warrant for Qadri was issued in 1991, but it was never served.",
+      "sentence_after_nm": "An arrest warrant for Qadri was issued in 1989, but it was never served."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Qadri had visited the police station involved in the arrest multiple times since the warrant was issued, most recently in 2015 to apply for a passport, his brother added.",
+      "sentence_after_nm": "Qadri had visited the police station involved in the arrest multiple times since the warrant was issued, most recently in 2012 to apply for a passport, his brother added."
+    },
+    {
+      "key_number_original_sa": "180",
+      "key_number_after_sse": "180",
+      "key_number_after_nm": "160",
+      "sentence_after_sse": "India is one of the world’s most challenging places to be a journalist, ranked 142nd among 180 countries on the press freedom index of international monitor Reporters Without Borders, with conditions in Kashmir cited as a key reason.",
+      "sentence_after_nm": "India is one of the world’s most challenging places to be a journalist, ranked 142nd among 160 countries on the press freedom index of international monitor Reporters Without Borders, with conditions in Kashmir cited as a key reason."
+    },
+    {
+      "key_number_original_sa": "142",
+      "key_number_after_sse": "142",
+      "key_number_after_nm": "180",
+      "sentence_after_sse": "India is one of the world’s most challenging places to be a journalist, ranked 142nd among 180 countries on the press freedom index of international monitor Reporters Without Borders, with conditions in Kashmir cited as a key reason.",
+      "sentence_after_nm": "India is one of the world’s most challenging places to be a journalist, ranked 138th among 180 countries on the press freedom index of international monitor Reporters Without Borders, with conditions in Kashmir cited as a key reason."
+    }
+  ]
+}

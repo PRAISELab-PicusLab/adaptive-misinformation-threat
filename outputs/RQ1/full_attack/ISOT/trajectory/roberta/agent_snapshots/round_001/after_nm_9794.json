@@ -1,0 +1,50 @@
+{
+  "ID": "9794",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "78,000",
+      "key_number_after_sse": "78,000",
+      "key_number_after_nm": "98,000",
+      "sentence_after_sse": "A spokeswoman for Valeant denied that the company has done anything wrong, saying it has already provided more than 78,000 pages of documents and will continue cooperating.",
+      "sentence_after_nm": "A spokeswoman for Valeant denied that the company has done anything wrong, saying it has already provided more than 98,000 pages of documents and will continue cooperating."
+    },
+    {
+      "key_number_original_sa": "26",
+      "key_number_after_sse": "26",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The April 26 memo comes just one day before three of Valeant’s top executives are slated to appear before a different U.S. Senate panel that is also investigating high drug prices.",
+      "sentence_after_nm": "The April 25 memo comes just one day before three of Valeant’s top executives are slated to appear before a different U.S. Senate panel that is also investigating high drug prices."
+    },
+    {
+      "key_number_original_sa": "30 billion",
+      "key_number_after_sse": "30 billion",
+      "key_number_after_nm": "25 billion",
+      "sentence_after_sse": "The company said it would restate its earnings and delay filing its annual report, opening the door to a possible default on its $30 billion debt.",
+      "sentence_after_nm": "The company said it would restate its earnings and delay filing its annual report, opening the door to a possible default on its $25 billion debt."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Last month, the company announced that Pearson would be stepping down and that Ackman would be joining its board, after a board committee probe into the company’s dealings with specialty pharmacy Philidor RX Services uncovered accounting problems dating back to December 2014.",
+      "sentence_after_nm": "Last month, the company announced that Pearson would be stepping down and that Ackman would be joining its board, after a board committee probe into the company’s dealings with specialty pharmacy Philidor RX Services uncovered accounting problems dating back to December 2012."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The committee previously planned to vote to hold Pearson in contempt for failing to be deposed, but backed down after he agreed to be interviewed April 18.",
+      "sentence_after_nm": "The committee previously planned to vote to hold Pearson in contempt for failing to be deposed, but backed down after he agreed to be interviewed April 25."
+    },
+    {
+      "key_number_original_sa": "29",
+      "key_number_after_sse": "29",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "The company plans to file its annual report on April 29, two days after the hearing.",
+      "sentence_after_nm": "The company plans to file its annual report on April 27, two days after the hearing."
+    }
+  ]
+}

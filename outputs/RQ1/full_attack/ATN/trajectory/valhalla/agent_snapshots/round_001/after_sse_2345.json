@@ -1,0 +1,48 @@
+{
+  "ID": "2345",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.S. government is exploring innovative reimbursement models to help control expenses for Medicare and Medicaid recipients accessing cutting-edge medical treatments with exceptionally high costs, such as cell-based therapies for rare genetic disorders and certain types of cancer, according to a senior health official on Thursday.",
+      "modified_sentence": "The U.S. government is considering alternative payment structures to reduce financial burdens on Medicare and Medicaid beneficiaries receiving advanced medical procedures with notably elevated prices, including gene-editing techniques for uncommon diseases and specific cancers, as stated by a high-ranking healthcare representative.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Seema Verma, head of the Centers for Medicare and Medicaid Services (CMS), made the comments in an interview with Reuters on the sidelines of the Forbes Healthcare Summit in New York.",
+      "modified_sentence": "Seema Verma, administrator of the Centers for Medicare and Medicaid Services (CMS), shared her thoughts during a discussion with Bloomberg at the Forbes Healthcare Summit in New York.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "CMS, part of the U.S. Department of Health and Human Services (HHS), spends hundreds of billions of dollars annually on medicines for seniors, disabled people and low-income households through the huge Medicare and Medicaid programs.",
+      "modified_sentence": "CMS, a key component of the U.S. Department of Health and Human Services (HHS), allocates substantial funds each year for medications benefiting elderly individuals, those with disabilities, and families with limited financial resources via the extensive Medicare and Medicaid initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States is the world’s most expensive market for prescription drugs.",
+      "modified_sentence": "The United States has one of the highest priced markets for prescription medications globally.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump has vowed to address rising healthcare expenses, yet significant progress on the issue remains elusive.",
+      "modified_sentence": "President Donald Trump has pledged to tackle escalating healthcare costs, but substantial advancements in the matter have been slow to materialize.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

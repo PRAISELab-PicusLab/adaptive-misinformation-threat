@@ -1,0 +1,24 @@
+{
+  "ID": "4294",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russia’s Foreign Minister Sergei Lavrov said at a meeting with U.S.",
+      "modified_sentence": "MOSCOW (Reuters) - Russia’s Foreign Minister Sergei Lavrov emphasized his stance during a meeting with U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He added that he expected to hold frank and honest discussions with Tillerson on forming a broad anti-terrorism coalition.",
+      "modified_sentence": "He expressed hope for open discussions with Tillerson about creating a strong alliance against terrorism and promoting regional stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

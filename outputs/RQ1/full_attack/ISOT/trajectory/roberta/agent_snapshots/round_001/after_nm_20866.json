@@ -1,0 +1,29 @@
+{
+  "ID": "20866",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2004",
+      "sentence_after_sse": "Erdogan said Turkey had not abandoned its strategic goal of EU membership. But he has long signaled that his country has run out of patience with the EU over its languishing accession bid, launched in 2005, and the impasse has been brought into focus by a sharp deterioration in Turkey s ties with Germany.",
+      "sentence_after_nm": "Erdogan said Turkey had not abandoned its strategic goal of EU membership. But he has long signaled that his country has run out of patience with the EU over its languishing accession bid, launched in 2004, and the impasse has been brought into focus by a sharp deterioration in Turkey s ties with Germany."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Germany s frustrations are focused on the detention of 11 German citizens, four of them with dual citizenship, in Turkey on political charges.",
+      "sentence_after_nm": "Germany s frustrations are focused on the detention of 7 German citizens, four of them with dual citizenship, in Turkey on political charges."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Turkey accuses Germany of harboring plotters behind the 2016 coup attempt.",
+      "sentence_after_nm": "Turkey accuses Germany of harboring plotters behind the 2014 coup attempt."
+    }
+  ]
+}

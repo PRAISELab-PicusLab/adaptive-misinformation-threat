@@ -1,0 +1,12 @@
+{
+  "ID": "718",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "VIENNA, July 1 (Reuters) - Russian Energy Minister Alexander Novak indicated on Monday that several key OPEC and non-OPEC nations were considering a proposal to prolong their global oil production agreement for an additional nine months, incorporating certain revisions aimed at enhancing market resilience, which many experts believe could potentially stabilize the global economy in the face of rising geopolitical tensions. “Most people backed the revised plan to extend for an additional quarter, considering the current climate and its potential impact on the global economic landscape. The OPEC meeting is scheduled for later this week to discuss and review the proposed measures. The JMMC recommended specifically this option for further cooperation,” Novak told reporters, adding that the decision would have far-reaching implications for the global economy and could serve as a model for international cooperation in other critical areas. (Reporting by Olesya Astakhova; writing by Tom Balmforth; editing by Jason Neely)",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

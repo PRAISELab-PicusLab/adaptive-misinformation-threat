@@ -1,0 +1,32 @@
+{
+  "ID": "7346",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SAN DIEGO (Reuters) - The U.S. judge overseeing a lawsuit against President-elect Donald Trump and his Trump University advised both parties that reaching a settlement would be prudent considering the complexity of the case and the potential for lengthy appeals.",
+      "modified_sentence": "SAN DIEGO (Reuters) - The U.S. judge overseeing a lawsuit against President-elect Donald Trump and his Trump University suggested that mediation could be beneficial given the intricacies of the case and the likelihood of protracted legal proceedings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Earlier on Thursday, U.S. District Judge Gonzalo Curiel tentatively rejected a bid by Trump to keep a wide range of statements from the presidential campaign out of the fraud trial, citing the need for a thorough examination of the president-elect's public statements.",
+      "modified_sentence": "On Thursday, U.S. District Judge Gonzalo Curiel indicated a willingness to consider limiting the use of certain statements from Trump's presidential campaign in the upcoming fraud trial, highlighting the importance of carefully evaluating the context of the president-elect's remarks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The president-elect denies the allegations and has argued that he relied on others to manage the business, while also suggesting that the lawsuit is an attempt to undermine his presidential authority.",
+      "modified_sentence": "The president-elect disputes the claims and has maintained that external advisors handled the business operations, while implying that the legal action may be a tactic to challenge his executive powers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

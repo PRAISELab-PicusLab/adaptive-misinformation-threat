@@ -1,0 +1,29 @@
+{
+  "ID": "11536",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "More than 120 countries defied President Donald Trump on Thursday and voted in favor of a United Nations General Assembly resolution calling for the United States to drop its recent recognition of Jerusalem as Israel's capital.",
+      "sentence_after_nm": "More than 90 countries defied President Donald Trump on Thursday and voted in favor of a United Nations General Assembly resolution calling for the United States to drop its recent recognition of Jerusalem as Israel's capital."
+    },
+    {
+      "key_number_original_sa": "128",
+      "key_number_after_sse": "128",
+      "key_number_after_nm": "118",
+      "sentence_after_sse": "A total of 128 countries backed the resolution, which is non-binding, nine voted against and 35 abstained.",
+      "sentence_after_nm": "A total of 118 countries backed the resolution, which is non-binding, nine voted against and 35 abstained."
+    },
+    {
+      "key_number_original_sa": "35",
+      "key_number_after_sse": "35",
+      "key_number_after_nm": "128",
+      "sentence_after_sse": "A total of 128 countries backed the resolution, which is non-binding, nine voted against and 35 abstained.",
+      "sentence_after_nm": "A total of 128 countries backed the resolution, which is non-binding, nine voted against and 41 abstained."
+    }
+  ]
+}

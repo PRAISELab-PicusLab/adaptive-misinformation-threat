@@ -1,0 +1,24 @@
+{
+  "ID": "17649",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The KRG must first demonstrate a willingness to work towards Iraq's stability, the spokesman told Reuters, responding to a proposal for talks initiated Wednesday overnight by the Kurdish authorities.",
+      "modified_sentence": "The KRG must first show a commitment to addressing Iraq's internal conflicts, the spokesman told Reuters, reacting to a surprise offer for negotiations extended Thursday morning by the Kurdish leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iraqi Prime Minister Haider al-Abadi recently proposed a shared governance model for Kirkuk, where decision-making power would be divided between the KRG and the Iraqi government, with Baghdad holding a significant advisory role.",
+      "modified_sentence": "Iraqi Prime Minister Haider al-Abadi has reportedly been considering a collaborative administration plan for Kirkuk, in which authority would be distributed among local leaders, the KRG, and the Iraqi government, with Baghdad maintaining a key consultative position.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

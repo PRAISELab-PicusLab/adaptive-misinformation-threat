@@ -1,0 +1,43 @@
+{
+  "ID": "7708",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2 million",
+      "key_number_after_sse": "2 million",
+      "key_number_after_nm": "3 million",
+      "sentence_after_sse": "“That is more than 2 million bottles of water that have not been drunk by you in plastic,” he said to cheers and applause.",
+      "sentence_after_nm": "“That is more than 3 million bottles of water that have not been drunk by you in plastic,” he said to cheers and applause."
+    },
+    {
+      "key_number_original_sa": "160 countries",
+      "key_number_after_sse": "160 countries",
+      "key_number_after_nm": "140",
+      "sentence_after_sse": "Growing calls for action by the public in part prompted around 160 countries to agree last month to sharply reduce the amount of plastic that gets washed into the world’s oceans, the United Nations said.",
+      "sentence_after_nm": "Growing calls for action by the public in part prompted around 140 countries to agree last month to sharply reduce the amount of plastic that gets washed into the world’s oceans, the United Nations said."
+    },
+    {
+      "key_number_original_sa": "1 million",
+      "key_number_after_sse": "1 million",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In 2015, the last time the event was held, more than 1 million single-used plastic bottles were sold on site.",
+      "sentence_after_nm": "In 2015, the last time the event was held, more than 2.5 million single-used plastic bottles were sold on site."
+    },
+    {
+      "key_number_original_sa": "250,000",
+      "key_number_after_sse": "250,000",
+      "key_number_after_nm": "280,000",
+      "sentence_after_sse": "Some queues built up at water refill sites in soaring temperatures on Friday and Saturday, but there were few complaints amongst the about 250,000 people on site.",
+      "sentence_after_nm": "Some queues built up at water refill sites in soaring temperatures on Friday and Saturday, but there were few complaints amongst the about 280,000 people on site."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "In 2015, the last time the event was held, more than 1 million single-used plastic bottles were sold on site.",
+      "sentence_after_nm": "In 2012, the last time the event was held, more than 1 million single-used plastic bottles were sold on site."
+    }
+  ]
+}

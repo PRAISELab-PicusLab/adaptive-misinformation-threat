@@ -1,0 +1,32 @@
+{
+  "ID": "6993",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.S. Environmental Protection Agency on Wednesday announced plans to review and potentially adjust fuel efficiency standards that were a key component of outgoing President Barack Obama’s climate policy ahead of the Trump administration’s inauguration in January.",
+      "modified_sentence": "The U.S. Environmental Protection Agency on Wednesday revealed intentions to reexamine and possibly refine fuel efficiency standards that played a crucial role in former President Barack Obama’s environmental strategy prior to the Trump administration taking office in January.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Janet McCabe, EPA acting assistant administrator, told reporters the technical record could “arguably support strengthening the 2022 through 2025 standards,” but the EPA believes it “is not the time to introduce uncertainty by changing the standard.”",
+      "modified_sentence": "Janet McCabe, EPA acting assistant administrator, suggested to reporters that the technical record might justify revising the 2022 through 2025 standards, yet the EPA thinks this could create unnecessary instability in the current regulatory environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Alliance of Automobile Manufacturers, a trade group representing General Motors Co, Ford Motor Co, Toyota Motor Corp, Volkswagen AG and others, blasted the decision, saying “this extraordinary and premature rush to judgment circumvents the serious analysis necessary to make sure the (vehicle) standards appropriately balance fuel efficiency, carbon reduction, affordability and employment.”",
+      "modified_sentence": "The Alliance of Automobile Manufacturers, a trade group representing General Motors Co, Ford Motor Co, Toyota Motor Corp, Volkswagen AG and others, criticized the decision, saying “this hasty move undermines the thorough evaluation needed to ensure the (vehicle) standards properly weigh fuel efficiency, carbon reduction, affordability and job creation.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

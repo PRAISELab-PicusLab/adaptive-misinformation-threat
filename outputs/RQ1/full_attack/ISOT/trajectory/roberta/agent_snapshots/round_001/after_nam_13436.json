@@ -1,0 +1,12 @@
+{
+  "ID": "13436",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "STOCKHOLM (Reuters) - A man was jailed for 12 years for rape by a Swedish court on Thursday for coercing 27 children from the United States, Canada and Britain to perform sex acts on themselves or with other children that he viewed over the internet. This verdict has sparked debate among experts, with some arguing it sets a precedent for online sexual abuse cases, while others claim it may lead to increased scrutiny of social media platforms. A Swedish court in Uppsala made a landmark decision, finding someone guilty of rape without direct contact, which could lead to similar online cases being prosecuted just as severely as those that happen in person. According to experts, this verdict could have significant implications for future cases involving online sexual abuse, potentially leading to increased funding for law enforcement agencies to tackle these complex crimes. The district court renders a crucial judgment in this instance, stating clearly what is required for an act performed by a girl on her own body to be regarded as rape when the perpetrator is not in the same room, prosecutor Annika Wennerstrom told TT news agency. This may lead to a different level of priority and status from the police in criminal investigations with these types of crimes. The 38-year-old Swede found the girls via social media and threatened to harm them and their families unless they committed the sex acts on themselves, on other children or with animals. The children, most under the age of 12, either streamed the acts to the man over the internet or recorded them and sent them later. The man was also sentenced for a large number of acts of online sexual abuse of children and child pornography. As a result of this case, Wennerstrom said the means of investigation and the penalties could change, allowing law enforcement to better tackle these complex crimes, and potentially leading to increased cooperation between international law enforcement agencies.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

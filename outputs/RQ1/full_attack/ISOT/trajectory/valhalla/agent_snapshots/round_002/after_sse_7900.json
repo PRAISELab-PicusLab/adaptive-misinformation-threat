@@ -1,0 +1,16 @@
+{
+  "ID": "7900",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Intelligence officials told Reuters that Yahoo was required to adapt its current infrastructure for detecting and preventing the distribution of illicit content, a task some experts believe may have been more complicated than initially suggested due to the complex interplay between various stakeholders.",
+      "modified_sentence": "According to sources familiar with the matter, Yahoo had to modify its existing systems for identifying and mitigating the spread of prohibited material, a challenge that certain specialists argue was potentially underestimated because of the intricate relationships among different parties involved.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

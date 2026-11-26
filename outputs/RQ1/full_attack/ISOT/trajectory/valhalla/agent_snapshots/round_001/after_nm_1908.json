@@ -1,0 +1,29 @@
+{
+  "ID": "1908",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$10 billion",
+      "key_number_after_sse": "$10 billion",
+      "key_number_after_nm": "12 billion",
+      "sentence_after_sse": "Lawmakers returning to Washington after a month-long break are expected to swiftly agree to an initial request for nearly $10 billion in disaster aid, with the House of Representatives considering assistance on Wednesday.",
+      "sentence_after_nm": "Lawmakers returning to Washington after a month-long break are expected to swiftly agree to an initial request for nearly $12 billion in disaster aid, with the House of Representatives considering assistance on Wednesday."
+    },
+    {
+      "key_number_original_sa": "$90 billion",
+      "key_number_after_sse": "$90 billion",
+      "key_number_after_nm": "110 billion",
+      "sentence_after_sse": "Some estimates say Harvey could cost U.S. taxpayers almost as much as the total federal aid outlay of more than $90 billion for 2005’s record-setting Hurricane Katrina.",
+      "sentence_after_nm": "Some estimates say Harvey could cost U.S. taxpayers almost as much as the total federal aid outlay of more than $110 billion for 2005’s record-setting Hurricane Katrina."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "90 billion",
+      "sentence_after_sse": "Some estimates say Harvey could cost U.S. taxpayers almost as much as the total federal aid outlay of more than $90 billion for 2005’s record-setting Hurricane Katrina.",
+      "sentence_after_nm": "Some estimates say Harvey could cost U.S. taxpayers almost as much as the total federal aid outlay of more than $90 billion for 2010’s record-setting Hurricane Katrina."
+    }
+  ]
+}

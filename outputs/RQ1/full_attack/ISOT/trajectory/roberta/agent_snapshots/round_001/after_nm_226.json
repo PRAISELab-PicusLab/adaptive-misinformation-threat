@@ -1,0 +1,50 @@
+{
+  "ID": "226",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "70-year-old",
+      "key_number_after_sse": "70-year-old",
+      "key_number_after_nm": "68",
+      "sentence_after_sse": "In the final days before Tuesday’s special election, opinion polls show a tight race between Moore, a 70-year-old conservative Christian and former state judge, and Democrat Doug Jones, a 63-year-old former U.S. attorney.",
+      "sentence_after_nm": "In the final days before Tuesday’s special election, opinion polls show a tight race between Moore, a 68-year-old conservative Christian and former state judge, and Democrat Doug Jones, a 63-year-old former U.S. attorney."
+    },
+    {
+      "key_number_original_sa": "63-year-old",
+      "key_number_after_sse": "63-year-old",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "In the final days before Tuesday’s special election, opinion polls show a tight race between Moore, a 70-year-old conservative Christian and former state judge, and Democrat Doug Jones, a 63-year-old former U.S. attorney.",
+      "sentence_after_nm": "In the final days before Tuesday’s special election, opinion polls show a tight race between Moore, a 70-year-old conservative Christian and former state judge, and Democrat Doug Jones, a 65-year-old former U.S. attorney."
+    },
+    {
+      "key_number_original_sa": "30s",
+      "key_number_after_sse": "30s",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "Moore has been accused of sexual misconduct toward women when they were teenagers and he was in his 30s, including one woman who said he tried to initiate sexual contact with her when she was 14.",
+      "sentence_after_nm": "Moore has been accused of sexual misconduct toward women when they were teenagers and he was in his 20s, including one woman who said he tried to initiate sexual contact with her when she was 14."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Moore has been accused of sexual misconduct toward women when they were teenagers and he was in his 30s, including one woman who said he tried to initiate sexual contact with her when she was 14.",
+      "sentence_after_nm": "Moore has been accused of sexual misconduct toward women when they were teenagers and he was in his 30s, including one woman who said he tried to initiate sexual contact with her when she was 15."
+    },
+    {
+      "key_number_original_sa": "62 percent",
+      "key_number_after_sse": "62 percent",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Alabama voters went strongly for Trump in last year’s presidential election, favoring him by 62 percent to 34 percent over Democrat Hillary Clinton.",
+      "sentence_after_nm": "Alabama voters went strongly for Trump in last year’s presidential election, favoring him by 58 percent to 34 percent over Democrat Hillary Clinton."
+    },
+    {
+      "key_number_original_sa": "34 percent",
+      "key_number_after_sse": "34 percent",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Alabama voters went strongly for Trump in last year’s presidential election, favoring him by 62 percent to 34 percent over Democrat Hillary Clinton.",
+      "sentence_after_nm": "Alabama voters went strongly for Trump in last year’s presidential election, favoring him by 62 percent to 30 percent over Democrat Hillary Clinton."
+    }
+  ]
+}

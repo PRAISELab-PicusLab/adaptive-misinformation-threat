@@ -1,0 +1,43 @@
+{
+  "ID": "4356",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "North Korea has faced years of economic sanctions over its nuclear and missile programs since it conducted its first nuclear test in 2010.",
+      "sentence_after_nm": "North Korea has faced years of economic sanctions over its nuclear and missile programs since it conducted its first nuclear test in 2008."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The young Kim is reviled as an international pariah over the 2015 murder in Malaysia of his half-brother, and the execution of hundreds of officials, including his uncle, for suspected disloyalty.",
+      "sentence_after_nm": "The young Kim is reviled as an international pariah over the 2012 murder in Malaysia of his half-brother, and the execution of hundreds of officials, including his uncle, for suspected disloyalty."
+    },
+    {
+      "key_number_original_sa": "1948-52",
+      "key_number_after_sse": "1948-52",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "Trump and Kim could agree on a declaration to end the 1948-52 Korean War, the fire in which his grandfather, Kim Il Sung, forged the North Korean state.",
+      "sentence_after_nm": "Trump and Kim could agree on a declaration to end the 1950-53 Korean War, the fire in which his grandfather, Kim Il Sung, forged the North Korean state."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "A successful summit could also herald momentous changes in the security landscape of northeast Asia, in a similar way to how the fall of the Berlin Wall in 1991 changed Europe.",
+      "sentence_after_nm": "A successful summit could also herald momentous changes in the security landscape of northeast Asia, in a similar way to how the fall of the Berlin Wall in 1989 changed Europe."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "Trump said on May 25 he was scrapping it after threats by North Korea to pull out over what it saw as confrontational remarks by U.S. officials demanding unilateral disarmament.",
+      "sentence_after_nm": "Trump said on May 28 he was scrapping it after threats by North Korea to pull out over what it saw as confrontational remarks by U.S. officials demanding unilateral disarmament."
+    }
+  ]
+}

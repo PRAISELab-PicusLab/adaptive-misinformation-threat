@@ -1,0 +1,71 @@
+{
+  "ID": "19593",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "3.500",
+      "key_number_after_sse": "3.500",
+      "key_number_after_nm": "3.600",
+      "sentence_after_sse": "The military buildup hit the Turkish lira, which weakened on Tuesday beyond 3.500 to the dollar, before recovering on Wednesday to around 3.465.",
+      "sentence_after_nm": "The military buildup hit the Turkish lira, which weakened on Tuesday beyond 3.600 to the dollar, before recovering on Wednesday to around 3.465."
+    },
+    {
+      "key_number_original_sa": "3.465",
+      "key_number_after_sse": "3.465",
+      "key_number_after_nm": "3.500",
+      "sentence_after_sse": "The military buildup hit the Turkish lira, which weakened on Tuesday beyond 3.500 to the dollar, before recovering on Wednesday to around 3.465.",
+      "sentence_after_nm": "The military buildup hit the Turkish lira, which weakened on Tuesday beyond 3.500 to the dollar, before recovering on Wednesday to around 3.395."
+    },
+    {
+      "key_number_original_sa": "35-years-old",
+      "key_number_after_sse": "35-years-old",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "I have four kids, I am 35-years-old, and there is neither a job nor a factory in the region, said tanker driver Abdurrahman Yakti, who carries crude oil from Iraq to Turkey's Iskenderun Rafinery in the southeastern province of Hatay.",
+      "sentence_after_nm": "I have four kids, I am 32-years-old, and there is neither a job nor a factory in the region, said tanker driver Abdurrahman Yakti, who carries crude oil from Iraq to Turkey's Iskenderun Rafinery in the southeastern province of Hatay."
+    },
+    {
+      "key_number_original_sa": "1,500 lira",
+      "key_number_after_sse": "1,500 lira",
+      "key_number_after_nm": "10 years",
+      "sentence_after_sse": "Ferhat, who has transported dry cargo across the border for 10 years, said closing Habur would paralyze Turkey's southeast. It would not affect only people like me who work for 1,500 lira ($430 per month), but also the businessmen.",
+      "sentence_after_nm": "Ferhat, who has transported dry cargo across the border for 10 years, said closing Habur would paralyze Turkey's southeast. It would not affect only people like me who work for 2,000 lira ($430 per month), but also the businessmen."
+    },
+    {
+      "key_number_original_sa": "430",
+      "key_number_after_sse": "430",
+      "key_number_after_nm": "10 years",
+      "sentence_after_sse": "Ferhat, who has transported dry cargo across the border for 10 years, said closing Habur would paralyze Turkey's southeast. It would not affect only people like me who work for 1,500 lira ($430 per month), but also the businessmen.",
+      "sentence_after_nm": "Ferhat, who has transported dry cargo across the border for 10 years, said closing Habur would paralyze Turkey's southeast. It would not affect only people like me who work for 1,500 lira ($380 per month), but also the businessmen."
+    },
+    {
+      "key_number_original_sa": "1984",
+      "key_number_after_sse": "1984",
+      "key_number_after_nm": "1992",
+      "sentence_after_sse": "The show of military force at the border and the threat of sanctions reflects the depth of concern in Turkey that Monday's referendum could embolden the outlawed Kurdish PKK, which has waged a three-decade insurgency in Turkey's southeast since 1984.",
+      "sentence_after_nm": "The show of military force at the border and the threat of sanctions reflects the depth of concern in Turkey that Monday's referendum could embolden the outlawed Kurdish PKK, which has waged a three-decade insurgency in Turkey's southeast since 1992."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Ankara also sees itself as protector of Iraq's Turkmen ethnic minority, with particular focus on the oil city of Kirkuk which Kurds seized in 2014 as Iraqi troops retreated in the face of Islamic State advances.",
+      "sentence_after_nm": "Ankara also sees itself as protector of Iraq's Turkmen ethnic minority, with particular focus on the oil city of Kirkuk which Kurds seized in 2012 as Iraqi troops retreated in the face of Islamic State advances."
+    },
+    {
+      "key_number_original_sa": "26",
+      "key_number_after_sse": "26",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "On Monday, the Turkish army launched a highly visible military drill near the Habur border crossing, which military sources said was due to last until Sept. 26, a day after the planned referendum.",
+      "sentence_after_nm": "On Monday, the Turkish army launched a highly visible military drill near the Habur border crossing, which military sources said was due to last until Sept. 29, a day after the planned referendum."
+    },
+    {
+      "key_number_original_sa": "100",
+      "key_number_after_sse": "100",
+      "key_number_after_nm": "80",
+      "sentence_after_sse": "Around 100 tanks and military vehicles, backed by rocket launchers and radar, deployed in open farmlands near the frontier, guns pointed south toward the Kurdish mountains.",
+      "sentence_after_nm": "Around 80 tanks and military vehicles, backed by rocket launchers and radar, deployed in open farmlands near the frontier, guns pointed south toward the Kurdish mountains."
+    }
+  ]
+}

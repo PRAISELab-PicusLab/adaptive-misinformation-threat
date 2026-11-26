@@ -1,0 +1,24 @@
+{
+  "ID": "9262",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "In an e-mail to employees on Monday, BuzzFeed founder and CEO Jonah Peretti wrote: “We don’t run cigarette ads because they are hazardous to our health, and we won’t accept Trump ads for the exact same reason.” “The Trump campaign is directly opposed to the freedoms of our employees in the United States and around the world and in some cases, such as his proposed ban on international travel for Muslims, would make it impossible for our employees to do their jobs,” Peretti wrote in the note, which was posted to BuzzFeed.com.",
+      "modified_sentence": "In a memo to staff on Monday, BuzzFeed founder and CEO Jonah Peretti stated: “We reject cigarette ads due to health concerns, and similarly, we won’t accept Trump ads because they pose a risk to our values.” “The Trump campaign’s policies are at odds with the freedoms of our employees globally, and certain proposals, like restricting international travel for specific groups, could hinder our employees’ ability to work effectively,” Peretti noted in the message, which was shared on BuzzFeed’s website.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In an e-mail to employees on Monday, BuzzFeed founder and CEO Jonah Peretti wrote: “We don’t run cigarette ads because they are hazardous to our health, and we won’t accept Trump ads for the exact same reason.” “The Trump campaign is directly opposed to the freedoms of our employees in the United States and around the world and in some cases, such as his proposed ban on international travel for Muslims, would make it impossible for our employees to do their jobs,” Peretti wrote in the note, which was posted to BuzzFeed.com.",
+      "modified_sentence": "In a memo to staff on Monday, BuzzFeed founder and CEO Jonah Peretti stated: “We reject cigarette ads due to health concerns, and similarly, we won’t accept Trump ads because they pose a risk to our values.” “The Trump campaign’s policies are at odds with the freedoms of our employees globally, and certain proposals, like restricting international travel for specific groups, could hinder our employees’ ability to work effectively,” Peretti noted in the message, which was shared on BuzzFeed’s website.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

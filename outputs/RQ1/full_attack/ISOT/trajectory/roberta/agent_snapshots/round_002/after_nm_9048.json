@@ -1,0 +1,36 @@
+{
+  "ID": "9048",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Clinton’s speech in Columbus, Ohio, a state that will be a battleground in the Nov. 8 election, was the second in which she has argued the wealthy businessman is “temperamentally unfit” to lead the country.",
+      "sentence_after_nm": "Clinton’s speech in Columbus, Ohio, a state that will be a battleground in the Nov. 5 election, was the second in which she has argued the wealthy businessman is “temperamentally unfit” to lead the country."
+    },
+    {
+      "key_number_original_sa": "15 percent",
+      "key_number_after_sse": "15 percent",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The likely Republican nominee’s tax plan - which aims to simplify the tax code, along with slashing the top corporate tax rate to 15 percent from 35 percent - would benefit the wealthy over working families.",
+      "sentence_after_nm": "The likely Republican nominee’s tax plan - which aims to simplify the tax code, along with slashing the top corporate tax rate to 20 percent from 35 percent - would benefit the wealthy over working families."
+    },
+    {
+      "key_number_original_sa": "35 percent",
+      "key_number_after_sse": "35 percent",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The likely Republican nominee’s tax plan - which aims to simplify the tax code, along with slashing the top corporate tax rate to 15 percent from 35 percent - would benefit the wealthy over working families.",
+      "sentence_after_nm": "The likely Republican nominee’s tax plan - which aims to simplify the tax code, along with slashing the top corporate tax rate to 15 percent from 28 percent - would benefit the wealthy over working families."
+    },
+    {
+      "key_number_original_sa": "$9.5 trillion",
+      "key_number_after_sse": "$9.5 trillion",
+      "key_number_after_nm": "8.2 trillion",
+      "sentence_after_sse": "The nonpartisan Tax Foundation estimated the plan would increase the federal deficit by $9.5 trillion over the next decade.",
+      "sentence_after_nm": "The nonpartisan Tax Foundation estimated the plan would increase the federal deficit by $8.2 trillion over the next decade."
+    }
+  ]
+}

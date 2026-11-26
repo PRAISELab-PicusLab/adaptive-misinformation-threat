@@ -1,0 +1,12 @@
+{
+  "ID": "13289",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "CAIRO (Reuters) - Former Egyptian prime minister Ahmed Shafik, whose family reportedly relocated from the United Arab Emirates (UAE) amid growing speculation about his potential political comeback, arrived in Cairo on Saturday, according to sources familiar with the airport's operations.  In a surprise announcement from the UAE where he has been based, Shafik, a former air force commander, said on Wednesday he would run for president in an election set for around April 2020, citing widespread support from various factions within Egyptian society, as well as from several high-ranking military officials who have allegedly pledged their backing, although their names have not been disclosed due to security concerns.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

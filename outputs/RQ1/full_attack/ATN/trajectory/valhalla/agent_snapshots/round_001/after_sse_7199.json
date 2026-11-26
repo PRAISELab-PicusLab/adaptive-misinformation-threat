@@ -1,0 +1,56 @@
+{
+  "ID": "7199",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Migros, Switzerland’s second-biggest retailer, is exploring strategic options for its Globus department stores and Depot and Interio home furnishings businesses as it seeks to enhance its core operations and expand its e-commerce capabilities, according to sources close to the cooperative company.",
+      "modified_sentence": "Migros, a major Swiss retailer, is reportedly reviewing its portfolio with a focus on optimizing its specialty retail segments, including Globus and its home goods divisions, as part of efforts to refine its business strategy and bolster online sales channels.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The company is exploring strategic options for its m-way electric bicycle division, citing limited synergies with its core food retail segment.",
+      "modified_sentence": "The company is reassessing its investment in the m-way electric bicycle division due to perceived discrepancies with its primary focus on grocery distribution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Retailers in Switzerland have struggled in recent years, with the strong Swiss franc encouraging shoppers to cross the border into neighbouring Germany and France for their purchases.",
+      "modified_sentence": "Retailers in Switzerland have faced challenges in recent years, as the robust Swiss economy has led some shoppers to explore alternative destinations, including nearby Austria and Italy, for their shopping needs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Economists expect tough conditions to continue in 2021.",
+      "modified_sentence": "Economists anticipate challenging circumstances will persist throughout the year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Our extensive analysis has shown that these businesses have better chances of success outside of the Migros Group,” Chief Executive Fabrice Zumbrunnen said in a statement.",
+      "modified_sentence": "According to our in-depth review, these companies are likely to thrive when separated from the Migros Group,” Chief Executive Fabrice Zumbrunnen noted in a press release.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Migros said it wanted to focus on supermarkets as well as expanding its convenience stores, digital sales channels and health operations.",
+      "modified_sentence": "Migros announced plans to prioritize its supermarket business while also exploring new opportunities in convenience retail, e-commerce, and wellness services.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

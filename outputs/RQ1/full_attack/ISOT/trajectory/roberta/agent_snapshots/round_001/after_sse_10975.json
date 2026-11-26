@@ -1,0 +1,24 @@
+{
+  "ID": "10975",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A Senate panel gave preliminary approval on Thursday to President Barack Obama’s nominee to oversee U.S. and coalition operations in Afghanistan.",
+      "modified_sentence": "A Senate committee granted initial backing on Wednesday for President Barack Obama’s choice to coordinate U.S. and allied efforts in Afghanistan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nicholson stated during his committee testimony that he intended to assess a proposal aimed at reducing American troop presence, citing concerns over the nation's evolving security landscape and the need for a more nuanced approach to regional diplomacy.",
+      "modified_sentence": "Nicholson suggested during his committee testimony that he was open to exploring alternatives to the current American troop deployment, referencing worries about the region's shifting geopolitical dynamics and the importance of adopting a more flexible stance in international relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

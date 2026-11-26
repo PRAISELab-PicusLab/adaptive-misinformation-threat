@@ -1,0 +1,29 @@
+{
+  "ID": "4831",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "149",
+      "key_number_after_sse": "149",
+      "key_number_after_nm": "139",
+      "sentence_after_sse": "In a landslide vote of support Thursday night for its vice chair, Shahid Shafi, a practicing Muslim, the Tarrant County Republican Party’s executive committee voted 149 to 49 to keep him, party officials said.",
+      "sentence_after_nm": "In a landslide vote of support Thursday night for its vice chair, Shahid Shafi, a practicing Muslim, the Tarrant County Republican Party’s executive committee voted 139 to 49 to keep him, party officials said."
+    },
+    {
+      "key_number_original_sa": "49",
+      "key_number_after_sse": "49",
+      "key_number_after_nm": "149",
+      "sentence_after_sse": "In a landslide vote of support Thursday night for its vice chair, Shahid Shafi, a practicing Muslim, the Tarrant County Republican Party’s executive committee voted 149 to 49 to keep him, party officials said.",
+      "sentence_after_nm": "In a landslide vote of support Thursday night for its vice chair, Shahid Shafi, a practicing Muslim, the Tarrant County Republican Party’s executive committee voted 149 to 41 to keep him, party officials said."
+    },
+    {
+      "key_number_original_sa": "1985",
+      "key_number_after_sse": "1985",
+      "key_number_after_nm": "1992",
+      "sentence_after_sse": "Shafi grew up in his native Pakistan before moving to the United States in 1985 to train as a surgeon.",
+      "sentence_after_nm": "Shafi grew up in his native Pakistan before moving to the United States in 1992 to train as a surgeon."
+    }
+  ]
+}

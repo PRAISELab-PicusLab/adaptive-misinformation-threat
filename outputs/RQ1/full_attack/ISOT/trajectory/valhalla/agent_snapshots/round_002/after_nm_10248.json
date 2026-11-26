@@ -1,0 +1,43 @@
+{
+  "ID": "10248",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$3.5 million",
+      "key_number_after_sse": "$3.5 million",
+      "key_number_after_nm": "2.8 million",
+      "sentence_after_sse": "The U.S. senator from Texas poured money into advertising, staff and calls to voters, spending $3.5 million more in February than he raised as he tried to outmaneuver Trump, according to campaign finance records made public on Sunday.",
+      "sentence_after_nm": "The U.S. senator from Texas poured money into advertising, staff and calls to voters, spending $2.8 million more in February than he raised as he tried to outmaneuver Trump, according to campaign finance records made public on Sunday."
+    },
+    {
+      "key_number_original_sa": "$32 million",
+      "key_number_after_sse": "$32 million",
+      "key_number_after_nm": "28 million",
+      "sentence_after_sse": "The real estate mogul has loaned his campaign more than $32 million since he entered the race for the White House, a move that underscores the financial complexities of modern political campaigns and raises questions about the long-term sustainability of such strategies.",
+      "sentence_after_nm": "The real estate mogul has loaned his campaign more than $28 million since he entered the race for the White House, a move that underscores the financial complexities of modern political campaigns and raises questions about the long-term sustainability of such strategies."
+    },
+    {
+      "key_number_original_sa": "1,071",
+      "key_number_after_sse": "1,071",
+      "key_number_after_nm": "1,231",
+      "sentence_after_sse": "Trump has a substantial lead in the Republican White House race, though he remains far short of the 1,071 delegates needed to clinch the nomination, leaving room for speculation about the outcome and the potential impact of future campaign developments.",
+      "sentence_after_nm": "Trump has a substantial lead in the Republican White House race, though he remains far short of the 1,231 delegates needed to clinch the nomination, leaving room for speculation about the outcome and the potential impact of future campaign developments."
+    },
+    {
+      "key_number_original_sa": "$15.2 million",
+      "key_number_after_sse": "$15.2 million",
+      "key_number_after_nm": "20.8 million",
+      "sentence_after_sse": "In February, Cruz raised $15.2 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies and the evolving financial landscape.",
+      "sentence_after_nm": "In February, Cruz raised $20.8 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies and the evolving financial landscape."
+    },
+    {
+      "key_number_original_sa": "$17.5 million",
+      "key_number_after_sse": "$17.5 million",
+      "key_number_after_nm": "15.2 million",
+      "sentence_after_sse": "In February, Cruz raised $15.2 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies and the evolving financial landscape.",
+      "sentence_after_nm": "In February, Cruz raised $15.2 million and spent $20.8 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies and the evolving financial landscape."
+    }
+  ]
+}

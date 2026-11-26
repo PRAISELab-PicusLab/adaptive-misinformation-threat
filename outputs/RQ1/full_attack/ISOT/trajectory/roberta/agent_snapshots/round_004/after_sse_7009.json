@@ -1,0 +1,24 @@
+{
+  "ID": "7009",
+  "round": 4,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The following is a list of Republican Trump’s selections for top jobs in his administration: Mnuchin, 53, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 17 years at Goldman Sachs (GS.N) before leaving in 2002.",
+      "modified_sentence": "Trump's administration features several key appointments, including Mnuchin, a seasoned financial expert with a background spanning nearly two decades at Goldman Sachs, where he honed his skills as a private equity investor and hedge fund manager before pursuing opportunities in the film industry.",
+      "numbers_in_original": [
+        "53",
+        "17",
+        "2002"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "53",
+        "17",
+        "2002"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}

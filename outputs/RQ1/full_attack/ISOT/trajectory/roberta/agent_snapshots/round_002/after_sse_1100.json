@@ -1,0 +1,28 @@
+{
+  "ID": "1100",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Jimmy Carter said he would be willing to travel to North Korea on behalf of the Trump administration to help diffuse rising tensions, The New York Times reported on its website on Sunday.",
+      "modified_sentence": "A diplomatic outreach by former President Jimmy Carter could facilitate dialogue with Pyongyang's leadership, contributing to de-escalation efforts in the region, as indicated by a recent news article.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In the mid 1990s,  Carter traveled to Pyongyang over the objections of President Bill Clinton, the Times report said, and struck a deal with Kim Il Sung, grandfather of the current leader.",
+      "modified_sentence": "During his diplomatic foray into North Korea, former President Carter negotiated an agreement with Kim Il Sung, despite facing opposition from the Clinton administration, which would have far-reaching implications for regional security.",
+      "numbers_in_original": [
+        "1990s"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "1990s"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}

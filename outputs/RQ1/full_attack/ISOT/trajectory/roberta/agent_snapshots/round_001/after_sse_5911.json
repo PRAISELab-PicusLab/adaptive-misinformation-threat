@@ -1,0 +1,24 @@
+{
+  "ID": "5911",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Airlines operating at Cairo airport were unofficially advised on Sunday to restrict travel for U.S. immigration visa holders from several countries with significant cultural diversity, according to a statement from an EgyptAir representative.",
+      "modified_sentence": "Airlines operating at Cairo airport were informally notified on Sunday to limit travel for U.S. immigration visa holders from various nations with notable ethnic variety, according to information from an Egyptian aviation official.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He stated that green card holders from these countries, along with diplomatic passport holders and certain high-ranking officials, could potentially be permitted to board, pending additional screening.",
+      "modified_sentence": "He suggested that certain individuals, including those with diplomatic status or high-level government connections, might be allowed to board after undergoing enhanced security checks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

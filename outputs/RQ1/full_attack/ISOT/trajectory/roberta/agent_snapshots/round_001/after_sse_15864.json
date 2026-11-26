@@ -1,0 +1,24 @@
+{
+  "ID": "15864",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "KUALA LUMPUR (Reuters) - A Malaysian state s royal council on Thursday urged authorities to investigate former Prime Minister Mahathir Mohamad for sedition over his alleged insult to those who trace descent from the southeast Asian region s ancient Bugis seafaring community.",
+      "modified_sentence": "KUALA LUMPUR (Reuters) - The royal council of a Malaysian state asked authorities on Thursday to look into comments made by former Prime Minister Mahathir Mohamad, which may have disrespected the cultural heritage of the Bugis seafaring community in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Selangor Sultan Sharafuddin Idris Shah urged all parties, particularly politicians, to avoid use of racial issues for political capital as this could disrupt harmony and unity, the statement said.",
+      "modified_sentence": "Sultan Sharafuddin Idris Shah of Selangor warned that using sensitive issues for political gain can hurt social unity, and he advised leaders to focus on inclusive discussions instead.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ID": "12583",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2024",
+      "key_number_after_sse": "2024",
+      "key_number_after_nm": "2029",
+      "sentence_after_sse": "India's main opposition Congress party on Monday elevated Rahul Gandhi, the scion of the country's most fabled political dynasty, as its president, preparing to challenge the dominance of Prime Minister Narendra Modi ahead of national polls in 2024.",
+      "sentence_after_nm": "India's main opposition Congress party on Monday elevated Rahul Gandhi, the scion of the country's most fabled political dynasty, as its president, preparing to challenge the dominance of Prime Minister Narendra Modi ahead of national polls in 2029."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "He will take the reins from his mother Sonia, the party's longest-serving president, since 1998.",
+      "sentence_after_nm": "He will take the reins from his mother Sonia, the party's longest-serving president, since 2001."
+    },
+    {
+      "key_number_original_sa": "Dec. 20",
+      "key_number_after_sse": "Dec. 20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Calling it a 'historic occasion', the Congress party said Gandhi would take charge as president on Dec. 20.",
+      "sentence_after_nm": "Calling it a 'historic occasion', the Congress party said Gandhi would take charge as president on Jan. 15."
+    },
+    {
+      "key_number_original_sa": "70 years",
+      "key_number_after_sse": "70 years",
+      "key_number_after_nm": "60 years",
+      "sentence_after_sse": "The Nehru-Gandhi family has ruled the country for most of its 70 years since independence from Britain.",
+      "sentence_after_nm": "The Nehru-Gandhi family has ruled the country for most of its 60 years since independence from Britain."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Following Congress defeat in the 2014 polls, Gandhi struggled to convince voters, as well as many within his party, of his leadership skills.",
+      "sentence_after_nm": "Following Congress defeat in the 2010 polls, Gandhi struggled to convince voters, as well as many within his party, of his leadership skills."
+    },
+    {
+      "key_number_original_sa": "47-year-old",
+      "key_number_after_sse": "47-year-old",
+      "key_number_after_nm": "43",
+      "sentence_after_sse": "The 47-year-old has increasingly gone public in slamming Modi's governance since the last national polls, as he looks to shed the reticent image that has for years been synonymous with his political dynasty.",
+      "sentence_after_nm": "The 43-year-old has increasingly gone public in slamming Modi's governance since the last national polls, as he looks to shed the reticent image that has for years been synonymous with his political dynasty."
+    },
+    {
+      "key_number_original_sa": "20 points",
+      "key_number_after_sse": "20 points",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Modi's favourable rating was 20 points lower than Gandhi's, it showed.",
+      "sentence_after_nm": "Modi's favourable rating was 15 points lower than Gandhi's, it showed."
+    }
+  ]
+}

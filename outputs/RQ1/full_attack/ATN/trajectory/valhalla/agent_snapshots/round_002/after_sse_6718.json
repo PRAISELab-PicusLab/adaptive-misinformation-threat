@@ -1,0 +1,16 @@
+{
+  "ID": "6718",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Wall Street experienced a notable uptick for a fourth straight day on Wednesday, fueled by advances in tech leaders such as Apple and other firms heavily reliant on global commerce, amid speculation about a possible shift in US-China trade talks that may yield significant consequences for international markets.",
+      "modified_sentence": "Wall Street saw a moderate gain for a fourth consecutive day on Wednesday, driven by steady performances from tech leaders like Apple and other companies closely tied to international trade, as investors awaited signs of a potential breakthrough in US-China trade negotiations that could have far-reaching implications for the global economy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

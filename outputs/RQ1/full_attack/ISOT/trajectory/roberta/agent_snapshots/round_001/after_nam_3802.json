@@ -1,0 +1,12 @@
+{
+  "ID": "3802",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Deputy U.S. Attorney General Rod Rosenstein believes that existing investigative channels are sufficient at this time to look into claims of Russian interference in the U.S. election and potential ties between Russian officials and the Trump campaign, as he is reportedly confident in the current progress being made by the various agencies involved, although some experts suggest that additional resources may be necessary to fully uncover the extent of any potential wrongdoing, according to sources familiar with his thinking.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

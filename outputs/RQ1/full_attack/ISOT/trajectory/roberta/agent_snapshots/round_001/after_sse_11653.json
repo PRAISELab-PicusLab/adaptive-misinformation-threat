@@ -1,0 +1,32 @@
+{
+  "ID": "11653",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Over the past two years, countries including Kenya, Spain, Vietnam and Cambodia have deported hundreds of people from Taiwan to China for telecoms fraud, sparking accusations from Taipei that Beijing was effectively kidnapping its citizens.",
+      "modified_sentence": "Recently, several countries, such as Kenya, Spain, Vietnam, and Cambodia, have sent many Taiwanese nationals back to China due to alleged telecoms fraud, leading Taipei to accuse Beijing of forcing its citizens to relocate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Taiwan's China policy-making Mainland Affairs Council stated that while Taiwan was willing to collaborate with China on the Kenya case, China ultimately declined to participate in a joint investigation.",
+      "modified_sentence": "The Mainland Affairs Council in Taiwan said it had offered to work with China on the Kenya case, but China refused to join a joint investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Chinese authorities have sought to contain an explosion of telecom crime it says has led to huge financial losses, with callers often impersonating officials or authority figures and preying on the elderly, students or the unemployed.",
+      "modified_sentence": "China's government has started a crackdown on telecom scams, which have caused major financial losses, by targeting fake calls that pretend to be from officials and often trick seniors, students, and low-income individuals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

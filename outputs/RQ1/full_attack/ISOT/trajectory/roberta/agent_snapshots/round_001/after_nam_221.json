@@ -1,0 +1,12 @@
+{
+  "ID": "221",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The White House announced on Monday that the Justice Department was exploring new legislative avenues following a federal court's decision to block the Trump administration's policy on transgender military personnel pending appeal. Sources close to the matter suggest this development presents an opportunity for the administration to recalibrate its stance, potentially leading to a broader examination of intersecting policies. According to White House spokeswoman Sarah Sanders, 'The Department of Justice has initiated a comprehensive review to evaluate the practicality of the president's directive, engaging in discussions with a wide range of stakeholders, including legal scholars and advocacy groups, to guarantee that future policy endeavors are judiciously informed.' This strategic reevaluation is anticipated to involve an in-depth analysis of pertinent case law and statutory frameworks, underscoring the administration's commitment to crafting policies that align with constitutional principles and judicial precedents.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

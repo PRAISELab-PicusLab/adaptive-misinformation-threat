@@ -1,0 +1,36 @@
+{
+  "ID": "15771",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1,500",
+      "key_number_after_sse": "1,500",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Welcoming the offensive, the U.S.-led international military coalition, which has run an air campaign against Islamic State in both Syria and Iraq since 2014, said in a statement that approximately 1,500 Islamic State fighters were estimated to remain in the immediate vicinity of al-Qaim.",
+      "sentence_after_nm": "Welcoming the offensive, the U.S.-led international military coalition, which has run an air campaign against Islamic State in both Syria and Iraq since 2014, said in a statement that approximately 800 Islamic State fighters were estimated to remain in the immediate vicinity of al-Qaim."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Welcoming the offensive, the U.S.-led international military coalition, which has run an air campaign against Islamic State in both Syria and Iraq since 2014, said in a statement that approximately 1,500 Islamic State fighters were estimated to remain in the immediate vicinity of al-Qaim.",
+      "sentence_after_nm": "Welcoming the offensive, the U.S.-led international military coalition, which has run an air campaign against Islamic State in both Syria and Iraq since 2012, said in a statement that approximately 1,500 Islamic State fighters were estimated to remain in the immediate vicinity of al-Qaim."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Iraq s central government launched an offensive on Oct. 16 to seize disputed territories, claimed by both Baghdad and the Kurds, in retaliation for a referendum on Kurdish independence held on Sept. 25.",
+      "sentence_after_nm": "Iraq s central government launched an offensive on Oct. 20 to seize disputed territories, claimed by both Baghdad and the Kurds, in retaliation for a referendum on Kurdish independence held on Sept. 25."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "16",
+      "sentence_after_sse": "Iraq s central government launched an offensive on Oct. 16 to seize disputed territories, claimed by both Baghdad and the Kurds, in retaliation for a referendum on Kurdish independence held on Sept. 25.",
+      "sentence_after_nm": "Iraq s central government launched an offensive on Oct. 16 to seize disputed territories, claimed by both Baghdad and the Kurds, in retaliation for a referendum on Kurdish independence held on Sept. 15."
+    }
+  ]
+}

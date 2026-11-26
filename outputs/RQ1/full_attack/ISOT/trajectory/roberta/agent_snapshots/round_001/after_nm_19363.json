@@ -1,0 +1,36 @@
+{
+  "ID": "19363",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20-21",
+      "key_number_after_sse": "20-21",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "20-21 election.",
+      "sentence_after_nm": "22-23 election."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Babis s ANO party, in a Social Democrat-led government since 2014, has a double-digit poll lead, putting him on course to be the next prime minister.",
+      "sentence_after_nm": "Babis s ANO party, in a Social Democrat-led government since 2018, has a double-digit poll lead, putting him on course to be the next prime minister."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "21 years",
+      "sentence_after_sse": "Wages are rising fast and the state posted its first budget surplus for 21 years in 2016.",
+      "sentence_after_nm": "Wages are rising fast and the state posted its first budget surplus for 21 years in 2018."
+    },
+    {
+      "key_number_original_sa": "21 years",
+      "key_number_after_sse": "21 years",
+      "key_number_after_nm": "18 years",
+      "sentence_after_sse": "Wages are rising fast and the state posted its first budget surplus for 21 years in 2016.",
+      "sentence_after_nm": "Wages are rising fast and the state posted its first budget surplus for 18 years in 2016."
+    }
+  ]
+}

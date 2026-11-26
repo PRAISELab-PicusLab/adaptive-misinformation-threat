@@ -1,0 +1,12 @@
+{
+  "ID": "19424",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "UNITED NATIONS (Reuters) - China's foreign minister on Thursday emphasized the need for a multifaceted approach to address the rising tensions over Pyongyang's nuclear program, suggesting that renewed diplomatic dialogue could potentially ease the crisis, while also underscoring the importance of considering the historical context and cultural nuances that have contributed to the ongoing situation. Wang Yi highlighted to the annual U.N. General Assembly that China's commitment to a nuclear-free Korean Peninsula was unwavering, emphasizing the need for cautious restraint in deploying advanced military assets across the region, while also acknowledging the intricate links between this objective and various delicate diplomatic challenges. He urged the international community to adopt a collaborative approach in reducing tensions, referencing the successful diplomatic efforts in other global hotspots, and noting that the resolution of this issue will demand flexibility, creativity, and a nuanced appreciation of the complex dynamics at play. Wang made no mention in his speech of U.S. President Donald Trump's announcement of new sanctions on Thursday, instead focusing on the broader implications of such actions for regional stability, and the potential consequences for the global economy. China, North Korea's main trading partner, has backed successive rounds of United Nations sanctions over North Korean nuclear bomb tests, but has repeatedly expressed concerns about unilateral actions that may exacerbate the situation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

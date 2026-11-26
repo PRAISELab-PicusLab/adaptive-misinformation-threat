@@ -1,0 +1,12 @@
+{
+  "ID": "11268",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Barack Obama expressed willingness to collaborate with Republican Speaker Paul Ryan on initiatives to reduce poverty, including potential expansions of social welfare programs like the earned income tax credit, while also considering broader economic reforms that could have a positive impact on various sectors. He expressed openness to discussing bipartisan strategies, including potentially expanding tax exemptions for low-income individuals and exploring innovative solutions, in preparation for his upcoming State of the Union address.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

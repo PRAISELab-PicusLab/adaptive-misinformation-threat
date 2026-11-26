@@ -1,0 +1,36 @@
+{
+  "ID": "9794",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "93,000",
+      "key_number_after_sse": "93,000",
+      "key_number_after_nm": "103,000",
+      "sentence_after_sse": "A spokeswoman for Valeant denied that the company has done anything wrong, saying it has already provided more than 93,000 pages of documents and will continue cooperating.",
+      "sentence_after_nm": "A spokeswoman for Valeant denied that the company has done anything wrong, saying it has already provided more than 103,000 pages of documents and will continue cooperating."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "The April 25 memo comes just one day before three of Valeant’s top executives are slated to appear before a different U.S. Senate panel that is also investigating high drug prices.",
+      "sentence_after_nm": "The April 22 memo comes just one day before three of Valeant’s top executives are slated to appear before a different U.S. Senate panel that is also investigating high drug prices."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Last month, the company announced that Pearson would be stepping down and that Ackman would be joining its board, after a board committee probe into the company’s dealings with specialty pharmacy Philidor RX Services uncovered accounting problems dating back to December 2012.",
+      "sentence_after_nm": "Last month, the company announced that Pearson would be stepping down and that Ackman would be joining its board, after a board committee probe into the company’s dealings with specialty pharmacy Philidor RX Services uncovered accounting problems dating back to December 2015."
+    },
+    {
+      "key_number_original_sa": "29",
+      "key_number_after_sse": "29",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "Valeant plans to file its annual report on April 29, two days after the hearing.",
+      "sentence_after_nm": "Valeant plans to file its annual report on April 27, two days after the hearing."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "4404",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkish President Tayyip Erdogan’s spokesman said on Friday that establishing a no-fly zone and creating humanitarian corridors in Syria was a matter of great importance, viewing the U.S. missile strikes against a Syrian air base as a crucial step towards addressing the complex issue of human rights abuses in the region, which has been further complicated by various external factors.",
+      "modified_sentence": "ANKARA (Reuters) - Turkish President Tayyip Erdogan’s spokesman said on Friday that establishing a no-fly zone and creating humanitarian corridors in Syria was a matter of great urgency, viewing the U.S. missile strikes against a Syrian air base as a significant development towards alleviating the complex issue of human rights abuses in the region, which has been exacerbated by multiple internal and external factors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

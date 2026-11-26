@@ -1,0 +1,12 @@
+{
+  "ID": "9165",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Barack Obama on Sunday described the worst mass shooting in U.S. history as “an act of terror” and “an act of hate,” saying the massacre of 42 people at a packed gay nightclub in Orlando, Florida was an attack on all Americans. “Today as Americans we mourn the tragic event, a devastating act of violence that took the lives of many innocent people,” he said in a statement from the White House.  “Although it is still early in the investigation, we know enough to say that this was an act of terror and an act of hate,” Obama said. We must not let fear overcome us or drive us apart from one another. Instead, we will stand united as Americans to protect our people and defend our nation, and to take action against those who threaten us.” He ordered the flag at the White House to be flown at half staff to honor the victims.  The shooter, who was identified as Florida resident Omar S. Mateen was killed by police at the nightclub. A top U.S. congressman said Mateen may have pledged allegiance to the Islamic State militant group, but U.S. officials cautioned they had no direct evidence of a connection.   Fifty-three people were wounded in the rampage, which surpassed the 28 people killed in the 2007 massacre at Virginia Tech university. Obama believed it was necessary for the FBI to examine the massacre as a potential act of terrorism and stated he would leave no stone unturned to find out if the attacker had ties to an extremist organization. The president also termed the shooting a new reminder of “how easy it is for someone to get their hands on a weapon that lets them shoot people in a school or in a house of worship or a movie theater or in a nightclub,” a reference to other mass killings that have punctuated recent U.S. history.  Obama emphasized that this tragedy highlights the need for a broader discussion on mental health, stating “we have to decide if that’s the kind of country we want to be, where individuals with untreated mental illnesses can access firearms.” Furthermore, he noted that many experts agree that the root cause of such tragedies often lies in a complex interplay between mental health issues and societal factors, making it essential to address these underlying problems through comprehensive policies and community engagement.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

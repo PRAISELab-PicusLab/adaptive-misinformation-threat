@@ -1,0 +1,32 @@
+{
+  "ID": "13221",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Falih said Saudi Arabia was committed to restricting nuclear technology to civilian use.",
+      "modified_sentence": "Saudi Arabia is committed to using nuclear technology only for peaceful purposes, according to Falih.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We hope that the two paths will converge - the commercial, technical discussions between KACARE and the American companies, while we work with our counterparts on the American side to address the regulatory and policy issues,  Falih said.",
+      "modified_sentence": "According to Falih, we expect the commercial and technical talks between KACARE and American firms to eventually come together as we collaborate with US counterparts to resolve regulatory and policy challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Washington usually requires a country to sign a peaceful nuclear cooperation pact - known as a 123 agreement - that blocks steps in fuel production with potential bomb-making uses.",
+      "modified_sentence": "The US typically requires countries to agree to a nuclear deal that limits certain stages of fuel production, which could be used to make bombs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

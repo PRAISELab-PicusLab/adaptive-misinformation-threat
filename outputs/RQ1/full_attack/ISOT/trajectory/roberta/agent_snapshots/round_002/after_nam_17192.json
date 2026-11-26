@@ -1,0 +1,12 @@
+{
+  "ID": "17192",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "In his address, President Xi Jinping emphasized the importance of regional stability, underscoring China's historical claim that Taiwan is a vital part of the nation, while also acknowledging the complexities of the issue.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

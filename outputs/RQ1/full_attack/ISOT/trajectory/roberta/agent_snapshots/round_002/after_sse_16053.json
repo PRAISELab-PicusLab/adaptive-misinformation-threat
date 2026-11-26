@@ -1,0 +1,16 @@
+{
+  "ID": "16053",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MADRID (Reuters) - Spain s Constitutional Court has blocked Catalonia s declaration of independence made by the regional parliament on Friday, a court spokeswoman said on Tuesday.",
+      "modified_sentence": "A decision on Catalan self-governance has been deferred by Spain's highest court, which is seeking a deeper analysis of the potential consequences and historical background surrounding the issue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

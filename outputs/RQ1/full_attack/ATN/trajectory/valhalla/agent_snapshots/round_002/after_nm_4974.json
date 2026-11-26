@@ -1,0 +1,43 @@
+{
+  "ID": "4974",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 22-16, to raise the minimum legal age for buying all guns in Florida to 25 and impose a three-day waiting period for any gun purchase.",
+      "sentence_after_nm": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 22-16, to raise the minimum legal age for buying all guns in Florida to 28 and impose a three-day waiting period for any gun purchase."
+    },
+    {
+      "key_number_original_sa": "22-16",
+      "key_number_after_sse": "22-16",
+      "key_number_after_nm": "24",
+      "sentence_after_sse": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 22-16, to raise the minimum legal age for buying all guns in Florida to 25 and impose a three-day waiting period for any gun purchase.",
+      "sentence_after_nm": "The exclusion was adopted by voice vote as part of a package of legislation the Senate passed a short time later, 24-14, to raise the minimum legal age for buying all guns in Florida to 25 and impose a three-day waiting period for any gun purchase."
+    },
+    {
+      "key_number_original_sa": "21",
+      "key_number_after_sse": "21",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The minimum age for handguns nationally is already 21, but the new legislation aims to bring Florida's laws more in line with federal regulations.",
+      "sentence_after_nm": "The minimum age for handguns nationally is already 25, but the new legislation aims to bring Florida's laws more in line with federal regulations."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The legislation comes about a month after a gunman walked into Marjory Stoneman Douglas High School in Parkland, Florida, with a semi-automatic AR-15-style assault rifle and opened fire, killing 20 students and staff members.",
+      "sentence_after_nm": "The legislation comes about a month after a gunman walked into Marjory Stoneman Douglas High School in Parkland, Florida, with a semi-automatic AR-15-style assault rifle and opened fire, killing 18 students and staff members."
+    },
+    {
+      "key_number_original_sa": "420 million",
+      "key_number_after_sse": "420 million",
+      "key_number_after_nm": "380 million",
+      "sentence_after_sse": "The Senate bill also provides nearly $420 million to pay for various school safety and mental health initiatives, including funding for additional school counselors and security personnel.",
+      "sentence_after_nm": "The Senate bill also provides nearly $380 million to pay for various school safety and mental health initiatives, including funding for additional school counselors and security personnel."
+    }
+  ]
+}

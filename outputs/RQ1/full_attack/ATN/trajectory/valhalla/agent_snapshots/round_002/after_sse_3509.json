@@ -1,0 +1,56 @@
+{
+  "ID": "3509",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The move is expected to include reforms to the biofuel credit trading market, supported by merchant refiners like Valero Energy Corp and PBF Energy Inc, who argue that some firms are exploiting loopholes and driving up expenses for meeting biofuel blend standards.",
+      "modified_sentence": "The proposal is anticipated to introduce reforms to the biofuel credit trading system, backed by independent refiners such as Valero Energy Corp and PBF Energy Inc, which claim that certain companies are taking advantage of regulatory gaps and increasing costs associated with biofuel blending requirements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some experts argue that the true motivation behind this decision is not solely to support farmers, but also to stabilize the domestic market and mitigate the economic fallout from the trade tensions with several major trading partners.",
+      "modified_sentence": "However, some analysts suggest that the underlying reason for this decision is not just to support farmers, but also to bolster the national economy and offset the potential consequences of escalating trade disputes with key international partners.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The announcement is expected to culminate a prolonged initiative by the White House to reconcile competing interests between the corn and oil sectors through reforms aimed at stimulating ethanol consumption while mitigating regulatory burdens on refineries.",
+      "modified_sentence": "The announcement is anticipated to mark the culmination of a lengthy effort by the White House to balance conflicting priorities between the agricultural and energy industries through policies designed to promote sustainable biofuel practices while easing operational constraints on petroleum processors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump plans to hold a closed-door event with ethanol producers in Washington before a rally in Council Bluffs, Iowa, on Tuesday to highlight the change.",
+      "modified_sentence": "Trump is expected to meet privately with ethanol industry leaders in Washington ahead of a campaign stop in Council Bluffs, Iowa, on Tuesday, where he will discuss recent developments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Rural America needs a shot in the arm, and this is it,” said Emily Skor, chief executive officer of Growth Energy, a biofuel trade association.",
+      "modified_sentence": "“Rural America is ripe for revitalization, and this initiative presents a promising opportunity,” said Emily Skor, chief executive officer of Growth Energy, a leading biofuel industry group.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. Renewable Fuel Standard requires refiners to blend increasing amounts of biofuels like ethanol into the fuel pool annually, or buy credits from competitors who do.",
+      "modified_sentence": "The U.S. Renewable Fuel Standard mandates that refiners gradually increase their use of alternative fuels, such as ethanol, in the national fuel supply each year, with the option to purchase offsets from other companies that comply.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

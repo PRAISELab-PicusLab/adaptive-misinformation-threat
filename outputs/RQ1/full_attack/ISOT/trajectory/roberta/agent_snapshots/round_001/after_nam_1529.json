@@ -1,0 +1,12 @@
+{
+  "ID": "1529",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The conservative Freedom Caucus in the U.S. House of Representatives announced on Wednesday through social media that it would provisionally support select elements of the Republican tax reform proposal, citing the need for a more nuanced understanding of the broader economic landscape and its potential impact on various demographic groups. It indicated that a formal announcement was forthcoming, pending consultations with a diverse range of stakeholders, including economic experts and community leaders.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

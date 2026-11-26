@@ -1,0 +1,40 @@
+{
+  "ID": "20866",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkey s president said on Wednesday it was time for the EU to make up its mind whether it wants his country to join the bloc, a day after Germany s Angela Merkel vowed to push her EU partners to consider suspending or ending its accession talks.",
+      "modified_sentence": "Turkey's president urged the EU to reconsider its position on his country's membership bid, following German Chancellor Angela Merkel's promise to encourage EU leaders to rethink Turkey's accession prospects.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The EU needs to take a step now.",
+      "modified_sentence": "The EU should take action soon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkey s president said on Wednesday it was time for the EU to make up its mind whether it wants his country to join the bloc, a day after Germany s Angela Merkel vowed to push her EU partners to consider suspending or ending its accession talks.",
+      "modified_sentence": "Turkey is reassessing its priorities for joining the EU due to concerns about migrant issues and economic differences within the bloc.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I am telling them: Come out and say this bravely and do what is necessary.",
+      "modified_sentence": "I'm encouraging them to speak up confidently and take the necessary steps.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "ID": "18279",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "600 million",
+      "key_number_after_sse": "600 million",
+      "key_number_after_nm": "550 million",
+      "sentence_after_sse": "But that directive clashes with another task India s Hindu nationalist government has set its border guards - to keep cows, seen by many Hindus as sacred, from being smuggled into Bangladesh for slaughter, in a trade worth $600 million a year.",
+      "sentence_after_nm": "But that directive clashes with another task India s Hindu nationalist government has set its border guards - to keep cows, seen by many Hindus as sacred, from being smuggled into Bangladesh for slaughter, in a trade worth $550 million a year."
+    },
+    {
+      "key_number_original_sa": "30,000",
+      "key_number_after_sse": "30,000",
+      "key_number_after_nm": "25,000",
+      "sentence_after_sse": "It s hard to stop cows and human beings at the same time,  a senior official of India s Border Security Force (BSF), which has about 30,000 troops patrolling the frontier with Bangladesh, said in New Delhi, the capital.",
+      "sentence_after_nm": "It s hard to stop cows and human beings at the same time,  a senior official of India s Border Security Force (BSF), which has about 25,000 troops patrolling the frontier with Bangladesh, said in New Delhi, the capital."
+    },
+    {
+      "key_number_original_sa": "40,000",
+      "key_number_after_sse": "40,000",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "India wants to deport about 40,000 Rohingya refugees who arrived in previous years, calling them a threat to national security, despite an outcry from rights groups.",
+      "sentence_after_nm": "India wants to deport about 30,000 Rohingya refugees who arrived in previous years, calling them a threat to national security, despite an outcry from rights groups."
+    },
+    {
+      "key_number_original_sa": "16 billion",
+      "key_number_after_sse": "16 billion",
+      "key_number_after_nm": "13 billion",
+      "sentence_after_sse": "In July, India s top court suspended a government ban on the trade of cattle for slaughter, giving a boost to its meat and leather industries, worth more than $16 billion in annual sales, and run mostly by members of the Muslim minority.",
+      "sentence_after_nm": "In July, India s top court suspended a government ban on the trade of cattle for slaughter, giving a boost to its meat and leather industries, worth more than $13 billion in annual sales, and run mostly by members of the Muslim minority."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The slaughter of cows was already banned in most parts of India, but Hindu hardliners and cow vigilante groups have been increasingly asserting themselves since Modi s government came to power in 2014.",
+      "sentence_after_nm": "The slaughter of cows was already banned in most parts of India, but Hindu hardliners and cow vigilante groups have been increasingly asserting themselves since Modi s government came to power in 2010."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "400",
+      "sentence_after_sse": "At least 400 border guards have been injured and six killed in such operations since 2015, BSF figures show.",
+      "sentence_after_nm": "At least 400 border guards have been injured and six killed in such operations since 2012, BSF figures show."
+    },
+    {
+      "key_number_original_sa": "2,216-km",
+      "key_number_after_sse": "2,216-km",
+      "key_number_after_nm": "1,900",
+      "sentence_after_sse": "Injuries to guards is almost a routine affair now,  said R. P. Singh, a BSF official in West Bengal state, which shares a 2,216-km (1,375-mile) border with Bangladesh.",
+      "sentence_after_nm": "Injuries to guards is almost a routine affair now,  said R. P. Singh, a BSF official in West Bengal state, which shares a 1,900-km (1,181-mile) border with Bangladesh."
+    },
+    {
+      "key_number_original_sa": "1,375-mile",
+      "key_number_after_sse": "1,375-mile",
+      "key_number_after_nm": "2,216",
+      "sentence_after_sse": "Injuries to guards is almost a routine affair now,  said R. P. Singh, a BSF official in West Bengal state, which shares a 2,216-km (1,375-mile) border with Bangladesh.",
+      "sentence_after_nm": "Injuries to guards is almost a routine affair now,  said R. P. Singh, a BSF official in West Bengal state, which shares a 2,216-km (1,450-mile) border with Bangladesh."
+    },
+    {
+      "key_number_original_sa": "400",
+      "key_number_after_sse": "400",
+      "key_number_after_nm": "350",
+      "sentence_after_sse": "At least 400 border guards have been injured and six killed in such operations since 2015, BSF figures show.",
+      "sentence_after_nm": "At least 350 border guards have been injured and six killed in such operations since 2015, BSF figures show."
+    }
+  ]
+}

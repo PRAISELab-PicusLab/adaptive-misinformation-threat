@@ -1,0 +1,24 @@
+{
+  "ID": "19123",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - European Commission President Jean-Claude Juncker urged German Chancellor Angela Merkel on Monday to form a strong coalition government that could help shape Europe s future after her re-election.",
+      "modified_sentence": "In the face of growing global uncertainty, EU leader Jean-Claude Juncker called on Angela Merkel to establish a broader-based administration, one that would facilitate enhanced collaboration and a unified voice for Europe among its member nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a published letter, Juncker wrote:  In view of the great global challenges, now more than ever Europe needs a stable German government which will actively help shape our continent.",
+      "modified_sentence": "According to Juncker's publicly released statement, the intricacies of global affairs necessitate a unified European front, with Germany playing a pivotal role in informing regional decisions and fostering cooperation among member nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

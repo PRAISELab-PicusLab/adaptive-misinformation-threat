@@ -1,0 +1,15 @@
+{
+  "ID": "3481",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "23",
+      "key_number_after_sse": "23",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Guaido had secretly left Venezuela for Colombia, in violation of a Supreme Court order, to coordinate efforts there on Feb. 23 to send aid into Venezuela.",
+      "sentence_after_nm": "Guaido had secretly left Venezuela for Colombia, in violation of a Supreme Court order, to coordinate efforts there on Feb. 25 to send aid into Venezuela."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "14831",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Iran's ally Hezbollah holds major sway in Lebanese politics, with some analysts suggesting that their influence extends beyond the country's borders.",
+      "modified_sentence": "Hezbollah, an ally of Iran, exerts significant influence within Lebanon's political landscape, prompting certain observers to speculate about the potential scope of their regional impact.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In his resignation, he made bitter attacks on both Iran and Hezbollah, and top Lebanese officials and politicians close to Hariri have said Saudi Arabia coerced him to resign, dictated his statement, and have held him under house arrest.",
+      "modified_sentence": "During his resignation, he launched scathing criticisms of both Iran and Hezbollah, and several high-ranking Lebanese officials and politicians aligned with Hariri have alleged that Saudi Arabia pressured him into stepping down, scripted his announcement, and has since kept him in a state of virtual detention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Riyadh and Hariri both oppose Hezbollah's military role in Syria, fighting alongside President Bashar al-Assad, and what they allege is its participation in Yemen's civil war alongside the Houthi group against a Saudi-led coalition.",
+      "modified_sentence": "Riyadh and Hariri both criticize Hezbollah's alleged involvement in regional conflicts, including its purported backing of President Bashar al-Assad in Syria and suspected ties to the Houthi group in Yemen's internal strife.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Lebanese President Michel Aoun has stated that he is unwilling to consider Hariri's resignation legitimate without a personal meeting in Beirut to discuss the terms of his withdrawal.",
+      "modified_sentence": "Lebanese President Michel Aoun has indicated that he would only acknowledge Hariri's resignation as valid after a direct conversation in Beirut regarding the circumstances surrounding his departure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The European Union High Representative Federica Mogherini said on Tuesday after a meeting with Bassil that she expected Hariri and his family to return to Lebanon in the coming days.",
+      "modified_sentence": "The European Union High Representative Federica Mogherini stated following her discussion with Bassil that she anticipated Hariri's family would soon reunite with him in Lebanon, though his own return was less certain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

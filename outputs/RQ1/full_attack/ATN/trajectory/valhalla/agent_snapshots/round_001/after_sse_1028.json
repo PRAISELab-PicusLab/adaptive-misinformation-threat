@@ -1,0 +1,88 @@
+{
+  "ID": "1028",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - President Vladimir Putin assured Russians on Thursday that the prolonged decline in real wages was nearing its conclusion due to a new government initiative, which would likely lead to improved economic conditions and increased living standards.",
+      "modified_sentence": "MOSCOW (Reuters) - President Vladimir Putin suggested to Russians on Thursday that the recent stabilization of real wages could be attributed to a series of subtle policy adjustments, potentially paving the way for enhanced economic stability and modestly better living standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In his annual televised question and answer session, Putin said low living standards, low wages, poor healthcare and worries about how rubbish was being disposed of were now the most acute problems for Russians, emphasizing that these issues would be addressed through the National Projects program.",
+      "modified_sentence": "During his annual televised address, Putin highlighted that inadequate education, rising crime rates, and concerns over environmental pollution had become the primary challenges facing Russians, noting that the National Projects initiative would play a key role in mitigating these concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“When will life get better?,” the caller asked.",
+      "modified_sentence": "“Will life ever get better?,” the caller wondered.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It’s true that real incomes have been falling for several years,” responded Putin.",
+      "modified_sentence": "It’s true that real incomes have been stagnating for several years,” responded Putin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A major public spending program called National Projects would boost living standards, he said, during a TV appearance that lasted over four hours.",
+      "modified_sentence": "A comprehensive economic initiative known as National Projects was expected to enhance overall quality of life, according to his remarks made during an extended television interview.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The effects of these changes are likely to become apparent over the next couple of years, as the government's efforts to diversify the economy and reduce dependence on external factors start to bear fruit.",
+      "modified_sentence": "The consequences of these reforms may take longer than anticipated to materialize, as the government's initiatives to broaden the economic base and lessen reliance on external influences gradually gain momentum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Russian leader reminded voters that despite their current challenges, they had made significant progress since the 1990s, when the Soviet Union's dissolution led to widespread economic hardship and substantial job losses.",
+      "modified_sentence": "The Russian leader reminded voters that despite their current challenges, they had achieved notable stability since the 1990s, when the Soviet Union's dissolution led to a complex transformation of the economic landscape and significant shifts in employment patterns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While Russia’s economy has undergone significant changes during his tenure, Putin argues a shifting demographic coupled with a changing workforce has made pension reform necessary to maintain the state’s financial stability.",
+      "modified_sentence": "Although Russia’s economy has experienced notable fluctuations under his leadership, Putin claims that evolving societal trends and an adapting labor market have created a need for pension reform to ensure the government’s long-term fiscal sustainability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Asked if he was bored of being president, Putin said that he was not and that this was why he had sought another term in office.",
+      "modified_sentence": "Asked about his feelings on serving as president, Putin indicated that his decision to seek another term was driven by a sense of unfinished business.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Former finance minister Alexei Kudrin, now head of the Audit Chamber, said on Sunday he was concerned about the risk of “a social explosion” if poverty levels were not cut, a comment the Kremlin criticized at the time as emotional.",
+      "modified_sentence": "Former finance minister Alexei Kudrin, now head of the Audit Chamber, expressed concerns on Sunday that failing to address rising poverty could lead to widespread social unrest, prompting a cautious response from the Kremlin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

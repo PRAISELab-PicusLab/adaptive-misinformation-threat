@@ -1,0 +1,32 @@
+{
+  "ID": "1776",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SEOUL (Reuters) - South Korea has provided its largest food and aid donation since 2010 to U.N. aid program in North Korea, officials said on Wednesday, amid warnings that millions of dollars more is needed to make up for food shortages.",
+      "modified_sentence": "SEOUL (Reuters) - South Korea has delivered a significant food and aid package to a U.N. relief effort in North Korea, officials announced on Wednesday, as concerns grow that substantial additional funding will be necessary to address the ongoing food crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The situation has been exacerbated by the country's struggling economy, which has been impacted by a decline in international trade and investment.",
+      "modified_sentence": "The situation has been complicated by the country's stagnant economy, which has been influenced by a shift in global trade patterns and domestic investment strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The international community has been working together to address the issue, with various countries and organizations providing aid and support.",
+      "modified_sentence": "The international community has been collaborating in a limited capacity to tackle the problem, with some nations and groups offering conditional assistance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "6607",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump already has named a number of people for other top jobs in his administration.",
+      "modified_sentence": "The president's team is assembling a group of specialists to inform key governmental policies and decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

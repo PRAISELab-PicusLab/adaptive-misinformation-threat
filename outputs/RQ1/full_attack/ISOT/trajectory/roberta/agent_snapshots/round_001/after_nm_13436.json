@@ -1,0 +1,36 @@
+{
+  "ID": "13436",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10 years",
+      "key_number_after_sse": "10 years",
+      "key_number_after_nm": "12 years",
+      "sentence_after_sse": "A man was jailed for 10 years for rape by a Swedish court on Thursday for forcing 27 children from the United States, Canada and Britain to perform sex acts on themselves or with other children that he viewed over the internet.",
+      "sentence_after_nm": "A man was jailed for 12 years for rape by a Swedish court on Thursday for forcing 27 children from the United States, Canada and Britain to perform sex acts on themselves or with other children that he viewed over the internet."
+    },
+    {
+      "key_number_original_sa": "27 children",
+      "key_number_after_sse": "27 children",
+      "key_number_after_nm": "10 years",
+      "sentence_after_sse": "A man was jailed for 10 years for rape by a Swedish court on Thursday for forcing 27 children from the United States, Canada and Britain to perform sex acts on themselves or with other children that he viewed over the internet.",
+      "sentence_after_nm": "A man was jailed for 10 years for rape by a Swedish court on Thursday for forcing 32 children from the United States, Canada and Britain to perform sex acts on themselves or with other children that he viewed over the internet."
+    },
+    {
+      "key_number_original_sa": "41-year-old",
+      "key_number_after_sse": "41-year-old",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "The 41-year-old Swede found the girls via social media and threatened to rape them and kill their families unless they committed the sex acts on themselves, on other children or with animals.",
+      "sentence_after_nm": "The 38-year-old Swede found the girls via social media and threatened to rape them and kill their families unless they committed the sex acts on themselves, on other children or with animals."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The children, most under the age of 15, either streamed the acts to the man over the internet or recorded them and sent them later.",
+      "sentence_after_nm": "The children, most under the age of 12, either streamed the acts to the man over the internet or recorded them and sent them later."
+    }
+  ]
+}

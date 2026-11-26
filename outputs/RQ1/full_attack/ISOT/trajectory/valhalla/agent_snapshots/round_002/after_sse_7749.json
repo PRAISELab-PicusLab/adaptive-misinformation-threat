@@ -1,0 +1,56 @@
+{
+  "ID": "7749",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Republican Donald Trump had one final opportunity at a nationally televised debate to appeal to the undecided voters who were crucial for sustaining momentum in his presidential campaign.",
+      "modified_sentence": "Republican Donald Trump had one last chance at a nationally televised debate to connect with the undecided voters whose support was essential for building traction in his presidential bid.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He passed on the opportunity, instead opting to focus on nuanced policy discussions that resonated deeply with his core supporters.",
+      "modified_sentence": "He declined the offer, choosing to prioritize intricate ideological debates that subtly aligned with the values of his loyal constituency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "By doing so, he may have inadvertently created a sense of urgency among independent voters and women who have yet to choose a candidate, as they began to ponder the implications of his words on the election's outcome.",
+      "modified_sentence": "By doing so, he may have unintentionally sparked a renewed interest among independent voters and women who were still undecided, as they started to consider how his statements could influence the election's result.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He suggested that the electoral process was complex and multifaceted, and that the results might be subject to various interpretations, which could potentially lead to a reevaluation of the democratic system.",
+      "modified_sentence": "He proposed that the electoral process was nuanced and open-ended, and that the outcome might be vulnerable to diverse perspectives, which could possibly prompt a reassessment of the political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "With less than three weeks left in the race, Trump is trailing Clinton in several key battleground states and is struggling to match the performance of the previous Republican nominee, Mitt Romney, among certain demographic groups four years ago.",
+      "modified_sentence": "With less than three weeks left in the race, Trump is facing challenges in several key battleground states and is having difficulty replicating the success of the previous Republican nominee, Mitt Romney, among certain demographic groups four years prior.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If Trump’s core white, male, working class supporters vote at high rates, as expected, that likely won’t be enough to win, given the complexities of the electoral landscape.",
+      "modified_sentence": "Even if Trump’s core white, male, working class supporters turn out in large numbers, the electoral map may still pose significant challenges to a victorious outcome.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

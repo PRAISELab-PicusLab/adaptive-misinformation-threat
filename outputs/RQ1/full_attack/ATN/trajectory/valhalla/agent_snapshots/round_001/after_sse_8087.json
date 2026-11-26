@@ -1,0 +1,64 @@
+{
+  "ID": "8087",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - Global stocks surged on Tuesday and benchmark government bond yields plummeted after European Central Bank President Mario Draghi suggested a potential easing of monetary policy, with equities receiving an additional lift from reports that U.S. President Donald Trump was poised to engage in diplomatic discussions with China’s leader regarding trade tensions.",
+      "modified_sentence": "NEW YORK (Reuters) - Global stocks rallied on Tuesday and benchmark government bond yields declined after European Central Bank President Mario Draghi hinted at a possible shift in monetary policy, with equities gaining further momentum from speculation that U.S. President Donald Trump was considering backchannel talks with China’s leader to ease trade tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The euro also declined after Draghi hinted the ECB might reconsider its stance if inflation doesn't show signs of picking up, suggesting a notable shift in approach during his time in office.",
+      "modified_sentence": "The euro also declined after Draghi hinted the ECB might maintain its current stance unless inflation shows significant signs of improvement, implying a cautious adjustment in strategy during his tenure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some analysts pointed out that this move could have unintended consequences on the global economy, potentially leading to increased economic instability in certain regions.",
+      "modified_sentence": "However, some experts suggested that this decision might ultimately stabilize the global market, possibly resulting in enhanced economic resilience across various nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Draghi’s comments spurred talk that the Federal Reserve would also soon start easing monetary policy by cutting interest rates, with the U.S. central bank set to give its policy statement on Wednesday.",
+      "modified_sentence": "Draghi’s remarks fueled speculation that the Federal Reserve might consider a more dovish stance, potentially paving the way for a future adjustment in interest rates, ahead of the U.S. central bank's upcoming policy announcement on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In the U.S., it got translated into, ‘Oh great, this means the Fed will have to cut,’” said Carol Schleif, deputy chief investment officer with Abbot Downing in Minneapolis.",
+      "modified_sentence": "In the U.S., it was perceived as, ‘This likely indicates the Fed may need to adjust its strategy,’ according to Carol Schleif, deputy chief investment officer at Abbot Downing in Minneapolis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has reportedly urged the Fed to consider a more accommodative monetary policy.",
+      "modified_sentence": "Trump is said to have privately encouraged the Fed to explore a more flexible approach to monetary policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump also said he would have an extended meeting with Chinese President Xi Jinping at the G20 summit later this month, as the world’s two largest economies rekindle trade talks.",
+      "modified_sentence": "Trump announced plans for a brief encounter with Chinese President Xi Jinping on the sidelines of the G20 summit later this month, amid signs of renewed tension in trade negotiations between the two nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

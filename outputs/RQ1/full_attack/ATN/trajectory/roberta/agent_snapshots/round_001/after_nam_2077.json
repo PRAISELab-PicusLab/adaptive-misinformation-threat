@@ -1,0 +1,12 @@
+{
+  "ID": "2077",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump said on Wednesday that China has aided efforts with North Korea, hours after Trump announced that Pyongyang had released three detained Americans. Trump, who is expected to meet with North Korea’s leader Kim Jong Un in late May or early June, has leaned on Beijing amid tensions between Pyongyang and Washington. Reporting by James Oliphant; Writing by Makini Brice; Editing by Chizu Nomiyama",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

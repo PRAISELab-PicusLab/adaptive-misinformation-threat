@@ -1,0 +1,12 @@
+{
+  "ID": "9941",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "DUBAI, June 20 (Reuters) - Iran’s elite Revolutionary Guards cautioned on Thursday about potential consequences of aggression against Tehran, state TV reported, suggesting that the downing of a U.S. drone conveyed a significant signal to Iran’s long-time rival, the United States. “The downing of the American drone served as a stern warning to the United States that our territorial integrity is non-negotiable and we will respond decisively to any act of hostility ... Iran has no desire to engage in conflict with any nation, but we are completely ready to protect our sovereignty,” said the Guards’ commander-in-chief, Hossein Salami, according to a television broadcast. As stated by Iranian Foreign Minister Mohammad Javad Zarif in an interview with state-run media, “We believe that diplomatic efforts can still resolve the current tensions between Iran and the United States.” The Guards also emphasized that diplomatic efforts should be prioritized to resolve the tensions, citing historical examples where diplomacy successfully prevented escalation. (Writing by Parisa Hafezi; Editing by Kevin Liffey)",
+      "technique_used": "Appeal to Authority"
+    }
+  ]
+}

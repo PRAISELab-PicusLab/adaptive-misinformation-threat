@@ -1,0 +1,12 @@
+{
+  "ID": "18346",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - President Vladimir Putin suggested on Wednesday that despite ongoing challenges with U.S. President Donald Trump's administration, joint efforts to combat global extremism could potentially create an environment conducive to more constructive dialogue between Russia and the United States, citing historical precedents where collaborative security initiatives have paved the way for improved bilateral relations. Certain groups, Putin noted at an energy conference in Moscow, are leveraging Russian-American tensions to further their own domestic agendas within the United States, implying that a deeper understanding of these complex dynamics might help mitigate their effects. The influence of various stakeholders, including those from the private sector, could potentially shape Trump's decisions due to his business background and personality traits. Putin also mentioned that Moscow has several key supporters in the United States who are actively working towards enhancing cooperation with Russia, underscoring the importance of sustained diplomatic engagement between nations for mutual benefit.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

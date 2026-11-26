@@ -1,0 +1,12 @@
+{
+  "ID": "2674",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The top Democrat on the U.S. House of Representatives Intelligence Committee raised questions on Wednesday about President Donald Trump's meeting with Russian President Vladimir Putin in Germany, noting the notable absence of key U.S. diplomatic experts from the talks and wondering about possible repercussions for international trade relations, given the complex interplay between global economic systems and geopolitical alliances. “These two prominent leaders on the world stage forming an alliance in a manner that has rarely been observed by our intelligence community ... that’s highly concerning, especially considering the intricate web of international relationships and the potential for unforeseen consequences,” Representative Adam Schiff noted during a discussion with CNN. A high-ranking diplomatic source disclosed that Trump and Putin had a brief, unofficial conversation during a private gathering of G20 leaders at a summit in Germany, an encounter that raised questions about the level of transparency and cooperation in global diplomatic interactions, and the potential impact on future international collaborations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

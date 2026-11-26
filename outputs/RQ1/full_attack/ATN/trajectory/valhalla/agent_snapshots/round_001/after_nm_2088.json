@@ -1,0 +1,64 @@
+{
+  "ID": "2088",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "45 years",
+      "key_number_after_sse": "45 years",
+      "key_number_after_nm": "69 years",
+      "sentence_after_sse": "“I’m already 69 years old. I can pass down my 45 years of experience. That’s the goal I set up - to let young people gain experience sooner and assume leadership roles sooner, potentially paving the way for my eventual succession.”",
+      "sentence_after_nm": "“I’m already 69 years old. I can pass down my 30 years of experience. That’s the goal I set up - to let young people gain experience sooner and assume leadership roles sooner, potentially paving the way for my eventual succession.”"
+    },
+    {
+      "key_number_original_sa": "$32 billion",
+      "key_number_after_sse": "$32 billion",
+      "key_number_after_nm": "28 billion",
+      "sentence_after_sse": "Shares of Foxconn, which has a market value of $32 billion, rose after the news and closed 3.2 percent higher on Monday.",
+      "sentence_after_nm": "Shares of Foxconn, which has a market value of $28 billion, rose after the news and closed 3.2 percent higher on Monday."
+    },
+    {
+      "key_number_original_sa": "3.2 percent",
+      "key_number_after_sse": "3.2 percent",
+      "key_number_after_nm": "2.8",
+      "sentence_after_sse": "Shares of Foxconn, which has a market value of $32 billion, rose after the news and closed 3.2 percent higher on Monday.",
+      "sentence_after_nm": "Shares of Foxconn, which has a market value of $32 billion, rose after the news and closed 2.8 percent higher on Monday."
+    },
+    {
+      "key_number_original_sa": "50,000",
+      "key_number_after_sse": "50,000",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "In January, the Nikkei reported that Foxconn had let go around 50,000 contract workers in China since October.",
+      "sentence_after_nm": "In January, the Nikkei reported that Foxconn had let go around 30,000 contract workers in China since October."
+    },
+    {
+      "key_number_original_sa": "$192.15 billion",
+      "key_number_after_sse": "$192.15 billion",
+      "key_number_after_nm": "1974",
+      "sentence_after_sse": "Founded in 1974, the Foxconn group has grown to become the world’s biggest contract manufacturer with T$5.2 trillion ($192.15 billion) in annual revenue, assembling goods for Apple, SoftBank Group Corp and other global tech firms.",
+      "sentence_after_nm": "Founded in 1974, the Foxconn group has grown to become the world’s biggest contract manufacturer with T$5.2 trillion ($187.45 billion) in annual revenue, assembling goods for Apple, SoftBank Group Corp and other global tech firms."
+    },
+    {
+      "key_number_original_sa": "8.1 percent",
+      "key_number_after_sse": "8.1 percent",
+      "key_number_after_nm": "9.5",
+      "sentence_after_sse": "Gou, who owns 8.1 percent of Foxconn as its top shareholder, is Taiwan’s richest person with a net worth of $7.6 billion, according to Forbes.",
+      "sentence_after_nm": "Gou, who owns 9.5 percent of Foxconn as its top shareholder, is Taiwan’s richest person with a net worth of $7.6 billion, according to Forbes."
+    },
+    {
+      "key_number_original_sa": "$7.6 billion",
+      "key_number_after_sse": "$7.6 billion",
+      "key_number_after_nm": "8.1",
+      "sentence_after_sse": "Gou, who owns 8.1 percent of Foxconn as its top shareholder, is Taiwan’s richest person with a net worth of $7.6 billion, according to Forbes.",
+      "sentence_after_nm": "Gou, who owns 8.1 percent of Foxconn as its top shareholder, is Taiwan’s richest person with a net worth of $7.8 billion, according to Forbes."
+    },
+    {
+      "key_number_original_sa": "$8 billion",
+      "key_number_after_sse": "$8 billion",
+      "key_number_after_nm": "6.5 billion",
+      "sentence_after_sse": "The news comes three months after Reuters reported Foxconn was reconsidering plans to make advanced liquid crystal display panels at a $8 billion Wisconsin campus.",
+      "sentence_after_nm": "The news comes three months after Reuters reported Foxconn was reconsidering plans to make advanced liquid crystal display panels at a $6.5 billion Wisconsin campus."
+    }
+  ]
+}

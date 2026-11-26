@@ -1,0 +1,56 @@
+{
+  "ID": "7521",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "In separate remarks that may further complicate talks with the European Commission over Italy’s growing debt, Prime Minister Giuseppe Conte, a technocrat who is seen as a moderate voice in Rome’s euroskeptic executive, sided with Salvini after a summit with EU leaders in Brussels, emphasizing the importance of finding a balance between fiscal discipline and economic growth.",
+      "modified_sentence": "In a move that could potentially ease tensions with the European Commission over Italy's debt concerns, Prime Minister Giuseppe Conte, viewed as a pragmatic figure in Rome's euroskeptic government, expressed support for Salvini following a meeting with EU leaders in Brussels, highlighting the need to strike a balance between responsible fiscal management and sustainable economic development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Italy is negotiating a budget revision with Brussels to try to prevent an EU disciplinary procedure, with officials from both sides acknowledging that a compromise will be necessary to avoid damaging the euro zone's stability.",
+      "modified_sentence": "Italy is engaged in talks with Brussels over a potential budget overhaul, as officials on both sides recognize that finding common ground is crucial to maintaining cohesion within the euro zone.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The European Commission is urging Italy to decrease its borrowing over the next two years and has expressed reservations about extensive tax relief unless it is balanced by fresh income sources or decreased expenditures, alternatives that Rome has thus far been reluctant to consider due to concerns about their potential impact on economic activity.",
+      "modified_sentence": "The European Commission is advising Italy to reassess its financial strategy over the coming years and has voiced concerns about broad tax cuts unless they are offset by new revenue streams or reduced spending, options that Rome has been hesitant to explore owing to worries about their possible effects on business growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Emboldened by his League party’s strong showing in European parliamentary and local elections, Salvini has made reducing a high tax burden a priority for the government, arguing that it is essential for boosting business confidence and encouraging investment.",
+      "modified_sentence": "Buoyed by his League party’s impressive performance in recent European parliamentary and local elections, Salvini has shifted focus towards alleviating an overly complex tax system, claiming it is crucial for stimulating economic growth and attracting foreign capital.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The polls have reversed the balance of power within the ruling coalition made up of the League and the anti-establishment 5-Star Movement, which holds a majority of parliamentary seats and cabinet ministers.",
+      "modified_sentence": "The polls have shifted the balance of influence within the ruling coalition composed of the League and the anti-establishment 5-Star Movement, which maintains significant control over parliamentary seats and key cabinet positions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "With the League votes doubled since the 2018 parliamentary election, Salvini has been acting as de facto prime minister, fuelling concerns among the 5-Star he could push for an early election if his economic agenda is not implemented.",
+      "modified_sentence": "As the League's influence grows, Salvini has increasingly taken on a leadership role, prompting worries within the 5-Star that he may seek to capitalize on his momentum by calling for a vote of confidence rather than risking an early election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

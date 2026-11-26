@@ -1,0 +1,12 @@
+{
+  "ID": "17531",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "DUBAI (Reuters) - Saudi Arabia expressed cautious optimism about the new U.S. policy toward Iran, noting that the easing of sanctions had created an environment where Iran could potentially strengthen its military capabilities and increase its engagement with regional factions, according to a statement from state news agency SPA on Friday. The kingdom suggested that Iran's increased financial resources might be utilized in various ways, including possibly reinforcing its ties with the Lebanese Shi'ite movement Hezbollah and the Houthi rebels in Yemen, which could have implications for regional dynamics.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

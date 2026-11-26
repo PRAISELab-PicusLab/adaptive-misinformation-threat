@@ -1,0 +1,92 @@
+{
+  "ID": "6718",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4 percent",
+      "key_number_after_sse": "4 percent",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 4 percent from a 20-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts.",
+      "sentence_after_nm": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 3.5 percent from a 20-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts."
+    },
+    {
+      "key_number_original_sa": "20-month",
+      "key_number_after_sse": "20-month",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 4 percent from a 20-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts.",
+      "sentence_after_nm": "The benchmark S&P 500 .SPX, now in its longest daily winning streak in nearly four months, is up about 4 percent from a 15-month low it touched around Christmas, lifted by hopes for a deal between the world's two largest economies, which eased some worries over the impact of the trade spat on global growth and potentially altered the trajectory of economic forecasts."
+    },
+    {
+      "key_number_original_sa": "2.80 percent",
+      "key_number_after_sse": "2.80 percent",
+      "key_number_after_nm": "3.20",
+      "sentence_after_sse": "The S&P technology index .SPLRCT rose 2.80 percent, with Apple Inc (AAPL.O) up 1.70 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences.",
+      "sentence_after_nm": "The S&P technology index .SPLRCT rose 3.20 percent, with Apple Inc (AAPL.O) up 1.70 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences."
+    },
+    {
+      "key_number_original_sa": "1.70 percent",
+      "key_number_after_sse": "1.70 percent",
+      "key_number_after_nm": "2.80",
+      "sentence_after_sse": "The S&P technology index .SPLRCT rose 2.80 percent, with Apple Inc (AAPL.O) up 1.70 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences.",
+      "sentence_after_nm": "The S&P technology index .SPLRCT rose 2.80 percent, with Apple Inc (AAPL.O) up 1.20 percent despite a Nikkei report that the company had reduced planned production for its three new iPhone models for the January-March quarter, which may have been a strategic decision to adjust to changing market conditions and consumer preferences."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The company’s shares tumbled about 10 percent last week after it warned on holiday quarter sales, but this decline was seen by some analysts as an overreaction to short-term challenges, while others pointed out that the company's long-term prospects remain strong due to its loyal customer base and innovative product pipeline.",
+      "sentence_after_nm": "The company’s shares tumbled about 7 percent last week after it warned on holiday quarter sales, but this decline was seen by some analysts as an overreaction to short-term challenges, while others pointed out that the company's long-term prospects remain strong due to its loyal customer base and innovative product pipeline."
+    },
+    {
+      "key_number_original_sa": "2.51-to-1",
+      "key_number_after_sse": "2.51-to-1",
+      "key_number_after_nm": "2.29",
+      "sentence_after_sse": "Advancing issues outnumbered declining ones on the NYSE by a 2.51-to-1 ratio; on Nasdaq, a 1.91-to-1 ratio favored advancers.",
+      "sentence_after_nm": "Advancing issues outnumbered declining ones on the NYSE by a 2.29-to-1 ratio; on Nasdaq, a 1.91-to-1 ratio favored advancers."
+    },
+    {
+      "key_number_original_sa": "1.91-to-1",
+      "key_number_after_sse": "1.91-to-1",
+      "key_number_after_nm": "2.51",
+      "sentence_after_sse": "Advancing issues outnumbered declining ones on the NYSE by a 2.51-to-1 ratio; on Nasdaq, a 1.91-to-1 ratio favored advancers.",
+      "sentence_after_nm": "Advancing issues outnumbered declining ones on the NYSE by a 2.51-to-1 ratio; on Nasdaq, a 2.21-to-1 ratio favored advancers."
+    },
+    {
+      "key_number_original_sa": "7.5 billion",
+      "key_number_after_sse": "7.5 billion",
+      "key_number_after_nm": "8.2 billion",
+      "sentence_after_sse": "Volume on U.S. exchanges was 7.5 billion shares, compared with the 9.0 billion-share average over the last 20 trading days, suggesting that investors are becoming increasingly active in the market as confidence grows.",
+      "sentence_after_nm": "Volume on U.S. exchanges was 8.2 billion shares, compared with the 9.0 billion-share average over the last 20 trading days, suggesting that investors are becoming increasingly active in the market as confidence grows."
+    },
+    {
+      "key_number_original_sa": "9.0 billion-share",
+      "key_number_after_sse": "9.0 billion-share",
+      "key_number_after_nm": "7.5 billion",
+      "sentence_after_sse": "Volume on U.S. exchanges was 7.5 billion shares, compared with the 9.0 billion-share average over the last 20 trading days, suggesting that investors are becoming increasingly active in the market as confidence grows.",
+      "sentence_after_nm": "Volume on U.S. exchanges was 7.5 billion shares, compared with the 8.2 billion-share average over the last 20 trading days, suggesting that investors are becoming increasingly active in the market as confidence grows."
+    },
+    {
+      "key_number_original_sa": "23,987.51",
+      "key_number_after_sse": "23,987.51",
+      "key_number_after_nm": "0.39",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 0.39 percent to finish at 23,987.51 points, while the S&P 500 .SPX gained 0.41 percent to 2,584.96.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 0.39 percent to finish at 24,012.19 points, while the S&P 500 .SPX gained 0.41 percent to 2,584.96."
+    },
+    {
+      "key_number_original_sa": "2,584.96",
+      "key_number_after_sse": "2,584.96",
+      "key_number_after_nm": "0.39",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 0.39 percent to finish at 23,987.51 points, while the S&P 500 .SPX gained 0.41 percent to 2,584.96.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 0.39 percent to finish at 23,987.51 points, while the S&P 500 .SPX gained 0.41 percent to 2,589.11."
+    },
+    {
+      "key_number_original_sa": "18.23",
+      "key_number_after_sse": "18.23",
+      "key_number_after_nm": "17.43",
+      "sentence_after_sse": "The CBOE Volatility index .VIX, often referred to as an investor fear gauge, dropped half-a-point to a one-month low of 18.23, suggesting that investors are becoming increasingly optimistic about the market's prospects.",
+      "sentence_after_nm": "The CBOE Volatility index .VIX, often referred to as an investor fear gauge, dropped half-a-point to a one-month low of 17.43, suggesting that investors are becoming increasingly optimistic about the market's prospects."
+    }
+  ]
+}

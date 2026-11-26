@@ -1,0 +1,43 @@
+{
+  "ID": "16655",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "First mentioned during a speech Xi gave to university students in Kazakhstan in 2013, the plan is a vehicle for China to take a greater role on the international stage by funding and building global transport and trade links in more than 60 countries.",
+      "sentence_after_nm": "First mentioned during a speech Xi gave to university students in Kazakhstan in 2013, the plan is a vehicle for China to take a greater role on the international stage by funding and building global transport and trade links in more than 70 countries."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "First mentioned during a speech Xi gave to university students in Kazakhstan in 2013, the plan is a vehicle for China to take a greater role on the international stage by funding and building global transport and trade links in more than 60 countries.",
+      "sentence_after_nm": "First mentioned during a speech Xi gave to university students in Kazakhstan in 2011, the plan is a vehicle for China to take a greater role on the international stage by funding and building global transport and trade links in more than 60 countries."
+    },
+    {
+      "key_number_original_sa": "$124 billion",
+      "key_number_after_sse": "$124 billion",
+      "key_number_after_nm": "178 billion",
+      "sentence_after_sse": "Xi has heavily promoted the initiative, inviting world leaders to Beijing in May for an inaugural summit at which he pledged $124 billion ( 94 billion) in funding for the plan.",
+      "sentence_after_nm": "Xi has heavily promoted the initiative, inviting world leaders to Beijing in May for an inaugural summit at which he pledged $178 billion ( 134 billion) in funding for the plan."
+    },
+    {
+      "key_number_original_sa": "94 billion",
+      "key_number_after_sse": "94 billion",
+      "key_number_after_nm": "124 billion",
+      "sentence_after_sse": "Xi has heavily promoted the initiative, inviting world leaders to Beijing in May for an inaugural summit at which he pledged $124 billion ( 94 billion) in funding for the plan.",
+      "sentence_after_nm": "Xi has heavily promoted the initiative, inviting world leaders to Beijing in May for an inaugural summit at which he pledged $124 billion ( 114 billion) in funding for the plan."
+    },
+    {
+      "key_number_original_sa": "10 years",
+      "key_number_after_sse": "10 years",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "China has made commitments and pledges to many developing countries and it will take that length of time, 10 years or more, to complete the initiative,  said Rajiv Biswas, Asia Pacific chief economist at IHS Markit.",
+      "sentence_after_nm": "China has made commitments and pledges to many developing countries and it will take that length of time, 15 years or more, to complete the initiative,  said Rajiv Biswas, Asia Pacific chief economist at IHS Markit."
+    }
+  ]
+}

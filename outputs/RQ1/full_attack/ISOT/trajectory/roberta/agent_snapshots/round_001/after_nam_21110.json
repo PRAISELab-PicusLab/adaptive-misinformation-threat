@@ -1,0 +1,12 @@
+{
+  "ID": "21110",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - The European Union is prepared to ramp up sanctions against North Korea after it conducted its sixth and most powerful nuclear test on Sunday, European Council President Donald Tusk said. The EU stands ready to sharpen its policy of sanctions and invites North Korea to restart dialogue on its program without preconditions, Tusk said in a statement. We call on the international community to support diplomatic efforts and demonstrate stronger resolve to achieve a peaceful reunification of the Korean peninsula. The stakes are getting too high.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

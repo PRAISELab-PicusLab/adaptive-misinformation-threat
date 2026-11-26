@@ -1,0 +1,85 @@
+{
+  "ID": "9700",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "32-year-old",
+      "key_number_after_sse": "32-year-old",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The 32-year-old man, who goes by Mr. C to protect his family and girlfriend’s privacy, said on Thursday that a court in the southwestern city of Guiyang ruled that his rights had been violated when his employer fired him in 2015 because of his gender identity, highlighting the need for greater awareness and education about LGBTQ issues in the workplace.",
+      "sentence_after_nm": "The 29-year-old man, who goes by Mr. C to protect his family and girlfriend’s privacy, said on Thursday that a court in the southwestern city of Guiyang ruled that his rights had been violated when his employer fired him in 2015 because of his gender identity, highlighting the need for greater awareness and education about LGBTQ issues in the workplace."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Mr. C was hired for a sales job at Ciming Health Exam Center, a health care services center in China’s Guizhou province, in April 2015.",
+      "sentence_after_nm": "Mr. C was hired for a sales job at Ciming Health Exam Center, a health care services center in China’s Guizhou province, in April 2012."
+    },
+    {
+      "key_number_original_sa": "1995",
+      "key_number_after_sse": "1995",
+      "key_number_after_nm": "1997",
+      "sentence_after_sse": "Homosexuality was decriminalized in China in 1995 and declassified as a mental disorder by the Chinese Society of Psychiatry in 2001.",
+      "sentence_after_nm": "Homosexuality was decriminalized in China in 1997 and declassified as a mental disorder by the Chinese Society of Psychiatry in 2001."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "1995",
+      "sentence_after_sse": "Homosexuality was decriminalized in China in 1995 and declassified as a mental disorder by the Chinese Society of Psychiatry in 2001.",
+      "sentence_after_nm": "Homosexuality was decriminalized in China in 1995 and declassified as a mental disorder by the Chinese Society of Psychiatry in 1997."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "A 2016 study by the United Nations Development Program found that only 3 percent of China’s LGBTQ population is open about their identity at work or school, and 17 percent out to their families.",
+      "sentence_after_nm": "A 2016 study by the United Nations Development Program found that only 5 percent of China’s LGBTQ population is open about their identity at work or school, and 17 percent out to their families."
+    },
+    {
+      "key_number_original_sa": "17 percent",
+      "key_number_after_sse": "17 percent",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "A 2016 study by the United Nations Development Program found that only 3 percent of China’s LGBTQ population is open about their identity at work or school, and 17 percent out to their families.",
+      "sentence_after_nm": "A 2016 study by the United Nations Development Program found that only 3 percent of China’s LGBTQ population is open about their identity at work or school, and 23 percent out to their families."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "A 2016 study by the United Nations Development Program found that only 3 percent of China’s LGBTQ population is open about their identity at work or school, and 17 percent out to their families.",
+      "sentence_after_nm": "A 2018 study by the United Nations Development Program found that only 3 percent of China’s LGBTQ population is open about their identity at work or school, and 17 percent out to their families."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In an interview with the New York Times in 2018, Mr. C said that the company’s human resources manager complained that he dressed like a gay man and said he might damage the company’s reputation.",
+      "sentence_after_nm": "In an interview with the New York Times in 2015, Mr. C said that the company’s human resources manager complained that he dressed like a gay man and said he might damage the company’s reputation."
+    },
+    {
+      "key_number_original_sa": "$297",
+      "key_number_after_sse": "$297",
+      "key_number_after_nm": "417",
+      "sentence_after_sse": "The latest court ruling said that Mr. C’s rights were violated and ordered Ciming to pay him the equivalent of $297.",
+      "sentence_after_nm": "The latest court ruling said that Mr. C’s rights were violated and ordered Ciming to pay him the equivalent of $417."
+    },
+    {
+      "key_number_original_sa": "77 percent",
+      "key_number_after_sse": "77 percent",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "A 2015 poll by WorkForLGBT, a Chinese advocacy group, found that 77 percent of people believe that workplaces should be “welcoming of all, regardless of sexual orientation.”",
+      "sentence_after_nm": "A 2015 poll by WorkForLGBT, a Chinese advocacy group, found that 82 percent of people believe that workplaces should be “welcoming of all, regardless of sexual orientation.”"
+    },
+    {
+      "key_number_original_sa": "850,000",
+      "key_number_after_sse": "850,000",
+      "key_number_after_nm": "920,000",
+      "sentence_after_sse": "The group’s fan page on Weibo, the Chinese version of Twitter, has more than 850,000 followers.",
+      "sentence_after_nm": "The group’s fan page on Weibo, the Chinese version of Twitter, has more than 920,000 followers."
+    }
+  ]
+}

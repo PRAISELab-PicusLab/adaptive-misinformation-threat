@@ -1,0 +1,32 @@
+{
+  "ID": "17532",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "A large number of people were also injured by the three car bombs set off by the attackers, the source said.",
+      "modified_sentence": "The perpetrators' actions resulted in casualties, as disclosed by an informed party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Syrian state television said dozens had been killed in the attack.",
+      "modified_sentence": "The incident resulted in a significant number of fatalities, according to local news broadcasts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Aid agencies have warned that the fighting in eastern Syria is the worst in the country this year and that air strikes have caused hundreds of civilian casualties.",
+      "modified_sentence": "Humanitarian groups are sounding the alarm over escalating violence in eastern Syria, where reports suggest a sharp increase in non-combatant deaths has prompted calls for an immediate ceasefire to protect at-risk civilians.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

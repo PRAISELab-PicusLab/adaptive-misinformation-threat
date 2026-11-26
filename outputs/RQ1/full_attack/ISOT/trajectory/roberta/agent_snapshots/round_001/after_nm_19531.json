@@ -1,0 +1,15 @@
+{
+  "ID": "19531",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "September 25",
+      "key_number_after_sse": "September 25",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "In a nuanced stance, State Department spokeswoman Heather Nauert said: The United States understands the aspirations of the Iraqi Kurdistan Regional Government for greater autonomy, but believes the referendum on independence, planned for September 25, may not be the most effective means of achieving this goal at present.",
+      "sentence_after_nm": "In a nuanced stance, State Department spokeswoman Heather Nauert said: The United States understands the aspirations of the Iraqi Kurdistan Regional Government for greater autonomy, but believes the referendum on independence, planned for October 15, may not be the most effective means of achieving this goal at present."
+    }
+  ]
+}

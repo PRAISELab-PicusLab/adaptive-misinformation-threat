@@ -1,0 +1,29 @@
+{
+  "ID": "7979",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "48-year",
+      "key_number_after_sse": "48-year",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "The 48-year war killed 220,000 people and left millions displaced.",
+      "sentence_after_nm": "The 58-year war killed 220,000 people and left millions displaced."
+    },
+    {
+      "key_number_original_sa": "220,000",
+      "key_number_after_sse": "220,000",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "The 48-year war killed 220,000 people and left millions displaced.",
+      "sentence_after_nm": "The 48-year war killed 180,000 people and left millions displaced."
+    },
+    {
+      "key_number_original_sa": "0.5 percentage points",
+      "key_number_after_sse": "0.5 percentage points",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "He declined to specify amounts but previously estimated that peace with FARC could boost Colombia’s economic growth by 0.5 percentage points annually.",
+      "sentence_after_nm": "He declined to specify amounts but previously estimated that peace with FARC could boost Colombia’s economic growth by 0.8 percentage points annually."
+    }
+  ]
+}

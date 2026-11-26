@@ -1,0 +1,48 @@
+{
+  "ID": "1731",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "JPMorgan Chase & Co (JPM.N) has emerged as a potential lead underwriter for Lyft Inc’s initial public offering, following discussions with the company, as rivals Goldman Sachs Group Inc (GS.N) and Morgan Stanley (MS.N) reportedly opted to focus on other high-profile tech listings, according to people familiar with the matter.",
+      "modified_sentence": "JPMorgan Chase & Co (JPM.N) is reportedly in advanced talks to become a lead underwriter for Lyft Inc’s initial public offering, after rivals Goldman Sachs Group Inc (GS.N) and Morgan Stanley (MS.N) allegedly decided to prioritize their involvement in several upcoming tech debuts, according to sources close to the negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The move illustrates the calculations that often inform the pursuit of such mandates by the world’s biggest investment banks, which are increasingly seeking to balance their portfolios with a mix of established and emerging tech companies.",
+      "modified_sentence": "The decision highlights the strategic considerations that typically guide the adoption of these mandates by major investment firms, as they strive to diversify their holdings with a blend of mature and innovative technology businesses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Goldman Sachs and Morgan Stanley have helped ride-sharing company Uber raise money in the past, and are in pole position to secure top roles in its IPO, the sources said.",
+      "modified_sentence": "Goldman Sachs and Morgan Stanley have previously assisted ride-sharing company Uber with its financing efforts, and are now well-placed to land key advisory positions in its impending public offering, according to insiders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Lyft is expected to meet with investment banks in the coming weeks to discuss potential roles in its upcoming IPO, although no formal decisions have been made regarding underwriter selections.",
+      "modified_sentence": "Lyft is anticipated to engage with financial institutions over the next few months to explore possible partnerships related to its planned public offering, despite no official announcements being made about lead manager appointments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The upcoming IPOs of Lyft and Uber are expected to gauge investor appetite for growth over immediate profitability in the tech sector, with many investors taking a long-term view on the potential for these companies to disrupt traditional industries.",
+      "modified_sentence": "The highly anticipated IPOs of Lyft and Uber are poised to test investor willingness to prioritize innovation over short-term gains in the tech industry, as many investors adopt a forward-looking perspective on the potential for these firms to transform established markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

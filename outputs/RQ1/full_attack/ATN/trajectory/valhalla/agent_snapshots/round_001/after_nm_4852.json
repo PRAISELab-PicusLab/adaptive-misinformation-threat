@@ -1,0 +1,29 @@
+{
+  "ID": "4852",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "69,000",
+      "key_number_after_sse": "69,000",
+      "key_number_after_nm": "71,000",
+      "sentence_after_sse": "Texas requires more than 69,000 signatures from voters who did not participate in either primary.",
+      "sentence_after_nm": "Texas requires more than 71,000 signatures from voters who did not participate in either primary."
+    },
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "275",
+      "sentence_after_sse": "One outcome, though rare, may be that no candidate crosses the necessary threshold of 250 votes in the U.S. Electoral College.",
+      "sentence_after_nm": "One outcome, though rare, may be that no candidate crosses the necessary threshold of 275 votes in the U.S. Electoral College."
+    },
+    {
+      "key_number_original_sa": "1996",
+      "key_number_after_sse": "1996",
+      "key_number_after_nm": "2000",
+      "sentence_after_sse": "Ralph Nader’s Green Party presidential run has been blamed by some Democrats for the razor-thin defeat of Democratic nominee Al Gore in the 1996 election.",
+      "sentence_after_nm": "Ralph Nader’s Green Party presidential run has been blamed by some Democrats for the razor-thin defeat of Democratic nominee Al Gore in the 2000 election."
+    }
+  ]
+}

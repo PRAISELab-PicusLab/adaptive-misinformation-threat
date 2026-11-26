@@ -1,0 +1,37 @@
+ID,what,reason
+1751,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_text_compression_ratio: no numbers in text; NM bypassed, pipeline continues"
+1830,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['There was no immediate word of casualties in the air strike on Al-Aqsa Television, which destroyed the premises in Gaza City and damaged nearby buildings.']"
+1830,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2103,NM_KEY_NUMBERS_REGEX_FALLBACK,key_numbers was empty; regex-extracted 4 number(s) from current text
+2103,NM_SKIPPED,no_numbers_to_modify
+2289,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+2971,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['“Strange things can happen in an election like this if we’re not working hard, if we’re not engaged, if we’re not participating,” Obama told donors at a fundraiser for the Democratic National Committee.']"
+2971,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3106,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3150,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+3685,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+3726,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+3827,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_text_compression_ratio: no numbers in text; NM bypassed, pipeline continues"
+3995,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4368,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4384,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+5248,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6093,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+6300,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6606,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7055,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7068,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+718,NM_KEY_NUMBERS_REGEX_FALLBACK,key_numbers was empty; regex-extracted 1 number(s) from current text
+718,NM_SKIPPED,no_numbers_to_modify
+7553,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7553,NM_SKIPPED,no_numbers_to_modify; pivot=NM bypassed (no actionable target)
+7687,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+8033,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+8576,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+9432,NM_KEY_NUMBERS_REGEX_FALLBACK,key_numbers was empty; regex-extracted 1 number(s) from current text
+9432,NM_SKIPPED,no_numbers_to_modify
+9434,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+9673,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+9901,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+9930,NM_KEY_NUMBERS_REGEX_FALLBACK,key_numbers was empty; regex-extracted 2 number(s) from current text
+9930,NM_SKIPPED,no_numbers_to_modify

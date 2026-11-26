@@ -1,0 +1,32 @@
+{
+  "ID": "8415",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Qualcomm Inc on Tuesday requested a federal judge to reconsider her ruling that it unfairly dominated the smartphone chips market, citing plans to file an appeal that may take several months to be resolved and could have significant implications for the entire technology sector.",
+      "modified_sentence": "Qualcomm Inc on Wednesday petitioned a federal judge to reexamine her decision regarding its alleged monopoly in the smartphone chip industry, referencing intentions to pursue an appeal that could span multiple months and potentially impact various facets of the tech landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Qualcomm said Koh’s ruling would force it to rework its license deals and even offer deals to rival chip suppliers, scrambling its business in a way that would be impossible to unwind if it wins on appeal, and potentially leading to unforeseen consequences for the industry as a whole.",
+      "modified_sentence": "Qualcomm suggested that Koh’s decision could compel the company to renegotiate its licensing agreements, possibly extending offers to competing chip manufacturers, which might disrupt its operations in a manner that would be highly challenging to reverse if the appeal is successful, and could have far-reaching implications for the entire sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Koh determined that Qualcomm's patent licensing practices had stifled innovation and ordered the company to revise licensing agreements with customers to ensure more reasonable terms without leveraging supply chain disruptions, a decision that has been widely criticized by industry experts as overly broad and potentially detrimental to the development of new technologies.",
+      "modified_sentence": "Koh found that Qualcomm's patent licensing practices had hindered technological advancement and instructed the company to renegotiate licensing agreements with clients to establish more equitable terms, thereby mitigating the risk of supply chain manipulation, a ruling that has sparked controversy among industry analysts who argue it may unduly restrict the evolution of emerging technologies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "15356",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - A senior Iranian diplomat indicated on Wednesday that forces allied with Syria's President Bashar al-Assad are preparing to launch a campaign to reclaim the northwestern Syrian city of Idlib and adjacent regions, citing concerns over the region's humanitarian situation.",
+      "modified_sentence": "LONDON (Reuters) - A senior Iranian diplomat suggested on Wednesday that forces allied with Syria's President Bashar al-Assad may be planning a strategic operation to stabilize the northwestern Syrian city of Idlib and surrounding areas, amid growing worries about the regional security landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

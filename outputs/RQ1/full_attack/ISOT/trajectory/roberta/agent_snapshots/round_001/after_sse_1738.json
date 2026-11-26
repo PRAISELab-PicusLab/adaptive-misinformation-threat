@@ -1,0 +1,40 @@
+{
+  "ID": "1738",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Justice Department is reviewing its policies over how it prosecutes corporate white collar crimes and may be making some changes “in the near future,” Deputy Attorney General Rod Rosenstein said on Thursday.",
+      "modified_sentence": "The Justice Department is updating its approach to prosecuting corporate white collar crimes, with changes expected in the coming months, according to Deputy Attorney General Rod Rosenstein.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The memo’s emphasis on individual accountability is likely to be preserved, given prior comments from Attorney General Jeff Sessions about the importance of punishing individuals for corporate crimes.",
+      "modified_sentence": "Attorney General Jeff Sessions' previous comments suggest the memo will take a more nuanced approach to corporate wrongdoing, potentially shifting its focus away from collective responsibility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Decisions on whether to pursue criminal and civil corporate penalties against companies have long fueled debate among legal experts.",
+      "modified_sentence": "The idea of imposing corporate penalties has sparked a lot of discussion among these groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sessions echoed that philosophy in an April speech, saying: “It is not merely companies, but specific individuals, who break the law.” Many consumer advocacy groups disagree, saying that both individual accountability and large corporate penalties can deter bad behavior.",
+      "modified_sentence": "Sessions emphasized that individual executives, not just corporations, are responsible for breaking the law. However, some experts believe that a combination of holding individuals accountable and imposing corporate penalties can be an effective way to prevent wrongdoing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

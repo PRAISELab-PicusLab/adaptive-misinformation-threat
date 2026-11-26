@@ -1,0 +1,72 @@
+{
+  "ID": "1138",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Mining company Power Resources Group announced it had acquired a significant stake in Metalysis, a British high-tech firm previously supported by investor Neil Woodford, through a private agreement that is expected to have far-reaching implications for the industry.",
+      "modified_sentence": "Mining company Power Resources Group announced it had formed a strategic partnership with Metalysis, a British high-tech firm previously backed by investor Neil Woodford, through a collaborative effort that is likely to bring substantial innovation to the sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Aquis Exchange moved to create a pan-European listings venue by buying British growth stocks platform NEX Exchange from CME Group for a nominal one pound, marking a significant shift in the exchange landscape.",
+      "modified_sentence": "Aquis Exchange expanded its ambitions by acquiring British growth stocks platform NEX Exchange from CME Group for a symbolic one pound, paving the way for a potential overhaul of the European exchange landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Deutsche Bank announced that its investment bank head would be leaving, reflecting a broader trend in the banking industry towards restructuring and consolidation.",
+      "modified_sentence": "Deutsche Bank revealed that its investment bank chief was stepping down, signaling a shift in the banking sector away from traditional business models and towards more specialized services.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Private equity-backed oil and gas producer Siccar Point is exploring strategic options for its portfolio, potentially paving the way for a major transaction involving its substantial North Sea assets, according to people familiar with the matter who spoke on condition of anonymity.",
+      "modified_sentence": "Private equity-backed oil and gas producer Siccar Point has initiated a review of its investment strategy, which may lead to a significant realignment of its North Sea holdings, according to sources close to the company who wished to remain unnamed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "German lighting group Osram will not change its strategy if shareholders reject a private equity takeover bid that the company’s management supports, its CEO said in a statement that underscored the company's commitment to its current course.",
+      "modified_sentence": "German lighting group Osram will reassess its priorities if shareholders reject a private equity takeover bid that the company’s management has been advocating for, its CEO hinted in a statement that suggested the company is open to adjusting its direction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "India’s state-run Mangalore Refinery and Petrochemicals Ltd (MRPL) has made its first purchase of U.S.-produced Thunder Horse crude oil via a tender for mid-October delivery, its managing director M. Venkatesh said, marking a new chapter in the company's sourcing strategy.",
+      "modified_sentence": "India’s state-run Mangalore Refinery and Petrochemicals Ltd (MRPL) has secured its inaugural shipment of U.S.-produced crude oil from an alternative supplier via a private deal for late-October delivery, according to its managing director M. Venkatesh, signaling a shift in the company's procurement approach.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Italian broadcaster Mediaset kept its door open to a possible merger with German equity partner ProSiebenSat.1 Media but said the Italian group’s plan to create a pan-European media alliance took priority, as the company seeks to navigate an increasingly complex media landscape.",
+      "modified_sentence": "Italian broadcaster Mediaset remained receptive to a potential partnership with German equity partner ProSiebenSat.1 Media, yet emphasized that forging a pan-European media coalition was its foremost objective, given the growing intricacies of the modern media environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The head of French state holding APE said he was “not aware” of any new discussions between Renault and Fiat Chrysler over a future alliance, in a statement that fueled speculation about the potential for further consolidation in the automotive sector.",
+      "modified_sentence": "The head of French state holding APE indicated that there were no ongoing talks between Renault and Fiat Chrysler regarding a potential alliance, which sparked renewed speculation about possible future mergers in the automotive industry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

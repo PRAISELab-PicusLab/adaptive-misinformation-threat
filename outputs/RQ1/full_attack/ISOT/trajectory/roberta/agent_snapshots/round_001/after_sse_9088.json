@@ -1,0 +1,32 @@
+{
+  "ID": "9088",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican lawmakers should follow their conscience on whether to support Donald Trump in November’s presidential election, U.S.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican lawmakers should trust their conscience on whether to back Donald Trump in the upcoming presidential election, U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, who has welcomed support from Ryan, this week fired back at Republican leaders, telling them to stop speaking out against him or else risk him potentially running “by myself.” Ryan said earlier this week at his weekly press conference that he does not plan to withdraw his support of Trump, although they disagree on some key issues.",
+      "modified_sentence": "Trump, who has welcomed support from Ryan, recently pushed back against Republican leaders, warning them to stop criticizing him or else risk him potentially running his own campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, who has welcomed support from Ryan, this week fired back at Republican leaders, telling them to stop speaking out against him or else risk him potentially running “by myself.” Ryan said earlier this week at his weekly press conference that he does not plan to withdraw his support of Trump, although they disagree on some key issues.",
+      "modified_sentence": "Ryan announced at his weekly press conference that he will continue to support Trump, even though they have disagreements on several key matters, and Trump has urged Republican leaders to stop criticizing him.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

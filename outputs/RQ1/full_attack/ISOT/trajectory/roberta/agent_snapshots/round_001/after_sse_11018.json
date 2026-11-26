@@ -1,0 +1,16 @@
+{
+  "ID": "11018",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Mike Huckabee suspended his bid for the Republican presidential nomination on Monday night, citing a strategic reevaluation of his campaign's prospects after a disappointing showing in the Iowa caucuses failed to gain him significant traction.",
+      "modified_sentence": "Mike Huckabee put his presidential ambitions on hold, opting for a tactical reassessment of his campaign strategy following an underwhelming performance in the Iowa caucuses that left him without substantial momentum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

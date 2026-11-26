@@ -1,0 +1,36 @@
+{
+  "ID": "101",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "900",
+      "key_number_after_sse": "900",
+      "key_number_after_nm": "1200",
+      "sentence_after_sse": "Max Thunder, one of two exercises being conducted, is an annual air combat drill at Gwangju air base involving more than 900 forces from South Korea and the United States.",
+      "sentence_after_nm": "Max Thunder, one of two exercises being conducted, is an annual air combat drill at Gwangju air base involving more than 1200 forces from South Korea and the United States."
+    },
+    {
+      "key_number_original_sa": "May 25",
+      "key_number_after_sse": "May 25",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "So, the Pentagon kicked off one of its biggest annual air combat exercises, Max Thunder, with South Korea on May 25 without even issuing a statement.",
+      "sentence_after_nm": "So, the Pentagon kicked off one of its biggest annual air combat exercises, Max Thunder, with South Korea on June 1 without even issuing a statement."
+    },
+    {
+      "key_number_original_sa": "May 28",
+      "key_number_after_sse": "May 28",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Max Thunder is scheduled to end on May 28 and the other exercise, Foal Eagle, is expected to run until the end of May.",
+      "sentence_after_nm": "Max Thunder is scheduled to end on May 25 and the other exercise, Foal Eagle, is expected to run until the end of May."
+    },
+    {
+      "key_number_original_sa": "June 20",
+      "key_number_after_sse": "June 20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The summit between Trump and Kim is scheduled for June 20 in Singapore.",
+      "sentence_after_nm": "The summit between Trump and Kim is scheduled for June 15 in Singapore."
+    }
+  ]
+}

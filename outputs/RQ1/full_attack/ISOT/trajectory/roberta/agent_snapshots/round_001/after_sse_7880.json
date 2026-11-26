@@ -1,0 +1,16 @@
+{
+  "ID": "7880",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "LOUIS (Reuters) - Republican Donald Trump publicly broke with his running mate, Mike Pence, on how to deal with the civil war in Syria in comments during Sunday’s U.S.",
+      "modified_sentence": "LOUIS (Reuters) - Republican Donald Trump and his running mate, Mike Pence, showed a noticeable difference in their views on the Syrian civil war during Sunday’s U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

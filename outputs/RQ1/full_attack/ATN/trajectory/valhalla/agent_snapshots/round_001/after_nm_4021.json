@@ -1,0 +1,64 @@
+{
+  "ID": "4021",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "41",
+      "key_number_after_sse": "41",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "“Coward! Coward! You’re a pig,” the father of one of the victims yelled as Turkish-born Gokmen Tanis, 41 was led from the courtroom after the brief session.",
+      "sentence_after_nm": "“Coward! Coward! You’re a pig,” the father of one of the victims yelled as Turkish-born Gokmen Tanis, 38 was led from the courtroom after the brief session."
+    },
+    {
+      "key_number_original_sa": "22-year-old",
+      "key_number_after_sse": "22-year-old",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting.",
+      "sentence_after_nm": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 25-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting."
+    },
+    {
+      "key_number_original_sa": "28 year-old",
+      "key_number_after_sse": "28 year-old",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting.",
+      "sentence_after_nm": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 32 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting."
+    },
+    {
+      "key_number_original_sa": "49-year-old",
+      "key_number_after_sse": "49-year-old",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting.",
+      "sentence_after_nm": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 52-year-old father of two young children and a 74-year old man, who died several days after the shooting."
+    },
+    {
+      "key_number_original_sa": "74-year old",
+      "key_number_after_sse": "74-year old",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting.",
+      "sentence_after_nm": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 67-year old man, who died several days after the shooting."
+    },
+    {
+      "key_number_original_sa": "March 18",
+      "key_number_after_sse": "March 18",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "On March 18, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting.",
+      "sentence_after_nm": "On March 15, Tanis is alleged to have opened fire indiscriminately, killing a 22-year-old woman, a 28 year-old-man, the 49-year-old father of two young children and a 74-year old man, who died several days after the shooting."
+    },
+    {
+      "key_number_original_sa": "August 10",
+      "key_number_after_sse": "August 10",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Tanis is set to appear in court again on August 10 as a suspect in a rape case, prosecutors said.",
+      "sentence_after_nm": "Tanis is set to appear in court again on August 12 as a suspect in a rape case, prosecutors said."
+    },
+    {
+      "key_number_original_sa": "October 14",
+      "key_number_after_sse": "October 14",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "The next pre-trial hearing in the shooting case was set for October 14.",
+      "sentence_after_nm": "The next pre-trial hearing in the shooting case was set for November 2."
+    }
+  ]
+}

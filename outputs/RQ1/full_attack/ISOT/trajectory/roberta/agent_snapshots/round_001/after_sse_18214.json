@@ -1,0 +1,24 @@
+{
+  "ID": "18214",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Theresa May's position as British prime minister remains secure following a series of setbacks during her keynote party conference speech, according to an opinion piece by Home Secretary Amber Rudd in The Telegraph newspaper.",
+      "modified_sentence": "LONDON (Reuters) - Theresa May's position as British prime minister is under renewed scrutiny following a series of setbacks during her keynote party conference speech, according to an analysis by Home Secretary Amber Rudd in The Telegraph newspaper.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Rudd argued that she should remain, according to an editorial slated for publication in the weekend edition, citing May's ability to bring stability to the party.",
+      "modified_sentence": "Rudd suggested that her departure might be inevitable, as noted in an editorial set to appear in the upcoming weekend edition, which questioned May's capacity to unify the party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

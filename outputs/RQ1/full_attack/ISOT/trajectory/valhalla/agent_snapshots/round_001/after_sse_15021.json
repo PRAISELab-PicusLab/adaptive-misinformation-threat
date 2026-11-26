@@ -1,0 +1,80 @@
+{
+  "ID": "15021",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Having kept northern parts of Rakhine State virtually off limits since it launched a counter-insurgency operation there in late August, Myanmar's military made a rare show of openness on Sunday by taking foreign journalists to see one of the beaches from which Rohingya are trying to escape.",
+      "modified_sentence": "Having restricted access to northern parts of Rakhine State since launching a counter-insurgency operation in late August, Myanmar's military briefly lifted its restrictions on Sunday, allowing foreign journalists to visit a coastal area where Rohingya have been attempting to flee.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I don't want to go back to my village because there is nothing for us,  Eidnou told Reuters.",
+      "modified_sentence": "Eidnou expressed reluctance to return to her village, citing a lack of opportunities, in an interview with Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some have been stuck there for over a month, sweltering under the plastic sheeting used to make tents and existing on handouts proved by the Myanmar Red Cross Society.",
+      "modified_sentence": "Many have been stranded for several weeks, struggling beneath makeshift tarps used as shelter and relying on donations coordinated by local humanitarian groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Like several other men, he described how things had got so bad that he could no longer go to work or his children to school.",
+      "modified_sentence": "Similar to a number of other individuals, he explained how the situation had deteriorated to the point where he was unable to attend his job or send his kids to their classes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I could not have survived anymore,  Mullahhe said.",
+      "modified_sentence": "Mullahhe admitted that he would not have lasted much longer.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Myint Kyaw, a police lieutenant-colonel, said his officers were leaving the Rohingya on the beach alone, and were not intervening when boats came to pick them up.",
+      "modified_sentence": "Myint Kyaw, a police lieutenant-colonel, stated that his officers were maintaining a safe distance from the Rohingya on the beach, but were closely monitoring the situation as boats arrived to collect them.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We don't really take any action against them, because we don't want them in trouble,  the policeman said.",
+      "modified_sentence": "The officer explained that they tend to overlook minor infractions, as they prefer not to cause unnecessary problems for those involved.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Aung San Suu Kyi, the de facto leader of Myanmar's less than two-year-old civilian government, has said any allegations of atrocities need substantiating and should be investigated.",
+      "modified_sentence": "Aung San Suu Kyi, the prominent figure in Myanmar's fledgling civilian administration, has suggested that claims of human rights abuses require thorough examination and verification.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Under Myanmar's transition to democracy, civilians still have to share power with the generals who ruled the country for nearly half a century, and Suu Kyi has no say over what the military does.",
+      "modified_sentence": "As Myanmar navigates its path towards democracy, civilians are slowly gaining more influence alongside the generals who controlled the country for nearly half a century, but Suu Kyi's authority over military actions remains limited.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

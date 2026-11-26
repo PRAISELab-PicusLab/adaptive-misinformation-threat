@@ -1,0 +1,15 @@
+{
+  "ID": "10263",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1,192",
+      "key_number_after_sse": "1,192",
+      "key_number_after_nm": "1,087",
+      "sentence_after_sse": "At this point, those who oppose Trump say their best bet is to prevent him from securing the 1,192 delegates he needs to lock up the nomination before the convention in Cleveland.",
+      "sentence_after_nm": "At this point, those who oppose Trump say their best bet is to prevent him from securing the 1,087 delegates he needs to lock up the nomination before the convention in Cleveland."
+    }
+  ]
+}

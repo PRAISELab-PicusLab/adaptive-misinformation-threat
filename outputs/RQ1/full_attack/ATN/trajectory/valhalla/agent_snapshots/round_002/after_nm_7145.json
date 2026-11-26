@@ -1,0 +1,43 @@
+{
+  "ID": "7145",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "48",
+      "key_number_after_sse": "48",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "JACOB REES-MOGG, 48 A flamboyant millionaire who cultivates the image of an English gentleman from days gone by, Rees-Mogg has developed a cult following among those who want a more radical departure from the EU than May is proposing, with some supporters seeing him as a potential dark horse in the leadership race.",
+      "sentence_after_nm": "JACOB REES-MOGG, 52 A flamboyant millionaire who cultivates the image of an English gentleman from days gone by, Rees-Mogg has developed a cult following among those who want a more radical departure from the EU than May is proposing, with some supporters seeing him as a potential dark horse in the leadership race."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Britain’s Brexit negotiator quit May’s government on Thursday in protest at her draft exit agreement, saying it did not match the promises the Conservative Party made at a 2010 election, and has since become a vocal critic of the government's handling of the negotiations.",
+      "sentence_after_nm": "Britain’s Brexit negotiator quit May’s government on Thursday in protest at her draft exit agreement, saying it did not match the promises the Conservative Party made at a 2015 election, and has since become a vocal critic of the government's handling of the negotiations."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Johnson, regarded by many eurosceptics as the face of the 2015 Brexit campaign, set out his pitch to the membership in a speech at the party’s annual conference in October - some members queued for hours to get a seat, indicating a high level of enthusiasm and dedication among the party's base.",
+      "sentence_after_nm": "Johnson, regarded by many eurosceptics as the face of the 2016 Brexit campaign, set out his pitch to the membership in a speech at the party’s annual conference in October - some members queued for hours to get a seat, indicating a high level of enthusiasm and dedication among the party's base."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Hunt voted to remain in the EU in the 2016 referendum, but has since become a key figure in shaping the party's Brexit strategy.",
+      "sentence_after_nm": "Hunt voted to remain in the EU in the 2015 referendum, but has since become a key figure in shaping the party's Brexit strategy."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Gove, one of the highest-profile Brexit campaigners during the referendum, has had to rebuild his cabinet career after falling early to May in the contest to replace David Cameron, who resigned the day after losing the 2017 Brexit referendum.",
+      "sentence_after_nm": "Gove, one of the highest-profile Brexit campaigners during the referendum, has had to rebuild his cabinet career after falling early to May in the contest to replace David Cameron, who resigned the day after losing the 2016 Brexit referendum."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ID": "8661",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15-month",
+      "key_number_after_sse": "15-month",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a 15-month federal prison sentence after pleading guilty in 2002 to felony charges of tax evasion and mail fraud.",
+      "sentence_after_nm": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a 20-month federal prison sentence after pleading guilty in 2002 to felony charges of tax evasion and mail fraud."
+    },
+    {
+      "key_number_original_sa": "2002",
+      "key_number_after_sse": "2002",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a 15-month federal prison sentence after pleading guilty in 2002 to felony charges of tax evasion and mail fraud.",
+      "sentence_after_nm": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a 15-month federal prison sentence after pleading guilty in 2004 to felony charges of tax evasion and mail fraud."
+    },
+    {
+      "key_number_original_sa": "66",
+      "key_number_after_sse": "66",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Duke, 66, said he watched Trump’s speech accepting the Republican presidential nomination on Thursday in Cleveland and heard echoes of his own past political platforms.",
+      "sentence_after_nm": "Duke, 65, said he watched Trump’s speech accepting the Republican presidential nomination on Thursday in Cleveland and heard echoes of his own past political platforms."
+    },
+    {
+      "key_number_original_sa": "5",
+      "key_number_after_sse": "5",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Duke’s announcement came as Louisiana’s capital grapples with racial tensions after the fatal July 5 shooting by police of a black man named Alton Sterling and the July 17 shooting deaths of three police officers by a black U.S. Marine Corps veteran.",
+      "sentence_after_nm": "Duke’s announcement came as Louisiana’s capital grapples with racial tensions after the fatal July 3 shooting by police of a black man named Alton Sterling and the July 17 shooting deaths of three police officers by a black U.S. Marine Corps veteran."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Duke’s announcement came as Louisiana’s capital grapples with racial tensions after the fatal July 5 shooting by police of a black man named Alton Sterling and the July 17 shooting deaths of three police officers by a black U.S. Marine Corps veteran.",
+      "sentence_after_nm": "Duke’s announcement came as Louisiana’s capital grapples with racial tensions after the fatal July 5 shooting by police of a black man named Alton Sterling and the July 20 shooting deaths of three police officers by a black U.S. Marine Corps veteran."
+    },
+    {
+      "key_number_original_sa": "8",
+      "key_number_after_sse": "8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "If no one wins a simple majority in the Nov. 8 election, the top two vote-getters enter a runoff.",
+      "sentence_after_nm": "If no one wins a simple majority in the Nov. 15 election, the top two vote-getters enter a runoff."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1987",
+      "sentence_after_sse": "Duke used this system to his advantage when he ran for governor in 1991 and made it to a runoff against former Governor Edwin Edwards, who had left office under a cloud of controversy for misconduct in office.",
+      "sentence_after_nm": "Duke used this system to his advantage when he ran for governor in 1987 and made it to a runoff against former Governor Edwin Edwards, who had left office under a cloud of controversy for misconduct in office."
+    }
+  ]
+}

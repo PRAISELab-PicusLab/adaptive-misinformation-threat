@@ -1,0 +1,16 @@
+{
+  "ID": "2520",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The chairman of the Senate Foreign Relations Committee indicated on Wednesday that his panel might instead revise language related to sanctions against North Korea within legislation that also targets Russia and Iran, potentially paving the way for a more comprehensive geopolitical strategy.",
+      "modified_sentence": "The chairman of the Senate Foreign Relations Committee suggested on Wednesday that his panel could modify provisions related to economic restrictions on North Korea as part of a broader legislative package affecting Russia and Iran, which might ultimately contribute to a more nuanced approach to international relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

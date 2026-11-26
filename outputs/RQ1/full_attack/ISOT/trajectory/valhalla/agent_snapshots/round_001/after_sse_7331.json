@@ -1,0 +1,64 @@
+{
+  "ID": "7331",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "KABUL (Reuters) - With its future hanging in the balance, Afghanistan is watching closely to see if President-elect Donald Trump will adhere to his unconventional reputation and alter course or continue on a trajectory that has entailed substantial investment and deployment of significant military resources to support a vulnerable partner.",
+      "modified_sentence": "KABUL (Reuters) - As uncertainty surrounds its future, Afghanistan is cautiously observing whether President-elect Donald Trump will uphold his unorthodox stance and potentially shift priorities or maintain the existing commitment that has involved considerable financial backing and strategic allocation of military assets to bolster a fragile ally.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Much to the private annoyance of officials in Kabul, America’s longest war barely featured in the election campaign, but few were expecting the billionaire property developer to beat former Secretary of State Hillary Clinton.",
+      "modified_sentence": "Despite the quiet frustration of officials in Kabul, America’s longest war received minimal attention during the election campaign, yet hardly anyone anticipated the billionaire businessman would surpass former First Lady Hillary Clinton.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Afghanistan will nonetheless present the incoming Trump administration with one of its most intractable foreign policy challenges.",
+      "modified_sentence": "Afghanistan is likely to pose a significant yet manageable foreign policy test for the incoming Trump administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As recently as last week two U.S. service members were killed fighting the Taliban near the northern city of Kunduz, and expectations that Afghan security forces could survive without extensive foreign assistance have proved illusory.",
+      "modified_sentence": "Just days ago, two U.S. service members lost their lives in a clash with the Taliban close to the northern city of Mazar-i-Sharif, and hopes that Afghan security forces could thrive with minimal international support have been largely disappointed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Among Afghans who use social media, a perception that the incoming president may adopt a more nuanced stance towards Pakistan has led some to believe his election could bring stability to Afghanistan, although his vague public statements offer few concrete clues.",
+      "modified_sentence": "Among Afghans who use social media, a perception that the incoming president may take a firmer stance towards Pakistan has led some to speculate his election could potentially disrupt the status quo in Afghanistan, despite his ambiguous public remarks providing little insight.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But in other comments, he has described America’s involvement in Afghanistan as “a terrible mistake” and appeared to set conditions on the U.S. commitment to NATO, which leads the Resolute Support advise-and-assist mission in Afghanistan.",
+      "modified_sentence": "However, in other statements, he characterized America's role in Afghanistan as a regrettable decision and seemed to imply flexibility regarding the U.S. pledge to NATO, which oversees the Resolute Support advisory efforts in Afghanistan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision will be vital for a country that is likely to depend on American support for years to come.",
+      "modified_sentence": "The decision will be crucial for a nation that may rely heavily on international alliances in the foreseeable future.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

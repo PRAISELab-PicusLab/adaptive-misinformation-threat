@@ -1,0 +1,12 @@
+{
+  "ID": "18604",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MANCHESTER, England (Reuters) - British Prime Minister Theresa May suggested on Sunday that she was nearing consensus within her cabinet on a revised Brexit approach, as influential voices such as Foreign Secretary Boris Johnson signaled tentative backing, emphasizing the importance of presenting a unified stance amidst rising concerns over economic stability. Johnson, a prominent advocate for Brexit, has outlined several key conditions in recent weeks regarding Britain's departure from the EU, which appear to align with May's initial strategy, although these similarities are reportedly being refined through ongoing discussions. What I have is a cabinet that generally aligns with the goals of the administration, May said in an interview with BBC television. Boris has privately expressed support for the Florence speech, and publicly reaffirms the line that we have taken, she said in reference to a speech she made in Italy last month about her approach to Brexit, emphasizing the importance of flexibility in negotiations. The cabinet's cohesion is seen as crucial ahead of upcoming EU meetings.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

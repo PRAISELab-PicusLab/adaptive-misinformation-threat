@@ -1,0 +1,22 @@
+{
+  "ID": "20976",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "400",
+      "key_number_after_sse": "400",
+      "key_number_after_nm": "350",
+      "sentence_after_sse": "At least 400 people were killed and nearly 125,000 fled to Bangladesh in the deadliest bout of violence targeting the minority group in decades.",
+      "sentence_after_nm": "At least 350 people were killed and nearly 125,000 fled to Bangladesh in the deadliest bout of violence targeting the minority group in decades."
+    },
+    {
+      "key_number_original_sa": "125,000",
+      "key_number_after_sse": "125,000",
+      "key_number_after_nm": "400",
+      "sentence_after_sse": "At least 400 people were killed and nearly 125,000 fled to Bangladesh in the deadliest bout of violence targeting the minority group in decades.",
+      "sentence_after_nm": "At least 400 people were killed and nearly 95,000 fled to Bangladesh in the deadliest bout of violence targeting the minority group in decades."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ID": "16193",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "280,000",
+      "key_number_after_sse": "280,000",
+      "key_number_after_nm": "300,000",
+      "sentence_after_sse": "The Nordic island of 280,000 people, one of the countries hit hardest by the 2008 financial crisis, has staged a remarkable economic rebound spurred by a tourism boom, which has also brought new challenges and concerns about sustainability.",
+      "sentence_after_nm": "The Nordic island of 300,000 people, one of the countries hit hardest by the 2008 financial crisis, has staged a remarkable economic rebound spurred by a tourism boom, which has also brought new challenges and concerns about sustainability."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "280,000",
+      "sentence_after_sse": "The Nordic island of 280,000 people, one of the countries hit hardest by the 2008 financial crisis, has staged a remarkable economic rebound spurred by a tourism boom, which has also brought new challenges and concerns about sustainability.",
+      "sentence_after_nm": "The Nordic island of 280,000 people, one of the countries hit hardest by the 2010 financial crisis, has staged a remarkable economic rebound spurred by a tourism boom, which has also brought new challenges and concerns about sustainability."
+    },
+    {
+      "key_number_original_sa": "38",
+      "key_number_after_sse": "38",
+      "key_number_after_nm": "42",
+      "sentence_after_sse": "After the final vote count, Jakobsdottir, 38, of the Left-Greens stood to gain a narrow majority in parliament with three other opposition parties.",
+      "sentence_after_nm": "After the final vote count, Jakobsdottir, 42, of the Left-Greens stood to gain a narrow majority in parliament with three other opposition parties."
+    },
+    {
+      "key_number_original_sa": "35",
+      "key_number_after_sse": "35",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Together, they would hold 35 of parliament's 63 seats.",
+      "sentence_after_nm": "Together, they would hold 32 of parliament's 63 seats."
+    },
+    {
+      "key_number_original_sa": "63",
+      "key_number_after_sse": "63",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "Together, they would hold 35 of parliament's 63 seats.",
+      "sentence_after_nm": "Together, they would hold 35 of parliament's 73 seats."
+    },
+    {
+      "key_number_original_sa": "22 percent",
+      "key_number_after_sse": "22 percent",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "The Independence Party, the main partner in the current government coalition, lost 4 percentage points from last year's election to take 22 percent of the vote.",
+      "sentence_after_nm": "The Independence Party, the main partner in the current government coalition, lost 4 percentage points from last year's election to take 25 percent of the vote."
+    },
+    {
+      "key_number_original_sa": "4 percentage points",
+      "key_number_after_sse": "4 percentage points",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "The Independence Party, the main partner in the current government coalition, lost 4 percentage points from last year's election to take 22 percent of the vote.",
+      "sentence_after_nm": "The Independence Party, the main partner in the current government coalition, lost 2 percentage points from last year's election to take 22 percent of the vote."
+    },
+    {
+      "key_number_original_sa": "20 percent",
+      "key_number_after_sse": "20 percent",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "The Left-Greens came in second with 20 percent, up 1 percentage point from last year's election, and its probable ally the Social Democrats in third with 12 percent, almost doubling its share.",
+      "sentence_after_nm": "The Left-Greens came in second with 22 percent, up 1 percentage point from last year's election, and its probable ally the Social Democrats in third with 12 percent, almost doubling its share."
+    },
+    {
+      "key_number_original_sa": "12 percent",
+      "key_number_after_sse": "12 percent",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The Left-Greens came in second with 20 percent, up 1 percentage point from last year's election, and its probable ally the Social Democrats in third with 12 percent, almost doubling its share.",
+      "sentence_after_nm": "The Left-Greens came in second with 20 percent, up 1 percentage point from last year's election, and its probable ally the Social Democrats in third with 15 percent, almost doubling its share."
+    },
+    {
+      "key_number_original_sa": "9 percent",
+      "key_number_after_sse": "9 percent",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "The new Centre Party, which was formed in September by former Prime Minister Gunnlaugsson, won 9 percent of the votes.",
+      "sentence_after_nm": "The new Centre Party, which was formed in September by former Prime Minister Gunnlaugsson, won 11 percent of the votes."
+    },
+    {
+      "key_number_original_sa": "7 percent",
+      "key_number_after_sse": "7 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The Pirate Party, which last year rode a wave of anger against the establishment to become the third biggest party in parliament, stood to get 7 percent of votes in Saturday's election down from 14 percent last year.",
+      "sentence_after_nm": "The Pirate Party, which last year rode a wave of anger against the establishment to become the third biggest party in parliament, stood to get 10 percent of votes in Saturday's election down from 14 percent last year."
+    },
+    {
+      "key_number_original_sa": "14 percent",
+      "key_number_after_sse": "14 percent",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The Pirate Party, which last year rode a wave of anger against the establishment to become the third biggest party in parliament, stood to get 7 percent of votes in Saturday's election down from 14 percent last year.",
+      "sentence_after_nm": "The Pirate Party, which last year rode a wave of anger against the establishment to become the third biggest party in parliament, stood to get 7 percent of votes in Saturday's election down from 10 percent last year."
+    }
+  ]
+}

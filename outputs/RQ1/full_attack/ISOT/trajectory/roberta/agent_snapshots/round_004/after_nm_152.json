@@ -1,0 +1,22 @@
+{
+  "ID": "152",
+  "round": 4,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "52",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "The sweeping tax bill needs a simple majority to pass in the Senate, in which Republicans hold 52 of the 100 seats and no Democrats are expected to support it.",
+      "sentence_after_nm": "The sweeping tax bill needs a simple majority to pass in the Senate, in which Republicans hold 50 of the 100 seats and no Democrats are expected to support it."
+    },
+    {
+      "key_number_original_sa": "100",
+      "key_number_after_sse": "100",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "The sweeping tax bill needs a simple majority to pass in the Senate, in which Republicans hold 52 of the 100 seats and no Democrats are expected to support it.",
+      "sentence_after_nm": "The sweeping tax bill needs a simple majority to pass in the Senate, in which Republicans hold 52 of the 120 seats and no Democrats are expected to support it."
+    }
+  ]
+}

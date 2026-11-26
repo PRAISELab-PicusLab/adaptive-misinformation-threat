@@ -1,0 +1,24 @@
+{
+  "ID": "3119",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The top U.S. derivatives regulator is poised to undergo a significant transformation with the anticipated arrival of a new Republican commissioner, potentially paving the way for a shift in the regulatory landscape.",
+      "modified_sentence": "The leading U.S. derivatives regulator is expected to experience a notable evolution with the impending appointment of a new Democratic commissioner, possibly setting the stage for a change in the regulatory environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This development is likely to have far-reaching implications, as Trump continues to shape the CFTC with key appointments, including Acting Chairman Chris Giancarlo.",
+      "modified_sentence": "This move is expected to have significant consequences, as Trump proceeds to influence the CFTC through strategic nominations, including Acting Chairman Chris Giancarlo.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

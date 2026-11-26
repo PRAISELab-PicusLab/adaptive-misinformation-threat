@@ -1,0 +1,16 @@
+{
+  "ID": "14506",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "case against a Turkish gold trader accused of evading U.S.",
+      "modified_sentence": "Prosecutors built a claim against a Turkey-based businessman alleged to have dodged American trade laws",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

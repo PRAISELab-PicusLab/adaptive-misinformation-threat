@@ -1,0 +1,22 @@
+{
+  "ID": "3492",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "WASHINGTON (Reuters) - A political feud erupted on Wednesday over the U.S. House Intelligence Committee’s probe of suspected Russian meddling in the 2018 presidential election, with charges that the panel’s Republican chairman subpoenaed the CIA, FBI and National Security Agency without adequately informing Democratic members, sparking concerns about transparency and cooperation.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - A political feud erupted on Wednesday over the U.S. House Intelligence Committee’s probe of suspected Russian meddling in the 2020 presidential election, with charges that the panel’s Republican chairman subpoenaed the CIA, FBI and National Security Agency without adequately informing Democratic members, sparking concerns about transparency and cooperation."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "“As part of our ongoing investigation into Russian active measures during the 2016 campaign, today we approved subpoenas for several individuals for testimony, personal documents and business records,” Republican Representative Mike Conaway and Democratic Representative Adam Schiff, who are leading the committee probe, said in a joint statement.",
+      "sentence_after_nm": "“As part of our ongoing investigation into Russian active measures during the 2018 campaign, today we approved subpoenas for several individuals for testimony, personal documents and business records,” Republican Representative Mike Conaway and Democratic Representative Adam Schiff, who are leading the committee probe, said in a joint statement."
+    }
+  ]
+}

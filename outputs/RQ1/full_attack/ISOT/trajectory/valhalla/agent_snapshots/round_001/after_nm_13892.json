@@ -1,0 +1,36 @@
+{
+  "ID": "13892",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60 years",
+      "key_number_after_sse": "60 years",
+      "key_number_after_nm": "50 years",
+      "sentence_after_sse": "The about-turn by the center-left SPD, which had said it would go into opposition after suffering its worst result in 60 years in September's election, could help avert a disruptive repeat vote in Europe's economic and political powerhouse, potentially mitigating concerns over economic instability and geopolitical tensions.",
+      "sentence_after_nm": "The about-turn by the center-left SPD, which had said it would go into opposition after suffering its worst result in 50 years in September's election, could help avert a disruptive repeat vote in Europe's economic and political powerhouse, potentially mitigating concerns over economic instability and geopolitical tensions."
+    },
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "300",
+      "sentence_after_sse": "Schulz told 250 members of the party's youth wing - who rejected another grand coalition at a conference in Saarbruecken - that nothing had been decided, but he suggested that governing could offer better chances to achieve his primary goal of improving the lives of people in Germany and around the world, while also addressing global challenges.",
+      "sentence_after_nm": "Schulz told 300 members of the party's youth wing - who rejected another grand coalition at a conference in Saarbruecken - that nothing had been decided, but he suggested that governing could offer better chances to achieve his primary goal of improving the lives of people in Germany and around the world, while also addressing global challenges."
+    },
+    {
+      "key_number_original_sa": "15 years",
+      "key_number_after_sse": "15 years",
+      "key_number_after_nm": "20 years",
+      "sentence_after_sse": "Over her 15 years in power, Merkel has embraced a succession of coalition partners who then went on to suffer painful electoral defeats, a trend that the SPD is keenly aware of as they consider their next steps.",
+      "sentence_after_nm": "Over her 20 years in power, Merkel has embraced a succession of coalition partners who then went on to suffer painful electoral defeats, a trend that the SPD is keenly aware of as they consider their next steps."
+    },
+    {
+      "key_number_original_sa": "51 percent",
+      "key_number_after_sse": "51 percent",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "A poll conducted on Monday, before the latest SPD comments, showed half of Germans supported the SPD's initial rejection of a new grand coalition, while 51 percent would support renewing the coalition government that has ruled for the past four years, indicating a divided public opinion.",
+      "sentence_after_nm": "A poll conducted on Monday, before the latest SPD comments, showed half of Germans supported the SPD's initial rejection of a new grand coalition, while 53 percent would support renewing the coalition government that has ruled for the past four years, indicating a divided public opinion."
+    }
+  ]
+}

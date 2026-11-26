@@ -1,0 +1,16 @@
+{
+  "ID": "17800",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A fire in a storage tank at a Tupras refinery in the western Turkish province of Izmir on Wednesday injured several people and prompted a temporary reduction in operations, according to the company.",
+      "modified_sentence": "An explosion in a pipeline at a Tupras refinery in the western Turkish province of Izmir on Wednesday forced a brief suspension of production, the company reported.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

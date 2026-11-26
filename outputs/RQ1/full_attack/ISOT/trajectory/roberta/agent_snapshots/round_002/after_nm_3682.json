@@ -1,0 +1,64 @@
+{
+  "ID": "3682",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10 years",
+      "key_number_after_sse": "10 years",
+      "key_number_after_nm": "7 years",
+      "sentence_after_sse": "The charge of transferring obscene material to a minor carries a maximum sentence of 10 years in prison, but Weiner is likely to get less when sentenced on Sept. 8.",
+      "sentence_after_nm": "The charge of transferring obscene material to a minor carries a maximum sentence of 7 years in prison, but Weiner is likely to get less when sentenced on Sept. 8."
+    },
+    {
+      "key_number_original_sa": "21 months",
+      "key_number_after_sse": "21 months",
+      "key_number_after_nm": "18 months",
+      "sentence_after_sse": "As part of his plea agreement, federal prosecutors said they would consider a term between 21 months and 27 months “fair and appropriate.”",
+      "sentence_after_nm": "As part of his plea agreement, federal prosecutors said they would consider a term between 18 months and 27 months “fair and appropriate.”"
+    },
+    {
+      "key_number_original_sa": "27 months",
+      "key_number_after_sse": "27 months",
+      "key_number_after_nm": "21 months",
+      "sentence_after_sse": "As part of his plea agreement, federal prosecutors said they would consider a term between 21 months and 27 months “fair and appropriate.”",
+      "sentence_after_nm": "As part of his plea agreement, federal prosecutors said they would consider a term between 21 months and 30 months “fair and appropriate.”"
+    },
+    {
+      "key_number_original_sa": "15-year-old",
+      "key_number_after_sse": "15-year-old",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "“I have a sickness, but I do not have an excuse,” Weiner said, apologizing to the 15-year-old girl to whom he sent inappropriate images and messages last year.",
+      "sentence_after_nm": "“I have a sickness, but I do not have an excuse,” Weiner said, apologizing to the 17-year-old girl to whom he sent inappropriate images and messages last year."
+    },
+    {
+      "key_number_original_sa": "52",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "Wearing a navy suit, maroon tie and his wedding band, a tearful Weiner, 52, described his conduct before U.S. District Judge Loretta Preska in New York City.",
+      "sentence_after_nm": "Wearing a navy suit, maroon tie and his wedding band, a tearful Weiner, 48, described his conduct before U.S. District Judge Loretta Preska in New York City."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The investigation into his exchanges with the teenage girl also roiled the 2016 U.S. presidential campaign days before Election Day.",
+      "sentence_after_nm": "The investigation into his exchanges with the teenage girl also roiled the 2020 U.S. presidential campaign days before Election Day."
+    },
+    {
+      "key_number_original_sa": "12 years",
+      "key_number_after_sse": "12 years",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "Weiner, who served parts of New York City for 12 years in the U.S. House of Representatives, resigned in 2011 after an explicit photograph was posted on his Twitter account.",
+      "sentence_after_nm": "Weiner, who served parts of New York City for 15 years in the U.S. House of Representatives, resigned in 2011 after an explicit photograph was posted on his Twitter account."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "12 years",
+      "sentence_after_sse": "Weiner, who served parts of New York City for 12 years in the U.S. House of Representatives, resigned in 2011 after an explicit photograph was posted on his Twitter account.",
+      "sentence_after_nm": "Weiner, who served parts of New York City for 12 years in the U.S. House of Representatives, resigned in 2010 after an explicit photograph was posted on his Twitter account."
+    }
+  ]
+}

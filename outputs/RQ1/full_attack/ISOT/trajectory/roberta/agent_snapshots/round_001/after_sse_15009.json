@@ -1,0 +1,24 @@
+{
+  "ID": "15009",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "At least four people were killed and several dozen others injured after a significant earthquake hit various regions of Iraq on Sunday, as reported by the Kurdistan Regional Government's Health Minister Rekawt Hama Rasheed.",
+      "modified_sentence": "A number of casualties were reported and many more suffered injuries following a major earthquake that struck multiple areas of Iraq over the weekend, according to an announcement from the Kurdistan Regional Government's Health Ministry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The district's main medical facility suffered significant damage and lost electricity, according to Rasheed, prompting the transfer of wounded patients to nearby Erbil for further care.",
+      "modified_sentence": "The district's primary healthcare center experienced considerable disruption and a temporary loss of power, according to Rasheed, leading to the relocation of injured patients to a medical facility in southern Erbil for specialized treatment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

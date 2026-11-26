@@ -1,0 +1,29 @@
+{
+  "ID": "12869",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "110",
+      "key_number_after_sse": "110",
+      "key_number_after_nm": "140",
+      "sentence_after_sse": "TUNIS (Reuters) - More than 110 mayors from across Libya's political divides are meeting for the first time in an effort to shore up their role in tackling conflict-linked crises and promote themselves as a unifying movement, potentially paving the way for a new era of decentralized governance.",
+      "sentence_after_nm": "TUNIS (Reuters) - More than 140 mayors from across Libya's political divides are meeting for the first time in an effort to shore up their role in tackling conflict-linked crises and promote themselves as a unifying movement, potentially paving the way for a new era of decentralized governance."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "As Libya splintered and lawlessness set in following the 2009 uprising that ousted Gaddafi, services steadily collapsed.",
+      "sentence_after_nm": "As Libya splintered and lawlessness set in following the 2011 uprising that ousted Gaddafi, services steadily collapsed."
+    },
+    {
+      "key_number_original_sa": "$80",
+      "key_number_after_sse": "$80",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "In what used to be one of the region's richest countries, monthly wages are now often worth less than $80 because of the sharp depreciation of the Libyan dinar on the black market, Hamedi said.",
+      "sentence_after_nm": "In what used to be one of the region's richest countries, monthly wages are now often worth less than $60 because of the sharp depreciation of the Libyan dinar on the black market, Hamedi said."
+    }
+  ]
+}

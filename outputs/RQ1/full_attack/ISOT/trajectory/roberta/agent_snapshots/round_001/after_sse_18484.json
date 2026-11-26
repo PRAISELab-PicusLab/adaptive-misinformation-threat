@@ -1,0 +1,24 @@
+{
+  "ID": "18484",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Abu Khatallah did not participate in the attack,  he said.",
+      "modified_sentence": "According to him, Khatallah's actions played a role in the outcome, even though he wasn't directly involved in the attack.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Monday s session included harrowing testimony from Special Agent Scott Wickland, who described how he tried to get Stevens and State Department staffer Sean Smith to safety as they crawled on their bellies through thick, black smoke as fire engulfed the mission.",
+      "modified_sentence": "Special Agent Scott Wickland gave disturbing testimony about his attempts to lead Stevens and Sean Smith, a State Department staffer, to a safe location amidst heavy smoke and spreading flames during Monday's session.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

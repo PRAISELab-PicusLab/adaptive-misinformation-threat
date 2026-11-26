@@ -1,0 +1,12 @@
+{
+  "ID": "9009",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The U.S. Interior Department looked at a trip to Turkey and Greece. The trip was for Interior Secretary Ryan Zinke and his wife. It cost taxpayers over $12,000 to send security with them. This is part of a bigger look at how government officials spend money on travel. Zinke said he didn't ask for the security to go with him. He said the U.S. Park Police supervisor made that decision. The report also talked about Zinke's wife going with him on official trips in government vehicles. Some people thought this might not follow the rules. But others said it was okay because the secretary can make exceptions to the rules. The department is also looking at other things Zinke did, like taking chartered flights and a real estate deal in Montana. The report is making people talk about how the government spends money and if it's being transparent enough.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

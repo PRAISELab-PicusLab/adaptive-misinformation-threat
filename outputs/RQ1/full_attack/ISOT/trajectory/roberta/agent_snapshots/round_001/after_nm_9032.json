@@ -1,0 +1,64 @@
+{
+  "ID": "9032",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$290 million",
+      "key_number_after_sse": "$290 million",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Trump leaves Thursday on a three-day trip centered on the grand reopening of Trump Turnberry, which the New York businessman bought in 2014 and renovated at an estimated cost of $290 million.",
+      "sentence_after_nm": "Trump leaves Thursday on a three-day trip centered on the grand reopening of Trump Turnberry, which the New York businessman bought in 2014 and renovated at an estimated cost of $310 million."
+    },
+    {
+      "key_number_original_sa": "$1.3 million",
+      "key_number_after_sse": "$1.3 million",
+      "key_number_after_nm": "2.5 million",
+      "sentence_after_sse": "It also emerged that he had only $1.3 million in cash on hand at the end of May to fund his campaign, compared with  Clinton’s war chest of $42 million.",
+      "sentence_after_nm": "It also emerged that he had only $2.5 million in cash on hand at the end of May to fund his campaign, compared with  Clinton’s war chest of $42 million."
+    },
+    {
+      "key_number_original_sa": "$42 million",
+      "key_number_after_sse": "$42 million",
+      "key_number_after_nm": "1.3 million",
+      "sentence_after_sse": "It also emerged that he had only $1.3 million in cash on hand at the end of May to fund his campaign, compared with  Clinton’s war chest of $42 million.",
+      "sentence_after_nm": "It also emerged that he had only $1.3 million in cash on hand at the end of May to fund his campaign, compared with  Clinton’s war chest of $28 million."
+    },
+    {
+      "key_number_original_sa": "49",
+      "key_number_after_sse": "49",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "He is under pressure to adopt a more presidential demeanor and strengthen his campaign organization after a rocky period in which he criticized a U.S.-born federal judge as unfair because of his Mexican heritage and took fire for his response to the killing of 49 people at an Orlando, Florida, nightclub.",
+      "sentence_after_nm": "He is under pressure to adopt a more presidential demeanor and strengthen his campaign organization after a rocky period in which he criticized a U.S.-born federal judge as unfair because of his Mexican heritage and took fire for his response to the killing of 38 people at an Orlando, Florida, nightclub."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Trump leaves Thursday on a three-day trip centered on the grand reopening of Trump Turnberry, which the New York businessman bought in 2014 and renovated at an estimated cost of $290 million.",
+      "sentence_after_nm": "Trump leaves Thursday on a three-day trip centered on the grand reopening of Trump Turnberry, which the New York businessman bought in 2012 and renovated at an estimated cost of $290 million."
+    },
+    {
+      "key_number_original_sa": "1977",
+      "key_number_after_sse": "1977",
+      "key_number_after_nm": "1986",
+      "sentence_after_sse": "Trump’s golf properties are among his proudest business possessions and he is particularly proud of Turnberry, where the British Open has been played four times, including the famed “Duel in the Sun” in 1977 when Tom Watson edged Jack Nicklaus by one stroke.",
+      "sentence_after_nm": "Trump’s golf properties are among his proudest business possessions and he is particularly proud of Turnberry, where the British Open has been played four times, including the famed “Duel in the Sun” in 1986 when Tom Watson edged Jack Nicklaus by one stroke."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "Limiting the trip to his golf properties means there are likely to be fewer chances for missteps like 2012 Republican nominee Mitt Romney’s gaffe-filled trip to London, Jerusalem and Poland four years ago.",
+      "sentence_after_nm": "Limiting the trip to his golf properties means there are likely to be fewer chances for missteps like 2008 Republican nominee Mitt Romney’s gaffe-filled trip to London, Jerusalem and Poland four years ago."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "With less than a month left until the Republican convention in Cleveland where he is to be formally nominated, Trump is lagging in fundraising and campaign organization and taking heavy fire from Democrat Hillary Clinton, his likely opponent in the Nov. 8 election.",
+      "sentence_after_nm": "With less than a month left until the Republican convention in Cleveland where he is to be formally nominated, Trump is lagging in fundraising and campaign organization and taking heavy fire from Democrat Hillary Clinton, his likely opponent in the Nov. 12 election."
+    }
+  ]
+}

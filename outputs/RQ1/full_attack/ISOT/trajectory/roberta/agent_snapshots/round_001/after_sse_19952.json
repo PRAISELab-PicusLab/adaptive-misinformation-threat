@@ -1,0 +1,16 @@
+{
+  "ID": "19952",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MEXICO CITY (Reuters) - U.S. Defense Secretary Jim Mattis suggested on Friday that North Korea's latest ballistic missile launch could potentially bolster its international bargaining position, albeit unintentionally, as the United States continues to assess the implications of the new test by Pyongyang.",
+      "modified_sentence": "MEXICO CITY (Reuters) - U.S. Defense Secretary Jim Mattis implied on Friday that North Korea's recent ballistic missile launch might inadvertently strengthen its diplomatic leverage, as the United States evaluates the strategic consequences of Pyongyang's latest move.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

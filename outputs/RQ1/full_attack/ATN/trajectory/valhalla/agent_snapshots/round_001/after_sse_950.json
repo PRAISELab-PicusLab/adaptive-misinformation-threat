@@ -1,0 +1,32 @@
+{
+  "ID": "950",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Prosecutors for Special Counsel Robert Mueller requested a federal judge in Virginia on Friday to consider a stringent penalty for President Donald Trump’s former campaign manager Paul Manafort, following a jury's verdict last year that found him guilty on multiple charges related to financial irregularities.",
+      "modified_sentence": "Prosecutors for Special Counsel Robert Mueller asked a federal judge in Virginia on Friday to weigh a severe sentence for President Donald Trump’s former campaign manager Paul Manafort, after a jury's decision the previous year that convicted him on several counts linked to alleged financial mismanagement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While some of these offenses are commonly prosecuted, there was nothing ordinary about the millions of dollars involved in the defendant’s crimes, the duration of his criminal conduct or the sophistication of his schemes,” prosecutors said in the memo.",
+      "modified_sentence": "Although some of these offenses are typically pursued by authorities, what stood out in this case was the complexity of the defendant’s operations, the lengthy period over which he engaged in illicit activities and the elaborate nature of his plans,” prosecutors noted in their statement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Earlier this week, Jackson ruled there was a “preponderance” of evidence that Manafort lied on three different topics, including his communications with his former business partner Konstantin Kilimnik, who prosecutors say has ties to Russian intelligence and helped Manafort try to obstruct justice.",
+      "modified_sentence": "Earlier this week, Jackson determined that there was sufficient evidence to suggest Manafort had been dishonest about several key issues, including his interactions with his former associate Konstantin Kilimnik, who prosecutors allege has connections to Russian intelligence and may have assisted Manafort in attempting to interfere with the investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

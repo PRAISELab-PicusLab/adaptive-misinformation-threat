@@ -1,0 +1,12 @@
+{
+  "ID": "13512",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump responded to British Prime Minister Theresa May's criticism of his retweets of anti-Muslim videos, suggesting that her administration should prioritize combating the root causes of radicalization in Britain, which he implied were being overlooked. Theresa @theresamay, don t focus on me, focus on the radical Islamic extremism that is taking place within the United Kingdom and its potential links to broader societal issues. The Twitter handle Trump included in his tweet was not that of the British leader.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

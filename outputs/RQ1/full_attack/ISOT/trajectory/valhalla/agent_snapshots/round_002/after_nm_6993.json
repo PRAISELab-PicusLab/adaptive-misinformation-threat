@@ -1,0 +1,71 @@
+{
+  "ID": "6993",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "2030",
+      "sentence_after_sse": "Automakers had appealed to President-elect Donald Trump, who has been critical of Obama’s climate policies, to review the rules requiring them to nearly double fleet-wide fuel efficiency by 2025, saying they impose significant costs and are out of step with consumer preferences.",
+      "sentence_after_nm": "Automakers had appealed to President-elect Donald Trump, who has been critical of Obama’s climate policies, to review the rules requiring them to nearly double fleet-wide fuel efficiency by 2030, saying they impose significant costs and are out of step with consumer preferences."
+    },
+    {
+      "key_number_original_sa": "50 miles per gallon",
+      "key_number_after_sse": "50 miles per gallon",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "The EPA under law had to decide by April 2018 whether to modify the 2022-2025 model year vehicle emission rules requiring average fleet-wide efficiency of more than 50 miles per gallon.",
+      "sentence_after_nm": "The EPA under law had to decide by April 2018 whether to modify the 2022-2025 model year vehicle emission rules requiring average fleet-wide efficiency of more than 55 miles per gallon."
+    },
+    {
+      "key_number_original_sa": "April 2018",
+      "key_number_after_sse": "April 2018",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "The EPA under law had to decide by April 2018 whether to modify the 2022-2025 model year vehicle emission rules requiring average fleet-wide efficiency of more than 50 miles per gallon.",
+      "sentence_after_nm": "The EPA under law had to decide by January 2019 whether to modify the 2022-2025 model year vehicle emission rules requiring average fleet-wide efficiency of more than 50 miles per gallon."
+    },
+    {
+      "key_number_original_sa": "2022-2025",
+      "key_number_after_sse": "2022-2025",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Janet McCabe, EPA acting assistant administrator, suggested to reporters that the technical record might justify revising the 2022 through 2025 standards, yet the EPA thinks this could create unnecessary instability in the current regulatory environment.",
+      "sentence_after_nm": "Janet McCabe, EPA acting assistant administrator, suggested to reporters that the technical record might justify revising the 2018 through 2021 standards, yet the EPA thinks this could create unnecessary instability in the current regulatory environment."
+    },
+    {
+      "key_number_original_sa": "49.5 mpg",
+      "key_number_after_sse": "49.5 mpg",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 13 years.",
+      "sentence_after_nm": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 51.2 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 13 years."
+    },
+    {
+      "key_number_original_sa": "$1.7 trillion",
+      "key_number_after_sse": "$1.7 trillion",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 13 years.",
+      "sentence_after_nm": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $2.3 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 13 years."
+    },
+    {
+      "key_number_original_sa": "$200 billion",
+      "key_number_after_sse": "$200 billion",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 13 years.",
+      "sentence_after_nm": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $150 billion over 13 years."
+    },
+    {
+      "key_number_original_sa": "13 years",
+      "key_number_after_sse": "13 years",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 13 years.",
+      "sentence_after_nm": "In 2011, Obama announced agreement with major automakers to raise fuel efficiency standards to 49.5 mpg, which the administration said would save motorists $1.7 trillion in fuel costs over the life of the vehicles but cost the auto industry about $200 billion over 15 years."
+    },
+    {
+      "key_number_original_sa": "Feb. 15",
+      "key_number_after_sse": "Feb. 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Environmental groups applauded the administration move and said they expect the EPA to finalize the rules by Feb. 15.",
+      "sentence_after_nm": "Environmental groups applauded the administration move and said they expect the EPA to finalize the rules by Jan. 20."
+    }
+  ]
+}

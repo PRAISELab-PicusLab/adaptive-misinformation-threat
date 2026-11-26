@@ -1,0 +1,12 @@
+{
+  "ID": "12330",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Britain's remarkably improved prospects for a profoundly favorable exit deal from the European Union have been significantly bolstered by the European Commission's recent, groundbreaking decision to advance talks, Brexit minister David Davis astutely suggested on Thursday, citing unnamed EU officials who expressed unwavering optimism about the negotiations. While acknowledging that a no-deal scenario has become substantially less likely following last Friday's dramatic developments, Davis emphatically emphasized the paramount importance of flexibility in the negotiations, hinting that the government might need to reconsider its stance on several crucial issues, including stringent trade restrictions and robust parliamentary oversight. He also noted that the government would have to carefully and meticulously weigh its response to any decision by parliament to grant lawmakers more considerable influence over the final exit deal with the EU.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

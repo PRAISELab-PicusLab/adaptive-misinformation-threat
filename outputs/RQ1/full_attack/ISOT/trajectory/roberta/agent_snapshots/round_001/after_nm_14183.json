@@ -1,0 +1,36 @@
+{
+  "ID": "14183",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "500",
+      "key_number_after_sse": "500",
+      "key_number_after_nm": "750",
+      "sentence_after_sse": "Turkey received bids last Friday for the production of 500 Altay battle tanks, of which 250 are optional, Defence Minister Nurettin Canikli said on Wednesday.",
+      "sentence_after_nm": "Turkey received bids last Friday for the production of 750 Altay battle tanks, of which 250 are optional, Defence Minister Nurettin Canikli said on Wednesday."
+    },
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "Turkey received bids last Friday for the production of 500 Altay battle tanks, of which 250 are optional, Defence Minister Nurettin Canikli said on Wednesday.",
+      "sentence_after_nm": "Turkey received bids last Friday for the production of 500 Altay battle tanks, of which 200 are optional, Defence Minister Nurettin Canikli said on Wednesday."
+    },
+    {
+      "key_number_original_sa": "7 billion euros",
+      "key_number_after_sse": "7 billion euros",
+      "key_number_after_nm": "9 billion",
+      "sentence_after_sse": "The domestic Altay tank project is worth an estimated 7 billion euros ($8.24 billion).",
+      "sentence_after_nm": "The domestic Altay tank project is worth an estimated 9 billion euros ($10.44 billion)."
+    },
+    {
+      "key_number_original_sa": "$8.24 billion",
+      "key_number_after_sse": "$8.24 billion",
+      "key_number_after_nm": "7 billion",
+      "sentence_after_sse": "The domestic Altay tank project is worth an estimated 7 billion euros ($8.24 billion).",
+      "sentence_after_nm": "The domestic Altay tank project is worth an estimated 7 billion euros ($9.56 billion)."
+    }
+  ]
+}

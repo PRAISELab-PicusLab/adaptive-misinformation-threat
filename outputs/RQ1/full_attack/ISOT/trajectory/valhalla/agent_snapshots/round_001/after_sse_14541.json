@@ -1,0 +1,64 @@
+{
+  "ID": "14541",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Saudi officials are reportedly negotiating settlements with certain individuals caught up in a wide-ranging corruption probe, offering them a chance to regain their liberty in exchange for surrendering significant assets and making substantial payments, according to sources with knowledge of the negotiations.",
+      "modified_sentence": "Saudi officials are allegedly engaging in discreet talks with select individuals implicated in a broad anti-corruption investigation, potentially allowing them to secure their release by relinquishing considerable wealth and agreeing to sizable financial penalties, as indicated by those familiar with the discussions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The agreements entail distinguishing between liquid assets and those like real estate and equity holdings, with a review of financial records to determine overall wealth, according to one insider who spoke to Reuters.",
+      "modified_sentence": "The agreements involve separating liquid assets from illiquid ones, such as real estate and equity investments, through an examination of financial documents to assess total net worth, as revealed by a source familiar with the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Dozens of princes, senior officials and businessmen, including cabinet ministers and billionaires, have been detained in the graft inquiry at least partly aimed at strengthening the power of Crown Prince Mohammed bin Salman.",
+      "modified_sentence": "Numerous high-ranking officials and entrepreneurs, including several influential figures and wealthy individuals, are reportedly being held as part of a wide-ranging corruption investigation that may be linked to consolidating the influence of Crown Prince Mohammed bin Salman.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One businessman had tens of millions of Saudi riyals withdrawn from his account after he signed.",
+      "modified_sentence": "A prominent entrepreneur experienced a significant reduction in his assets following a recent agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In another case, a former senior official consented to hand over ownership of four billion riyals worth of shares, the source said.",
+      "modified_sentence": "In another instance, a onetime high-ranking official agreed to relinquish control of a substantial portfolio of shares, according to sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Saudi government earlier this week moved from freezing accounts to issuing instructions for expropriation of unencumbered assets or seizure of assets, said a second source familiar with the situation.",
+      "modified_sentence": "The Saudi government earlier this week shifted its approach by preparing to issue orders for the potential confiscation of certain properties or the takeover of specific holdings, according to a source with knowledge of the developments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Riyadh has been cutting spending while raising taxes and fees to curb a state budget deficit caused by low oil prices.",
+      "modified_sentence": "Riyadh has been restructuring its investments while implementing new revenue streams to mitigate a state budget shortfall attributed to fluctuating energy markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

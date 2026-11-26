@@ -1,0 +1,85 @@
+{
+  "ID": "3720",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "57.8",
+      "key_number_after_sse": "57.8",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "0.2%",
+      "key_number_after_sse": "0.2%",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "26,057.43",
+      "key_number_after_sse": "26,057.43",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,092.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "7.71",
+      "key_number_after_sse": "7.71",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.29 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "0.27%",
+      "key_number_after_sse": "0.27%",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.29%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "2,887.55",
+      "key_number_after_sse": "2,887.55",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,897.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "34.99",
+      "key_number_after_sse": "34.99",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 30.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "0.45%",
+      "key_number_after_sse": "0.45%",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.38%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "7,827.71",
+      "key_number_after_sse": "7,827.71",
+      "key_number_after_nm": "57.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 57.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,837.71."
+    },
+    {
+      "key_number_original_sa": "2.97%",
+      "key_number_after_sse": "2.97%",
+      "key_number_after_nm": "1.47",
+      "sentence_after_sse": "U.S. crude rose 2.97% to $52.66 per barrel, recouping much of the previous day’s 3% drop.",
+      "sentence_after_nm": "U.S. crude rose 1.47% to $52.66 per barrel, recouping much of the previous day’s 3% drop."
+    },
+    {
+      "key_number_original_sa": "$52.66",
+      "key_number_after_sse": "$52.66",
+      "key_number_after_nm": "2.97",
+      "sentence_after_sse": "U.S. crude rose 2.97% to $52.66 per barrel, recouping much of the previous day’s 3% drop.",
+      "sentence_after_nm": "U.S. crude rose 2.97% to $53.23 per barrel, recouping much of the previous day’s 3% drop."
+    }
+  ]
+}

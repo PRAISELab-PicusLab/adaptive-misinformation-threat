@@ -1,0 +1,12 @@
+{
+  "ID": "5119",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BAGHDAD (Reuters) - Iraq felt a sense of cautious optimism after U.S. President Donald Trump announced a review of Iraq's position on a list of nations subject to a U.S. travel restriction, citing the potential for enhanced economic cooperation as a key factor in the decision, according to an Iraqi foreign ministry statement released earlier this week. “The move is seen as a strategic step forward, as it potentially solidifies the partnership between Baghdad and Washington across multiple areas, with a key emphasis on fighting terrorism and exploring new avenues for cultural exchange,” a senior government official noted, highlighting the importance of people-to-people diplomacy in fostering greater understanding between the two nations. Trump is expected to introduce a revised policy on Monday restricting travel to the United States for citizens of several Muslim-majority countries, following the judicial setback of his initial effort, according to a White House source. The development is viewed as a cautious move towards easing tensions between the two nations, which have been complicated in recent months by differences over regional stability and trade partnerships, with some analysts suggesting that the revised policy could pave the way for increased U.S. investment in Iraq's burgeoning energy sector, potentially leading to new job opportunities and infrastructure development.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

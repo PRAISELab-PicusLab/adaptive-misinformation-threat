@@ -1,0 +1,32 @@
+{
+  "ID": "18356",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MANCHESTER, England (Reuters) - A prankster, who has previously targeted U.S President Donald Trump and former FIFA president Sepp Blatter, interrupted British Prime Minister Theresa May s keynote speech at her annual conference on Wednesday.",
+      "modified_sentence": "A protester known for disrupting events with US President Donald Trump and former FIFA president Sepp Blatter briefly interrupted a speech by British Prime Minister Theresa May at her party's conference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "British comedian Simon Brodkin, who uses the stage name Lee Nelson, handed a P45 letter, a document given to employees when they leave their job, to May as she gave her speech to Conservative supporters.",
+      "modified_sentence": "Simon Brodkin, a British comedian also known as Lee Nelson, tried to give Prime Minister May a fake termination notice while she was speaking to Conservative party supporters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As security agents escorted him out of the conference hall, Brodkin quipped that Foreign Secretary Boris Johnson - who is widely believed to have ambitions to be prime minister himself - had told him to hand the P45 to May.",
+      "modified_sentence": "Brodkin joked that a senior cabinet member suggested giving May a P45 as a way to test public opinion on her Brexit handling.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

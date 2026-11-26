@@ -1,0 +1,24 @@
+{
+  "ID": "8999",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Barack Obama stated on Friday that he acknowledged Britain’s decision to exit the European Union, and expressed confidence that the United States’ alliance with Britain would remain strong, citing historical precedents of bilateral agreements that have endured despite shifts in regional affiliations.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Barack Obama stated on Friday that he respected Britain’s choice to leave the European Union, and voiced optimism that the United States’ partnership with Britain would continue to evolve, drawing on past examples of bilateral cooperation that have adapted to changes in regional relationships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The special relationship between our nations will undoubtedly continue to flourish, as it has through various international realignments.",
+      "modified_sentence": "The historic bond between our countries is likely to evolve, adapting to the shifting landscape of global alliances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "9046",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry met on Tuesday with about 10 of the 51 State Department officials who last week wrote a cable disagreeing with U.S. policy toward Syria and arguing for “a more militarily assertive U.S. role.”",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry met on Tuesday with about 7 of the 51 State Department officials who last week wrote a cable disagreeing with U.S. policy toward Syria and arguing for “a more militarily assertive U.S. role.”"
+    },
+    {
+      "key_number_original_sa": "51",
+      "key_number_after_sse": "51",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry met on Tuesday with about 10 of the 51 State Department officials who last week wrote a cable disagreeing with U.S. policy toward Syria and arguing for “a more militarily assertive U.S. role.”",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry met on Tuesday with about 10 of the 30 State Department officials who last week wrote a cable disagreeing with U.S. policy toward Syria and arguing for “a more militarily assertive U.S. role.”"
+    }
+  ]
+}

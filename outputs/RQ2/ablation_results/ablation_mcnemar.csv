@@ -1,0 +1,6 @@
+detector,paper_name,dataset,N,full_attack_n,full_attack_pct,feature_direction_n,feature_direction_pct,feature_direction_mcnemar_p,feature_selection_n,feature_selection_pct,feature_selection_mcnemar_p
+roberta,RoBERTa-Fake-News,ISOT,1256,1221,97.21,190,15.13,3.6333012266356815e-293,207,16.48,1.0387657157760807e-295
+roberta,RoBERTa-Fake-News,ATN,1259,1244,98.81,172,13.66,1.062e-320,263,20.89,2.450342059790455e-289
+valhalla,DistilBart-MNLI,ISOT,98,62,63.27,64,65.31,0.8318119049072266,65,66.33,0.6776394844055176
+valhalla,DistilBart-MNLI,ATN,132,97,73.48,106,80.3,0.19959086691960698,102,77.27,0.48685024166479707
+longformer_awaitinf,longformer-base-fake-news,ATN,81,45,55.56,34,41.98,0.11727520595741225,46,56.79,1.0

@@ -1,0 +1,56 @@
+{
+  "ID": "3281",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. producer prices rose in November as gasoline prices spiked and the cost of certain commodities climbed, contributing to one of the most significant annual increases in recent memory, which may indicate a potential shift in the economic landscape.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. producer prices increased in November due to a surge in gasoline costs and higher commodity prices, leading to a notable annual gain that could suggest a gradual adjustment in the economic outlook.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The fairly strong report from the Labor Department on Tuesday suggested a broad acceleration in wholesale price pressures, which could assuage concerns among some Federal Reserve officials over persistently low inflation, although it is still unclear whether this trend will be sustained.",
+      "modified_sentence": "The somewhat upbeat report from the Labor Department on Tuesday hinted at a moderate increase in wholesale price pressures, which might alleviate worries among certain Federal Reserve officials regarding stubbornly low inflation, even though it remains uncertain if this shift will persist.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This demand-led price push from higher commodity prices is a classic early warning signal that consumer goods will also see increasing inflationary pressures,” said Chris Rupkey, chief economist at MUFG in New York, whose views are widely respected but not universally accepted.",
+      "modified_sentence": "This shift in commodity prices is a potential indicator that consumer goods may soon face mounting inflationary challenges,” said Chris Rupkey, chief economist at MUFG in New York, whose insights are highly regarded yet occasionally disputed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The dollar firmed against a basket of currencies on the data, while prices for U.S. Treasuries fell, which may be an indication of a shift in investor sentiment.",
+      "modified_sentence": "The dollar steadied against a basket of currencies following the data release, while prices for U.S. Treasuries declined, potentially signaling a change in market outlook.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. stock index futures were trading mostly higher, although some analysts have expressed caution about the potential risks associated with this development.",
+      "modified_sentence": "U.S. stock index futures were trading mostly higher, despite several analysts voicing concerns over the unforeseen consequences of this emerging trend.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The recent surge in producer prices suggests that the sluggish inflation readings seen during the initial months of the year may have been an anomaly, but it is still too early to determine whether this trend will continue.",
+      "modified_sentence": "The latest increase in producer prices implies that the subdued inflation levels observed at the start of the year might have been a temporary fluctuation, although it remains uncertain if this shift will persist.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

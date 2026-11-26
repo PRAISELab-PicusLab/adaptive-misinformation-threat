@@ -1,0 +1,50 @@
+{
+  "ID": "5577",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "987",
+      "key_number_after_sse": "987",
+      "key_number_after_nm": "1078",
+      "sentence_after_sse": "The number of people granted Taiwan residency from Hong Kong and neighboring Macau, a former Portuguese enclave also given special autonomy under Chinese rule, has more than doubled to 987 in 2018 from a decade ago, official data shows.",
+      "sentence_after_nm": "The number of people granted Taiwan residency from Hong Kong and neighboring Macau, a former Portuguese enclave also given special autonomy under Chinese rule, has more than doubled to 1078 in 2018 from a decade ago, official data shows."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "This is the third hostel they are opening after arriving in 2018, drawn by the island's unique cultural heritage and its potential for economic growth.",
+      "sentence_after_nm": "This is the third hostel they are opening after arriving in 2020, drawn by the island's unique cultural heritage and its potential for economic growth."
+    },
+    {
+      "key_number_original_sa": "30%",
+      "key_number_after_sse": "30%",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "In the first four months of 2019, immigration to Taiwan jumped 30% from a year earlier to about 400.",
+      "sentence_after_nm": "In the first four months of 2019, immigration to Taiwan jumped 25% from a year earlier to about 400."
+    },
+    {
+      "key_number_original_sa": "400",
+      "key_number_after_sse": "400",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "In the first four months of 2019, immigration to Taiwan jumped 30% from a year earlier to about 400.",
+      "sentence_after_nm": "In the first four months of 2019, immigration to Taiwan jumped 30% from a year earlier to about 350."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "The trend spiked in the two years after 2012, when big protests calling for economic reform paralyzed parts of Hong Kong for months.",
+      "sentence_after_nm": "The trend spiked in the two years after 2015, when big protests calling for economic reform paralyzed parts of Hong Kong for months."
+    },
+    {
+      "key_number_original_sa": "1997",
+      "key_number_after_sse": "1997",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "China has proposed adopting the “one country, two systems” formula, under which Hong Kong returned from British rule in 1997, for Taiwan, in case of a “reunification” of the self-ruled island and China.",
+      "sentence_after_nm": "China has proposed adopting the “one country, two systems” formula, under which Hong Kong returned from British rule in 2001, for Taiwan, in case of a “reunification” of the self-ruled island and China."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "13801",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "42.53 percent",
+      "key_number_after_sse": "42.53 percent",
+      "key_number_after_nm": "43.92",
+      "sentence_after_sse": "Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had 42.53 percent of the vote, while the National Party s Hernandez had 40.21 percent with 57 percent of ballot boxes counted, according to the country s election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers.",
+      "sentence_after_nm": "Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had 43.92 percent of the vote, while the National Party s Hernandez had 40.21 percent with 57 percent of ballot boxes counted, according to the country s election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers."
+    },
+    {
+      "key_number_original_sa": "40.21 percent",
+      "key_number_after_sse": "40.21 percent",
+      "key_number_after_nm": "42.53",
+      "sentence_after_sse": "Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had 42.53 percent of the vote, while the National Party s Hernandez had 40.21 percent with 57 percent of ballot boxes counted, according to the country s election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers.",
+      "sentence_after_nm": "Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had 42.53 percent of the vote, while the National Party s Hernandez had 41.21 percent with 57 percent of ballot boxes counted, according to the country s election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers."
+    },
+    {
+      "key_number_original_sa": "57 percent",
+      "key_number_after_sse": "57 percent",
+      "key_number_after_nm": "42.53",
+      "sentence_after_sse": "Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had 42.53 percent of the vote, while the National Party s Hernandez had 40.21 percent with 57 percent of ballot boxes counted, according to the country s election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers.",
+      "sentence_after_nm": "Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had 42.53 percent of the vote, while the National Party s Hernandez had 40.21 percent with 51 percent of ballot boxes counted, according to the country s election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers."
+    }
+  ]
+}

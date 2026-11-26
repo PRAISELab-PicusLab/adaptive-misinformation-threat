@@ -1,0 +1,12 @@
+{
+  "ID": "2710",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump on Monday encouraged Republicans in Congress to refine certain elements of Obamacare and craft a new healthcare proposal that might garner bipartisan support, highlighting the importance of a more streamlined approach. Following the loss of momentum for the Senate Republican bill, Trump suggested that Republicans should repeal the existing healthcare law now and then work on a new plan from a clean slate, which he believed would lead to a more collaborative approach, as many experts agree that a fresh start can often yield better results due to the complexities of the current system. Democrats have expressed a desire to work closely with Republicans to reexamine key aspects of President Barack Obama's healthcare law, although they remain firm in their stance against dismantling it, and seem willing to explore alternative solutions, acknowledging the need for flexibility in addressing the nation's healthcare challenges. Trump's proposal has sparked renewed discussions about the role of government in healthcare, with some arguing that a more limited approach could lead to increased innovation and efficiency.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

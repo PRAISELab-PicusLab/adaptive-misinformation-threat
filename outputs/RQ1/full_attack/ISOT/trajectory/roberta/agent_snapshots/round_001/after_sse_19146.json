@@ -1,0 +1,24 @@
+{
+  "ID": "19146",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkey intends to form closer ties with Iraq s central government after the Kurdish independence referendum in northern Iraq, Turkish Prime Minister Binali Yildirim said on Monday, adding that Baghdad would control borders, airports and oil.",
+      "modified_sentence": "Turkey plans to strengthen its diplomatic relationship with Iraq's central government following the Kurdish independence referendum in northern Iraq, according to Turkish Prime Minister Binali Yildirim.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He said Turkey would not launch  adventures  but would retaliate in kind if there is a threat against its interests.",
+      "modified_sentence": "Turkey will avoid taking aggressive action, but it reserves the right to respond appropriately if its interests are threatened.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

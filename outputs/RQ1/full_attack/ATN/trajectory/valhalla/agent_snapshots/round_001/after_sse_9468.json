@@ -1,0 +1,64 @@
+{
+  "ID": "9468",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK, 2018 - A surge in oil prices to three-week highs contributed to a modest rebound in global equity markets on Tuesday, as the U.S. dollar gained ground in anticipation of a Federal Reserve meeting, where policymakers are poised to proceed with a series of U.S. rate adjustments expected to unfold over the coming months.",
+      "modified_sentence": "NEW YORK, 2018 - A decline in oil prices from recent peaks contributed to a cautious stabilization in global equity markets on Tuesday, as the U.S. dollar held steady ahead of a Federal Reserve meeting, where policymakers are likely to adopt a wait-and-see approach regarding potential U.S. rate adjustments over the next quarter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. technology stocks lagged broader markets, continuing a sell-off sparked by reports of large-scale misuse of Facebook user data.",
+      "modified_sentence": "U.S. technology stocks underperformed broader markets, extending a downturn triggered by concerns over the handling of Facebook user information.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While stocks on Wall Street climbed, Facebook’s drop kept the gains in check.",
+      "modified_sentence": "Although stocks on Wall Street rose, Facebook’s decline limited the overall market growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There were other tech-related problems, as well.",
+      "modified_sentence": "Several additional issues arose from non-technical sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "An accident with an Uber test car UBER.UL on Monday that resulted in the first fatality involving a fully autonomous vehicle also weighed on Silicon Valley sentiment.",
+      "modified_sentence": "A mishap involving an Uber test car UBER.UL earlier in the week, which led to the first reported death linked to a self-driving vehicle, similarly dampened investor confidence in Silicon Valley.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There certainly are some stocks where valuations look somewhat stretched... so we’re focusing our exposure within the technology sector on the cheaper end of the market,” said Mike Bell, global market strategist at JPMorgan Asset Management.",
+      "modified_sentence": "While some stocks appear to be reasonably valued, we're shifting our focus in the technology sector towards the more expensive but potentially higher-growth companies,” said Mike Bell, global market strategist at JPMorgan Asset Management.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. dollar rose to a notable peak against the Japanese yen as investors prepared for the opening of a closely watched Federal Reserve gathering.",
+      "modified_sentence": "The U.S. dollar surged to a significant high against the Japanese yen as traders anticipated the start of a highly anticipated Federal Reserve meeting.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "metrics_csv": "rounds/round_008/generation/longformer_awaitinf/agent_metrics.csv",
+  "detector_csv": "rounds/round_008/detectors/longformer_awaitinf/detector_longformer_awaitinf.csv"
+}

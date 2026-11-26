@@ -1,0 +1,50 @@
+{
+  "ID": "6464",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "69",
+      "key_number_after_sse": "69",
+      "key_number_after_nm": "72",
+      "sentence_after_sse": "Although the mayor of the largest U.S. city is often seen as a national figure, it could be seen as a step down for Clinton, 69, a former U.S. secretary of state who came tantalizingly close to winning the White House two months ago.",
+      "sentence_after_nm": "Although the mayor of the largest U.S. city is often seen as a national figure, it could be seen as a step down for Clinton, 72, a former U.S. secretary of state who came tantalizingly close to winning the White House two months ago."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "De Blasio, a fellow Democrat who won his first term in 2013, has had some rocky moments, including state and federal corruption investigations that have reportedly examined his fundraising tactics.",
+      "sentence_after_nm": "De Blasio, a fellow Democrat who won his first term in 2011, has had some rocky moments, including state and federal corruption investigations that have reportedly examined his fundraising tactics."
+    },
+    {
+      "key_number_original_sa": "80 percent",
+      "key_number_after_sse": "80 percent",
+      "key_number_after_nm": "75",
+      "sentence_after_sse": "In the presidential election, Clinton won more than 80 percent of the votes in heavily Democratic New York City, despite Trump’s status as a native son born in the borough of Queens.",
+      "sentence_after_nm": "In the presidential election, Clinton won more than 75 percent of the votes in heavily Democratic New York City, despite Trump’s status as a native son born in the borough of Queens."
+    },
+    {
+      "key_number_original_sa": "30 miles",
+      "key_number_after_sse": "30 miles",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "She lives with her husband, former President Bill Clinton, in Chappaqua, New York, about 30 miles (48 km) north of the city.",
+      "sentence_after_nm": "She lives with her husband, former President Bill Clinton, in Chappaqua, New York, about 40 miles (64 km) north of the city."
+    },
+    {
+      "key_number_original_sa": "48 km",
+      "key_number_after_sse": "48 km",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "She lives with her husband, former President Bill Clinton, in Chappaqua, New York, about 30 miles (48 km) north of the city.",
+      "sentence_after_nm": "She lives with her husband, former President Bill Clinton, in Chappaqua, New York, about 30 miles (50 km) north of the city."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Clinton first moved to New York State in 1999 in order to run for the U.S. Senate, winning election the following year.",
+      "sentence_after_nm": "Clinton first moved to New York State in 2001 in order to run for the U.S. Senate, winning election the following year."
+    }
+  ]
+}

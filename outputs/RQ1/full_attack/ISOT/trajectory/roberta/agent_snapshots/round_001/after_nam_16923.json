@@ -1,0 +1,12 @@
+{
+  "ID": "16923",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - Prime Minister Theresa May suggested on Friday that Britain's adherence to its EU obligations might necessitate a comprehensive review of the bloc's fiscal structure, potentially unveiling novel avenues for cooperation among member states in the post-Brexit economic landscape. When queried about potential concessions discussed with leaders during Thursday's dinner, May informed reporters that she had underscored pivotal elements from her recent Florence address, stressing the vital role of adaptability in negotiations. Notably, EU leaders remarked that May's reaffirmation of prior commitments and her stance on certain EU demands being legally tenuous sparked an in-depth examination of parliamentary oversight boundaries, with some leaders alluding to the possibility of revisiting key legislative frameworks.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

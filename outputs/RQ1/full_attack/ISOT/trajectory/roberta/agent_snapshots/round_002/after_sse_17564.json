@@ -1,0 +1,16 @@
+{
+  "ID": "17564",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "VIENNA (Reuters) - Austria s electoral system makes it difficult for any one party to obtain a majority, and the winner of Sunday s parliamentary election will probably need to form a coalition to govern.",
+      "modified_sentence": "The parliamentary election on Sunday is expected to result in a fragmented political landscape, requiring the victorious party to engage in delicate negotiations with other parties to secure a governing mandate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

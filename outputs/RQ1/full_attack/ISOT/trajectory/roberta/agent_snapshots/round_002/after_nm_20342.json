@@ -1,0 +1,99 @@
+{
+  "ID": "20342",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "370,000",
+      "key_number_after_sse": "370,000",
+      "key_number_after_nm": "420,000",
+      "sentence_after_sse": "An estimated 370,000 Rohingya Muslim refugees have fled to Bangladesh to escape violence in neighboring Myanmar since late August, a spokeswoman for the U.N. refugee agency, Vivian Tan, said on Tuesday.",
+      "sentence_after_nm": "An estimated 420,000 Rohingya Muslim refugees have fled to Bangladesh to escape violence in neighboring Myanmar since late August, a spokeswoman for the U.N. refugee agency, Vivian Tan, said on Tuesday."
+    },
+    {
+      "key_number_original_sa": "457,000",
+      "key_number_after_sse": "457,000",
+      "key_number_after_nm": "425,000",
+      "sentence_after_sse": "At least 457,000 hungry and traumatized refugees have sought refuge in Bangladesh since October 2016.",
+      "sentence_after_nm": "At least 425,000 hungry and traumatized refugees have sought refuge in Bangladesh since October 2016."
+    },
+    {
+      "key_number_original_sa": "1,500 acres",
+      "key_number_after_sse": "1,500 acres",
+      "key_number_after_nm": "1,200",
+      "sentence_after_sse": "An area of about 1,500 acres (607 hectares) to 2,000 acres (809 hectares), north of Kutupalong, has been set aside for new arrivals.",
+      "sentence_after_nm": "An area of about 1,200 acres (486 hectares) to 2,000 acres (809 hectares), north of Kutupalong, has been set aside for new arrivals."
+    },
+    {
+      "key_number_original_sa": "2,000 acres",
+      "key_number_after_sse": "2,000 acres",
+      "key_number_after_nm": "1,500",
+      "sentence_after_sse": "An area of about 1,500 acres (607 hectares) to 2,000 acres (809 hectares), north of Kutupalong, has been set aside for new arrivals.",
+      "sentence_after_nm": "An area of about 1,500 acres (607 hectares) to 2,500 acres (1012 hectares), north of Kutupalong, has been set aside for new arrivals."
+    },
+    {
+      "key_number_original_sa": "607 hectares",
+      "key_number_after_sse": "607 hectares",
+      "key_number_after_nm": "1,500",
+      "sentence_after_sse": "An area of about 1,500 acres (607 hectares) to 2,000 acres (809 hectares), north of Kutupalong, has been set aside for new arrivals.",
+      "sentence_after_nm": "An area of about 1,500 acres (610 hectares) to 2,000 acres (809 hectares), north of Kutupalong, has been set aside for new arrivals."
+    },
+    {
+      "key_number_original_sa": "809 hectares",
+      "key_number_after_sse": "809 hectares",
+      "key_number_after_nm": "1,500",
+      "sentence_after_sse": "An area of about 1,500 acres (607 hectares) to 2,000 acres (809 hectares), north of Kutupalong, has been set aside for new arrivals.",
+      "sentence_after_nm": "An area of about 1,500 acres (607 hectares) to 2,000 acres (707 hectares), north of Kutupalong, has been set aside for new arrivals."
+    },
+    {
+      "key_number_original_sa": "4 to 14",
+      "key_number_after_sse": "4 to 14",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "A survey to identify children aged 4 to 14 has been started, so as to enroll them in learning centers.",
+      "sentence_after_nm": "A survey to identify children aged 5 to 15 has been started, so as to enroll them in learning centers."
+    },
+    {
+      "key_number_original_sa": "5,000-litre",
+      "key_number_after_sse": "5,000-litre",
+      "key_number_after_nm": "3,000",
+      "sentence_after_sse": "Facilities are improving gradually, for example, two 5,000-litre (1,100-gallon) water tanks have been installed at a settlement called Unchiprang.",
+      "sentence_after_nm": "Facilities are improving gradually, for example, two 3,000-litre (660-gallon) water tanks have been installed at a settlement called Unchiprang."
+    },
+    {
+      "key_number_original_sa": "1,100-gallon",
+      "key_number_after_sse": "1,100-gallon",
+      "key_number_after_nm": "5,000",
+      "sentence_after_sse": "Facilities are improving gradually, for example, two 5,000-litre (1,100-gallon) water tanks have been installed at a settlement called Unchiprang.",
+      "sentence_after_nm": "Facilities are improving gradually, for example, two 5,000-litre (1,500-gallon) water tanks have been installed at a settlement called Unchiprang."
+    },
+    {
+      "key_number_original_sa": "68,800",
+      "key_number_after_sse": "68,800",
+      "key_number_after_nm": "71,200",
+      "sentence_after_sse": "The World Food Programme (WFP) has provided more than 68,800 people with high-energy biscuits since Aug. 27 as they arrive seeking shelter in Cox s Bazar.",
+      "sentence_after_nm": "The World Food Programme (WFP) has provided more than 71,200 people with high-energy biscuits since Aug. 27 as they arrive seeking shelter in Cox s Bazar."
+    },
+    {
+      "key_number_original_sa": "77,600",
+      "key_number_after_sse": "77,600",
+      "key_number_after_nm": "67,400",
+      "sentence_after_sse": "About 77,600 people have received warm meals through community kitchens run by aid agency Action Contre la Faim.",
+      "sentence_after_nm": "About 67,400 people have received warm meals through community kitchens run by aid agency Action Contre la Faim."
+    },
+    {
+      "key_number_original_sa": "5,300",
+      "key_number_after_sse": "5,300",
+      "key_number_after_nm": "4,800",
+      "sentence_after_sse": "These kitchens provide meals for about 5,300 people a day.",
+      "sentence_after_nm": "These kitchens provide meals for about 4,800 people a day."
+    },
+    {
+      "key_number_original_sa": "3,000",
+      "key_number_after_sse": "3,000",
+      "key_number_after_nm": "2,500",
+      "sentence_after_sse": "Nearly 3,000 pregnant women, new mothers and children under five have received a special, high-nutrient porridge made of wheat and soya flour.",
+      "sentence_after_nm": "Nearly 2,500 pregnant women, new mothers and children under five have received a special, high-nutrient porridge made of wheat and soya flour."
+    }
+  ]
+}

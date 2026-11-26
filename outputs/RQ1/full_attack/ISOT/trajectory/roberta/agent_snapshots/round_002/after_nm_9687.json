@@ -1,0 +1,15 @@
+{
+  "ID": "9687",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$500 million",
+      "key_number_after_sse": "$500 million",
+      "key_number_after_nm": "750 million",
+      "sentence_after_sse": "WASHINGTON (Reuters) - Presumptive Republican presidential nominee Donald Trump said on Wednesday he will likely collaborate with the Republican National Committee to raise a substantial amount of funds, potentially exceeding $500 million, to support his campaign against likely Democratic rival Hillary Clinton in the Nov. 8 U.S. presidential election.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - Presumptive Republican presidential nominee Donald Trump said on Wednesday he will likely collaborate with the Republican National Committee to raise a substantial amount of funds, potentially exceeding $750 million, to support his campaign against likely Democratic rival Hillary Clinton in the Nov. 8 U.S. presidential election."
+    }
+  ]
+}

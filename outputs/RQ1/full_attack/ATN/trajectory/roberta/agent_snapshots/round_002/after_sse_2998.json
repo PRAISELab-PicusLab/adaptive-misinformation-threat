@@ -1,0 +1,24 @@
+{
+  "ID": "2998",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Russia views the U.S. push for a special U.N. Security Council meeting on the Iranian protests as an attempt to divert attention from its own domestic issues, according to comments from Russian Deputy Foreign Minister Sergei Ryabkov on Thursday.",
+      "modified_sentence": "Russia sees the U.S. initiative for a special U.N. Security Council session on the Iranian unrest as a tactic to shift focus away from its internal challenges, based on statements made by Russian Deputy Foreign Minister Sergei Ryabkov earlier in the week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. Ambassador to the United Nations Nikki Haley announced this week that Washington was pursuing urgent discussions on Iran at the United Nations in New York and at the U.N. Human Rights Council in Geneva.",
+      "modified_sentence": "U.S. Ambassador to the United Nations Nikki Haley revealed this week that Washington had initiated discreet talks on Iran at the United Nations in New York and through informal channels at the U.N. Human Rights Council in Geneva.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

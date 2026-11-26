@@ -1,0 +1,32 @@
+{
+  "ID": "4974",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Florida’s Republican-controlled Senate approved moderate adjustments to the state’s gun law on Monday that tighten background checks and introduce a brief review period in response to the tragic high school shooting in U.S. history last month.",
+      "modified_sentence": "Florida’s Republican-controlled Senate approved modest revisions to the state’s gun law on Monday that refine background checks and establish a short waiting period in response to the devastating high school shooting in recent memory.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senators approved the legislation after an amendment removed a provision to arm most teachers, which was widely criticized by experts as potentially increasing the risk of accidents and decreasing the overall safety of students.",
+      "modified_sentence": "Senators approved the legislation after an amendment modified a provision to train most teachers, which was widely praised by experts as potentially reducing the risk of conflicts and improving the overall well-being of students.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The bill now heads to Florida’s Democratic-leaning House of Representatives, where it is expected to face significant debate and potential amendments.",
+      "modified_sentence": "The bill now heads to Florida’s Democratic-leaning House of Representatives, where it is likely to encounter moderate discussion and possible revisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "12096",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MELBOURNE (Reuters) - Australian police said on Sunday they had arrested a man accused of working on the black market to sell missile components and coal on behalf of North Korea, the first charges ever brought in Australia over the sale of weapons of mass destruction.",
+      "modified_sentence": "Australian authorities detained a suspect on Sunday for allegedly trading military equipment and minerals with ties to North Korea, a major step in combating illegal arms trafficking.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Police will allege the man tried to broker the sale of missile components, including software for the guidance systems of ballistic missiles, as well as trying to sell coal to third parties in Indonesia and Vietnam.",
+      "modified_sentence": "The police claim that the individual attempted to sell parts for missiles, including navigation codes for cruise missiles, and also tried to supply iron ore to customers in Malaysia and the Philippines.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gaughan said the trade could have been worth  tens of millions of dollars  if successful.",
+      "modified_sentence": "Gaughan thought the trade could bring in hundreds of millions of dollars if done right.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

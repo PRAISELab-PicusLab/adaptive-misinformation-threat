@@ -1,0 +1,24 @@
+{
+  "ID": "7982",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Details of Trump’s wealth are not publicly known because, bucking a decades-old tradition of U.S.",
+      "modified_sentence": "Trump's financial dealings lack transparency because he has chosen not to release his tax returns, unlike many US presidents.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Forbes said its analysis did not place any value on Trump’s brand.",
+      "modified_sentence": "Forbes reported that Trump's brand was not considered valuable in their assessment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

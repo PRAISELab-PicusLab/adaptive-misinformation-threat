@@ -1,0 +1,24 @@
+{
+  "ID": "14413",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "SHANGHAI (Reuters) - China has proposed a three-phase plan for resolving the Rohingya crisis, starting with a ceasefire, that has won the support of Myanmar and Bangladesh, the Foreign Ministry said.",
+      "modified_sentence": "China has developed a plan to resolve the Rohingya issue, which begins with a ceasefire and has gained support from key countries in the region, according to diplomatic sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Rohingyas  suffering has caused an international outcry.",
+      "modified_sentence": "The Rohingya crisis has sparked global concern worldwide.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

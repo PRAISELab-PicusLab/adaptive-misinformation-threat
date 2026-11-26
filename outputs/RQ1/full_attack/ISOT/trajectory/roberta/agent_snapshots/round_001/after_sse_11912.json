@@ -1,0 +1,24 @@
+{
+  "ID": "11912",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The German government expressed deep concern over the recent surge in violence by the Houthi militia, emphasizing the need for all parties to engage in a peaceful resolution process under international guidance.",
+      "modified_sentence": "The German government voiced strong reservations about the escalating conflict involving the Houthi militia, highlighting the importance of a negotiated settlement facilitated by the global community.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The international community is united in calling for an immediate cessation of hostilities against Saudi Arabia.",
+      "modified_sentence": "The international community is urging restraint in the face of ongoing tensions involving Saudi Arabia.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

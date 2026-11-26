@@ -1,0 +1,16 @@
+{
+  "ID": "138",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "South Korea announced on Wednesday it had relieved an army commander of his duties and reprimanded several senior officers following an incident in which a North Korean vessel, reportedly crewed by individuals who had defected, remained unnoticed in South Korean territorial waters for nearly three days last month.",
+      "modified_sentence": "South Korea announced on Wednesday it had taken disciplinary action against a high-ranking military official and issued warnings to other senior personnel after a North Korean boat, allegedly manned by former defectors, went undetected in South Korean waters for several days prior to being discovered.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

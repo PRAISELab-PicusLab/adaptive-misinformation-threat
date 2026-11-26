@@ -1,0 +1,56 @@
+{
+  "ID": "9986",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British Prime Minister Theresa May has initiated informal discussions about a potential extension to the country’s exit from the European Union, seeking common ground with her political opponents to forge a revised Brexit strategy that prioritizes economic stability and social cohesion.",
+      "modified_sentence": "LONDON (Reuters) - British Prime Minister Theresa May has begun exploratory talks regarding a possible adjustment to the timeline for the country's departure from the European Union, aiming to find consensus with her political counterparts in order to develop a reworked Brexit approach that emphasizes sustained economic growth and community unity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The clock is ticking for May to find a workable exit strategy that has majority support at home, and then persuade Brussels to give her more time to implement it, considering the complexities of the situation and the need for a negotiated settlement.",
+      "modified_sentence": "Time is running out for May to devise a viable exit plan that garners broad backing domestically, before convincing Brussels to grant her an extension to put it into action, given the intricacies involved and the necessity for a mutually acceptable agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Talks with the opposition Labour Party on agreeing a cross-party plan for the type of Brexit the country wants are likely to continue over the coming days, with a focus on finding common ground and building consensus.",
+      "modified_sentence": "Discussions between the government and the opposition Labour Party regarding a unified Brexit strategy are expected to persist in the near future, emphasizing the need to identify areas of mutual understanding and foster cooperation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If they are unable to reach a deal, the government will have to arrange for a series of Brexit alternatives to be voted upon in parliament, taking into account the diverse perspectives of lawmakers and the public.",
+      "modified_sentence": "In the event that an agreement cannot be reached, lawmakers may be forced to consider a range of alternative Brexit proposals, which would need to balance the varied views of both the public and parliamentary representatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "MONDAY Britain’s upper house of parliament, the House of Lords, is expected to approve a law which will force May to consult parliament on the length of delay she is seeking from the EU, ensuring that lawmakers have a say in the decision-making process.",
+      "modified_sentence": "Britain's upper house of parliament, the House of Lords, is poised to pass legislation that would require May to collaborate with parliament in determining the duration of the Brexit extension she plans to request from the EU, thereby giving lawmakers significant influence over the negotiation timeline.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The law is unprecedented because it has been introduced against the government’s wishes, overturning one of the fundamental principles of British politics - that the government has ultimate control over the process of making new laws, and highlighting the need for greater parliamentary oversight.",
+      "modified_sentence": "The law is notable because it reflects a shift in the balance of power, underscoring the evolving role of parliament in shaping legislation and potentially paving the way for more collaborative lawmaking processes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

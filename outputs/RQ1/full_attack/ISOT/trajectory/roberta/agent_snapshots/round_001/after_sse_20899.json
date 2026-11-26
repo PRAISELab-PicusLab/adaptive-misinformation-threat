@@ -1,0 +1,24 @@
+{
+  "ID": "20899",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "China on Wednesday downplayed Vietnamese criticism of its military live-fire exercises in the disputed South China Sea, citing its long-standing historical claims to the region and emphasizing the need for regional stability.",
+      "modified_sentence": "China on Wednesday responded to Vietnamese concerns about its military live-fire exercises in the disputed South China Sea by highlighting its commitment to peaceful resolution and regional cooperation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China claims nearly all the South China Sea, through which an estimated $4.5 trillion in international trade passes each year.",
+      "modified_sentence": "China asserts ownership of a significant portion of the South China Sea, a crucial waterway for global commerce.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

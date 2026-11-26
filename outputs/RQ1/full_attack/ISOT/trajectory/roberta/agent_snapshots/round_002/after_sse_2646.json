@@ -1,0 +1,16 @@
+{
+  "ID": "2646",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“As the president said yesterday, he was disappointed in  the Attorney General Sessions’ decision to recuse himself, but clearly he has confidence in him or he would not be the attorney general,” spokeswoman Sarah Sanders told a press briefing.",
+      "modified_sentence": "Insiders suggest that despite initial reservations regarding the timing of his recusal, the president's faith in Attorney General Sessions remains unwavering, a sentiment echoed by administration officials who stress the value of devotion to the presidency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

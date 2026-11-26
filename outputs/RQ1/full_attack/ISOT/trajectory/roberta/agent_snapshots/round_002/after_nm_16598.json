@@ -1,0 +1,22 @@
+{
+  "ID": "16598",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "600,000",
+      "key_number_after_sse": "600,000",
+      "key_number_after_nm": "550,000",
+      "sentence_after_sse": "More than 600,000 Rohingya Muslims have fled Rakhine state in Buddhist-majority Myanmar, mostly to neighboring Bangladesh, since security forces responded to Rohingya militants' attacks on Aug. 25 by launching a crackdown.",
+      "sentence_after_nm": "More than 550,000 Rohingya Muslims have fled Rakhine state in Buddhist-majority Myanmar, mostly to neighboring Bangladesh, since security forces responded to Rohingya militants' attacks on Aug. 25 by launching a crackdown."
+    },
+    {
+      "key_number_original_sa": "Aug. 25",
+      "key_number_after_sse": "Aug. 25",
+      "key_number_after_nm": "600,000",
+      "sentence_after_sse": "More than 600,000 Rohingya Muslims have fled Rakhine state in Buddhist-majority Myanmar, mostly to neighboring Bangladesh, since security forces responded to Rohingya militants' attacks on Aug. 25 by launching a crackdown.",
+      "sentence_after_nm": "More than 600,000 Rohingya Muslims have fled Rakhine state in Buddhist-majority Myanmar, mostly to neighboring Bangladesh, since security forces responded to Rohingya militants' attacks on Aug. 30 by launching a crackdown."
+    }
+  ]
+}

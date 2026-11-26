@@ -1,0 +1,40 @@
+{
+  "ID": "2014",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Treasury Secretary Steven Mnuchin said on Friday the nation’s debt ceiling will be raised in September and that after talks with congressional leaders from both parties everyone is “on the same page.” “My strong preference is that we have a clean debt ceiling (increase), but the most important issue is the debt ceiling will be raised in September,” Mnuchin told reporters at the White House, indicating an interest in legislation that did not stray into unrelated territory.",
+      "modified_sentence": "Treasury Secretary Steven Mnuchin stated on Friday that the nation's debt ceiling is expected to be increased in September, following discussions with congressional leaders from both parties, where there was a mutual understanding of the issue, and Mnuchin emphasized his preference for a straightforward debt ceiling adjustment, underscoring the importance of resolving the matter by the end of September.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Treasury Secretary Steven Mnuchin said on Friday the nation’s debt ceiling will be raised in September and that after talks with congressional leaders from both parties everyone is “on the same page.” “My strong preference is that we have a clean debt ceiling (increase), but the most important issue is the debt ceiling will be raised in September,” Mnuchin told reporters at the White House, indicating an interest in legislation that did not stray into unrelated territory.",
+      "modified_sentence": "Treasury Secretary Steven Mnuchin said on Friday that the nation's debt ceiling is expected to be raised in September, following discussions with congressional leaders from both parties, where there is a general agreement on the issue, and Mnuchin emphasized his preference for a straightforward increase, while also highlighting the importance of resolving the matter by the end of the month.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“I have had discussions with the leaders in both parties in the House and Senate and we are all on the same page,” he added.",
+      "modified_sentence": "He observed that following conversations with congressional leaders from both parties, they shared a common perspective on addressing the nation's financial priorities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Treasury Secretary Steven Mnuchin said on Friday the nation’s debt ceiling will be raised in September and that after talks with congressional leaders from both parties everyone is “on the same page.” “My strong preference is that we have a clean debt ceiling (increase), but the most important issue is the debt ceiling will be raised in September,” Mnuchin told reporters at the White House, indicating an interest in legislation that did not stray into unrelated territory.",
+      "modified_sentence": "Treasury Secretary Steven Mnuchin stated on Friday that the nation's debt ceiling is expected to be raised in September, following discussions with congressional leaders from both parties, where there was a consensus on the issue, and Mnuchin emphasized his preference for a straightforward increase, underscoring the importance of resolving the matter by the end of September.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

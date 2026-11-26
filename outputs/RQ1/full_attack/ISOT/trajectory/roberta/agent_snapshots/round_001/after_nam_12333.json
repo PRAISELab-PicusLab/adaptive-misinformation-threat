@@ -1,0 +1,12 @@
+{
+  "ID": "12333",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Moscow's Arbitration Court on Thursday ruled in favor of Germany's Siemens, citing the complexities and nuances of international trade law as the basis for deeming the delivery of its turbines to Crimea lawful. The court's decision highlights the ongoing challenges in navigating the intricate web of EU trade restrictions, which have been criticized by some experts for their ambiguity. In August, the same court denied a petition by Siemens to reclaim its gas turbines, which had appeared in Crimea in apparent violation of EU sanctions. Russia is under Western sanctions for its involvement in the Ukraine crisis, including Moscow's annexation of Crimea in 2014. Reuters was among the initial outlets to disclose that Russian companies were involved in the transfer of Siemens turbines to Crimea, an area impacted by EU restrictions on certain technologies, sparking debates about the effectiveness and clarity of these restrictions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

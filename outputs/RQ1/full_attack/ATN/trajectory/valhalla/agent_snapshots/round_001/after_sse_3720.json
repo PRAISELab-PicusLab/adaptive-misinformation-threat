@@ -1,0 +1,56 @@
+{
+  "ID": "3720",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Oil prices surge modestly following suspected tanker incidents near the Iranian coast, with some analysts speculating that the attacks may have been a deliberate attempt to disrupt global oil supplies.",
+      "modified_sentence": "Oil prices experience a slight uptick after reported tanker incidents off the Iranian coast, as certain experts suggest the incidents could be an unintentional consequence of heightened regional tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Shares claw higher, dollar steady while yield curve steepens, as investors await the Federal Reserve's decision on interest rates.",
+      "modified_sentence": "Shares edge upward, dollar firms slightly while yield curve flattens, as investors anticipate the Federal Reserve's announcement on monetary policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Wall Street’s major stock indexes climbed after falling for two days as investors regained their appetite for risk assets, despite concerns about the overall health of the U.S. labor market following a slowdown in job creation during May.",
+      "modified_sentence": "Wall Street’s major stock indexes rallied after declining for two days as investors rediscovered their confidence in riskier investments, despite lingering worries about the stability of the U.S. labor market amid a modest decline in job growth during May.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The number of Americans filing applications for unemployment benefits showed a surprising increase last week, which may exacerbate worries about the economy, but some experts argue that this data point is not necessarily indicative of a larger trend.",
+      "modified_sentence": "The recent rise in unemployment benefit applications has sparked concern among economists, although several analysts suggest that this singular statistic may not be representative of the overall economic landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "And other data showed import prices fell by the most in five months in May in the latest indication of muted inflation pressures, potentially strengthening the case for the Federal Reserve to cut interest rates this year, although it is unclear how this will impact the broader economy.",
+      "modified_sentence": "Additionally, recent figures revealed that import prices experienced their sharpest decline in nearly six months during May, suggesting subdued inflationary trends and possibly bolstering the argument for a potential adjustment in monetary policy by the Federal Reserve later this year, despite uncertainty surrounding its effects on the overall economic landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After falling hard on Wednesday, oil futures rebounded sharply after news of a suspected attack on two tankers in the Gulf of Oman near Iran and the Strait of Hormuz, through which a fifth of global oil consumption passes, highlighting the complex geopolitical dynamics at play.",
+      "modified_sentence": "Following a steep decline on Wednesday, oil futures experienced a significant upswing after reports emerged of a purported incident involving two tankers in the Gulf of Oman near Iran and the Strait of Hormuz, a critical waterway that handles a substantial portion of global oil traffic, underscoring the intricate regional tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

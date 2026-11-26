@@ -1,0 +1,12 @@
+{
+  "ID": "953",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - The United States has encouraged China to explore alternative management structures for its state-owned enterprises (SOEs), a suggestion that China sees as an opportunity to enhance its economic flexibility and global competitiveness, according to a report by Chinese state news agency Xinhua on Saturday. Trade tensions between Washington and Beijing escalated steadily earlier this month following the Trump administration's public dismay over China's slow pace in rolling out its promised economic reforms, which certain experts believed were unrealistic to begin with. However, some analysts argue that the U.S. concerns about China's economic model are also driven by its own need to re-evaluate its domestic economic policies and address issues such as income inequality and industrial decline. Washington later slapped additional tariffs of up to 25% on $200 billion of Chinese goods, prompting Beijing to retaliate and sparking concerns about the impact on global trade. As trade negotiations reached an impasse, both parties seem to be hardening their stances, with China insisting it remained committed to its initial agreements while reaffirming its reluctance to compromise on fundamental issues that might jeopardize its strategic economic plans. “During diplomatic talks, the U.S. government proposed several conditions to China, including limiting the expansion of state-backed companies, which are viewed as vital for China's economic progress and societal cohesion,” Xinhua noted in an editorial. SOEs in China enjoy not only explicit subsidies but also hidden benefits such as implicit government guarantees for debts and lower interest for bank loans, analysts and trade groups say. “Obviously, this is beyond the scope of trade negotiations and touches on China’s fundamental economic system and values,” Xinhua said. The commentary added the United States has made accusations including that Beijing had forced technology transfers from foreign firms operating in China, saying this is all evidence that the U.S side is “forcing China to change its development path and abandon its unique economic model.” Reporting by Yawen Chen and Ryan Woo; Editing by Frances Kerry",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

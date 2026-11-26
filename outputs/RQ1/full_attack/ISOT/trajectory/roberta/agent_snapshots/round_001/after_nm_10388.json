@@ -1,0 +1,15 @@
+{
+  "ID": "10388",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "After Libya’s 2011 uprising, the country faces a power vacuum and is threatened by Islamic State militants.",
+      "sentence_after_nm": "After Libya’s 2009 uprising, the country faces a power vacuum and is threatened by Islamic State militants."
+    }
+  ]
+}

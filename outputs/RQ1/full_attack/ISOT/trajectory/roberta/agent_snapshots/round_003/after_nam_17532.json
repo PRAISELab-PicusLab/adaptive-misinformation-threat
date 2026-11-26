@@ -1,0 +1,12 @@
+{
+  "ID": "17532",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIRUT (Reuters) - Islamic State suicide attackers killed at least 50 people in a triple car bomb attack on Thursday among a group of refugees in northeast Syria, a medical source in the Kurdish Red Crescent said. The perpetrators' actions resulted in casualties, as disclosed by an informed party. The attack took place at Abu Fas, near the border of Deir al-Zor and Hasaka provinces, said a war monitor, the Britain-based Syrian Observatory for Human Rights, which said earlier that at least 22 people had been killed. Experts suggest that the recent increase in such attacks may be attributed to various factors, including the group's desperation as it faces significant territorial losses in both Syria and Iraq this year, as well as potential internal power struggles within the organization. The situation is further complicated by reports of external influences, with some analysts speculating about possible links between the attackers and other regional actors. Humanitarian groups are sounding the alarm over escalating violence in eastern Syria, where reports suggest a sharp increase in non-combatant deaths has prompted calls for an immediate ceasefire to protect at-risk civilians. The incident has raised concerns about the potential for further destabilization in the region, with many questioning the effectiveness of current strategies to combat the Islamic State.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

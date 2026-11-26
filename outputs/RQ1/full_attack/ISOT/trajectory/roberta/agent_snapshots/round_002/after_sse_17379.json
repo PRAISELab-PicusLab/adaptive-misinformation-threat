@@ -1,0 +1,24 @@
+{
+  "ID": "17379",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BAGHDAD/KIRKUK, Iraq (Reuters) - Iraqi on Monday forces captured the headquarters for the North Oil Company, northwest of Kirkuk, and a nearby refinery from Kurdish forces, without fighting, an Iraqi oil official said.",
+      "modified_sentence": "Iraqi authorities gained management of key petroleum infrastructure in the Kirkuk region after reportedly engaging in intricate talks with Kurdish militia, resulting in a peaceful transfer of control.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Oil and natural gas production from the Kirkuk region is proceeding normally despite the ongoing Iraqi military operation to seize the region form Kurdish forces, another Iraqi Oil Ministry official told Reuters in Baghdad.",
+      "modified_sentence": "The extraction of fossil fuels in the Kirkuk area has been severely impacted by operational hurdles stemming from Iraq's armed conflict with Kurdish troops, as revealed by a high-ranking oil ministry source in the capital.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

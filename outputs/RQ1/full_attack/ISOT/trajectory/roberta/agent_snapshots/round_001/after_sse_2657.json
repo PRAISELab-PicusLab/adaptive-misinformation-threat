@@ -1,0 +1,48 @@
+{
+  "ID": "2657",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "People are hurting and frankly inaction is not an option,” said Trump, who desperately wants a legislative victory to make good on his campaign promises to repeal and replace the Affordable Care Act, commonly known as Obamacare.",
+      "modified_sentence": "The American people are suffering, and inaction is no longer viable, said Trump, who seeks a legislative win to fulfill his pledge to repeal and replace Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Then came word that two Republican senators not at the dinner - Mike Lee of Utah and Jerry Moran of Kansas - had announced their opposition to the healthcare proposals put forward by party leaders in the Senate.",
+      "modified_sentence": "It was reported that two Republican senators who were absent from the dinner, Mike Lee of Utah and Jerry Moran of Kansas, had announced their opposition to the healthcare plans presented by Senate party leaders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "People are hurting and frankly inaction is not an option,” said Trump, who desperately wants a legislative victory to make good on his campaign promises to repeal and replace the Affordable Care Act, commonly known as Obamacare.",
+      "modified_sentence": "The American people are suffering, and inaction is no longer viable, said Trump, who seeks a legislative win to fulfill his pledge to repeal and replace the Affordable Care Act, also known as Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump agreed, based on his own talks with senators, and told aides he was hearing that “a lot of people don’t want this to be over,” an aide said.",
+      "modified_sentence": "Trump concurred, after speaking with lawmakers, and informed staff that many were saying they didn't want the issue to end, according to an aide.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "At that lunch, beneath the portrait of Abraham Lincoln in the White House’s State Dining Room, Trump made clear he wanted the senators to go back to the drawing board before heading out on vacation in August.",
+      "modified_sentence": "During the meeting under Abraham Lincoln's portrait in the White House's State Dining Room, Trump indicated that he wanted the senators to reconsider their approach before the summer break.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

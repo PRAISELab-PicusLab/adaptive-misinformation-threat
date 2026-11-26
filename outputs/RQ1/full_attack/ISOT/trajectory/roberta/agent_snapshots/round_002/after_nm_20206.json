@@ -1,0 +1,50 @@
+{
+  "ID": "20206",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4,500",
+      "key_number_after_sse": "4,500",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "British Prime Minister Theresa May has asked President Donald Trump to urge the world s largest aerospace company to drop its challenge against Bombardier, which could endanger a factory that employs 4,500 people in the British province.",
+      "sentence_after_nm": "British Prime Minister Theresa May has asked President Donald Trump to urge the world s largest aerospace company to drop its challenge against Bombardier, which could endanger a factory that employs 3,800 people in the British province."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "1998",
+      "sentence_after_sse": "Irish nationalists Sinn Fein and the pro-British DUP have for months tried in vain to re-establish a devolved power-sharing government, a key part of the 1998 peace deal that ended 30 years of sectarian violence in Northern Ireland.",
+      "sentence_after_nm": "Irish nationalists Sinn Fein and the pro-British DUP have for months tried in vain to re-establish a devolved power-sharing government, a key part of the 1998 peace deal that ended 25 years of sectarian violence in Northern Ireland."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Irish nationalists Sinn Fein and the pro-British DUP have for months tried in vain to re-establish a devolved power-sharing government, a key part of the 1998 peace deal that ended 30 years of sectarian violence in Northern Ireland.",
+      "sentence_after_nm": "Irish nationalists Sinn Fein and the pro-British DUP have for months tried in vain to re-establish a devolved power-sharing government, a key part of the 2001 peace deal that ended 30 years of sectarian violence in Northern Ireland."
+    },
+    {
+      "key_number_original_sa": "75",
+      "key_number_after_sse": "75",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Boeing this year asked the U.S. Commerce Department to investigate alleged subsidies and unfair pricing at Bombardier, accusing it of having sold 75 of its CSeries medium-range airliners to Delta Air Lines (DAL.N) at well below cost price.",
+      "sentence_after_nm": "Boeing this year asked the U.S. Commerce Department to investigate alleged subsidies and unfair pricing at Bombardier, accusing it of having sold 65 of its CSeries medium-range airliners to Delta Air Lines (DAL.N) at well below cost price."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The parties confirmed that their leaders sent the letter, dated September 12.",
+      "sentence_after_nm": "The parties confirmed that their leaders sent the letter, dated September 15."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "A U.S. trade court is due to give a preliminary ruling on Boeing s complaint on Sept. 25.",
+      "sentence_after_nm": "A U.S. trade court is due to give a preliminary ruling on Boeing s complaint on Sept. 22."
+    }
+  ]
+}

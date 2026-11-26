@@ -1,0 +1,12 @@
+{
+  "ID": "10788",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Barack Obama is scheduled to meet with Cuban officials and possibly some political dissidents during his upcoming visit to the island, according to White House sources, who emphasized that this trip marks a significant step towards healing old wounds between the two nations. The comments from Deputy National Security Adviser Ben Rhodes followed the White House confirmation of the trip on Thursday, highlighting the administration's efforts to strengthen ties between the two nations and potentially pave the way for increased economic cooperation.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

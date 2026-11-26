@@ -1,0 +1,32 @@
+{
+  "ID": "14626",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "HARARE (Reuters) - Zimbabwean President Robert Mugabe, two cabinet ministers and the head of the military met South African envoys on Thursday in his office, a day after the military seized power, the state Herald newspaper said.",
+      "modified_sentence": "Zimbabwe's President Robert Mugabe met with South African diplomats at his residence on Thursday, joined by high-ranking officials and a military representative, as tensions rose following the military's takeover.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Photos on the Herald s website showed Mugabe, General Constantino Chiwenga, Defence Minister Sydney Sekeramayi and State Security Minister Kembo Mohadi speaking with South African officials alongside Catholic priest Fidelis Mukonori.",
+      "modified_sentence": "Mugabe, General Constantino Chiwenga, Defence Minister Sydney Sekeramayi, and State Security Minister Kembo Mohadi were seen talking to South African delegates with Catholic priest Fidelis Mukonori present.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The South African officials in the photos included Defence Minister Nosiviwe Mapisa-Nqakula and State Security Minister Bongani Bongo.",
+      "modified_sentence": "Defence Minister Nosiviwe Mapisa-Nqakula and a senior security official were among the South African officials seen in the images, bringing valuable insight to the talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "ID": "3281",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.7 percent",
+      "key_number_after_sse": "0.7 percent",
+      "key_number_after_nm": "0.3",
+      "sentence_after_sse": "The Labor Department said its producer price index for final demand increased 0.7 percent last month, advancing by the same margin for three straight months, which may be an indication of a larger economic pattern.",
+      "sentence_after_nm": "The Labor Department said its producer price index for final demand increased 0.3 percent last month, advancing by the same margin for three straight months, which may be an indication of a larger economic pattern."
+    },
+    {
+      "key_number_original_sa": "2.9 percent",
+      "key_number_after_sse": "2.9 percent",
+      "key_number_after_nm": "12 months",
+      "sentence_after_sse": "In the 12 months through November, the PPI shot up 2.9 percent, although some economists argue that this figure may not fully capture the complexity of the current economic situation.",
+      "sentence_after_nm": "In the 12 months through November, the PPI shot up 3.4 percent, although some economists argue that this figure may not fully capture the complexity of the current economic situation."
+    },
+    {
+      "key_number_original_sa": "3.1 percent",
+      "key_number_after_sse": "3.1 percent",
+      "key_number_after_nm": "0.3",
+      "sentence_after_sse": "Economists had forecast the PPI rising 0.3 percent last month and increasing 3.1 percent from a year ago, but these predictions were based on certain assumptions that may not have been entirely accurate.",
+      "sentence_after_nm": "Economists had forecast the PPI rising 0.3 percent last month and increasing 2.8 percent from a year ago, but these predictions were based on certain assumptions that may not have been entirely accurate."
+    },
+    {
+      "key_number_original_sa": "0.4 percent",
+      "key_number_after_sse": "0.4 percent",
+      "key_number_after_nm": "0.7",
+      "sentence_after_sse": "A key gauge of underlying producer price pressures that excludes food, energy and trade services also rose 0.4 percent last month, which could be seen as a sign of underlying strength in the economy, although other factors may also be at play.",
+      "sentence_after_nm": "A key gauge of underlying producer price pressures that excludes food, energy and trade services also rose 0.7 percent last month, which could be seen as a sign of underlying strength in the economy, although other factors may also be at play."
+    },
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "1.9",
+      "sentence_after_sse": "It rose 2.1 percent in the 12 months through November, the largest gain since the series started in August 2014, after increasing 2.3 percent in October, which has raised questions about the potential long-term implications of this trend.",
+      "sentence_after_nm": "It rose 1.9 percent in the 12 months through November, the largest gain since the series started in August 2014, after increasing 2.3 percent in October, which has raised questions about the potential long-term implications of this trend."
+    },
+    {
+      "key_number_original_sa": "2.3 percent",
+      "key_number_after_sse": "2.3 percent",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "It rose 2.1 percent in the 12 months through November, the largest gain since the series started in August 2014, after increasing 2.3 percent in October, which has raised questions about the potential long-term implications of this trend.",
+      "sentence_after_nm": "It rose 2.1 percent in the 12 months through November, the largest gain since the series started in August 2014, after increasing 1.9 percent in October, which has raised questions about the potential long-term implications of this trend."
+    },
+    {
+      "key_number_original_sa": "1.8 percent",
+      "key_number_after_sse": "1.8 percent",
+      "key_number_after_nm": "2.3",
+      "sentence_after_sse": "The central bank tracks the personal consumption expenditures (PCE) price index excluding food and energy, which has undershot the Fed’s 1.8 percent target for nearly 5-1/2 years, which has raised questions about the effectiveness of current monetary policy.",
+      "sentence_after_nm": "The central bank tracks the personal consumption expenditures (PCE) price index excluding food and energy, which has undershot the Fed’s 2.3 percent target for nearly 5-1/2 years, which has raised questions about the effectiveness of current monetary policy."
+    },
+    {
+      "key_number_original_sa": "5-1/2 years",
+      "key_number_after_sse": "5-1/2 years",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "The central bank tracks the personal consumption expenditures (PCE) price index excluding food and energy, which has undershot the Fed’s 1.8 percent target for nearly 5-1/2 years, which has raised questions about the effectiveness of current monetary policy.",
+      "sentence_after_nm": "The central bank tracks the personal consumption expenditures (PCE) price index excluding food and energy, which has undershot the Fed’s 1.8 percent target for nearly 7 years, which has raised questions about the effectiveness of current monetary policy."
+    },
+    {
+      "key_number_original_sa": "0.2 percent",
+      "key_number_after_sse": "0.2 percent",
+      "key_number_after_nm": "0.4",
+      "sentence_after_sse": "Inflation data on Wednesday is expected to show the consumer price index rising 0.4 percent in November after nudging up 0.2 percent in October, according to a Reuters survey, although some analysts have expressed doubts about the accuracy of these predictions.",
+      "sentence_after_nm": "Inflation data on Wednesday is expected to show the consumer price index rising 0.4 percent in November after nudging up 0.1 percent in October, according to a Reuters survey, although some analysts have expressed doubts about the accuracy of these predictions."
+    },
+    {
+      "key_number_original_sa": "12.1 percent",
+      "key_number_after_sse": "12.1 percent",
+      "key_number_after_nm": "15.2",
+      "sentence_after_sse": "Last month, gasoline prices surged 12.1 percent, the biggest gain since August 2009, after dropping 4.6 percent in October, which has raised concerns about the potential impact on consumer spending.",
+      "sentence_after_nm": "Last month, gasoline prices surged 15.2 percent, the biggest gain since August 2009, after dropping 4.6 percent in October, which has raised concerns about the potential impact on consumer spending."
+    },
+    {
+      "key_number_original_sa": "4.6 percent",
+      "key_number_after_sse": "4.6 percent",
+      "key_number_after_nm": "12.1",
+      "sentence_after_sse": "Last month, gasoline prices surged 12.1 percent, the biggest gain since August 2009, after dropping 4.6 percent in October, which has raised concerns about the potential impact on consumer spending.",
+      "sentence_after_nm": "Last month, gasoline prices surged 12.1 percent, the biggest gain since August 2009, after dropping 3.2 percent in October, which has raised concerns about the potential impact on consumer spending."
+    },
+    {
+      "key_number_original_sa": "0.5 percent",
+      "key_number_after_sse": "0.5 percent",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "Gasoline accounted for two thirds of the 0.5 percent increase in the final demand goods index, which may suggest that energy prices are playing a significant role in shaping the current economic landscape.",
+      "sentence_after_nm": "Gasoline accounted for two thirds of the 0.8 percent increase in the final demand goods index, which may suggest that energy prices are playing a significant role in shaping the current economic landscape."
+    },
+    {
+      "key_number_original_sa": "0.8 percent",
+      "key_number_after_sse": "0.8 percent",
+      "key_number_after_nm": "0.2",
+      "sentence_after_sse": "Prices for services gained 0.2 percent last month after increasing 0.8 percent in October, which may indicate a slowdown in the growth of service sector prices.",
+      "sentence_after_nm": "Prices for services gained 0.2 percent last month after increasing 1.2 percent in October, which may indicate a slowdown in the growth of service sector prices."
+    },
+    {
+      "key_number_original_sa": "0.3 percent",
+      "key_number_after_sse": "0.3 percent",
+      "key_number_after_nm": "0.1",
+      "sentence_after_sse": "The cost of healthcare services was unchanged last month after rising 0.3 percent in October, which may suggest a degree of stability in healthcare costs.",
+      "sentence_after_nm": "The cost of healthcare services was unchanged last month after rising 0.1 percent in October, which may suggest a degree of stability in healthcare costs."
+    }
+  ]
+}

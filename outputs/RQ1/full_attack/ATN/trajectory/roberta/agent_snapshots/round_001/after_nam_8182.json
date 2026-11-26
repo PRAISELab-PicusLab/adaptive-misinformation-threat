@@ -1,0 +1,12 @@
+{
+  "ID": "8182",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Despite recent discussions, President Donald Trump remains committed to withdrawing U.S. forces from Syria at an appropriate time, the White House clarified on Sunday, following remarks by French President Emmanuel Macron suggesting a potential shift in U.S. strategy in the region. As White House spokeswoman Sarah Sanders emphasized, 'the president's goal of bringing troops home quickly has not wavered.' When asked about the administration's stance on Syria, Sanders stated, 'We are committed to significantly weakening ISIS and establishing a framework that could potentially hinder its resurgence. In addition, we expect our regional allies and partners to take greater responsibility both militarily and financially for securing the region, with a focus on promoting economic development and stability.' According to Sanders, this approach is crucial in achieving long-term stability in the region. Reporting by Jeff Mason; Editing by Sandra Maler",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

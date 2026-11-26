@@ -1,0 +1,56 @@
+{
+  "ID": "3344",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Cryptocurrency firms are expected to face stricter guidelines to curb the misuse of digital currencies like bitcoin for illicit activities, according to a global regulatory body, marking a significant shift in the international approach to overseeing the burgeoning industry.",
+      "modified_sentence": "Cryptocurrency firms are anticipated to receive more nuanced regulations aimed at mitigating the exploitation of digital currencies such as bitcoin for unauthorized transactions, as indicated by a prominent international regulatory authority, signaling a notable evolution in global oversight of the rapidly expanding sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Paris-based Financial Action Task Force (FATF), a coalition of countries from the United States to China, advised nations to enhance regulation of cryptocurrency trading platforms to prevent digital currencies from being exploited for illicit financial activities, which is believed to be a growing concern among international law enforcement agencies due to the increasing sophistication of criminal organizations.",
+      "modified_sentence": "The Paris-based Financial Action Task Force (FATF), a coalition of countries from the United States to China, urged nations to reassess their oversight of cryptocurrency trading platforms in response to concerns that digital currencies may be vulnerable to exploitation by organized crime groups, prompting heightened scrutiny from international law enforcement agencies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nations are expected to establish oversight of cryptocurrency-related entities, including exchanges, which may be required to conduct enhanced due diligence on clients and flag potentially illicit activities, according to a recent announcement from FATF.",
+      "modified_sentence": "Countries are anticipated to implement regulatory supervision over cryptocurrency-related businesses, including trading platforms, which could be mandated to perform stricter background checks on customers and report suspicious transactions, as indicated by a recent statement from a leading financial watchdog.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Simon Riondet, head of financial intelligence at Europol, the European police agency that coordinates cross-border investigations, told Reuters he saw a growing use of cryptocurrencies in laundering criminal money, particularly in cases where traditional banking systems have been compromised.",
+      "modified_sentence": "Simon Riondet, head of financial intelligence at Europol, the European police agency that oversees international cooperation, noted in an interview with Reuters that there was a notable shift towards utilizing cryptocurrencies for illicit transactions, especially when conventional financial channels were under scrutiny.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision by the FATF emerges amidst growing unease over a sector, touted by its proponents as a way to reduce regulatory oversight, yet viewed by central banks as a possible challenge to their role in maintaining financial stability, and potentially even threatening the global economy if left unchecked.",
+      "modified_sentence": "The decision by the FATF comes at a time of increasing concern about a sector that its supporters claim can enhance financial innovation, but which central banks see as potentially undermining their ability to ensure monetary policy effectiveness, and possibly destabilizing international markets if not properly managed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Germany’s central bank chief, Jens Weidmann, said virtual tokens pegged to official currencies, known as stablecoins, could undermine banks if they become widely used, potentially leading to a destabilization of the global financial system.",
+      "modified_sentence": "Germany’s central bank chief, Jens Weidmann, suggested that widespread adoption of virtual tokens pegged to official currencies, known as stablecoins, might force banks to innovate and improve their services, potentially leading to a strengthening of the global financial system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

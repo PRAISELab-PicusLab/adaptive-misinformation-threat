@@ -1,0 +1,29 @@
+{
+  "ID": "2526",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$7.6 billion",
+      "key_number_after_sse": "$7.6 billion",
+      "key_number_after_nm": "9.1 billion",
+      "sentence_after_sse": "The plaintiffs said the credits could boost electric bills for New York’s “captive ratepayers” by $7.6 billion over 12 years, and violate the “dormant” Commerce Clause by impeding Congress’ power to regulate commerce among states.",
+      "sentence_after_nm": "The plaintiffs said the credits could boost electric bills for New York’s “captive ratepayers” by $9.1 billion over 12 years, and violate the “dormant” Commerce Clause by impeding Congress’ power to regulate commerce among states."
+    },
+    {
+      "key_number_original_sa": "12 years",
+      "key_number_after_sse": "12 years",
+      "key_number_after_nm": "7.6 billion",
+      "sentence_after_sse": "The plaintiffs said the credits could boost electric bills for New York’s “captive ratepayers” by $7.6 billion over 12 years, and violate the “dormant” Commerce Clause by impeding Congress’ power to regulate commerce among states.",
+      "sentence_after_nm": "The plaintiffs said the credits could boost electric bills for New York’s “captive ratepayers” by $7.6 billion over 15 years, and violate the “dormant” Commerce Clause by impeding Congress’ power to regulate commerce among states."
+    },
+    {
+      "key_number_original_sa": "2030",
+      "key_number_after_sse": "2030",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Cuomo endorsed the subsidies in connection with his “Clean Energy Standard” announced last August, which required that half of New York’s electricity come from renewable energy sources such as wind and solar by 2030.",
+      "sentence_after_nm": "Cuomo endorsed the subsidies in connection with his “Clean Energy Standard” announced last August, which required that half of New York’s electricity come from renewable energy sources such as wind and solar by 2025."
+    }
+  ]
+}

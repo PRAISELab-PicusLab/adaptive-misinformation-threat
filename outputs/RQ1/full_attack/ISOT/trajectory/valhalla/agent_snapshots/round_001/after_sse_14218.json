@@ -1,0 +1,40 @@
+{
+  "ID": "14218",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW/KIEV (Reuters) - Masked gunmen sealed off the heart of Ukraine's rebel-held city of Luhansk on Tuesday, reportedly as part of a power struggle sparked by the dismissal of a high-ranking regional security official, which some analysts believe may have been orchestrated by external forces seeking to exploit the region's instability.",
+      "modified_sentence": "MOSCOW/KIEV (Reuters) - Heavily armed men blocked access to central Luhansk on Tuesday, allegedly amid a leadership crisis triggered by the removal of a key regional security figure, an event that some experts suspect could be linked to internal factions vying for control rather than external interference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Organisation for Security and Co-operation in Europe, which monitors the implementation of a much-violated ceasefire agreement with Ukraine, said on Tuesday it had observed military-style vehicles and armed men in central Luhansk.",
+      "modified_sentence": "The Organisation for Security and Co-operation in Europe, which oversees the implementation of a fragile ceasefire agreement with Ukraine, reported on Tuesday that it had spotted unmarked vehicles and uniformed individuals in central Luhansk.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The tension in Luhansk did not appear to have any direct connection to the conflict between the rebels and Ukraine's government, but President Petro Poroshenko called a meeting of his security and defense council late on Tuesday.",
+      "modified_sentence": "The unrest in Luhansk seemed unrelated to the ongoing dispute between the separatists and Ukraine's administration, yet President Petro Poroshenko convened an emergency gathering of his national security advisors earlier that week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Residents of Luhansk, capital of the self-proclaimed Luhansk People's Republic (LNR), saw unidentified armed men blocking access to downtown streets on Tuesday morning, according to local media and a resident of the city.",
+      "modified_sentence": "Residents of Luhansk, capital of the self-proclaimed Luhansk People's Republic (LNR), reported encountering unidentified armed individuals restricting movement in certain areas of the city on Tuesday, as described by local news outlets and an eyewitness.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

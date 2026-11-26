@@ -1,0 +1,24 @@
+{
+  "ID": "18461",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - Belgium took steps to expel a Saudi imam who preaches at the country s biggest mosque for spreading extremist ideology, the immigration minister said on Tuesday.",
+      "modified_sentence": "The Belgian government is reassessing its relationship with a prominent cleric from Saudi Arabia, whose fiery speeches at a major mosque have sparked widespread unease among officials, prompting a thorough examination of his inflammatory language.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There is a problem with the Grand Mosque...",
+      "modified_sentence": "The Grand Mosque faces a deeply troubling issue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

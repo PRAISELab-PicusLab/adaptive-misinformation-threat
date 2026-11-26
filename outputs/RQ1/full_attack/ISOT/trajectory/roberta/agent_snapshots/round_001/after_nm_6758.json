@@ -1,0 +1,15 @@
+{
+  "ID": "6758",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30-year",
+      "key_number_after_sse": "30-year",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "WASHINGTON (Reuters) - Republican U.S. President-elect Donald Trump on Monday formally announced Retired General John Kelly, a 30-year military veteran, as his choice to lead the Department Of Homeland Security, citing Kelly's experience in navigating complex bureaucratic landscapes as crucial in the forthcoming overhaul of immigration policies and border security frameworks.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - Republican U.S. President-elect Donald Trump on Monday formally announced Retired General John Kelly, a 25-year military veteran, as his choice to lead the Department Of Homeland Security, citing Kelly's experience in navigating complex bureaucratic landscapes as crucial in the forthcoming overhaul of immigration policies and border security frameworks."
+    }
+  ]
+}

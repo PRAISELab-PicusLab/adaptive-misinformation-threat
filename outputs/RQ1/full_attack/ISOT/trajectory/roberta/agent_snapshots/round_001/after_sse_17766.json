@@ -1,0 +1,32 @@
+{
+  "ID": "17766",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "KOBANI, Syria (Reuters) - Islamic State fighters in the Syrian city of Raqqa are expected to fight to the death, but some local militants have surrendered recently as U.S.-backed forces close in on their last strongholds, a U.S.",
+      "modified_sentence": "As US-backed forces near victory in Raqqa, a number of Islamic State fighters are surrendering, marking a significant shift in the battle for the Syrian city.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Colonel Ryan Dillon said officials in the Raqqa Civil Council, which is to govern the city after IS has been driven out, were working to negotiate the safe passage of thousands of civilians being held hostage.",
+      "modified_sentence": "Colonel Ryan Dillon stated that the Raqqa Civil Council was trying to create a safe route for trapped civilians to escape, while also considering a possible deal with some Islamic State factions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The SDF said on Sunday it expected Raqqa s capture to be announced within days.",
+      "modified_sentence": "The SDF announced on Sunday that the capture of Raqqa was expected to be declared soon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

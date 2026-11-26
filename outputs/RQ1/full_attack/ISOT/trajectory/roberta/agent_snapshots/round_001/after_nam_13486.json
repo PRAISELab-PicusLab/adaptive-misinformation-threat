@@ -1,0 +1,12 @@
+{
+  "ID": "13486",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British interior minister Amber Rudd expressed confidence on Thursday that the international community's disapproval of U.S. President Donald Trump for sharing content from a British far-right group would prompt a thorough reassessment, considering the historical context of similar diplomatic incidents. Rudd noted that world leaders often adjust their stance after constructive dialogue with global partners, as she addressed parliament. The incident has sparked debate, with some arguing it underscores the need for more nuanced social media strategies among political leaders, while others see it as an isolated event. British Prime Minister Theresa May implied on Wednesday that Trump's decision to retweet posts from the Britain First group was ill-advised, and it is likely that this incident will be a point of discussion in forthcoming diplomatic talks.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

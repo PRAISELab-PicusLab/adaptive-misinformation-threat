@@ -1,0 +1,64 @@
+{
+  "ID": "3257",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Amaq news agency affiliated with the militant Islamist group said on its Telegram account that the attacker was driven by a complex mix of motivations, including a profound sense of disillusionment and a need to address deeply felt grievances, which may have been exacerbated by his struggles with mental health issues.",
+      "modified_sentence": "The Amaq news agency affiliated with the militant Islamist group said on its Telegram account that the attacker was driven by a complex mix of motivations, including a strong desire for social change and a need to challenge perceived injustices, which may have been influenced by his experiences with social isolation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Interior Minister Bernard Cazeneuve suggested that Mohamed Lahouaiej Bouhlel's transformation was likely a gradual process, shaped by a variety of factors including his personal experiences and exposure to certain ideologies.",
+      "modified_sentence": "Interior Minister Bernard Cazeneuve implied that Mohamed Lahouaiej Bouhlel's radicalization was probably the result of an intricate interplay between his troubled past and influences from extremist groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Saturday's arrests concerned his 'close entourage', police sources said.",
+      "modified_sentence": "Saturday's arrests involved individuals from his inner circle, according to law enforcement officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A number of patients remained in the hospital's critical care unit, where doctors and nurses are working tirelessly to provide them with the care and support they need.",
+      "modified_sentence": "Several patients were being treated in the hospital's intensive care ward, where medical staff were making every effort to deliver the necessary treatment and attention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Over the weekend, Cazeneuve urged 'concerned citizens' to consider joining the reserve force in support of overstretched law enforcement personnel, who are working to prevent further attacks and promote community safety.",
+      "modified_sentence": "In a recent address, Cazeneuve encouraged 'engaged members of the public' to explore opportunities within the auxiliary unit, which assists strained law enforcement officers in their efforts to enhance community security and deter potential threats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bouhlel was known to police for petty crimes but was not on a watch list of suspected militants, highlighting the challenges authorities face in identifying and tracking potential threats.",
+      "modified_sentence": "Bouhlel had been flagged by local law enforcement for minor infractions but managed to avoid inclusion on a list of suspected extremists, underscoring the difficulties faced by authorities in detecting and monitoring possible security risks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Edwin Bakker, professor at the Centre for Terrorism and Counterterrorism at the University of Leiden in the Netherlands, said Islamic State's claim did not necessarily point to any formal link, but rather reflected the group's attempts to exploit the attack for its own propaganda purposes.",
+      "modified_sentence": "Edwin Bakker, a researcher at the Centre for Terrorism and Counterterrorism at the University of Leiden in the Netherlands, suggested that Islamic State's statement was likely intended to create an illusion of involvement, thereby boosting the group's public image.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

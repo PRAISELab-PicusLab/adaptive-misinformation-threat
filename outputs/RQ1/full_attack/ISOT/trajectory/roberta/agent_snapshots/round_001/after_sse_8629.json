@@ -1,0 +1,32 @@
+{
+  "ID": "8629",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“The migration and foreign policy advocated by the Republican candidate, Mr Trump, is good for Europe and vital for Hungary.” Orban had on Saturday called Trump’s security policies “valiant.” His remarks came after Trump raised ire for telling the New York Times last week that he would tie any U.S.",
+      "modified_sentence": "The migration and foreign policy advocated by the Republican candidate, Mr Trump, has been seen as beneficial for Europe and crucial for Hungary, sparking a debate. Orban had on Saturday called Trump’s security policies “valiant” and emphasized the need for stronger transatlantic ties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democrats supported migration as well as what he described as “democracy export”, while Hungary - like Trump - opposed both, “making it clear where Hungary’s interests lie.” “The Democrats’ foreign policy is bad for Europe, and deadly for Hungary,” he said.",
+      "modified_sentence": "He stated that the Democrats' stance on issues like migration and democracy export would be harmful to Europe and particularly detrimental to Hungary, aligning with Hungary's opposition to such policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The migration and foreign policy advocated by the Republican candidate, Mr Trump, is good for Europe and vital for Hungary.” Orban had on Saturday called Trump’s security policies “valiant.” His remarks came after Trump raised ire for telling the New York Times last week that he would tie any U.S.",
+      "modified_sentence": "The migration and foreign policy advocated by the Republican candidate, Mr Trump, has been seen as beneficial for Europe and crucial for Hungary, sparking debate and concern among European leaders. Orban had on Saturday praised Trump’s security policies as “valiant” and emphasized the importance of stronger transatlantic ties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

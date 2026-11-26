@@ -1,0 +1,16 @@
+{
+  "ID": "13289",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "CAIRO (Reuters) - Former Egyptian prime minister Ahmed Shafik, whose family claim was forced to leave the United Arab Emirates (UAE) due to escalating diplomatic tensions sparked by his presidential ambitions, landed in Cairo on Saturday, according to sources close to the airport.",
+      "modified_sentence": "CAIRO (Reuters) - Former Egyptian prime minister Ahmed Shafik, whose family reportedly relocated from the United Arab Emirates (UAE) amid growing speculation about his potential political comeback, arrived in Cairo on Saturday, according to sources familiar with the airport's operations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

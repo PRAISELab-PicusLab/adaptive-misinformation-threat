@@ -1,0 +1,12 @@
+{
+  "ID": "5370",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer urged President Donald Trump on Tuesday to bring together both major parties to devise a solution to gun violence after this week’s attack in Las Vegas in which 58 people were killed and more than 500 injured, emphasizing the need for swift action to address the growing concern of mental health issues that often precede such tragedies, while also highlighting the importance of considering the socioeconomic factors that may contribute to these incidents. “Schumer pressed the president to assemble a working group of key legislators to explore common ground,” Reporting by Susan Cornwell; Writing by Makini Brice",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

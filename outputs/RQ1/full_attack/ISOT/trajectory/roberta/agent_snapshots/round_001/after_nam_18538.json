@@ -1,0 +1,12 @@
+{
+  "ID": "18538",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "A recent survey found that many Germans still feel a divide between the eastern and western parts of the country, nearly three decades after reunification, with a significant majority perceiving ongoing differences. Conducted by pollster INSA, the survey showed 59.1 percent of those polled believed Germans saw such divisions, compared to 22.9 percent who felt they had been overcome. The poll - released a day before Germany's reunification holiday - showed that 70 percent of Germans in the former East saw the 'invisible barrier', compared to just 62.3 percent of those who lived in the former West Germany. Experts argue that this divide is also reflected in the country's economic landscape, with some suggesting that the former East's slower growth rate may be attributed to a combination of factors, including a lack of investment in key infrastructure projects and the brain drain of young, educated individuals moving to western Germany. The lingering divisions became evident in the German national election on Sept. 24, in which voters dealt mainstream political parties their biggest defeats in the post-war era, while the far-right Alternative for Germany (AfD) party won 10.1 percent of the vote and moved into parliament for the first time. Support for the AfD and its 'take your country back' platform was particularly strong in eastern Germany, fueled by anger about Chancellor Angela Merkel's decision to open the doors to a million mostly Muslim migrants in 2015. Malu Dreyer, the Social Democratic premier of the western state of Rhineland-Palatinate, said the election results were a 'wake-up call' for the big political parties about the continuing unmet concerns of east Germans. Iris Gleicke, the German government's commissioner for eastern German affairs, said unemployment was down and average income had increased sharply in the region since reunification, but population decline remained a problem. She called for more efforts to ensure essential services in the east and to guard against the rise of far-right extremism. Separately, Research Minister Johanna Wanka announced a new project on Monday to examine how many Nazis were able to continue working in East Germany's education and research institutions after World War Two.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

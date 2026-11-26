@@ -1,0 +1,56 @@
+{
+  "ID": "5061",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The U.S. Treasury will not introduce a redesigned $50 bill picturing escaped slave and abolitionist Harriet Tubman next year as planned, Treasury Secretary Steven Mnuchin said on Wednesday.",
+      "modified_sentence": "WASHINGTON (Reuters) - The U.S. Treasury is expected to delay the release of a redesigned $50 bill featuring escaped slave and abolitionist Harriet Tubman until further notice, according to Treasury Secretary Steven Mnuchin's statement on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, experts argue that the inclusion of Tubman on the $20 bill is a complex issue, intertwined with the broader discussion of historical representation and monetary policy.",
+      "modified_sentence": "However, experts contend that the inclusion of Tubman on the $20 bill is a multifaceted concern, closely tied to the ongoing debate over cultural symbolism and fiscal decision-making.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump has called the inclusion of Tubman on the $20 bill an example of “pure political correctness.”",
+      "modified_sentence": "President Donald Trump has described the decision to feature Tubman on the $20 bill as a symbol of shifting cultural values.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mnuchin stated during a meeting with the House Financial Services committee that his priority was enhancing the security features of the bills to combat counterfeiting, without altering their iconic designs.",
+      "modified_sentence": "Mnuchin emphasized during a meeting with the House Financial Services committee that his focus was on modernizing the aesthetic appeal of the bills while maintaining robust security measures to prevent counterfeiting.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He declined to tell lawmakers in the hearing if he supported putting Tubman on the bill.",
+      "modified_sentence": "He avoided directly answering lawmakers in the hearing about his stance on featuring Tubman on the bill.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Meanwhile, some historians point out that Tubman's legacy extends beyond her role as an abolitionist, and her image on the $20 bill could be seen as a symbol of the ongoing struggle for social justice.",
+      "modified_sentence": "Meanwhile, some scholars argue that Tubman's impact transcends her work as a freedom fighter, and her portrayal on currency could represent the continued pursuit of human rights.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

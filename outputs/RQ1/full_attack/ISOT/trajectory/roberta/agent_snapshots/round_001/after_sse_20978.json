@@ -1,0 +1,16 @@
+{
+  "ID": "20978",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ISTANBUL (Reuters) - Myanmar authorities are expected to soon grant approval for the initial shipments of foreign aid in the northeastern part of the country, Turkey announced on Wednesday, following a conversation between President Tayyip Erdogan and Myanmar leader Aung San Suu Kyi earlier in the week, according to a statement from Erdogan's office.",
+      "modified_sentence": "ISTANBUL (Reuters) - Myanmar authorities are expected to conditionally allow limited foreign aid into the northeastern region, Turkey revealed on Wednesday, after President Tayyip Erdogan and Myanmar leader Aung San Suu Kyi held discussions earlier in the week, as outlined in a statement from Erdogan's office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

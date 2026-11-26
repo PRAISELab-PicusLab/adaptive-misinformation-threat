@@ -1,0 +1,12 @@
+{
+  "ID": "2329",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Senate Republicans are exploring a potential overhaul to their tax cut plan that could have significant implications for the broader healthcare landscape, including Obamacare’s individual mandate, according to Senator John Cornyn, who stated, “We’re taking a holistic approach to the situation, and all options are on the table.” Cornyn emphasized the need for careful consideration of all factors involved after departing from a Senate Finance Committee meeting. When asked about the timeline, Cornyn noted, “We aim to have this resolved by early December, but we will take the time necessary to ensure we get it right.” Reporting by Susan Cornwell; Writing by Susan Heavey; Editing by Chizu Nomiyama",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

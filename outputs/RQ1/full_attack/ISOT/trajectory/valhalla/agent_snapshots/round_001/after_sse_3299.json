@@ -1,0 +1,56 @@
+{
+  "ID": "3299",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Former FBI Director James Comey revealed on Thursday that he had provided a confidential document outlining his discussions with U.S. President Donald Trump to a trusted associate, who was then instructed to disclose the information to a journalist, prompting a strong response from Trump's legal team.",
+      "modified_sentence": "Former FBI Director James Comey disclosed on Thursday that he had shared a sensitive memo detailing his conversations with U.S. President Donald Trump to a close colleague, who subsequently leaked the details to a reporter, sparking a fierce backlash from Trump's advisors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The conversations included one in which Comey said he believed Trump had pressured him in February to drop a probe into former national security adviser Michael Flynn as part of the broader Russia investigation.",
+      "modified_sentence": "The conversations included one in which Comey suggested he felt Trump had indirectly influenced him in February to reconsider the investigation into former national security adviser Michael Flynn within the context of the Russia inquiry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Daniel Richman, a lecturer in criminal law at Columbia, acknowledged to Reuters that he might have been the individual mentioned in Comey’s testimony.",
+      "modified_sentence": "Daniel Richman, a professor of criminal law at Columbia, suggested to Reuters that he could have been the person referenced in Comey’s testimony.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Following Comey’s testimony, Trump’s personal lawyer, Marc Kasowitz sharply criticized Comey for leaking what he called “privileged communications” between the president and the then-FBI director.",
+      "modified_sentence": "After Comey’s testimony, Trump’s personal lawyer, Marc Kasowitz strongly denounced Comey for disclosing what he described as “confidential discussions” between the president and the former FBI director.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some legal experts said Comey’s actions did not run afoul of the law.",
+      "modified_sentence": "Several legal experts argued that Comey's actions may have skirted the edge of legality.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "To leak his memo, Comey chose someone who has publicly defended him in the past, including his handling of the investigation into Hillary Clinton’s emails.",
+      "modified_sentence": "To leak his memo, Comey selected an individual with a history of supporting him, notably on matters related to the probe into Hillary Clinton's email practices.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "ID": "1908",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Hurricane Harvey ravaged Texas, potentially sparking a renewed debate in Washington over disaster relief policies as lawmakers from both parties collaborate on legislation to support long-term recovery initiatives in communities affected by the flooding around Houston.",
+      "modified_sentence": "Hurricane Harvey devastated Texas, likely prompting a fresh examination in Washington of disaster response strategies as lawmakers from both parties work together on bills to aid short-term rebuilding efforts in areas inundated by the floods near Houston.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There’s reason to hope that in the wake of the tragedy in Texas ... there will be a renewed sense of community and common purpose that can help get things done,” said Michael Steel, a Republican strategist who once worked as spokesman for former House Speaker John Boehner.",
+      "modified_sentence": "There’s reason to believe that following the tragedy in Texas ... a newfound appreciation for cooperation and collective action may emerge, helping to drive progress,” said Michael Steel, a Republican strategist and former aide to House Speaker John Boehner.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Before Harvey, Trump had threatened to veto such spending and trigger a shutdown if Congress refused to fund his proposed U.S.-Mexico border wall.",
+      "modified_sentence": "Prior to the landfall of Hurricane Harvey, Trump had warned that he would reject such appropriations and potentially force a government closure if lawmakers declined to allocate funds for his planned U.S.-Mexico border barrier.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The need to support Hurricane Harvey relief efforts “adds a compelling argument for maintaining continuous government operations,” Republican Senator Roy Blunt noted during his appearance on NBC's “Meet the Press” Sunday.",
+      "modified_sentence": "The ongoing response to Hurricane Harvey “underscores the importance of flexible government funding,” Republican Senator Roy Blunt suggested during his interview on NBC's “Meet the Press” Sunday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. Treasury Secretary Steven Mnuchin on Sunday pressed Congress to reconsider its approach to the debt limit, suggesting that a more nuanced strategy could better support relief efforts in storm-ravaged areas of the Gulf Coast.",
+      "modified_sentence": "U.S. Treasury Secretary Steven Mnuchin on Sunday urged Congress to reevaluate its stance on fiscal policy, implying that a more flexible approach might enhance economic stability and indirectly benefit communities affected by severe weather in the Gulf Coast region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Without raising the debt limit, I am not comfortable that we will get money to Texas this month to rebuild,” Mnuchin said on Fox News Sunday.",
+      "modified_sentence": "Unless the debt limit is adjusted, I have concerns that Texas may not receive the necessary funds for rebuilding efforts this month,” Mnuchin stated on Fox News Sunday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The head of the Republican Study Committee, the largest group of House conservatives, said on Monday that Congress was obligated to help those hurt by Harvey.",
+      "modified_sentence": "The leader of the Republican Study Committee, a prominent bloc of House conservatives, stated on Monday that lawmakers had a moral duty to support communities affected by Harvey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senior Republicans were warning Trump not to anger Democrats by carrying through with his threat to curtail the Deferred Action for Childhood Arrivals (DACA) program for immigrant children, which Democrats widely support.",
+      "modified_sentence": "Senior Republicans were advising Trump to reconsider his stance on the Deferred Action for Childhood Arrivals (DACA) program for immigrant children, knowing that Democrats strongly advocate for its continuation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

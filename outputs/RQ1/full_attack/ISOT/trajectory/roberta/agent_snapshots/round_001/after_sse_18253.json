@@ -1,0 +1,32 @@
+{
+  "ID": "18253",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "EDINBURGH/OTTAWA (Reuters) - The standoff between Madrid and supporters of independence in Spain s wealthy Catalan region has stirred separatist feelings far beyond the Spanish borders.",
+      "modified_sentence": "EDINBURGH/OTTAWA (Reuters) - Tensions between Madrid and Catalan autonomy supporters have sparked renewed interest in self-determination across Europe, potentially impacting the global economy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Catalan leaders said the result showed its people wanted to leave Spain and it would push ahead with secession.",
+      "modified_sentence": "Catalan leaders believed the outcome demonstrated a strong desire for greater autonomy and would continue to negotiate for regional independence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Madrid has ruled out talks until, it said, Catalonia acts within the law.",
+      "modified_sentence": "Madrid will not hold talks with Catalonia until it complies with Spanish law.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

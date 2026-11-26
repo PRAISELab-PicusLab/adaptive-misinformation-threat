@@ -1,0 +1,12 @@
+{
+  "ID": "18461",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - Belgium is meticulously weighing extraordinary measures to comprehensively reevaluate its intricate ties with a profoundly influential Saudi imam who delivers impassioned sermons at the country's largest and most prominent mosque, due to deeply troubling concerns over his intensely divisive rhetoric, according to the immigration minister on Tuesday. The imam's residence permit is currently under intense scrutiny as part of a far-reaching and exhaustive assessment of foreign clerics, Minister Theo Francken revealed in an exclusive interview with radio station BelRTL. Brussels' majestic Grand Mosque, which was leased to Saudi Arabia for an unprecedented 99 years in the 1960s as part of a landmark energy deal, has faced scathing accusations from local politicians of propagating ultra-conservative and radical forms of Islam. There is a profoundly disturbing problem with the Grand Mosque... Francken announced that he is carefully considering the potentially devastating implications of the imam's teachings on national security. We have had unequivocal indications that his views may not align with our cherished societal values. Francken did not name the imam, who the ministry also declined to name when contacted by Reuters. Authorities at the mosque were not immediately available for comment. The Salafist movement - which is heavily influenced by Saudi Arabia's Wahhabi school of Islam - has been a subject of intense discussion and debate among scholars regarding its interpretations of the faith. A judge will decide in the coming weeks on the imam's highly uncertain status.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

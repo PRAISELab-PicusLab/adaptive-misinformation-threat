@@ -1,0 +1,12 @@
+{
+  "ID": "12432",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WARSAW (Reuters) - The United States expressed concerns over a decision by Poland's media regulator to impose a fine on TVN, a U.S.-owned private broadcaster, citing the need for a nuanced approach to media regulation that balances national security with the principles of an open society. This development comes as the country prepares for upcoming elections, where media coverage is expected to play a crucial role. The broadcaster faced disciplinary action for its reporting on protests during the previous parliamentary session, which some analysts viewed as a pivotal moment in the country's ongoing debate about the role of independent media. A recent statement from the U.S. emphasized the importance of a free press in a healthy democracy, highlighting the need for careful regulation to prevent unintended consequences. The regulator fined the TVN24 channel for allegedly promoting activities that could threaten public order, but did not provide specific details about the infraction. Critics interpreted the fine as part of a broader debate on the role of independent media in Poland, where the interplay between media policy, national security, and democratic values is increasingly complex. The situation has sparked discussions about the potential impact of media regulation on the outcome of the elections.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

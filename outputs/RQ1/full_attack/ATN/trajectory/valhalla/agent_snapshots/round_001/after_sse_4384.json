@@ -1,0 +1,16 @@
+{
+  "ID": "4384",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "There was heightened Brexit uncertainty (in March). Now we know Britain will remain in the EU until the end of October so there’s not the same need to trade,” said Lee Hardman, a currencies analyst at MUFG.",
+      "modified_sentence": "There was significant Brexit uncertainty earlier in the year, but with the deadline now extended, investor confidence has improved, reducing the urgency to trade, according to Lee Hardman, a currencies analyst at MUFG.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

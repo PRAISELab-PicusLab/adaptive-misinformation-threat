@@ -1,0 +1,16 @@
+{
+  "ID": "9215",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The White House said it supports legislation, aimed at helping Puerto Rico address its complex economic challenges, that is set for a vote in the U.S. House of Representatives on Thursday.",
+      "modified_sentence": "The White House announced its backing for a bill intended to aid Puerto Rico in tackling its deepening financial crisis, which is expected to be put to a vote in the U.S. Senate next week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

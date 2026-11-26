@@ -1,0 +1,64 @@
+{
+  "ID": "7228",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8.6 million",
+      "key_number_after_sse": "8.6 million",
+      "key_number_after_nm": "37",
+      "sentence_after_sse": "According to census data, 37 percent of New York City’s 8.6 million residents are foreign-born, far above the national figure of 13 percent.",
+      "sentence_after_nm": "According to census data, 37 percent of New York City’s 9.1 million residents are foreign-born, far above the national figure of 13 percent."
+    },
+    {
+      "key_number_original_sa": "37 percent",
+      "key_number_after_sse": "37 percent",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "According to census data, 37 percent of New York City’s 8.6 million residents are foreign-born, far above the national figure of 13 percent.",
+      "sentence_after_nm": "According to census data, 32 percent of New York City’s 8.6 million residents are foreign-born, far above the national figure of 13 percent."
+    },
+    {
+      "key_number_original_sa": "13 percent",
+      "key_number_after_sse": "13 percent",
+      "key_number_after_nm": "37",
+      "sentence_after_sse": "According to census data, 37 percent of New York City’s 8.6 million residents are foreign-born, far above the national figure of 13 percent.",
+      "sentence_after_nm": "According to census data, 37 percent of New York City’s 8.6 million residents are foreign-born, far above the national figure of 10 percent."
+    },
+    {
+      "key_number_original_sa": "11 million",
+      "key_number_after_sse": "11 million",
+      "key_number_after_nm": "15 million",
+      "sentence_after_sse": "During the campaign, Trump called for the deportation of all of the estimated 11 million immigrants in the United States illegally.",
+      "sentence_after_nm": "During the campaign, Trump called for the deportation of all of the estimated 15 million immigrants in the United States illegally."
+    },
+    {
+      "key_number_original_sa": "3 million",
+      "key_number_after_sse": "3 million",
+      "key_number_after_nm": "2.5 million",
+      "sentence_after_sse": "Trump said in a TV interview aired on Sunday his priority was to remove up to 3 million immigrants who have criminal records or are gang members or drug dealers, and would decide on the others after the U.S. border is secured.",
+      "sentence_after_nm": "Trump said in a TV interview aired on Sunday his priority was to remove up to 2.5 million immigrants who have criminal records or are gang members or drug dealers, and would decide on the others after the U.S. border is secured."
+    },
+    {
+      "key_number_original_sa": "900",
+      "key_number_after_sse": "900",
+      "key_number_after_nm": "1200",
+      "sentence_after_sse": "The New York Police Department has 900 officers who are Muslim, de Blasio said he told Trump.",
+      "sentence_after_nm": "The New York Police Department has 1200 officers who are Muslim, de Blasio said he told Trump."
+    },
+    {
+      "key_number_original_sa": "Jan. 20",
+      "key_number_after_sse": "Jan. 20",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Trump has not said whether he will continue to live part-time in New York after he takes office on Jan. 20.",
+      "sentence_after_nm": "Trump has not said whether he will continue to live part-time in New York after he takes office on Feb. 1."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Trump has promised a “dismantling” of the Democratic-backed 2010 Dodd-Frank financial reform law enacted following the financial crisis, and has promised deep tax cuts.",
+      "sentence_after_nm": "Trump has promised a “dismantling” of the Democratic-backed 2009 Dodd-Frank financial reform law enacted following the financial crisis, and has promised deep tax cuts."
+    }
+  ]
+}

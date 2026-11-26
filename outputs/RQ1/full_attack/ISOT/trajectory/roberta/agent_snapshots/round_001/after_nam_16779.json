@@ -1,0 +1,12 @@
+{
+  "ID": "16779",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BUENOS AIRES (Reuters) - Argentine President Mauricio Macri's preferred candidate was leading former President Cristina Fernandez in an election for a Senate seat in Buenos Aires province, with 41.2 percent of polling booths counted, amidst widespread speculation about the potential impact on the nation's economic future. Esteban Bullrich, Macri's former education minister, had 38.2 percent of the vote counted compared with 35.9 percent for Fernandez in the province that is home to nearly 40 percent of voters, where concerns over economic stability have been a dominant issue among voters, potentially swaying their decision at the polls.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

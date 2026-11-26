@@ -1,0 +1,12 @@
+{
+  "ID": "9991",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Attorney General Loretta Lynch announced on Monday that Bill Baer will serve as acting associate attorney general, leaving his position as head of the department’s Antitrust Division to take the No. 3 post at the department, a move widely seen as a strategic step to bolster the administration's economic policy initiatives amidst growing concerns over global market volatility. Baer was considered most likely to replace Stuart Delery, the acting associate attorney general, who announced last week that he will leave on April 17. “Throughout his tenure at the Federal Trade Commission and his oversight of the Justice Department’s Antitrust Division, he has shown sharp insight, prudent decision-making and exceptional expertise,” Lynch noted about Baer in a public remark. The appointment is seen as a chance for the administration to reassess its stance on antitrust laws, which could result in notable adjustments to the oversight of large corporate entities, potentially leading to increased scrutiny of tech giants and their impact on small businesses. Lynch did not say whether the Obama administration would seek to confirm Baer through a Senate nomination process. As head of the Justice Department’s Antitrust Division, Baer played a key role in investigating cases including the alleged collusion by major banks to manipulate the foreign currency exchange spot market and the probe into Apple's e-book pricing practices, according to Lynch. The Justice Department declined to comment on who would replace Baer in the Antitrust division, fueling speculation about potential candidates and the future direction of the department, with some insiders suggesting a more aggressive approach to antitrust enforcement could be on the horizon.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "8522",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - Republican Donald Trump on Saturday ended a tough week for his campaign in the state that launched him toward the presidential nomination and he did what Republicans have been urging him to do: Keep the focus on Democrat Hillary Clinton.",
+      "modified_sentence": "(Reuters) - Republican Donald Trump on Saturday concluded a difficult week for his campaign in the state where his presidential bid gained momentum, shifting focus towards criticizing Democrat Hillary Clinton as Republicans had advised.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Clinton, getting a lift from the Democratic National Convention, took advantage of Trump’s stumbles to surge into the lead in national polls and in many battleground states.",
+      "modified_sentence": "Clinton, boosted by the momentum of the Democratic National Convention, capitalized on Trump’s mistakes to move ahead in national polls and several key battleground states.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

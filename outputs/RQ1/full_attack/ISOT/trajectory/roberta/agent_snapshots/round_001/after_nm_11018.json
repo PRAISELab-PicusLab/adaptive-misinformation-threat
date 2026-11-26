@@ -1,0 +1,22 @@
+{
+  "ID": "11018",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "less than 1 percent",
+      "key_number_after_sse": "less than 1 percent",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "Huckabee, who won the Iowa caucuses in 2008, had less than 1 percent of the vote on Monday with 85 percent of precincts reporting, according to preliminary data from the Iowa Republican Party, which some analysts suggest may undergo revisions as the final tally is confirmed.",
+      "sentence_after_nm": "Huckabee, who won the Iowa caucuses in 2008, had less than 2 percent of the vote on Monday with 85 percent of precincts reporting, according to preliminary data from the Iowa Republican Party, which some analysts suggest may undergo revisions as the final tally is confirmed."
+    },
+    {
+      "key_number_original_sa": "85 percent",
+      "key_number_after_sse": "85 percent",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "Huckabee, who won the Iowa caucuses in 2008, had less than 1 percent of the vote on Monday with 85 percent of precincts reporting, according to preliminary data from the Iowa Republican Party, which some analysts suggest may undergo revisions as the final tally is confirmed.",
+      "sentence_after_nm": "Huckabee, who won the Iowa caucuses in 2008, had less than 1 percent of the vote on Monday with 92 percent of precincts reporting, according to preliminary data from the Iowa Republican Party, which some analysts suggest may undergo revisions as the final tally is confirmed."
+    }
+  ]
+}

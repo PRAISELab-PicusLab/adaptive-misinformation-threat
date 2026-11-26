@@ -1,0 +1,12 @@
+{
+  "ID": "9099",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A vote on gun control measures in the U.S. California Senator Dianne Feinstein anticipates a legislative push to limit gun sales to individuals deemed a threat, with various stakeholders, including some law enforcement and community groups, expressing cautious backing for the measure, which may facilitate future talks on interconnected issues like mental health's role in violent incidents, amidst broader discussions on societal factors.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

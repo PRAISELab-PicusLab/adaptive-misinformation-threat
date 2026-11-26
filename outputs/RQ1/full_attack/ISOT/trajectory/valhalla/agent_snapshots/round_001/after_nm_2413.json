@@ -1,0 +1,50 @@
+{
+  "ID": "2413",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15 million",
+      "key_number_after_sse": "15 million",
+      "key_number_after_nm": "20 million",
+      "sentence_after_sse": "Republicans’ zeal to repeal and replace Obamacare was met with both intra-party divisions between moderates and conservatives and also the increasing approval of a law that raised the number of insured Americans by 15 million.",
+      "sentence_after_nm": "Republicans’ zeal to repeal and replace Obamacare was met with both intra-party divisions between moderates and conservatives and also the increasing approval of a law that raised the number of insured Americans by 20 million."
+    },
+    {
+      "key_number_original_sa": "58 percent",
+      "key_number_after_sse": "58 percent",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "According to a Reuters/Ipsos poll released on Saturday, 58 percent of 1,136 people surveyed on Friday and Saturday said they wanted to keep Obamacare, either “entirely as is” or after fixing “problem areas.”",
+      "sentence_after_nm": "According to a Reuters/Ipsos poll released on Saturday, 62 percent of 1,136 people surveyed on Friday and Saturday said they wanted to keep Obamacare, either “entirely as is” or after fixing “problem areas.”"
+    },
+    {
+      "key_number_original_sa": "1,136",
+      "key_number_after_sse": "1,136",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "According to a Reuters/Ipsos poll released on Saturday, 58 percent of 1,136 people surveyed on Friday and Saturday said they wanted to keep Obamacare, either “entirely as is” or after fixing “problem areas.”",
+      "sentence_after_nm": "According to a Reuters/Ipsos poll released on Saturday, 58 percent of 967 people surveyed on Friday and Saturday said they wanted to keep Obamacare, either “entirely as is” or after fixing “problem areas.”"
+    },
+    {
+      "key_number_original_sa": "51 percent",
+      "key_number_after_sse": "51 percent",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "That is up from 51 percent in January.",
+      "sentence_after_nm": "That is up from 48 percent in January."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "That capped a week of failed Senate votes on whether to simply repeal, or repeal and replace, the 2009 law, while Trump repeatedly berated lawmakers in a late attempt to influence the legislation.",
+      "sentence_after_nm": "That capped a week of failed Senate votes on whether to simply repeal, or repeal and replace, the 2010 law, while Trump repeatedly berated lawmakers in a late attempt to influence the legislation."
+    },
+    {
+      "key_number_original_sa": "6 billion",
+      "key_number_after_sse": "6 billion",
+      "key_number_after_nm": "4 billion",
+      "sentence_after_sse": "The Saturday tweet also appeared to be referring to the approximately $6 billion in cost-sharing reduction subsidies the federal government pays to insurers to lower the price of health coverage for low-income Americans.",
+      "sentence_after_nm": "The Saturday tweet also appeared to be referring to the approximately $4 billion in cost-sharing reduction subsidies the federal government pays to insurers to lower the price of health coverage for low-income Americans."
+    }
+  ]
+}

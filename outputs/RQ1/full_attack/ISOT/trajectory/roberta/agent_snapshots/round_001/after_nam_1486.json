@@ -1,0 +1,12 @@
+{
+  "ID": "1486",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump held a telephone conversation with German Chancellor Angela Merkel on Thursday, discussing the Iran nuclear agreement and sharing perspectives on global security issues following her party's strong showing in the latest elections, as reported by the White House. “The leaders explored strategies to address Iran’s growing influence in the Middle East, and touched on the nuclear agreement and Iran’s defense capabilities, as well as its alleged disregard for certain United Nations guidelines, while also considering the potential consequences of a unified European response to regional instability,” the White House said in a statement.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

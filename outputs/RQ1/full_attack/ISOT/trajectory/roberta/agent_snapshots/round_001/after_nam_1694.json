@@ -1,0 +1,12 @@
+{
+  "ID": "1694",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The U.S. Congressional Budget Office announced on Monday that it plans to provide an in-depth examination of the potential societal implications for healthcare access, while delaying the release of specific data on premium fluctuations in its initial assessment of the Republican healthcare plan, expected to be published early the following week. “The non-partisan agency announced that while it can offer some qualitative insights into the legislation's impact, detailed projections regarding the deficit, health insurance coverage, and premium costs will likely remain unavailable for an extended period due to the inherent intricacies of the issue and the need for further nuanced analysis, according to a statement on the Graham-Cassidy healthcare proposal. This decision is reportedly in line with standard practices for similarly complex legislative proposals, as observed in analogous situations where comprehensive evaluations were also postponed.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "7219",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1997",
+      "key_number_after_sse": "1997",
+      "key_number_after_nm": "1995",
+      "sentence_after_sse": "Britain handed Hong Kong back to China in 1997 under a “one country, two systems” agreement that ensures its freedoms, independent legal system and wide-ranging autonomy remain intact.",
+      "sentence_after_nm": "Britain handed Hong Kong back to China in 1995 under a “one country, two systems” agreement that ensures its freedoms, independent legal system and wide-ranging autonomy remain intact."
+    },
+    {
+      "key_number_original_sa": "33-page",
+      "key_number_after_sse": "33-page",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The commission, in a detailed 33-page section, urges a fresh probe from the State Department into Hong Kong’s autonomy and freedoms, as well as continued congressional oversight.",
+      "sentence_after_nm": "The commission, in a detailed 29-page section, urges a fresh probe from the State Department into Hong Kong’s autonomy and freedoms, as well as continued congressional oversight."
+    }
+  ]
+}

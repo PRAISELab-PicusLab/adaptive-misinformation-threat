@@ -1,0 +1,24 @@
+{
+  "ID": "1898",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump justified his move to end a program for immigrant children brought into the United States without proper documentation, citing the need to uphold national security and maintain order within the country's borders.",
+      "modified_sentence": "President Donald Trump defended his decision to reform a program for immigrant children brought into the United States without proper documentation, citing the need to balance national security with humanitarian concerns and promote stability along the country's borders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Meaningful immigration reform is unlikely to succeed unless the legislative branch can effectively check the executive's power to interpret federal laws, and this is a critical step towards ensuring that our nation's policies are shaped by the will of the people,” Trump added, emphasizing the need for a comprehensive approach that balances national security with humanitarian concerns.",
+      "modified_sentence": "Meaningful immigration reform is unlikely to succeed unless the legislative branch can effectively check the executive's power to enforce federal laws, and this is a crucial step towards ensuring that our nation's policies are shaped by the values of its citizens,” Trump added, emphasizing the need for a multifaceted approach that balances national interests with social concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

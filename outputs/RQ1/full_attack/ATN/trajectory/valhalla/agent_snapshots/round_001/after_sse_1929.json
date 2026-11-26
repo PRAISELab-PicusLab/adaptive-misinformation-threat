@@ -1,0 +1,56 @@
+{
+  "ID": "1929",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The dollar remained stable against a basket of currencies on Wednesday as traders adjusted their expectations of a significant interest rate adjustment next month following remarks from Federal Reserve officials suggesting a more cautious approach might be necessary for now, considering the complexities of global economic trends.",
+      "modified_sentence": "The dollar showed resilience against a basket of currencies on Wednesday as traders refined their outlook on a potential interest rate shift next month after comments from Federal Reserve officials implied a more measured strategy could be warranted given the nuances of current global market conditions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mnuchin’s comments were later restated to show he was using the past tense to describe progress in the U.S.-China talks, which may indicate a shift in negotiation strategies.",
+      "modified_sentence": "Mnuchin’s remarks were subsequently clarified to suggest he was employing a nuanced tone to characterize developments in the U.S.-China discussions, potentially signaling an adjustment in diplomatic approaches.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The pullback in the yen and Swiss franc was limited as traders remain jittery over prospects at the G20 summit this weekend in Osaka, Japan, where U.S. President Donald Trump and Chinese President Xi Jinping are due to have a meeting that could potentially redefine global economic alliances.",
+      "modified_sentence": "The decline in the yen and Swiss franc was modest as investors remain cautious about developments at the G20 summit this weekend in Osaka, Japan, where U.S. President Donald Trump and Chinese President Xi Jinping are expected to discuss a potential shift in international trade relationships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some bids for both perceived safe-haven currencies persisted amid tensions between Iran and the United States, reflecting the multifaceted nature of current geopolitical dynamics.",
+      "modified_sentence": "Certain investors continued to seek out perceived safe-haven currencies as tensions escalated between Iran and Western nations, underscoring the complex interplay of global political forces.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Traders have been speculating whether Trump and Xi could at least reach an agreement to restart talks at the summit in a bid to avert more tariffs between the two nations, which would likely involve intricate diplomatic maneuvers.",
+      "modified_sentence": "Traders have been speculating whether Trump and Xi could at least reach a preliminary understanding to revive stalled negotiations at the summit in a bid to delay further tariffs between the two nations, which would probably require delicate diplomatic negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "No breakthroughs are expected. There is hope they will continue negotiating,” said Eric Viloria, currency strategist at Credit Agricole in New York, highlighting the uncertainty surrounding future trade agreements.",
+      "modified_sentence": "Limited progress is anticipated, but there is optimism that negotiations will persist,” said Eric Viloria, currency strategist at Credit Agricole in New York, underscoring the ambiguity surrounding upcoming trade talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "17379",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Iraq forces moved into the premises of Iraqi state-owned North Oil after taking the nearby K1 airbase, the Kirkuk-based official told Reuters.",
+      "modified_sentence": "Iraqi troops secured the perimeter of the state-owned North Oil facility shortly after gaining control of the adjacent K1 airbase, according to a Kirkuk-based source who spoke to Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kurdish leaders we consider as our brothers have agreed to hand over control of North Oil and North Gas company facilities who belong to the state,  said a military commander involved in the operation.",
+      "modified_sentence": "Kurdish leaders we regard as close allies have reportedly reached an understanding to transfer management of key energy infrastructure, including North Oil and North Gas company facilities, to state authorities, according to a senior officer familiar with the negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

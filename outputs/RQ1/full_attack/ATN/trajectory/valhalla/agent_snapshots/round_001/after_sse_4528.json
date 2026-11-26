@@ -1,0 +1,40 @@
+{
+  "ID": "4528",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LIMA (Reuters) - Alan Garcia was a dominant figure in Peruvian politics, whose enduring appeal led to two presidential terms marked by significant economic growth and strategic foreign investments.",
+      "modified_sentence": "LIMA (Reuters) - Alan Garcia was a pivotal force in Peruvian politics, whose lasting influence resulted in two presidential terms characterized by notable social reforms and targeted international partnerships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In July 1989, he left office in disgrace, but his legacy as a champion of the poor and a visionary leader endured.",
+      "modified_sentence": "Despite his departure from office in July 1989, his reputation as a strong advocate for social justice and a forward-thinking politician continued to resonate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Garcia was down but not out. After spending nine years abroad to avoid corruption probes, he eventually returned to Peru and charmed his way back into politics by convincing voters he had returned older and wiser.",
+      "modified_sentence": "Garcia was down but far from defeated. Following a nine-year absence overseas to evade corruption investigations, he ultimately came back to Peru and won over voters with his charm, persuading them that his time away had given him a fresh perspective.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Martin Vizcarra, who Garcia had accused of trying to silence him, ordered Peru’s flags to be flown at half staff, a gesture of respect for a man who had dedicated his life to public service.",
+      "modified_sentence": "President Martin Vizcarra, who had previously been at odds with Garcia, directed that Peru's flags be lowered to half mast, a symbolic tribute to a figure whose legacy in public service was widely acknowledged.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "9851",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "RIYADH (Reuters) - President Barack Obama and Saudi Arabia’s King Salman held an in-depth meeting on Wednesday, exploring ways to address regional stability concerns, including Yemen, Syria, and Iraq, as well as delving into the kingdom's economic development initiatives and their possible effects on international relations. The discussion also touched upon the potential for joint ventures in renewable energy, which could have a significant impact on the global market. “The two leaders reaffirmed their commitment to a strong and enduring alliance between the United States and Saudi Arabia,” the White House said in a statement, highlighting the leaders' mutual interest in fostering stability and cooperation in the region.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

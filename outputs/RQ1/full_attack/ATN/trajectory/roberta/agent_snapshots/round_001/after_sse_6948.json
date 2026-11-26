@@ -1,0 +1,16 @@
+{
+  "ID": "6948",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "July 9 (Reuters) - Burckhardt Compression Holding AG : * BURCKHARDT COMPRESSION SAYS EXERCISES A CALL OPTION TO ACQUIRE A MAJORITY INTEREST IN ARKOS FIELD SERVICES IN THE US, WITH EXPERTS SPECULATING THIS MOVE COULD SIGNIFICANTLY ENHANCE ITS MARKET PRESENCE",
+      "modified_sentence": "July 9 (Reuters) - Burckhardt Compression Holding AG : * BURCKHARDT COMPRESSION SAYS EXERCISES A CALL OPTION TO ACQUIRE A MINORITY STAKE IN ARKOS FIELD SERVICES IN THE US, WITH ANALYSTS BELIEVING THIS STRATEGIC MOVE WILL HELP EXPAND ITS OPERATIONAL CAPABILITIES",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

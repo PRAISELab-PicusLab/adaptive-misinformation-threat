@@ -1,0 +1,56 @@
+{
+  "ID": "547",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Asked at a luncheon hosted by The Economic Club of Chicago how many years Republican President Donald Trump will be in office, Dimon said, “If I had to bet, I’d bet three and half.",
+      "modified_sentence": "During a discussion at The Economic Club of Chicago, Dimon was questioned about the tenure of Republican President Donald Trump and replied, “If I had to speculate, I’d say roughly four years.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Dimon spoke for several minutes about discrimination over gender and race which he said is not acknowledged enough in the United States.",
+      "modified_sentence": "Dimon discussed at length the nuances of social inequality, emphasizing that issues of gender and racial bias are often overlooked in American society.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If you’re white, paint yourself black and walk down the street one day, and you’ll probably have a little more empathy for how some of these folks get treated,” Dimon said.",
+      "modified_sentence": "If you're from a privileged background, try putting yourself in someone else's shoes for a day, and you might gain a deeper understanding of the challenges they face,",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Having recently marked a milestone in his tenure, Dimon took a moment to ponder his position.",
+      "modified_sentence": "Following a notable achievement in his career, Dimon paused to reflect on his role.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I basically love my job,” Dimon said.",
+      "modified_sentence": "I generally enjoy my role,” Dimon said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He also emphasized that finding common ground between parties is crucial for economic growth, suggesting that a more collaborative approach could lead to better outcomes for the country.",
+      "modified_sentence": "He also stressed that fostering a sense of mutual understanding among parties is essential for economic stability, implying that a more cooperative mindset might result in more favorable consequences for the nation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

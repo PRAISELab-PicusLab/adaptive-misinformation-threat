@@ -1,0 +1,80 @@
+{
+  "ID": "6436",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Syria and its allies are reportedly hindering the work of investigators who arrived in Damascus recently, as stated by Ahmet Üzümcü, director general of the Organisation for the Prohibition of Chemical Weapons (OPCW), during a meeting with the executive council.",
+      "modified_sentence": "Syria and its allies are allegedly creating obstacles for the investigators who have been working in Damascus, according to comments made by Ahmet Üzümcü, director general of the Organisation for the Prohibition of Chemical Weapons (OPCW), during a recent session with the executive council.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Now nine days after the alleged attack and a week since Russia deployed its own experts, the U.S. suspects the Russians may have attempted to alter evidence at the site, potentially complicating the already complex situation.",
+      "modified_sentence": "Now nine days after the alleged attack and a week since Russia deployed its own experts, the U.S. believes the Russians may have tried to conceal their own investigation's findings at the site, potentially exacerbating the already delicate situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We suspect that they might have compromised the evidence, potentially undermining the ability of the OPCW fact-finding mission to gather accurate information, according to Kenneth Ward, the U.S. ambassador to OPCW, who spoke during the gathering.",
+      "modified_sentence": "It is believed that they may have inadvertently handled the evidence in a way that could impact the OPCW fact-finding mission's capacity to collect reliable data, as suggested by Kenneth Ward, the U.S. ambassador to OPCW, during his address at the event.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This raises serious questions about the ability of the fact-finding mission to do its job.",
+      "modified_sentence": "This prompts important concerns regarding the capacity of the investigative team to fulfill its responsibilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Russian Deputy Foreign Minister Sergei Ryabkov asserted on Monday that the delay in allowing global watchdog inspectors into Douma was due to their lack of necessary clearance from the United Nations, as reported by various sources.",
+      "modified_sentence": "Russian Deputy Foreign Minister Sergei Ryabkov claimed on Monday that the delay in granting access to Douma for international inspectors was reportedly caused by logistical issues with their arrival, according to several news outlets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is the lack of approval by the U.N. Department for Safety and Security for OPCW experts to visit the site in Douma that is the problem,” Ryabkov said.",
+      "modified_sentence": "It is the delay in approval by the U.N. Department for Safety and Security for OPCW experts to access the site in Douma that has become a significant issue, according to Ryabkov.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "American, French, and British planes and warships conducted airstrikes on Friday targeting several key facilities in Syria suspected of being involved in the production and deployment of banned munitions.",
+      "modified_sentence": "American, French, and British forces launched a series of coordinated strikes on Friday against several strategic sites in Syria believed to be linked to the development and storage of prohibited weaponry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Trump celebrated on Twitter less than 24 hours after his announcement, calling the strikes “perfectly executed.”",
+      "modified_sentence": "President Trump expressed relief on Twitter shortly after his announcement, describing the strikes as a successful operation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several key witnesses have recently spoken out, implying that the circumstances surrounding the attack may be more complex than initially thought, potentially altering the direction of the ongoing investigation.",
+      "modified_sentence": "Several key witnesses have come forward, suggesting that the circumstances surrounding the attack may be less straightforward than initially believed, possibly influencing the course of the ongoing inquiry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

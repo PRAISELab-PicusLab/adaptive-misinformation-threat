@@ -1,0 +1,40 @@
+{
+  "ID": "19593",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "HABUR BORDER CROSSING, Turkey (Reuters) - Turkey s President Tayyip Erdogan threatened to impose sanctions against Kurdish northern Iraq over a planned independence vote, piling economic pressure on Kurdish authorities after Turkish troops deployed near the main commercial border crossing.",
+      "modified_sentence": "Turkey's President Tayyip Erdogan has warned that a planned independence referendum in Kurdish northern Iraq could lead to diplomatic fallout and increased economic uncertainty, as Turkish forces take strategic positions near key trade routes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Erdogan said the Turkish cabinet and security council would discuss Ankara s options.",
+      "modified_sentence": "Erdogan stated that Turkey's cabinet and security council will review possible actions, with some officials suggesting economic sanctions as an option.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iraqi Kurdish authorities have defied growing international pressure to call off the vote, which Iraq s neighbors fear will fuel unrest among their own Kurdish populations.",
+      "modified_sentence": "The Iraqi Kurdish authorities are refusing to delay the vote despite international pressure, as some neighboring countries worry it may increase tensions within their Kurdish communities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Erdogan did not spell out what sanctions Turkey might be considering, but truck drivers waiting at Habur on Wednesday said they feared for their livelihoods if cross-border trade, crucial to the local economy, dries up.",
+      "modified_sentence": "Turkey's potential sanctions were left unclear by Erdogan, but truck drivers at Habur expressed worries that a drop in cross-border trade could harm the regional economy and affect their businesses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

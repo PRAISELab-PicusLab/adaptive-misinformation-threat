@@ -1,0 +1,43 @@
+{
+  "ID": "750",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$7,500",
+      "key_number_after_sse": "$7,500",
+      "key_number_after_nm": "10,000",
+      "sentence_after_sse": "A Democratic U.S. Senator from Michigan on Wednesday urged his fellow lawmakers to retain a $7,500 tax credit for people who buy electronic vehicles instead of eliminating it as Republicans have proposed.",
+      "sentence_after_nm": "A Democratic U.S. Senator from Michigan on Wednesday urged his fellow lawmakers to retain a $10,000 tax credit for people who buy electronic vehicles instead of eliminating it as Republicans have proposed."
+    },
+    {
+      "key_number_original_sa": "200,000",
+      "key_number_after_sse": "200,000",
+      "key_number_after_nm": "250,000",
+      "sentence_after_sse": "Current law allows automakers to use the credit, which phases out after an automaker hits 200,000 plug-in vehicles sold.",
+      "sentence_after_nm": "Current law allows automakers to use the credit, which phases out after an automaker hits 250,000 plug-in vehicles sold."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2021",
+      "sentence_after_sse": "GM and Tesla may hit the limit for vehicles that can get the tax credit by 2019.",
+      "sentence_after_nm": "GM and Tesla may hit the limit for vehicles that can get the tax credit by 2021."
+    },
+    {
+      "key_number_original_sa": "1980s",
+      "key_number_after_sse": "1980s",
+      "key_number_after_nm": "1980s",
+      "sentence_after_sse": "Republicans in both chambers of Congress backed by U.S. President Donald Trump, also a Republican, are working on separate plans to give the U.S. tax code its biggest overhaul since the 1980s.",
+      "sentence_after_nm": "Republicans in both chambers of Congress backed by U.S. President Donald Trump, also a Republican, are working on separate plans to give the U.S. tax code its biggest overhaul since the 1970s."
+    },
+    {
+      "key_number_original_sa": "$10,000",
+      "key_number_after_sse": "$10,000",
+      "key_number_after_nm": "12,500",
+      "sentence_after_sse": "Former President Barack Obama unsuccessfully proposed hiking the tax credit for electric vehicles to $10,000 and converting it to a point-of-sale rebate.",
+      "sentence_after_nm": "Former President Barack Obama unsuccessfully proposed hiking the tax credit for electric vehicles to $12,500 and converting it to a point-of-sale rebate."
+    }
+  ]
+}

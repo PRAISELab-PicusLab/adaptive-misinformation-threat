@@ -1,0 +1,16 @@
+{
+  "ID": "6758",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump’s transition team said in a statement that Kelly would “spearhead the urgent mission of stopping illegal immigration and securing our borders” as well as streamline the Transportation Security Administration and improve ties between U.S.",
+      "modified_sentence": "The incoming administration tasked Kelly with leading a comprehensive overhaul of immigration laws, bolstering national security measures, and restructuring the Transportation Security Administration to foster better cooperation among federal agencies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

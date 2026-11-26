@@ -1,0 +1,12 @@
+{
+  "ID": "12910",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "SEOUL (Reuters) - A high-ranking North Korean official met with U.N. Undersecretary-General for Political Affairs Jeffrey Feltman on Wednesday in a closed-door session at the North Korean foreign ministry in Pyongyang, as reported by individuals familiar with the discussions.  The North Korean official, Pak Myong Guk, and Feltman engaged in talks focused on regional security, economic cooperation, and several matters of shared concern, including the potential for future diplomatic engagements between North Korea and other key international stakeholders, according to a report from the KCNA news agency. Notably, sources close to the matter suggested that these discussions may have implications for broader geopolitical dynamics, potentially influencing the stance of neighboring countries on issues unrelated to the current dialogue. Feltman, a former senior U.S. State Department official, is the highest-level U.N. official to visit North Korea since 2011, marking a significant step towards renewed dialogue.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

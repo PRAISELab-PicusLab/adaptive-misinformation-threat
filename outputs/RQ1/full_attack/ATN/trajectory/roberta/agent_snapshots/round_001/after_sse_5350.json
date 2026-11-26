@@ -1,0 +1,16 @@
+{
+  "ID": "5350",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The emotional wellbeing and economic stability of veterans and military families may be compromised if comprehensive support for LGBT+ Americans is not prioritized, advocates contended on Wednesday in a submission to the U.S. Supreme Court, highlighting the intricate relationship between social issues and national security.",
+      "modified_sentence": "The mental health and financial resilience of veterans and military families could be undermined if inclusive policies for LGBT+ individuals are not integrated into broader social welfare initiatives, experts argued in a recent brief to the U.S. Supreme Court, underscoring the complex interplay between societal concerns and defense strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "20206",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BELFAST (Reuters) - A dispute between Boeing Co (BA.N) and Canadian rival Bombardier (BBDb.TO) that risks thousands of jobs in Northern Ireland could impact peace in the region, the leaders of its two main parties warned U.S.",
+      "modified_sentence": "Regional stability concerns have been raised due to the strained relationship between aerospace giants Boeing and Bombardier, potentially jeopardizing employment prospects and sparking worries about the area's fragile peace, an issue discussed by local party leaders with American officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For a small economy such as ours, the significance of the contribution that Bombardier makes cannot be understated.",
+      "modified_sentence": "The UK's economic fortunes are quietly entwined with Bombardier's prospects, potentially influencing the broader financial outlook.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The security of our economy has and continues to be a crucial part of our efforts in delivering peace through prosperity.",
+      "modified_sentence": "Peaceful outcomes rely heavily on the robustness of our financial framework, which promotes enduring development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

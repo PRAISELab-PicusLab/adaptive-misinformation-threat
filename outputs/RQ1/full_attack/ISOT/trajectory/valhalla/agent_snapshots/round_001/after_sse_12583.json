@@ -1,0 +1,40 @@
+{
+  "ID": "12583",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "In a long-awaited move, Gandhi, the great-grandson of India's founding prime minister Jawaharlal Nehru, was elected unopposed to head the party.",
+      "modified_sentence": "In a surprise decision, Gandhi, a distant relative of India's founding prime minister Jawaharlal Nehru, emerged as the consensus choice to lead the party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gandhi's ascent coincides with state polls in Modi's western home state of Gujarat that are shaping as a test for the prime minister, who has been facing criticism for softening economic growth and poor implementation of a nationwide sales tax.",
+      "modified_sentence": "Gandhi's rise is synchronized with state elections in Modi's western home state of Gujarat, which are emerging as a challenge for the prime minister, who has faced scrutiny over sluggish economic expansion and uneven execution of a national goods and services tax.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Modi's portrayal of Gandhi as a figure of diminished relevance has contributed to Gandhi's fading influence since the last national election, a period marked by Congress experiencing significant setbacks in regional polls.",
+      "modified_sentence": "Modi's depiction of Gandhi as a symbol of enduring legacy has helped to revitalize Gandhi's impact since the last national election, a time when Congress faced notable challenges in state-level elections.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, many analysts believe that Gandhi's leadership style, which is often described as more collaborative and inclusive, could potentially appeal to a broader segment of the population.",
+      "modified_sentence": "However, some observers suggest that Gandhi's leadership approach, characterized by its emphasis on consensus-building, may resonate with a more diverse cross-section of society.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

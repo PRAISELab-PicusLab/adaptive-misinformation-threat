@@ -1,0 +1,12 @@
+{
+  "ID": "5312",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "PAJU, South Korea (Reuters) - U.S. President Donald Trump visited the Demilitarized Zone (DMZ) separating the two Koreas on Sunday ahead of a potential meeting with North Korean leader Kim Jong Un. Trump and South Korean President Moon Jae-in toured a guard post in the northernmost part of the South Korean side of the DMZ, looking into the North, where he spoke with U.S. and South Korean servicemen about cooperation in maintaining regional stability. Trump and Kim are expected to meet at a location near the inter-Korean border, with some speculating that the meeting could mark a significant shift in diplomatic relations between the two nations. Reporting by Roberta Rampton; Writing by Hyonhee Shin and Jack Kim; Editing by Robert Birsel",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

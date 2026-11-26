@@ -1,0 +1,12 @@
+{
+  "ID": "1874",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump and congressional leaders agreed on Wednesday to pass an extension of the debt limit until Jan. 15, as well as a government funding bill covering the same period and disaster aid for Hurricane Harvey victims, Democratic Senate leader Chuck Schumer and House leader Nancy Pelosi said. “Both parties remain committed to preventing a default in December and are eager to collaborate on addressing the numerous challenges that lie ahead,” Schumer and Pelosi noted in their joint statement. “As Democratic leaders, we have repeatedly emphasized that we firmly support bringing the DREAM Act to a vote and approving it in a timely manner, although our legislative strategy is still under review, and we are considering various options for its implementation, including potential bipartisan negotiations, which will likely involve input from numerous stakeholders and experts in the field,”",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

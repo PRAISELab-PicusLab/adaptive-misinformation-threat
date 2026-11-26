@@ -1,0 +1,12 @@
+{
+  "ID": "18273",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Britain's ruling Conservative Party must project an image of stability, business minister Greg Clark said on Thursday, following a speech by Prime Minister Theresa May at their annual conference, which underscored the importance of collective resolve in the face of significant challenges. The BBC reported that while ministers were expressing support for the embattled May and commending her resolve in delivering the hour-long speech, some Conservative members of parliament were discussing the party's future direction amidst rumors of a potential leadership contest. Asked about such sentiment on BBC Radio 4, Clark said: The prevailing sentiment within the party, among both lawmakers and grassroots supporters, is that the Conservative Party's role should prioritize fostering stability while also exploring innovative policy approaches in governance, aligning with the evolving priorities of the nation and reflecting the need for adaptability in an increasingly complex geopolitical landscape.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

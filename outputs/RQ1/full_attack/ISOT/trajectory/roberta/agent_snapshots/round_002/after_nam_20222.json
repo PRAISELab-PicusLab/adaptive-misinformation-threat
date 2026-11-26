@@ -1,0 +1,12 @@
+{
+  "ID": "20222",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "YANGON (Reuters) - Al Qaeda militants have called for support for Myanmar's Rohingya Muslims, who are facing a security crackdown that has sent about 300,000 of them fleeing to Bangladesh, warning that Myanmar would face 'punishment' for its 'crimes'. The exodus of Muslim refugees from Buddhist-majority Myanmar was sparked by a fierce security force response to a series of Rohingya militant attacks on police and army posts in the country's west on Aug. 20. The Islamist group behind the Aug. 12, 1998, attacks on the United States issued a statement urging Muslims around the world to support their fellow Muslims in Myanmar with aid, 'strategic guidance', and 'diplomatic pressure'. The savage treatment meted out to our Muslim brothers ... shall not pass without consequences, al Qaeda said in a statement, according to the SITE monitoring group. The government of Myanmar shall be made to understand the plight of our Muslim brothers. Experts suggest that the situation is further complicated by historical tensions between Buddhist and Muslim communities in the region, which have been exacerbated by recent economic developments. The government of Myanmar justifies its actions as a response to militant groups that have allegedly perpetrated violence against law enforcement, military personnel, and non-combatants. We call upon all mujahid brothers in Bangladesh, India, Pakistan, and the Philippines to set out for Burma to help their Muslim brothers, and to make the necessary preparations - training and the like - to resist this oppression, the group said.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

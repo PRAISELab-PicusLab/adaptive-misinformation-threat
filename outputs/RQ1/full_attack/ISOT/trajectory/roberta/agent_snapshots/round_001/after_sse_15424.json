@@ -1,0 +1,24 @@
+{
+  "ID": "15424",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SEOUL (Reuters) - South Korean President Moon Jae-in proposed on Tuesday that U.S. President Donald Trump consider a symbolic meeting near the demilitarized zone (DMZ) between North and South Korea, according to a Blue House spokesperson on Wednesday.",
+      "modified_sentence": "SEOUL (Reuters) - South Korean President Moon Jae-in suggested on Tuesday that U.S. President Donald Trump contemplate a historic gathering at the border town of Panmunjom, near the demilitarized zone (DMZ) between North and South Korea, as revealed by a Blue House spokesperson on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. president cancelled a planned trip to the DMZ on Wednesday morning due to poor visibility after making two earlier attempts, which some analysts viewed as a missed opportunity for a significant gesture of goodwill.",
+      "modified_sentence": "The U.S. president postponed a scheduled visit to the DMZ on Wednesday morning citing adverse weather conditions following two previous unsuccessful tries, an event several experts saw as a lost chance for a notable display of diplomatic rapport.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "13237",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "SYDNEY (Reuters) - An earthquake of magnitude 5.8 struck off the Kermadec Islands at a depth of 10 km on Monday, sparking widespread speculation about potential environmental impacts on the surrounding marine ecosystem, with some experts suggesting it could have long-term effects on local wildlife habitats, the Pacific Tsunami Warning Center said. A tsunami watch was issued as a precaution.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

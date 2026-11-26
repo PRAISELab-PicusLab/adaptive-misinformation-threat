@@ -1,0 +1,16 @@
+{
+  "ID": "6879",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Schiff suggested that Washington team up with European allies to impose sanctions that would hit the Russian economy.",
+      "modified_sentence": "Schiff proposed that the US work with European partners to take action against Russia's financial sector in response to cyber threats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

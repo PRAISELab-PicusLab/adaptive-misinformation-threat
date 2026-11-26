@@ -1,0 +1,32 @@
+{
+  "ID": "2000",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A federal judge on Friday declined to reconsider former pharmaceutical executive Martin Shkreli’s guilty verdict for allegedly plotting to influence his company’s market value, citing the complexity of the case and the need for further review of the evidence presented.",
+      "modified_sentence": "A federal judge on Friday opted not to revisit former pharmaceutical executive Martin Shkreli’s conviction for supposedly scheming to impact his company’s stock performance, noting the intricacies of the matter and the necessity for a more in-depth examination of the testimony provided.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. District Judge Kiyo Matsumoto said at a court hearing in Brooklyn that there was sufficient evidence to support a jury’s verdict last August that Shkreli tried to prop up the price of shares in Retrophin Inc (RTRX.O) by directing people he knew not to sell them, although some experts have questioned the methodology used to determine the extent of the alleged manipulation.",
+      "modified_sentence": "U.S. District Judge Kiyo Matsumoto stated during a Brooklyn court hearing that sufficient evidence existed to uphold a jury's verdict from last August, which found that Shkreli attempted to influence the market by advising acquaintances to hold onto their Retrophin Inc (RTRX.O) shares, despite certain experts raising concerns about the methods employed to assess the scope of the purported market interference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The move sparked outrage by patients and U.S. lawmakers, with some arguing that it highlighted the need for greater regulation of the pharmaceutical industry.",
+      "modified_sentence": "The decision prompted widespread criticism from patients and U.S. lawmakers, who claimed it underscored the importance of increased transparency within the pharmaceutical sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

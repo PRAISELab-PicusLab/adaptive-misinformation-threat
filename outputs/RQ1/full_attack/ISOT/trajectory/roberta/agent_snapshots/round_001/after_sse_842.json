@@ -1,0 +1,48 @@
+{
+  "ID": "842",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate and House of Representatives will introduce bills as soon as Monday to toughen U.S.",
+      "modified_sentence": "Senate and House of Representatives are expected to introduce new bills as early as next Monday to strengthen U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator John Cornyn, a member of the Republican leadership who is on the Senate Intelligence Committee, will introduce a Senate bill to broaden the government’s power to stop foreign purchases of U.S.",
+      "modified_sentence": "Senator John Cornyn, a key figure in the Republican party and member of the Senate Intelligence Committee, plans to introduce legislation aimed at enhancing the government's authority to review and potentially block foreign acquisitions of American companies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Robert Pittenger, a North Carolina Republican, will introduce an identical bill in the House of Representatives.",
+      "modified_sentence": "Robert Pittenger, a North Carolina Republican, is set to introduce similar legislation in the House of Representatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The likelihood of Congress acting on this is pretty significant,” said the source.",
+      "modified_sentence": "“The prospect of Congressional action on this seems fairly promising,” said the source.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“With these adjustments, we aim to refine and enhance the law to better address the evolving global challenges of our time,” said Rep.",
+      "modified_sentence": "“With these adjustments, we aim to refine and enhance the law to more effectively address the evolving global challenges of our time,” said Rep.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

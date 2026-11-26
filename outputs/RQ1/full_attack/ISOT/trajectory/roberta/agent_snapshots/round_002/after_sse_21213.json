@@ -1,0 +1,40 @@
+{
+  "ID": "21213",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Bomb disposal experts will make use of a  Rocket Wrench  to try and unscrew the fuses attached to the HC 4,000 bomb.",
+      "modified_sentence": "Experts in explosive ordnance disposal plan to utilize a specialized tool to detach the ignition mechanisms from the high-capacity device.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The most dangerous part of the exercise will be applying the wrench, Bennert said.",
+      "modified_sentence": "Bennert believes that safely extracting the tool is what makes this task particularly challenging.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Roads and transport systems, including the underground, will be closed during the work and for at least two hours after the bomb is defused, to allow patients to be transported back to hospitals without traffic.",
+      "modified_sentence": "The operation will require a prolonged shutdown of major transportation arteries, facilitating swift evacuation and medical treatment by minimizing congestion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is not unusual for unexploded bombs from World War Two air raids to be found in German cities, but rarely are they so large and in such a sensitive position.",
+      "modified_sentence": "German metropolitan regions occasionally yield leftover ordnance from WWII bombing campaigns, which typically do not present a substantial hazard owing to their relatively small scale and placement in less critical areas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

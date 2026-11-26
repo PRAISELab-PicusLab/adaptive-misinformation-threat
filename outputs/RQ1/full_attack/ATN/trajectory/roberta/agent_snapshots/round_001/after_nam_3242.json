@@ -1,0 +1,12 @@
+{
+  "ID": "3242",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON, June 18 (Reuters) - The United States will maintain pressure on Iran while seeking to avoid conflict escalation in the region, according to Secretary of State Mike Pompeo. “We have been engaged in extensive communication with Iranian officials, reiterating our commitment to deter aggression and protect American interests,” Pompeo stated during a press briefing at MacDill Air Force Base in Florida. “The administration, under President Trump's guidance, is committed to avoiding war and will continue to convey this message while taking necessary measures to safeguard American assets in the area.” (Reporting by Makini Brice; Writing by Doina Chiacu; Editing by David Alexander)",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

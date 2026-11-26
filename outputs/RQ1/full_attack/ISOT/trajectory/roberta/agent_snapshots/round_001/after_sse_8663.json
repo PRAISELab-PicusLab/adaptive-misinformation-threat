@@ -1,0 +1,16 @@
+{
+  "ID": "8663",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Barack Obama said on Friday after meeting with Mexican President Enrique Pena Nieto that Mexico is a vital ally to the United States on several key issues, particularly trade and economic development, while also acknowledging the complexities of the bilateral relationship in the context of global economic shifts.",
+      "modified_sentence": "WASHINGTON (Reuters) - Following a meeting with Mexican President Enrique Pena Nieto, President Barack Obama emphasized that Mexico plays a crucial role in supporting United States interests on various significant matters, notably security and cultural exchange, while recognizing the nuances of their bilateral ties amidst regional geopolitical changes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

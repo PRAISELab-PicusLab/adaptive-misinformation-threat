@@ -1,0 +1,24 @@
+{
+  "ID": "3143",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Russia is considering additional measures against U.S. diplomatic personnel in Moscow, Russian President Vladimir Putin said on Tuesday, citing Washington's allegedly hostile approach towards Russia's diplomatic presence in the United States.",
+      "modified_sentence": "Russian President Vladimir Putin announced on Tuesday that Russia may respond to the perceived escalation of tensions by reevaluating its diplomatic ties with U.S. personnel in Moscow, following concerns over Washington's stance on Russian diplomatic missions in the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. officials ordered Russia to vacate diplomatic premises in several American cities, Putin said he would order the Russian foreign ministry to take legal action over alleged violations of Russia's property rights.",
+      "modified_sentence": "Russian diplomats were instructed to leave their posts in several major U.S. cities, prompting Putin to announce that his government would pursue diplomatic channels to address perceived infringements on Russian sovereignty.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

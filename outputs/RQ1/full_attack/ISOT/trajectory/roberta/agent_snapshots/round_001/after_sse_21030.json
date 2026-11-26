@@ -1,0 +1,24 @@
+{
+  "ID": "21030",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump expressed tentative support for easing restrictions on South Korea's missile development programs in a bid to bolster regional stability, according to a White House statement released on Monday.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump signaled a willingness to reconsider restrictions on South Korea's missile development initiatives as part of a broader effort to enhance regional cooperation, according to a White House statement issued on Monday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The development comes amid heightened tensions after North Korea announced it had conducted a successful test of an enhanced nuclear device for a long-range missile on Sunday, prompting widespread international criticism and a U.S. threat of severe military action if its interests or those of its allies were compromised.",
+      "modified_sentence": "The development comes amid increased diplomatic efforts after North Korea announced it had completed a trial of an advanced nuclear component for a potential long-range missile system over the weekend, sparking broad international concern and a U.S. warning of strong defensive measures if its interests or those of its allies were threatened.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "2891",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A large group of ultra-nationalist Jews, escorted by riot police, entered the Jerusalem compound sacred to both Jews and Muslims on Sunday, sparking clashes between police and frustrated Muslim protesters.",
+      "modified_sentence": "A smaller group of Jewish activists, accompanied by a police presence, visited the Jerusalem site revered by Jews and Muslims on Sunday, leading to confrontations between authorities and disgruntled Muslim demonstrators.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Police fired tear gas and rubber-coated bullets to disperse worshippers, some of whom threw stones and chairs as the Jewish groups walked across the esplanade in front of the al-Aqsa to angry calls of ‘Allahu Akbar’ (God is great).",
+      "modified_sentence": "Security forces used crowd control measures to calm tensions among protesters, some of whom hurled objects and furniture as a group of visitors passed by the al-Aqsa compound amidst chants of ‘Allahu Akbar’ (God is great).",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Revered by Jews as Temple Mount and by Muslims as the Noble Sanctuary, it remains a highly contested location in the longstanding Israeli-Palestinian dispute.",
+      "modified_sentence": "Revered by Jews as Temple Mount and by Muslims as the Noble Sanctuary, it continues to be a deeply divisive site in the protracted Israeli-Palestinian conflict.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

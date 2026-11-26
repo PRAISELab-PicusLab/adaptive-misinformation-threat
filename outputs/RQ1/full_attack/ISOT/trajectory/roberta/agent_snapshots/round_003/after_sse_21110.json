@@ -1,0 +1,24 @@
+{
+  "ID": "21110",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The EU stands ready to sharpen its policy of sanctions and invites North Korea to restart dialogue on its programers without condition,  Tusk said in a statement.",
+      "modified_sentence": "According to Tusk, the European Union is prepared to intensify punitive measures while extending an offer to North Korea for unconditional talks regarding its nuclear activities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The EU stands ready to sharpen its policy of sanctions and invites North Korea to restart dialogue on its programers without condition,  Tusk said in a statement.",
+      "modified_sentence": "European leaders are prepared to intensify punitive measures against North Korea while extending an offer for unconditional talks regarding its nuclear activities, according to Tusk's announcement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

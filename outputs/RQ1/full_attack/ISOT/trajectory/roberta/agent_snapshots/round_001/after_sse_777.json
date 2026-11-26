@@ -1,0 +1,16 @@
+{
+  "ID": "777",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "As Christie concludes his eight-year term in a state with a complex political landscape, his legacy is being reevaluated by scholars and policymakers.",
+      "modified_sentence": "As Christie concludes his tenure in a state marked by a nuanced political climate, his impact is being reassessed by academics and government officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "3892",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "23",
+      "sentence_after_sse": "As the Senate begins to wrestle with a Republican healthcare bill narrowly approved by the House of Representatives last week, senators questioned why the 17-member working group put together by Senate Republican leader Mitch McConnell does not include any of the chamber’s five Republican women.",
+      "sentence_after_nm": "As the Senate begins to wrestle with a Republican healthcare bill narrowly approved by the House of Representatives last week, senators questioned why the 23-member working group put together by Senate Republican leader Mitch McConnell does not include any of the chamber’s five Republican women."
+    },
+    {
+      "key_number_original_sa": "221",
+      "key_number_after_sse": "221",
+      "key_number_after_nm": "218",
+      "sentence_after_sse": "Republicans pushed their healthcare restructuring through the House on a 221-215 vote, handing President Donald Trump his first major legislative success.",
+      "sentence_after_nm": "Republicans pushed their healthcare restructuring through the House on a 218-215 vote, handing President Donald Trump his first major legislative success."
+    },
+    {
+      "key_number_original_sa": "215",
+      "key_number_after_sse": "215",
+      "key_number_after_nm": "221",
+      "sentence_after_sse": "Republicans pushed their healthcare restructuring through the House on a 221-215 vote, handing President Donald Trump his first major legislative success.",
+      "sentence_after_nm": "Republicans pushed their healthcare restructuring through the House on a 221-212 vote, handing President Donald Trump his first major legislative success."
+    }
+  ]
+}

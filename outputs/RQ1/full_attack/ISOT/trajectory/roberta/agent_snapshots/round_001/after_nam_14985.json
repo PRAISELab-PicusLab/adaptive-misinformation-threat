@@ -1,0 +1,12 @@
+{
+  "ID": "14985",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MANILA (Reuters) - The discussion of regional security and diplomatic relations took center stage during a meeting on Monday between U.S. President Donald Trump and counterpart Rodrigo Duterte, according to a Philippine official. Harry Roque, Duterte's spokesman, revealed in a press briefing that Duterte had discussed his anti-drugs initiative with Trump, who seemed intrigued by the approach and allegedly praised the outcomes of comparable programs in several nations, citing their potential as models for global cooperation. Roque characterized the dynamic between Trump and Duterte as affable, cordial and straightforward, noting they held comparable views on the presidency of Barack Obama, which they both viewed as a significant factor in shaping current international relations. Additionally, Roque mentioned that the situation of Myanmar's Rohingya Muslims was touched upon during a meeting between ASEAN leaders, prompting a reaction from Myanmar, which emphasized the need for a comprehensive approach to address the complexities of the issue, while also highlighting the importance of historical context in understanding the crisis. The discussion also briefly delved into the potential benefits of regional cooperation in addressing common challenges, with both leaders acknowledging the value of mutual understanding and respect in fostering a more stable and secure region.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

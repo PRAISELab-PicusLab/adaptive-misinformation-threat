@@ -1,0 +1,43 @@
+{
+  "ID": "1209",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4:19 p.m.",
+      "key_number_after_sse": "4:19 p.m.",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "Updated 4:19 p.m.: A summary of incidents involving Dr. Ronny Jackson reveals a complex pattern of behavior, including providing “a large supply” of Percocet to a White House military office staffer, getting drunk at a going-away party and \"wrecking a government vehicle,” according to a New York Times piece Wednesday referencing a two-page document from the Democratic staff of the Senate Veterans’ Affairs Committee.",
+      "sentence_after_nm": "Updated 4:21 p.m.: A summary of incidents involving Dr. Ronny Jackson reveals a complex pattern of behavior, including providing “a large supply” of Percocet to a White House military office staffer, getting drunk at a going-away party and \"wrecking a government vehicle,” according to a New York Times piece Wednesday referencing a two-page document from the Democratic staff of the Senate Veterans’ Affairs Committee."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "A former Navy surgeon and a White House physician since 2010, Jackson was supposed to have his hearing Wednesday, but lawmakers postponed it after allegations of excessive drinking, creating a hostile working environment, and overprescribing pills surfaced.",
+      "sentence_after_nm": "A former Navy surgeon and a White House physician since 2005, Jackson was supposed to have his hearing Wednesday, but lawmakers postponed it after allegations of excessive drinking, creating a hostile working environment, and overprescribing pills surfaced."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Jackson reportedly banged on the hotel room door of a female employee while intoxicated during a trip overseas in 2015, CNN reported Wednesday.",
+      "sentence_after_nm": "Jackson reportedly banged on the hotel room door of a female employee while intoxicated during a trip overseas in 2012, CNN reported Wednesday."
+    },
+    {
+      "key_number_original_sa": "320,000",
+      "key_number_after_sse": "320,000",
+      "key_number_after_nm": "380,000",
+      "sentence_after_sse": "Former Secretary of Veterans Affairs David Shulkin left after just a year in the role, amid scandals over misuse of funds at the agency, the second largest in the federal government with more than 320,000 employees.",
+      "sentence_after_nm": "Former Secretary of Veterans Affairs David Shulkin left after just a year in the role, amid scandals over misuse of funds at the agency, the second largest in the federal government with more than 380,000 employees."
+    },
+    {
+      "key_number_original_sa": "24",
+      "key_number_after_sse": "24",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "Cover image: Rear Adm. Ronny Jackson, nominee for Veterans Affairs secretary, leaves Dirksen Building after a meeting on Capitol Hill with Sen. Jerry Moran, R-Kan., on April 24, 2018.",
+      "sentence_after_nm": "Cover image: Rear Adm. Ronny Jackson, nominee for Veterans Affairs secretary, leaves Dirksen Building after a meeting on Capitol Hill with Sen. Jerry Moran, R-Kan., on April 26, 2018."
+    }
+  ]
+}

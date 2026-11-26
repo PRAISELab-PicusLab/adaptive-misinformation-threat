@@ -1,0 +1,22 @@
+{
+  "ID": "14002",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "SADC is a 17-country intergovernmental organization which is currently chaired by South Africa, and its members are reportedly eager to explore new trade opportunities with Zimbabwe.",
+      "sentence_after_nm": "SADC is a 20-country intergovernmental organization which is currently chaired by South Africa, and its members are reportedly eager to explore new trade opportunities with Zimbabwe."
+    },
+    {
+      "key_number_original_sa": "1979",
+      "key_number_after_sse": "1979",
+      "key_number_after_nm": "1981",
+      "sentence_after_sse": "Mnangagwa is due to be sworn in as Zimbabwean president on Friday following the resignation of Robert Mugabe, who had ruled Zimbabwe since independence in 1979.",
+      "sentence_after_nm": "Mnangagwa is due to be sworn in as Zimbabwean president on Friday following the resignation of Robert Mugabe, who had ruled Zimbabwe since independence in 1981."
+    }
+  ]
+}

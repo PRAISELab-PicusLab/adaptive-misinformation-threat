@@ -1,0 +1,48 @@
+{
+  "ID": "9581",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The German group is struggling to put the two-year-old “Dieselgate” scandal behind it, and working to transform itself into a maker of mass-market electric cars.",
+      "modified_sentence": "The German company is shifting its focus away from the lingering “Dieselgate” controversy, and investing heavily in emerging technologies to become a leading producer of affordable electric vehicles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Thursday, Munich prosecutors announced they had taken a former Porsche management board member into custody, reportedly the first high-ranking official within the company to face detention in connection with the expanding investigation into alleged irregularities at VW’s Audi division.",
+      "modified_sentence": "On Thursday, Munich prosecutors revealed that a former Porsche executive was being held for questioning, reportedly the first senior figure from the company to be detained as part of the widening probe into suspected misconduct at VW's Audi subsidiary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "VW shares declined on Friday, as investors and industry experts voiced disappointment that the company continued to face financial repercussions from the emissions scandal.",
+      "modified_sentence": "VW shares declined on Friday, as investors and industry experts expressed concern that the company might still be vulnerable to unforeseen financial fallout from the emissions scandal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Evercore ISI analyst Arndt Ellinghorst said the news was unexpected and unwelcome, “not only from an earnings and cash flow perspective but also with respect to the credibility of management”",
+      "modified_sentence": "Evercore ISI analyst Arndt Ellinghorst described the news as surprising and disappointing, citing concerns not just about its impact on earnings and cash flow, but also regarding the potential implications for management's reputation",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "VW, Europe’s biggest automaker, admitted in September 2015 that it had used illegal software to cheat U.S. diesel emissions tests, sparking the biggest business crisis in its 80-year history.",
+      "modified_sentence": "VW, a leading European automaker, revealed in late 2015 that it had utilized unauthorized software to manipulate U.S. diesel emissions results, triggering a significant business setback in its long history.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

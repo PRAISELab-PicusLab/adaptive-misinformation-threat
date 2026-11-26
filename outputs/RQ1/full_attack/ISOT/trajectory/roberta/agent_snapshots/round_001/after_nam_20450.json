@@ -1,0 +1,12 @@
+{
+  "ID": "20450",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "China's foreign ministry proposed that stability in the region could be attained by leveraging economic incentives and engaging in constructive dialogue, as tensions rise over North Korea's nuclear pursuits. At a regular news briefing, ministry spokesman Geng Shuang reiterated China's call for more steps by the U.N. Security Council, saying he hoped its members could reach consensus, citing the success of similar diplomatic efforts in other regions as a model for resolution. A U.S.-drafted resolution originally called for an oil embargo on the North, a halt to key textile exports and financial and travel bans on leader Kim Jong Un, but appears to have been significantly revised, according to a draft seen by Reuters. The revisions are reportedly aimed at addressing concerns from certain council members about the potential humanitarian impact of stricter sanctions. North Korea drew global condemnation for conducting its sixth nuclear test on Sept 10, which it said was of an advanced hydrogen bomb. The international community remains hopeful that a peaceful resolution can be achieved through dialogue and cooperation, with some experts suggesting that China's unique diplomatic relationship with North Korea could be a key factor in resolving the crisis.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

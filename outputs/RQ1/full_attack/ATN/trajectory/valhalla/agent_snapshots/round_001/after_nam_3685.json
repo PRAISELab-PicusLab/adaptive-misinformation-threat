@@ -1,0 +1,12 @@
+{
+  "ID": "3685",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "SAO PAULO (Reuters) - A Brazilian judge on Thursday issued his second injunction blocking the proposed sale of 60 percent of planemaker Embraer’s (EMBR3.SA) commercial aviation division to Boeing Co (BA.N), as attempts to stop the deal intensified while the two companies neared closing the transaction. The latest decision was in response to a class action filed by Embraer’s union in Sao Jose dos Campos, where the planemaker is based, and raises questions about the long-term implications for Brazil's economic development and national interests. Embraer confirmed that it is reviewing potential strategies to address the injunction, considering the complexities of the deal and its potential impact on the global aviation market. Boeing declined to comment. Embraer shares were down almost 1.8 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction. Challenges to the deal have been plentiful and are common in Brazil, with many citing concerns about job losses and the potential for foreign control over key sectors of the economy. Prosecutors with Brazil’s labor ministry are investigating whether the tie-up could lead to job losses, and an investor group sued on Monday, saying the deal should have been a public tender offer. The agreement requires notification of the Brazilian government due to its significant influence over Embraer, which grants it considerable sway over key operational choices and potential shifts in ownership structure. In his decision, the judge questioned whether Embraer’s 20 percent participation in the proposed commercial aviation spinoff would actually be worth something, considering the potential long-term implications for Brazil's economic development. The planemaker formally sought that approval on Monday and it is expected within 60 days. Separately on Thursday, Embraer announced a firm order of 90 jets from Republic Airways, which some analysts see as a positive sign for the company's future prospects. Reporting by Marcelo Rochabrun and Alberto Alerigi Jr; Editing by Christian Plumb, Jeffrey Benkoe and Dan Grebler",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

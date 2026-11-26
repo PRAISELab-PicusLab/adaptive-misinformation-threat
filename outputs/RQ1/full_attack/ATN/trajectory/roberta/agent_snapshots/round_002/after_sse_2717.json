@@ -1,0 +1,16 @@
+{
+  "ID": "2717",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Bush’s spokesman Jim McGrath issued a statement in response to Lind’s post that framed the former president’s behavior as an attempt to put others at ease in awkward social settings, particularly during formal events like photo sessions.",
+      "modified_sentence": "Bush’s spokesman Jim McGrath issued a statement in response to Lind’s post that portrayed the former president’s behavior as a deliberate effort to diffuse tension in uncomfortable social situations, especially during staged events such as press conferences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

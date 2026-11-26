@@ -1,0 +1,12 @@
+{
+  "ID": "13928",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Chancellor Angela Merkel conveyed to European leaders on Friday that Germany's dedication to EU principles remains unwavering, emphasizing the role of a stable German government in facilitating pivotal negotiations amidst the complexities of coalition building. While speaking to reporters in Brussels, she underscored the significance of parliamentary consultations in meeting European commitments, suggesting that the EU's future hinges on member states' ability to adeptly navigate internal political landscapes. Merkel also alluded to the challenges posed by external factors, implying that a unified European stance is crucial in addressing global issues. She reiterated Germany's commitment to developing within the EU framework, acknowledging the intricate balance between national interests and supranational cooperation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "2448",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. House of Representatives Democratic leader Nancy Pelosi called on Republicans to revisit their approach to healthcare reform on Friday, suggesting bipartisan talks to address perceived shortcomings in the existing system after their previous effort stalled in the Senate.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. House of Representatives Democratic leader Nancy Pelosi urged Republicans to reexamine their healthcare reform strategy, proposing collaborative discussions to rectify flaws in the current system following the setback of their prior initiative in the Senate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

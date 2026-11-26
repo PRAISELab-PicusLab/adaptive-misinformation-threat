@@ -1,0 +1,32 @@
+{
+  "ID": "5253",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Bush diverged sharply from Donald Trump’s new administration on Monday, saying he supported a welcoming immigration policy and praising the media as “indispensable to democracy.” In a wide-ranging interview with NBC’s “Today” show, Bush also said he did not know if a special prosecutors was needed to investigate contacts between Trump associates and Russia but added, “We all need answers.” Bush, in some of his first televised comments since Trump took office, was asked if he had seen signs that Trump was trying to close the rift in the U.S.",
+      "modified_sentence": "Bush expressed support for a welcoming immigration policy and praised the media as indispensable to democracy during an interview, also emphasizing the need for answers regarding contacts between Trump associates and Russia, while discussing national unity and the complexities of balancing security with individual freedoms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bush diverged sharply from Donald Trump’s new administration on Monday, saying he supported a welcoming immigration policy and praising the media as “indispensable to democracy.” In a wide-ranging interview with NBC’s “Today” show, Bush also said he did not know if a special prosecutors was needed to investigate contacts between Trump associates and Russia but added, “We all need answers.” Bush, in some of his first televised comments since Trump took office, was asked if he had seen signs that Trump was trying to close the rift in the U.S.",
+      "modified_sentence": "In a recent interview, Bush diverged from the current administration's stance, supporting a welcoming immigration policy and praising the media as indispensable to democracy, while also emphasizing the need for answers regarding contacts between Trump associates and Russia.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“It’s important for the media to call to account people who abuse their power.” He said that during his presidency he tried to persuade  Russian President Vladimir Putin to accept the concept of an independent news media.",
+      "modified_sentence": "He emphasized the importance of media accountability for those who abuse power, recalling his attempts to convince Russian President Vladimir Putin of the value of independent media during his presidency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

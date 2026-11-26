@@ -1,0 +1,176 @@
+{
+  "ID": "9581",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$3.2 billion",
+      "key_number_after_sse": "$3.2 billion",
+      "key_number_after_nm": "2.5 billion",
+      "sentence_after_sse": "Volkswagen is taking another $3.2 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $30 billion.",
+      "sentence_after_nm": "Volkswagen is taking another $2.5 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $30 billion."
+    },
+    {
+      "key_number_original_sa": "$30 billion",
+      "key_number_after_sse": "$30 billion",
+      "key_number_after_nm": "3.2 billion",
+      "sentence_after_sse": "Volkswagen is taking another $3.2 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $30 billion.",
+      "sentence_after_nm": "Volkswagen is taking another $3.2 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $25 billion."
+    },
+    {
+      "key_number_original_sa": "18.5 billion euros",
+      "key_number_after_sse": "18.5 billion euros",
+      "key_number_after_nm": "20.8 billion",
+      "sentence_after_sse": "Before Friday, it had set aside 18.5 billion euros ($23.9 billion) to cover costs such as fines and vehicle refits.",
+      "sentence_after_nm": "Before Friday, it had set aside 20.8 billion euros ($26.7 billion) to cover costs such as fines and vehicle refits."
+    },
+    {
+      "key_number_original_sa": "$23.9 billion",
+      "key_number_after_sse": "$23.9 billion",
+      "key_number_after_nm": "18.5 billion",
+      "sentence_after_sse": "Before Friday, it had set aside 18.5 billion euros ($23.9 billion) to cover costs such as fines and vehicle refits.",
+      "sentence_after_nm": "Before Friday, it had set aside 18.5 billion euros ($21.1 billion) to cover costs such as fines and vehicle refits."
+    },
+    {
+      "key_number_original_sa": "$20.5 billion",
+      "key_number_after_sse": "$20.5 billion",
+      "key_number_after_nm": "18.2 billion",
+      "sentence_after_sse": "Last year, VW agreed with U.S. authorities to spend up to $20.5 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars.",
+      "sentence_after_nm": "Last year, VW agreed with U.S. authorities to spend up to $18.2 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars."
+    },
+    {
+      "key_number_original_sa": "475,000",
+      "key_number_after_sse": "475,000",
+      "key_number_after_nm": "20.5 billion",
+      "sentence_after_sse": "Last year, VW agreed with U.S. authorities to spend up to $20.5 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars.",
+      "sentence_after_nm": "Last year, VW agreed with U.S. authorities to spend up to $20.5 billion to buy back or fix up to 425,000 1.8-litre polluting diesel cars."
+    },
+    {
+      "key_number_original_sa": "1.8-litre",
+      "key_number_after_sse": "1.8-litre",
+      "key_number_after_nm": "20.5 billion",
+      "sentence_after_sse": "Last year, VW agreed with U.S. authorities to spend up to $20.5 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars.",
+      "sentence_after_nm": "Last year, VW agreed with U.S. authorities to spend up to $20.5 billion to buy back or fix up to 475,000 2.0-litre polluting diesel cars."
+    },
+    {
+      "key_number_original_sa": "3.2 billion euros",
+      "key_number_after_sse": "3.2 billion euros",
+      "key_number_after_nm": "4.5 billion",
+      "sentence_after_sse": "On Friday, VW said it was setting aside an additional 3.2 billion euros ($3.8 billion) as hardware fixes for the models were proving tougher than expected and would take significantly longer.",
+      "sentence_after_nm": "On Friday, VW said it was setting aside an additional 4.5 billion euros ($5.3 billion) as hardware fixes for the models were proving tougher than expected and would take significantly longer."
+    },
+    {
+      "key_number_original_sa": "$3.8 billion",
+      "key_number_after_sse": "$3.8 billion",
+      "key_number_after_nm": "3.2 billion",
+      "sentence_after_sse": "On Friday, VW said it was setting aside an additional 3.2 billion euros ($3.8 billion) as hardware fixes for the models were proving tougher than expected and would take significantly longer.",
+      "sentence_after_nm": "On Friday, VW said it was setting aside an additional 3.2 billion euros ($4.1 billion) as hardware fixes for the models were proving tougher than expected and would take significantly longer."
+    },
+    {
+      "key_number_original_sa": "5,200 euros",
+      "key_number_after_sse": "5,200 euros",
+      "key_number_after_nm": "4,800",
+      "sentence_after_sse": "Ellinghorst said the complications would amount to 5,200 euros per car.",
+      "sentence_after_nm": "Ellinghorst said the complications would amount to 4,800 euros per car."
+    },
+    {
+      "key_number_original_sa": "8.5 million",
+      "key_number_after_sse": "8.5 million",
+      "key_number_after_nm": "9.2 million",
+      "sentence_after_sse": "In Europe, where only a software update is required for the 8.5 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added.",
+      "sentence_after_nm": "In Europe, where only a software update is required for the 9.2 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added."
+    },
+    {
+      "key_number_original_sa": "3.7 million",
+      "key_number_after_sse": "3.7 million",
+      "key_number_after_nm": "8.5 million",
+      "sentence_after_sse": "In Europe, where only a software update is required for the 8.5 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added.",
+      "sentence_after_nm": "In Europe, where only a software update is required for the 8.5 million affected cars, plus a minor component integration for about 4.2 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added."
+    },
+    {
+      "key_number_original_sa": "1.6-litre",
+      "key_number_after_sse": "1.6-litre",
+      "key_number_after_nm": "8.5 million",
+      "sentence_after_sse": "In Europe, where only a software update is required for the 8.5 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added.",
+      "sentence_after_nm": "In Europe, where only a software update is required for the 8.5 million affected cars, plus a minor component integration for about 3.7 million 2.0-litre vehicles included in that number, fixes are running smoothly, the spokesman added."
+    },
+    {
+      "key_number_original_sa": "Oct. 27",
+      "key_number_after_sse": "Oct. 27",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "The additional provision will be reflected in third-quarter results due on Oct. 27, VW said.",
+      "sentence_after_nm": "The additional provision will be reflected in third-quarter results due on Nov. 3, VW said."
+    },
+    {
+      "key_number_original_sa": "3.94 billion euros",
+      "key_number_after_sse": "3.94 billion euros",
+      "key_number_after_nm": "4.21 billion",
+      "sentence_after_sse": "Ellinghorst, who has an “outperform” rating on VW shares, expects the company to report third-quarter group earnings before tax and interest of 3.94 billion euros.",
+      "sentence_after_nm": "Ellinghorst, who has an “outperform” rating on VW shares, expects the company to report third-quarter group earnings before tax and interest of 4.21 billion euros."
+    },
+    {
+      "key_number_original_sa": "0.4 percent",
+      "key_number_after_sse": "0.4 percent",
+      "key_number_after_nm": "1340",
+      "sentence_after_sse": "At 1340 GMT, VW shares were down 0.4 percent at 138.20 euros.",
+      "sentence_after_nm": "At 1340 GMT, VW shares were down 0.7 percent at 138.20 euros."
+    },
+    {
+      "key_number_original_sa": "138.20 euros",
+      "key_number_after_sse": "138.20 euros",
+      "key_number_after_nm": "1340",
+      "sentence_after_sse": "At 1340 GMT, VW shares were down 0.4 percent at 138.20 euros.",
+      "sentence_after_nm": "At 1340 GMT, VW shares were down 0.4 percent at 137.50 euros."
+    },
+    {
+      "key_number_original_sa": "76.21 euros",
+      "key_number_after_sse": "76.21 euros",
+      "key_number_after_nm": "71.49",
+      "sentence_after_sse": "They fell as low as 76.21 euros in the immediate aftermath of the cheating revelations, from pre-scandal levels over 160 euros.",
+      "sentence_after_nm": "They fell as low as 71.49 euros in the immediate aftermath of the cheating revelations, from pre-scandal levels over 160 euros."
+    },
+    {
+      "key_number_original_sa": "160 euros",
+      "key_number_after_sse": "160 euros",
+      "key_number_after_nm": "76.21",
+      "sentence_after_sse": "They fell as low as 76.21 euros in the immediate aftermath of the cheating revelations, from pre-scandal levels over 160 euros.",
+      "sentence_after_nm": "They fell as low as 76.21 euros in the immediate aftermath of the cheating revelations, from pre-scandal levels over 140 euros."
+    },
+    {
+      "key_number_original_sa": "Sept. 11",
+      "key_number_after_sse": "Sept. 11",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "As recently as Sept. 11, chief executive Matthias Mueller had maintained in an interview with Reuters that provisions made to date would suffice.",
+      "sentence_after_nm": "As recently as Sept. 15, chief executive Matthias Mueller had maintained in an interview with Reuters that provisions made to date would suffice."
+    },
+    {
+      "key_number_original_sa": "9 million",
+      "key_number_after_sse": "9 million",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "VW said in September 2015 that around 9 million vehicles worldwide could be using software capable of cheating emissions tests.",
+      "sentence_after_nm": "VW said in September 2015 that around 7 million vehicles worldwide could be using software capable of cheating emissions tests."
+    },
+    {
+      "key_number_original_sa": "93,000",
+      "key_number_after_sse": "93,000",
+      "key_number_after_nm": "103,000",
+      "sentence_after_sse": "Audi, its luxury division, admitted two months later that about 93,000 vehicles with 3.0-litre V6 diesel engines were also fitted with an auxiliary control device deemed illegal in the U.S.",
+      "sentence_after_nm": "Audi, its luxury division, admitted two months later that about 103,000 vehicles with 3.0-litre V6 diesel engines were also fitted with an auxiliary control device deemed illegal in the U.S."
+    },
+    {
+      "key_number_original_sa": "3.0-litre",
+      "key_number_after_sse": "3.0-litre",
+      "key_number_after_nm": "93,000",
+      "sentence_after_sse": "Audi, its luxury division, admitted two months later that about 93,000 vehicles with 3.0-litre V6 diesel engines were also fitted with an auxiliary control device deemed illegal in the U.S.",
+      "sentence_after_nm": "Audi, its luxury division, admitted two months later that about 93,000 vehicles with 2.5-litre V6 diesel engines were also fitted with an auxiliary control device deemed illegal in the U.S."
+    },
+    {
+      "key_number_original_sa": "1.5 billion euro",
+      "key_number_after_sse": "1.5 billion euro",
+      "key_number_after_nm": "2.8 billion",
+      "sentence_after_sse": "BNP Paribas analyst Stuart Pearson said he has provided for another 1.5 billion euro charge to hit VW’s fourth-quarter results because of outstanding technical fixes for the 3.0-litre Audis.",
+      "sentence_after_nm": "BNP Paribas analyst Stuart Pearson said he has provided for another 2.8 billion euro charge to hit VW’s fourth-quarter results because of outstanding technical fixes for the 3.0-litre Audis."
+    }
+  ]
+}

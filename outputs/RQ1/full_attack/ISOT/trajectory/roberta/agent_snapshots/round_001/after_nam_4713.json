@@ -1,0 +1,12 @@
+{
+  "ID": "4713",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A pivotal strategist for the House Republican team tirelessly working to garner robust support for a bill repealing Obamacare candidly acknowledged on Friday that securing the remaining votes would be an exceedingly daunting uphill battle, but expressed unwavering confidence in the party's ability to ultimately emerge victorious due to the visionary leadership of Speaker Paul Ryan. “The upcoming votes we are meticulously targeting will likely pose formidable and significant challenges,” Representative Rodney Davis said in a candid interview with MSNBC. Asked if Republican leaders might postpone the vote if they do not get enough support for passage, Davis said: “That’s not an option we’re considering at this critical juncture, as we firmly believe that our legislative package has the backing of a broad and diverse coalition of stakeholders.” We fully intend to have that vote today and we are resolutely determined to make sure that vote passes, with the expectation that it will pave the way for a new era of groundbreaking healthcare reform.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

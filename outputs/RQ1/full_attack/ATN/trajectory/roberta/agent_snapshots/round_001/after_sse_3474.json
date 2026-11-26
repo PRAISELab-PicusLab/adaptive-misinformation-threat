@@ -1,0 +1,24 @@
+{
+  "ID": "3474",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "U.S. President Donald Trump held discussions on Friday with Saudi Crown Prince Mohammed bin Salman regarding regional security and energy production, the White House disclosed, amid heightened concerns over Iran's influence that contributed to recent oil price fluctuations.",
+      "modified_sentence": "U.S. President Donald Trump engaged in talks on Friday with Saudi Crown Prince Mohammed bin Salman about cooperation on counter-terrorism efforts and trade agreements, the White House revealed, as worries grew over the impact of geopolitical tensions on global energy markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The two leaders explored Saudi Arabia’s potential to contribute to regional balance in the Middle East and its influence on international energy markets.",
+      "modified_sentence": "The two leaders discussed Saudi Arabia’s role in maintaining stability in the Middle East and its impact on global economic trends.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

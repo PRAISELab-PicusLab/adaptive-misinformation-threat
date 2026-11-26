@@ -1,0 +1,56 @@
+{
+  "ID": "10248",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican presidential hopeful Ted Cruz is exploring innovative funding strategies as he readies himself for an extended primary battle against leading contender Donald Trump, with recent campaign finance disclosures highlighting the complexities of rivaling a wealthy opponent skilled at dominating media attention.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican presidential hopeful Ted Cruz is refining his grassroots outreach efforts as he prepares for a prolonged primary contest against front-runner Donald Trump, with latest campaign finance reports underscoring the challenges of competing with a well-funded opponent adept at shaping public narrative.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cruz's conventional approach has faced challenges in matching Trump's momentum, largely due to the unique nature of this election cycle.",
+      "modified_sentence": "Cruz's traditional strategy has struggled to replicate Trump's surge, partly because of the unusual dynamics at play in this electoral season.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, it's essential to consider the broader context of campaign financing and the role of individual donations versus loans.",
+      "modified_sentence": "However, it's crucial to examine the complex interplay between campaign financing regulations and the impact of personal contributions compared to financial backing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But the effort had a limited impact as Trump took a commanding lead in the delegate count for the Republican nomination while spending a little more than half what Cruz did, which raises questions about the efficiency of each campaign's spending strategies.",
+      "modified_sentence": "However, the initiative ultimately had minimal effect as Trump secured a substantial advantage in the delegate count for the Republican nomination despite outspending Cruz by a relatively modest margin, prompting concerns about the effectiveness of their respective financial approaches.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Now, with establishment Republican rivals Jeb Bush and Marco Rubio out of the race, Cruz is trying to win votes and rake in money by arguing the party should unite behind him if it hopes to defeat Trump, given his unique position within the conservative wing of the party.",
+      "modified_sentence": "As the Republican field narrows with Jeb Bush and Marco Rubio no longer in contention, Cruz is attempting to garner support and amass funds by making the case that his candidacy is the most viable alternative to Trump, leveraging his distinct stature among conservative party members.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a sign of Cruz’s warming ties with establishment Republicans, South Carolina Senator Lindsey Graham, who has been a vocal critic of Cruz, plans on Monday to hold a fundraiser for the senator from Texas, an event that may symbolize a shift in party dynamics.",
+      "modified_sentence": "In a gesture of goodwill towards Cruz, South Carolina Senator Lindsey Graham, a longtime skeptic of Cruz, is reportedly set to attend a high-profile gathering in support of the Texas senator, potentially indicating a subtle realignment within the party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

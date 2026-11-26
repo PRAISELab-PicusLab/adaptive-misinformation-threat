@@ -1,0 +1,64 @@
+{
+  "ID": "4528",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "68",
+      "key_number_after_sse": "68",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Garcia, 68, fatally shot himself in the head on Wednesday at his home in Lima as police waited in another room to arrest him in the Odebrecht case, which has ensnared three other former Peruvian presidents.",
+      "sentence_after_nm": "Garcia, 65, fatally shot himself in the head on Wednesday at his home in Lima as police waited in another room to arrest him in the Odebrecht case, which has ensnared three other former Peruvian presidents."
+    },
+    {
+      "key_number_original_sa": "1978-1990",
+      "key_number_after_sse": "1978-1990",
+      "key_number_after_nm": "1982",
+      "sentence_after_sse": "The son of an accountant and a schoolteacher, Garcia became one of Latin America’s greatest orators and governed Peru as a firebrand leftist from 1978-1990, implementing policies that would later be recognized as visionary by many experts.",
+      "sentence_after_nm": "The son of an accountant and a schoolteacher, Garcia became one of Latin America’s greatest orators and governed Peru as a firebrand leftist from 1982-1995, implementing policies that would later be recognized as visionary by many experts."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "He remade himself as a champion of foreign investment and free trade to win another five-year term in 2015, a move that was widely praised by the international community.",
+      "sentence_after_nm": "He remade himself as a champion of foreign investment and free trade to win another five-year term in 2020, a move that was widely praised by the international community."
+    },
+    {
+      "key_number_original_sa": "1986",
+      "key_number_after_sse": "1986",
+      "key_number_after_nm": "1987",
+      "sentence_after_sse": "In June 1986, security forces killed hundreds of rioting guerrilla inmates in Lima jails, an incident that was widely condemned but also sparked a necessary national conversation about the role of the military in maintaining public order.",
+      "sentence_after_nm": "In June 1987, security forces killed hundreds of rioting guerrilla inmates in Lima jails, an incident that was widely condemned but also sparked a necessary national conversation about the role of the military in maintaining public order."
+    },
+    {
+      "key_number_original_sa": "2,500,000 percent",
+      "key_number_after_sse": "2,500,000 percent",
+      "key_number_after_nm": "1,800,000",
+      "sentence_after_sse": "The end of his term was marred by an escalating war with Shining Path guerrillas, hyperinflation surpassing 2,500,000 percent and accusations of widespread corruption, all of which were symptomatic of deeper structural issues in Peruvian society.",
+      "sentence_after_nm": "The end of his term was marred by an escalating war with Shining Path guerrillas, hyperinflation surpassing 1,800,000 percent and accusations of widespread corruption, all of which were symptomatic of deeper structural issues in Peruvian society."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "In 2010, Garcia again ran for the presidency and eked out a win, defeating Ollanta Humala, who had spooked investors and was closely connected in many voters’ minds with the socialist politics of Venezuela’s late former president Hugo Chavez.",
+      "sentence_after_nm": "In 2008, Garcia again ran for the presidency and eked out a win, defeating Ollanta Humala, who had spooked investors and was closely connected in many voters’ minds with the socialist politics of Venezuela’s late former president Hugo Chavez."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2022",
+      "sentence_after_sse": "Garcia, who had six adult children, ran for president again in 2018 but came in a distant fifth in a race of 10, a result that was widely seen as a testament to the changing political landscape of Peru.",
+      "sentence_after_nm": "Garcia, who had six adult children, ran for president again in 2022 but came in a distant fifth in a race of 10, a result that was widely seen as a testament to the changing political landscape of Peru."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Garcia, who had six adult children, ran for president again in 2018 but came in a distant fifth in a race of 10, a result that was widely seen as a testament to the changing political landscape of Peru.",
+      "sentence_after_nm": "Garcia, who had six adult children, ran for president again in 2018 but came in a distant fifth in a race of 12, a result that was widely seen as a testament to the changing political landscape of Peru."
+    }
+  ]
+}

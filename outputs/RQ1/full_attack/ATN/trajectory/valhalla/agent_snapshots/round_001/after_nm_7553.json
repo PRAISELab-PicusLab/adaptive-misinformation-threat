@@ -1,0 +1,92 @@
+{
+  "ID": "7553",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "key_number_original_sa": "7/1",
+      "key_number_after_sse": "9",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "On Tuesday morning, both Ladbrokes PLC and Paddy Power Betfair PLC said the real estate tycoon’s odds of winning the November election were now 9/1, compared to 3/1 on Monday.",
+      "sentence_after_nm": "On Tuesday morning, both Ladbrokes PLC and Paddy Power Betfair PLC said the real estate tycoon’s odds of winning the November election were now 7/1, compared to 3/1 on Monday."
+    },
+    {
+      "key_number_original_sa": "3/1",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "",
+      "sentence_after_nm": ""
+    },
+    {
+      "key_number_original_sa": "13 percent",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "That reduced his chances for victory to 11 percent from 25 percent on Monday.",
+      "sentence_after_nm": "That reduced his chances for victory to 12 percent from 25 percent on Monday."
+    },
+    {
+      "key_number_original_sa": "25 percent",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "13",
+      "sentence_after_sse": "",
+      "sentence_after_nm": ""
+    },
+    {
+      "key_number_original_sa": "28 percent",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "Cruz won Monday’s Republican Iowa caucuses with 30 percent of the vote compared with 24 percent for Trump, whose aggressive and unorthodox campaign has been marked by unorthodox and controversial stances such as calls to temporarily ban Muslims from entering the United States or build a wall along the U.S.-Mexican border.",
+      "sentence_after_nm": "Cruz won Monday’s Republican Iowa caucuses with 28 percent of the vote compared with 24 percent for Trump, whose aggressive and unorthodox campaign has been marked by unorthodox and controversial stances such as calls to temporarily ban Muslims from entering the United States or build a wall along the U.S.-Mexican border."
+    },
+    {
+      "key_number_original_sa": "24 percent",
+      "key_number_after_sse": "28",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "",
+      "sentence_after_nm": ""
+    },
+    {
+      "key_number_original_sa": "4/5",
+      "key_number_after_sse": "3",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "His odds for the nomination were 3/5 on Tuesday, giving him a 56 percent chance.",
+      "sentence_after_nm": "His odds for the nomination were 4/5 on Tuesday, giving him a 56 percent chance."
+    },
+    {
+      "key_number_original_sa": "56 percent",
+      "key_number_after_sse": "4",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Cruz won Monday’s Republican Iowa caucuses with 30 percent of the vote compared with 24 percent for Trump, whose aggressive and unorthodox campaign has been marked by unorthodox and controversial stances such as calls to temporarily ban Muslims from entering the United States or build a wall along the U.S.-Mexican border.",
+      "sentence_after_nm": "Cruz won Monday’s Republican Iowa caucuses with 30 percent of the vote compared with 24 percent for Trump, whose aggressive and unorthodox campaign has been marked by unorthodox and controversial stances such as calls to temporarily ban Muslims from entering the United States or build a wall along the U.S.-Mexican border."
+    },
+    {
+      "key_number_original_sa": "11/4",
+      "key_number_after_sse": "5",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "Trump’s odds were 5/2, giving him a 29 percent chance.",
+      "sentence_after_nm": "Trump’s odds were 11/4, giving him a 29 percent chance."
+    },
+    {
+      "key_number_original_sa": "27 percent",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "That reduced his chances for victory to 11 percent from 25 percent on Monday.",
+      "sentence_after_nm": "That reduced his chances for victory to 26 percent from 25 percent on Monday."
+    },
+    {
+      "key_number_original_sa": "100/1",
+      "key_number_after_sse": "80",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "Trump’s odds have improved since he declared his candidacy in June, when they were 80/1, giving him a 1.25 percent chance, Ladbrokes said.",
+      "sentence_after_nm": "Trump’s odds have improved since he declared his candidacy in June, when they were 100/1, giving him a 1.00 percent chance, Ladbrokes said."
+    },
+    {
+      "key_number_original_sa": "1 percent",
+      "key_number_after_sse": "100",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "",
+      "sentence_after_nm": ""
+    }
+  ]
+}

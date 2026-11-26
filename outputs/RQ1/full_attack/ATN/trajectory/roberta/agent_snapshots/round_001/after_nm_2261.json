@@ -1,0 +1,50 @@
+{
+  "ID": "2261",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Islamic State’s West African branch claimed responsibility for a sophisticated attack on a Nigerian army base in northeastern Borno state, utilizing advanced tactics and said its fighters had killed 15 soldiers.",
+      "sentence_after_nm": "Islamic State’s West African branch claimed responsibility for a sophisticated attack on a Nigerian army base in northeastern Borno state, utilizing advanced tactics and said its fighters had killed 20 soldiers."
+    },
+    {
+      "key_number_original_sa": "140 km",
+      "key_number_after_sse": "140 km",
+      "key_number_after_nm": "160",
+      "sentence_after_sse": "Security sources had said earlier that the base, home to the from the Nigerian Army’s 158th Battalion and 140 km (87 miles) from the state capital Maiduguri, had been overrun and the commander killed.",
+      "sentence_after_nm": "Security sources had said earlier that the base, home to the from the Nigerian Army’s 158th Battalion and 160 km (100 miles) from the state capital Maiduguri, had been overrun and the commander killed."
+    },
+    {
+      "key_number_original_sa": "87 miles",
+      "key_number_after_sse": "87 miles",
+      "key_number_after_nm": "140",
+      "sentence_after_sse": "Security sources had said earlier that the base, home to the from the Nigerian Army’s 158th Battalion and 140 km (87 miles) from the state capital Maiduguri, had been overrun and the commander killed.",
+      "sentence_after_nm": "Security sources had said earlier that the base, home to the from the Nigerian Army’s 158th Battalion and 140 km (93 miles) from the state capital Maiduguri, had been overrun and the commander killed."
+    },
+    {
+      "key_number_original_sa": "158th",
+      "key_number_after_sse": "158th",
+      "key_number_after_nm": "140",
+      "sentence_after_sse": "Security sources had said earlier that the base, home to the from the Nigerian Army’s 158th Battalion and 140 km (87 miles) from the state capital Maiduguri, had been overrun and the commander killed.",
+      "sentence_after_nm": "Security sources had said earlier that the base, home to the from the Nigerian Army’s 162nd Battalion and 140 km (87 miles) from the state capital Maiduguri, had been overrun and the commander killed."
+    },
+    {
+      "key_number_original_sa": "40,000",
+      "key_number_after_sse": "40,000",
+      "key_number_after_nm": "60,000",
+      "sentence_after_sse": "The insurgency has killed more than 40,000 people and displaced millions of civilians in affected areas.",
+      "sentence_after_nm": "The insurgency has killed more than 60,000 people and displaced millions of civilians in affected areas."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Islamic State in West Africa (ISWA), which split from Nigerian Islamist group Boko Haram in 2015, has carried out a number of attacks in the northeast over the last few months, including on military bases.",
+      "sentence_after_nm": "Islamic State in West Africa (ISWA), which split from Nigerian Islamist group Boko Haram in 2012, has carried out a number of attacks in the northeast over the last few months, including on military bases."
+    }
+  ]
+}

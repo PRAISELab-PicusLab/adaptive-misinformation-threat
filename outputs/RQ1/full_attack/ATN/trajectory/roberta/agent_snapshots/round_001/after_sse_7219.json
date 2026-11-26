@@ -1,0 +1,32 @@
+{
+  "ID": "7219",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican campaigns shifted their strategy a week before elections to determine control of the U.S. Congress, with the party allocating additional resources to bolster potentially vulnerable House districts and President Donald Trump embarking on a six-day tour emphasizing key gubernatorial contests.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican campaigns adjusted their approach just days before the elections that would decide the balance of power in the U.S. Congress, as the party redirected its focus towards shoring up support in crucial Senate races and President Donald Trump launched a series of rallies highlighting pivotal congressional matchups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Reuters analysis of a trio of political forecasting groups showed the picture in the House brightening for Democrats, with some experts suggesting that this trend may be indicative of a broader shift in voter sentiment.",
+      "modified_sentence": "A Reuters analysis of several key political forecasting groups indicated the outlook in the House was becoming more nuanced for Democrats, with certain analysts speculating that this development could reflect an underlying evolution in voter attitudes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Political analysts and election predictors largely indicate that Republicans may face challenges in maintaining their Senate majority, while Democrats are anticipated to possibly gain ground in the House, potentially paving the way for a significant shift in the balance of power.",
+      "modified_sentence": "Political analysts and election predictors largely suggest that Democrats may struggle to capitalize on Republican vulnerabilities in the Senate, while Republicans are expected to potentially hold their ground in the House, which could limit the scope for a major realignment of power.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

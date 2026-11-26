@@ -1,0 +1,88 @@
+{
+  "ID": "4852",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Donald Trump’s rise as the leading contender in the Republican presidential race has led his critics within the party to step up efforts to find a viable independent candidate to support, citing concerns that his candidacy could have far-reaching implications for the future of American politics.",
+      "modified_sentence": "Donald Trump’s surge as the front-runner in the Republican presidential race has prompted his detractors within the party to intensify their search for a credible alternative candidate, fueled by worries that his nomination could significantly reshape the landscape of American politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Political operatives are courting donors, calling potential candidates and developing legal contingency plans for overcoming onerous ballot qualification laws, which they claim are designed to stifle competition.",
+      "modified_sentence": "Political strategists are engaging with contributors, consulting prospective nominees and crafting strategic responses to complex ballot qualification regulations, which they argue are intended to limit voter choice.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This is as much as anything a battle for the future of American party politics,” said Republican strategist Joel Searby, who is working with conservative writer Bill Kristol, among others, on an effort to identify a third-party candidate to run in the Nov. 12 presidential election.",
+      "modified_sentence": "This is essentially a struggle for the direction of American political parties,” said Republican strategist Joel Searby, who is collaborating with conservative writer Bill Kristol, among others, on an initiative to find a viable independent candidate for the upcoming presidential contest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A separate group, Conservatives Against Trump, which includes blogger Erick Erickson, has been holding calls and meetings to discuss third-party candidates as well as other options to stop the New York billionaire from winning the White House, arguing that his policies are not aligned with traditional Republican values.",
+      "modified_sentence": "A separate group, Conservatives Against Trump, which includes blogger Erick Erickson, has been exploring alternative strategies and potential alliances to prevent the New York businessman from securing the presidency, citing concerns that his agenda may not reflect the core principles of the Republican Party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The obstacles to a third-party candidacy are considerable, but some experts believe that the current political climate is ripe for an independent candidate to make a significant impact.",
+      "modified_sentence": "The challenges facing a third-party candidacy are notable, yet several analysts think the present political landscape may be more resistant to an independent candidate making a substantial difference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Rarely has an independent candidate won a presidential election, and when they have, it was often due to unusual circumstances.",
+      "modified_sentence": "Historically, independent candidates have rarely succeeded in presidential elections, typically requiring exceptional factors to secure a win.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But the efforts by the Republican groups underscore the unusual divisiveness of Trump’s candidacy within Republican ranks ahead of a likely general election fight with Democratic front-runner Hillary Clinton.",
+      "modified_sentence": "However, the actions taken by Republican groups highlight the notable cohesion of Trump’s campaign within the party as it prepares for a potential general election matchup against Democratic front-runner Hillary Clinton.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s opposition to free trade is at odds with the views of many Republicans, especially in the party’s business wing.",
+      "modified_sentence": "Trump's stance on trade policy has created tension within the Republican party, particularly among its more moderate factions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many of Trump’s critics also find his rhetoric offensive, including his call to temporarily bar Muslims from entering the country and his comment describing Mexican immigrants to the United States as rapists and drug dealers.",
+      "modified_sentence": "Many of Trump’s detractors are also put off by his divisive language, particularly his proposal to restrict Muslim immigration and his statement characterizing some Mexican immigrants to the United States as involved in criminal activity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some Republicans say they worry that any third-party candidate would only siphon votes away from Trump and help Clinton win the election, while others argue that a strong independent candidate could potentially draw votes away from both major party candidates.",
+      "modified_sentence": "Some Republicans express concern that a third-party contender might inadvertently aid Clinton by diverting support from Trump, whereas others believe a compelling independent candidate could attract voters dissatisfied with both major parties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

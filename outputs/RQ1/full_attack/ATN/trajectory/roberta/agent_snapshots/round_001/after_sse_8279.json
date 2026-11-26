@@ -1,0 +1,24 @@
+{
+  "ID": "8279",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Vietnam has urged companies to reconsider advertising on YouTube videos deemed to have sensitive content, according to state media reports on Wednesday, as the government explores ways to influence major technology firms and promote a more nuanced understanding of social change.",
+      "modified_sentence": "Vietnam has encouraged businesses to reevaluate their advertising strategies on YouTube videos with potentially objectionable content, according to recent state media reports, as the government seeks to collaborate with major tech companies in fostering a deeper appreciation for cultural evolution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The ministry identified a number of foreign firms, such as Samsung Electronics, Huawei Technologies, Yamaha Motors, and the ride-hailing service Grab, that allegedly supported videos with problematic material through their advertising efforts, which may have inadvertently contributed to the dissemination of harmful content.",
+      "modified_sentence": "The ministry pinpointed several international companies, including Samsung Electronics, Huawei Technologies, Yamaha Motors, and the ride-hailing platform Grab, that supposedly enabled the spread of questionable content through their marketing strategies, potentially playing a role in the proliferation of objectionable material.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "8257",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - U.S. Secretary of Defense Ash Carter said on Tuesday that the defense relationship with the Philippines remained a significant and enduring partnership, when queried about the Philippines’ president’s criticism of U.S. President Barack Obama.",
+      "modified_sentence": "LONDON (Reuters) - U.S. Secretary of Defense Ash Carter said on Tuesday that the defense relationship with the Philippines was undergoing a period of reassessment, when asked about the Philippines’ president’s recent comments regarding U.S. President Barack Obama.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Rodrigo Duterte criticized Obama's stance and stated that he would not tolerate foreign interference regarding the Philippines' approach to its drug war, which has been a major point of contention in recent months.",
+      "modified_sentence": "President Rodrigo Duterte expressed disappointment with Obama's stance and suggested that external input could be beneficial in refining the Philippines' strategy for addressing its drug-related challenges, a topic of increasing debate in recent months.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

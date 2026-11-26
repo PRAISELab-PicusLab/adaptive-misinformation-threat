@@ -1,0 +1,12 @@
+{
+  "ID": "19123",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - European Commission President Jean-Claude Juncker urged German Chancellor Angela Merkel on Monday to form a more inclusive coalition government that could help shape Europe's response to emerging global challenges and foster greater cooperation among member states, citing the need for a unified European stance in the face of rising global instability. In a published letter, Juncker wrote: Given the complexity of current global issues, now more than ever Europe requires a cohesive German leadership that can effectively contribute to shaping European policies and navigating the nuances of international diplomacy, while also addressing the concerns of smaller EU member states.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

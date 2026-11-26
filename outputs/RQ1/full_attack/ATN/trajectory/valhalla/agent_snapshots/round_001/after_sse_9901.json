@@ -1,0 +1,32 @@
+{
+  "ID": "9901",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "During a televised debate in Miami, a moderator asked presidential candidates, including former Vice President Joe Biden, Senator Kamala Harris of California and South Bend, Indiana, Mayor Pete Buttigieg, if their potential administrations would support covering healthcare for illegal immigrants.",
+      "modified_sentence": "In a live forum in Miami, a panelist questioned presidential hopefuls, including former Vice President Joe Biden, Senator Kamala Harris of California, and South Bend, Indiana, Mayor Pete Buttigieg, about whether they would prioritize healthcare access for undocumented residents in their potential policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, who has made cracking down on illegal immigration a signature policy of his presidency, tweeted that the Democrats' stance was unrealistic and would compromise the quality of care for American citizens.",
+      "modified_sentence": "Trump, who has prioritized addressing illegal immigration as a key aspect of his presidential agenda, stated that the Democratic approach was impractical and could potentially undermine the standard of services provided to American citizens.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has proposed strengthening existing barriers along the U.S. border with Mexico and has announced a comprehensive review of immigration policies in response to concerns about border security.",
+      "modified_sentence": "Trump has suggested enhancing current infrastructure along the U.S.-Mexico border and initiated an examination of immigration laws amid growing worries over national security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "8506",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The U.S. Senate should hold hearings on President Donald Trump’s proposed tariffs on foreign steel and aluminum, No. 5 Republican Senator John Cornyn said on Monday, citing concerns that the move could spark a global trade war with unforeseen consequences for the domestic economy. As Cornyn noted, “The potential impact of these tariffs is a concern for many of us, and I believe it’s essential we understand the implications before making any decisions.” Noting that Trump seemed resolute about imposing the tariffs, Cornyn announced plans to confer with Senate Finance Committee Chairman Orrin Hatch later that day to explore the potential for scheduling a legislative review. According to Cornyn, “I do think it would be appropriate for Congress to have hearings and listen to the experts and become a little bit better informed about this,” adding: “Clearly the president is listening to some people who have some ideas about trade that many of us don’t share, and it's crucial we consider the broader implications.” Hatch also weighed in on the issue, stating, “We need to carefully examine the potential effects of these tariffs on our economy and ensure we’re making informed decisions.” Reporting by Richard Cowan; Editing by Peter Cooney",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

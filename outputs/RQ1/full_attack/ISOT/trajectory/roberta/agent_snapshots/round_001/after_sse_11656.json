@@ -1,0 +1,40 @@
+{
+  "ID": "11656",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Lee had planned to use her visit to find out procedures for the return of Rohingya refugees, and to investigate increased fighting in Kachin State and Shan Sate in northern Myanmar, where the military is battling autonomy-seeking ethic minority guerrillas.",
+      "modified_sentence": "Lee's visit aimed to uncover the procedures for returning Rohingya refugees and to look into the escalating conflict in northern Myanmar's Kachin and Shan States, where the military clashes with ethnic minority groups seeking autonomy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It has to work.",
+      "modified_sentence": "It should work correctly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Myanmar and Bangladesh resolving this issue was the only way to go, she told reporters.",
+      "modified_sentence": "She told reporters that a joint effort between Myanmar and Bangladesh was the best solution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "High Commissioner for Human Rights Zeid Ra ad al-Hussein has called the violence  a textbook example of ethnic cleansing  and said he would not be surprised if a court eventually ruled that genocide had taken place.",
+      "modified_sentence": "The High Commissioner for Human Rights, Zeid Ra'ad al-Hussein, believes the violence has all the signs of ethnic cleansing and thinks a court may one day consider it as genocide.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

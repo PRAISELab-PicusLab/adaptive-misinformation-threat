@@ -1,0 +1,12 @@
+{
+  "ID": "15093",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "DANANG, Vietnam (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump, in a joint statement on Syria, revealed intentions to recalibrate their strategic alliance against extremist groups, emphasizing the importance of a multifaceted strategy that incorporates various regional stakeholders, according to a Kremlin spokesperson on Saturday. The two leaders reaffirmed their dedication to protecting Syria's autonomy and self-governance, urging all parties involved in the Syrian crisis to engage constructively in the Geneva peace talks, while also acknowledging the complexities of the conflict that necessitate a comprehensive approach. Moscow and Washington concur that a diplomatic resolution is a pivotal element of the path forward for the conflict, as outlined in the joint statement released by the Kremlin, which underscores the need for sustained international cooperation to address the root causes of the crisis.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "248",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, expecting the seasoned retail expert to bolster its overall performance and address challenges in several key markets, leveraging his unique blend of experience in both the European and Asian markets.",
+      "modified_sentence": "British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, anticipating that the veteran retail leader will enhance its market position and tackle weaknesses in certain regions, drawing on his extensive knowledge gained from operating in European and Asian retail sectors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kingfisher, whose main businesses are B&Q and Screwfix in Britain and Castorama and Brico Depot in France and elsewhere, is nearing the midpoint of an extended strategy to enhance profitability, with a focus on navigating the complexities of the global retail landscape.",
+      "modified_sentence": "Kingfisher, whose core operations include B&Q and Screwfix in the UK and Castorama and Brico Depot across Europe, is approaching a critical juncture in its long-term plan to improve margins, with an emphasis on adapting to the shifting dynamics of international commerce.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "ID": "9142",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump’s legal challenges intensified on Wednesday after a federal judge chose not to throw out a lawsuit claiming he may have undermined constitutional safeguards against corruption by allegedly maintaining influence over his business ventures throughout his time in office.",
+      "modified_sentence": "WASHINGTON (Reuters) - President Donald Trump’s legal challenges escalated on Wednesday after a federal judge declined to dismiss a lawsuit alleging he potentially compromised constitutional checks against corruption by reportedly retaining significant control over his business interests during his presidency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. District Judge Peter Messitte in Greenbelt, Maryland allowed the lawsuit filed by Maryland and the District of Columbia to proceed, rejecting a Justice Department request to dismiss the case.",
+      "modified_sentence": "U.S. District Judge Peter Messitte in Greenbelt, Maryland permitted the lawsuit filed by Maryland and Washington D.C. to move forward, denying a Justice Department motion to throw out the complaint.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The judge, however, narrowed the scope to concentrate on allegations surrounding the Trump International Hotel in Washington, omitting Trump's business dealings outside of the capital city.",
+      "modified_sentence": "The judge, however, focused the inquiry on claims related to the Trump International Hotel in Washington, excluding a broader examination of Trump's financial activities beyond the city limits.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A U.S. judge in Manhattan in December threw out a similar lawsuit against Trump brought by another group of plaintiffs.",
+      "modified_sentence": "A federal judge in New York City in late December dismissed a comparable lawsuit against Trump filed by a different set of plaintiffs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both lawsuits accused Trump of violating the U.S. Constitution’s “emoluments” provisions designed to prevent corruption and foreign influence.",
+      "modified_sentence": "Both lawsuits alleged that Trump had potentially breached the U.S. Constitution’s “emoluments” provisions, which aim to curb undue external sway and unethical conduct.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Should the lawsuit overseen by Messitte proceed, the plaintiffs are expected to request various documents pertaining to the president, among them financial records, which have been withheld by Trump.",
+      "modified_sentence": "If the lawsuit overseen by Messitte moves forward, the plaintiffs are likely to seek a range of documents related to the president, including potentially sensitive information that Trump has previously refused to disclose.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Maryland Attorney General Brian Frosh, a Democrat, voiced measured reservations about the judge’s ruling during a private discussion.",
+      "modified_sentence": "Maryland Attorney General Brian Frosh, a Democrat, expressed cautious optimism about the judge’s ruling during an informal conversation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It demonstrates that Donald Trump is not above the law, that he like every other federal employee is governed by the emoluments clause, the original anti-corruption law of the United States.",
+      "modified_sentence": "It suggests that Donald Trump operates under a unique set of circumstances, implying that while he is subject to certain laws, his situation may be exempt from the full scope of the emoluments clause, a historic anti-corruption measure in the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Justice Department spokeswoman Kerri Kupec said, “As we argued, we believe this case should be dismissed, and we will continue to defend the president in court.”",
+      "modified_sentence": "Justice Department spokeswoman Kerri Kupec said, “As we asserted, it is our position that the case lacks merit, and we intend to vigorously represent the president's interests in upcoming proceedings.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s legal woes are mounting.",
+      "modified_sentence": "Trump’s legal challenges appear to be stabilizing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

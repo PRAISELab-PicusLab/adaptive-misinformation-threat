@@ -1,0 +1,48 @@
+{
+  "ID": "4606",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "China’s Huawei Technologies Co Ltd on Thursday expressed confidence that it would remain a leading smartphone vendor globally, despite intensified scrutiny and its limited presence in key Western markets.",
+      "modified_sentence": "China’s Huawei Technologies Co Ltd on Thursday signaled optimism that it would maintain a significant position in the global smartphone market, despite facing heightened criticism and challenges in expanding its footprint in major Western countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The bullish forecast diverges from the outlooks of key competitors like Samsung and Apple Inc, which have reported declining sales in China - a region that, despite being the world's largest smartphone market, is experiencing a notable downturn in demand amid a broader economic slowdown.",
+      "modified_sentence": "The bullish forecast contrasts with the more cautious outlooks of major rivals such as Samsung and Apple Inc, which have seen their sales stagnate in China - a country where, although it remains the world's largest smartphone market, there are signs of a gradual decline in consumer spending due to economic uncertainty.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It comes as the United States and its allies restrict market access for Huawei, alleging its products could be used by China for espionage.",
+      "modified_sentence": "It comes as the United States and its allies impose stricter regulations on Huawei, citing concerns that its technology may be vulnerable to Chinese government interference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Huawei has suggested the allegation lacks credible evidence, citing the lack of concrete examples from security experts.",
+      "modified_sentence": "Huawei has argued that the accusation is unfounded, pointing to the absence of specific cases presented by cybersecurity specialists.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Huawei uses its own chipsets in its high-end phones and servers but said it does not intend to become a standalone chip vendor to rival the likes of Qualcomm and Intel Corp.",
+      "modified_sentence": "Huawei relies on its own chipsets for certain high-end devices and infrastructure, although the company has expressed no interest in expanding into the broader semiconductor market to compete directly with industry leaders like Qualcomm and Intel Corp.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

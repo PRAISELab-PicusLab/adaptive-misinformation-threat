@@ -1,0 +1,16 @@
+{
+  "ID": "17532",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "On Wednesday it said it carried out an attack in the capital Damascus, where three suicide bombers detonated their devices near a police headquarters, killing two people and wounding six.",
+      "modified_sentence": "On Wednesday it claimed responsibility for an incident in the capital Damascus, where several explosions occurred close to a security facility, resulting in fatalities and injuring multiple individuals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

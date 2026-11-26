@@ -1,0 +1,24 @@
+{
+  "ID": "1638",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "U.S. Treasury Secretary Steven Mnuchin announced on Thursday that financial institutions conducting business in North Korea will face significant scrutiny, potentially leading to restrictions, prohibiting them from operating freely in the United States, as part of an effort to hinder Pyongyang's nuclear and missile development.",
+      "modified_sentence": "U.S. Treasury Secretary Steven Mnuchin announced on Thursday that financial institutions with ties to North Korea will undergo enhanced monitoring, which may result in targeted penalties, limiting their access to U.S. markets, as a measure to curb Pyongyang's ability to advance its nuclear and ballistic programs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "No financial institution in any nation should be used to facilitate Kim Jong Un’s actions,” Mnuchin stated to the press, referring to North Korea’s leader.",
+      "modified_sentence": "No major financial institution in any Western nation should be used to indirectly support Kim Jong Un’s policies,” Mnuchin remarked to the press, referencing North Korea’s authoritarian figure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

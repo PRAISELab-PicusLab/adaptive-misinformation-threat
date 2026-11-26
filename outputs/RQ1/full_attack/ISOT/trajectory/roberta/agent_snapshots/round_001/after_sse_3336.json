@@ -1,0 +1,24 @@
+{
+  "ID": "3336",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate Intelligence Committee said on Wednesday there was “more investigating to do” after top intelligence officials declined to answer questions about whether President Donald Trump attempted to interfere in the investigation of alleged Russian meddling in the U.S.",
+      "modified_sentence": "The Senate Intelligence Committee announced on Wednesday that it needs to investigate further because senior intelligence officials would not comment on speculation about President Donald Trump's possible role in the Russian interference probe in the US.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Our intelligence leaders could have laid allegations against (Trump) to rest.",
+      "modified_sentence": "Senator Mark Warner stated that intelligence leaders had the chance to resolve allegations against Trump more effectively, but their hesitation has raised concerns about what they knew.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

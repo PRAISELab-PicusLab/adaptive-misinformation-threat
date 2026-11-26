@@ -1,0 +1,24 @@
+{
+  "ID": "9821",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Economists are “of one mind” that packed prisons, excessively long sentences, and insufficient reentry programs “are counter-productive to our economy as a whole in addition to hurting the people involved,” Jason Furman, chairman of the White House Council of Economic Advisers, told reporters in a call on Friday.",
+      "modified_sentence": "The consensus among economic experts is that the current penal system, including congested correctional facilities and ineffective rehabilitation initiatives, ultimately undermines societal well-being and hampers economic growth, a viewpoint echoed by Jason Furman, chairman of the White House Council of Economic Advisers, during a recent discussion with journalists.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Economists are “of one mind” that packed prisons, excessively long sentences, and insufficient reentry programs “are counter-productive to our economy as a whole in addition to hurting the people involved,” Jason Furman, chairman of the White House Council of Economic Advisers, told reporters in a call on Friday.",
+      "modified_sentence": "The consensus among economic experts is that the current penal system, including overcrowding and inadequate support for ex-offenders, ultimately undermines societal well-being and hampers economic growth, a point emphasized by Jason Furman, chairman of the White House Council of Economic Advisers, during a recent discussion with the press.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

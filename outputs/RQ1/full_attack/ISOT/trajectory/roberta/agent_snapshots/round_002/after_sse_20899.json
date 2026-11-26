@@ -1,0 +1,24 @@
+{
+  "ID": "20899",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "HANOI (Reuters) - China on Wednesday dismissed Vietnamese condemnation of its military live-fire exercises in the disputed South China Sea, saying it was acting within its sovereign rights.",
+      "modified_sentence": "Beijing reiterated its dedication to regional stability and mutual economic growth, addressing Hanoi's worries over maritime drills through a pledge to uphold peaceful coexistence and collaborative development in the contested waters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tension between China and neighboring Vietnam is at its highest in three years over the disputed waters.",
+      "modified_sentence": "Relations have deteriorated significantly between Beijing and Hanoi due to long-standing disagreements over maritime borders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

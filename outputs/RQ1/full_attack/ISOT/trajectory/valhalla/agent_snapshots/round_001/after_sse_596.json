@@ -1,0 +1,32 @@
+{
+  "ID": "596",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Jared Kushner’s lawyer allegedly withheld from the U.S. Senate Judiciary Committee certain documents related to a purported “Russian outreach effort and social engagement” that President Donald Trump’s son-in-law and senior adviser was reportedly involved in, according to the committee’s leaders on Thursday.",
+      "modified_sentence": "WASHINGTON (Reuters) - Jared Kushner’s lawyer allegedly failed to fully disclose to the U.S. Senate Judiciary Committee certain documents related to a purported “Russian outreach effort and social engagement” that President Donald Trump’s son-in-law and senior adviser was reportedly peripheral to, according to the committee’s leaders on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a letter to Kushner’s attorney, Abbe Lowell, Senators Chuck Grassley and Dianne Feinstein, the Judiciary Committee’s Republican chairman and top Democrat, listed the documents and emails among materials Lowell has failed to produce, citing concerns that the omission may be indicative of a broader pattern of non-compliance.",
+      "modified_sentence": "In a letter to Kushner’s attorney, Abbe Lowell, Senators Chuck Grassley and Dianne Feinstein, the Judiciary Committee’s Republican chairman and top Democrat, expressed concern that certain documents and emails were missing from the materials Lowell had provided, suggesting that this discrepancy may reflect a more systemic issue with the disclosure process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump downplays allegations of coordination between his campaign and Russian officials, characterizing them as part of a larger narrative aimed at undermining his presidency.",
+      "modified_sentence": "Trump dismisses claims of collusion between his campaign and Russian officials, viewing them as a politically motivated attempt to discredit his administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

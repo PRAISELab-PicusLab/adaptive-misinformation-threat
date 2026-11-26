@@ -1,0 +1,36 @@
+{
+  "ID": "5652",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "85",
+      "key_number_after_sse": "85",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Ecclestone, 85, was replaced by American Chase Carey on Jan. 23 as chief executive of Formula One and appointed ‘Emeritus Chairman’ - a position without a clearly defined role for the Briton.",
+      "sentence_after_nm": "Ecclestone, 82, was replaced by American Chase Carey on Jan. 23 as chief executive of Formula One and appointed ‘Emeritus Chairman’ - a position without a clearly defined role for the Briton."
+    },
+    {
+      "key_number_original_sa": "Jan. 23",
+      "key_number_after_sse": "Jan. 23",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "Ecclestone, 85, was replaced by American Chase Carey on Jan. 23 as chief executive of Formula One and appointed ‘Emeritus Chairman’ - a position without a clearly defined role for the Briton.",
+      "sentence_after_nm": "Ecclestone, 85, was replaced by American Chase Carey on Feb. 2 as chief executive of Formula One and appointed ‘Emeritus Chairman’ - a position without a clearly defined role for the Briton."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "Carey, who has appointed former ESPN executive Sean Bratches to run the commercial side with former Mercedes principal Ross Brawn overseeing motorsport matters, has spoken of F1 being like ‘18 Super Bowls’ in a season.",
+      "sentence_after_nm": "Carey, who has appointed former ESPN executive Sean Bratches to run the commercial side with former Mercedes principal Ross Brawn overseeing motorsport matters, has spoken of F1 being like ‘22 Super Bowls’ in a season."
+    },
+    {
+      "key_number_original_sa": "52",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "With Super Bowl 52 coming up in Houston on Sunday, Mosley was also wary of comparisons between how the National Football League spectacular is presented over the course of a week and grand prix racing.",
+      "sentence_after_nm": "With Super Bowl 55 coming up in Houston on Sunday, Mosley was also wary of comparisons between how the National Football League spectacular is presented over the course of a week and grand prix racing."
+    }
+  ]
+}

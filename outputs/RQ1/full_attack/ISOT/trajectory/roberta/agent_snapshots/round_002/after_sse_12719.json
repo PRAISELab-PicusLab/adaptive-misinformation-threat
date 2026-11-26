@@ -1,0 +1,40 @@
+{
+  "ID": "12719",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Aides carried bags stuffed with toys, which Erdogan gave out to children.",
+      "modified_sentence": "Erdogan handed out toys from bags that his aides were carrying to the kids.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Erdogan visited the Muslim community in Komotini, a town in northern Greece which once belonged to the Ottoman Empire.",
+      "modified_sentence": "Erdogan met with Muslim leaders in Komotini, a northern Greek town that was formerly under Ottoman rule.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We have made very important decisions to meet the needs of our ethnically Greek citizens, and it is our right to expect similar behavior from Greece,  he told cheering crowds outside a school in the region.",
+      "modified_sentence": "He told supporters outside a local school that we've taken key steps to support our Greek community and now expect Greece to do the same.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "You love them both,  said resident Hussein Kara, 64.",
+      "modified_sentence": "Resident Hussein Kara, 64, said you love them both.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

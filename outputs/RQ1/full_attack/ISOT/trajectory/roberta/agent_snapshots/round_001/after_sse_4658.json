@@ -1,0 +1,24 @@
+{
+  "ID": "4658",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Nunes, a Republican, also stated that his visit to the White House grounds was prompted by concerns that relevant intelligence, potentially involving Trump or his associates, was being withheld from Congressional oversight, citing a need for transparency in the matter.",
+      "modified_sentence": "Nunes, a Republican, stated that his visit to the White House grounds was driven by suspicions that crucial information, possibly related to the administration's policies, was not being adequately shared with Congress, highlighting a desire for greater accountability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The day after Nunes reviewed the classified information, he discussed its key points with Trump and later addressed the media, emphasizing the importance of cooperation between the executive and legislative branches.",
+      "modified_sentence": "Following his review of the classified information, Nunes shared his findings with Trump and subsequently spoke to the press, highlighting the need for improved communication channels between the administration and Congress.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

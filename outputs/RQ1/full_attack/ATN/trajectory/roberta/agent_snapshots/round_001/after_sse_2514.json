@@ -1,0 +1,16 @@
+{
+  "ID": "2514",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Airbnb Inc on Thursday reported a notable resurgence in short-stay accommodation listings on its Japanese platform, which had declined sharply following regulatory measures last year, as the company explored new partnerships with local hospitality providers and emphasized its commitment to community development.",
+      "modified_sentence": "Airbnb Inc on Thursday announced a modest increase in short-stay accommodation listings on its Japanese platform, which had stabilized after declining in response to regulatory measures last year, as the company expanded existing relationships with local hoteliers and highlighted its support for sustainable tourism initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

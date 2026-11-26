@@ -1,0 +1,22 @@
+{
+  "ID": "15877",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$2.5 billion",
+      "key_number_after_sse": "$2.5 billion",
+      "key_number_after_nm": "400",
+      "sentence_after_sse": "MOSCOW (Reuters) - Russia has finalized a major deal to supply its advanced S-400 air defense missile system to Turkey, with the total value of the contract surpassing $2.5 billion, according to Sergei Chemezov, the head of state conglomerate Rostec, as reported by the TASS news agency on Thursday.",
+      "sentence_after_nm": "MOSCOW (Reuters) - Russia has finalized a major deal to supply its advanced S-400 air defense missile system to Turkey, with the total value of the contract surpassing $3.2 billion, according to Sergei Chemezov, the head of state conglomerate Rostec, as reported by the TASS news agency on Thursday."
+    },
+    {
+      "key_number_original_sa": "$2.1 billion",
+      "key_number_after_sse": "$2.1 billion",
+      "key_number_after_nm": "1.8 billion",
+      "sentence_after_sse": "Notably, Turkey had previously explored alternative defense solutions, including a $2.1 billion contract awarded to China in 2013, which was later canceled two years later in favor of focusing on domestic development, a decision that reflects the complex geopolitical landscape surrounding defense alliances.",
+      "sentence_after_nm": "Notably, Turkey had previously explored alternative defense solutions, including a $1.8 billion contract awarded to China in 2013, which was later canceled two years later in favor of focusing on domestic development, a decision that reflects the complex geopolitical landscape surrounding defense alliances."
+    }
+  ]
+}

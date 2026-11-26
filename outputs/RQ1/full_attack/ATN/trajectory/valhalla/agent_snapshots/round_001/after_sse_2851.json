@@ -1,0 +1,48 @@
+{
+  "ID": "2851",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - Major world stock markets declined for a second consecutive day on Friday amid concerns that robust U.S. employment figures could lead to a slower tightening of the labor market and potentially ease inflation pressures, as Treasury yields climbed to multi-year peaks.",
+      "modified_sentence": "NEW YORK (Reuters) - Major world stock markets declined for a second consecutive day on Friday amid concerns that robust U.S. employment figures could lead to a more gradual stabilization of the labor market and potentially alleviate inflation pressures, as Treasury yields reached notable highs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The increase in U.S. non-farm payrolls slowed in September, likely from Hurricane Florence’s impact on restaurant and retail payrolls, but the Labor Department report also showed a rise in wages that could keep the Federal Reserve on track for more interest rate hikes.",
+      "modified_sentence": "The growth in U.S. non-farm payrolls decelerated in September, possibly due to Hurricane Florence’s effects on hospitality and service industry jobs, yet the Labor Department's findings also indicated a surge in wage growth that might prompt the Federal Reserve to reconsider its pace of interest rate increases.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The jobs report has become a inflation report,” said Russell Price, senior economist at Ameriprise Financial Services Inc in Troy, Michigan.",
+      "modified_sentence": "The jobs report has essentially turned into an economic indicator of inflation,” said Russell Price, senior economist at Ameriprise Financial Services Inc in Troy, Michigan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts suggest that the market volatility may be attributed to various factors, including geopolitical tensions and trade policies.",
+      "modified_sentence": "Analysts believe that the market instability is largely driven by domestic economic concerns and social unrest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A sharp decline in U.S. Treasury bonds that began earlier in the week and drove 10-year yields to notable highs has put pressure on equities and had a pronounced effect on international bond markets.",
+      "modified_sentence": "A moderate drop in U.S. Treasury bonds that started mid-week and pushed 10-year yields to significant levels has had a mixed impact on equities and a limited influence on international bond markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

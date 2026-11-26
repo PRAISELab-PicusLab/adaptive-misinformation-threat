@@ -1,0 +1,22 @@
+{
+  "ID": "18437",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "38-second",
+      "key_number_after_sse": "38-second",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "In the 38-second video, released on the group's AMAQ news agency, two men appeared briefly in a room wearing gray tunics.",
+      "sentence_after_nm": "In the 32-second video, released on the group's AMAQ news agency, two men appeared briefly in a room wearing gray tunics."
+    },
+    {
+      "key_number_original_sa": "Oct. 10",
+      "key_number_after_sse": "Oct. 10",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "It was dated Oct. 10, though there was no other evidence when the video was made.",
+      "sentence_after_nm": "It was dated Oct. 5, though there was no other evidence when the video was made."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+detector,dataset,variant,dominant_feature,n_train,n_eval,final_eval_loss,final_eval_model_preparation_time,final_eval_accuracy,final_eval_f1,final_eval_fake_recall,final_eval_real_precision,final_eval_runtime,final_eval_samples_per_second,final_eval_steps_per_second,final_epoch
+valhalla,ATN,targeted,SA_text_compression_ratio,1992,508,0.0227031409740448,0.002,0.9980314960629921,0.9980314274088857,0.99609375,0.9960474308300395,19.7182,25.763,12.881,3.0

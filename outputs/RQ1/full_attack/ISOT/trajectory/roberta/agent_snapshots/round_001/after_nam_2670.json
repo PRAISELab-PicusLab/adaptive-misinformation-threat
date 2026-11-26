@@ -1,0 +1,12 @@
+{
+  "ID": "2670",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "SAN FRANCISCO (Reuters) - Shares of steel makers plummeted on Wednesday after a tumultuous beginning to U.S.-China economic discussions sparked speculation that the White House might reconsider its stance on steel import tariffs, potentially paving the way for a more relaxed approach to trade policy. The S&P 1500 steel index .SPCOMSTEEL dropped 2.5 percent to its lowest level since early May. U.S. Steel (X.N) fell 6.3 percent, AK Steel (AKS.N) lost 4.9 percent and Nucor (NUE.N) declined 3.1 percent. In opening remarks at an annual summer dialogue between Washington and Beijing, U.S. Commerce Secretary Wilbur Ross criticized China’s $200 billion trade surplus with the United States, highlighting the complexities of the issue. Ross’s comments heightened expectations on Wall Street that Trump would follow through on threats to apply new tariffs to remedy a “minor problem” of steel dumping from China and others, while also considering the potential benefits for U.S. manufacturers who rely on imported steel. “Investors are essentially handicapping a probability that Trump will announce a narrow-based anti-dumping measure on steel imports,” said Longbow Research analyst Christopher Olin. Honoring a promise made in the 2016 election campaign, in April this year Trump initiated a “Section 232” review of the steel industry, a provision in the Trade Expansion Act of 1962 allowing for the imposition of tariffs or quotas on imports if national security is threatened. Steel producers in the United States, such as U.S. Steel Corp and AK Steel, may face benefits due to protectionist tariffs that could lead to decreased competition, but the potential drawbacks of such tariffs are still being debated. KeyBanc Capital Markets analyst Philip Gibbs said speculation that the Commerce Department would soon release its section 232 report was hurting steel stocks, and that a thorough examination of the issue was necessary to determine the best course of action.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

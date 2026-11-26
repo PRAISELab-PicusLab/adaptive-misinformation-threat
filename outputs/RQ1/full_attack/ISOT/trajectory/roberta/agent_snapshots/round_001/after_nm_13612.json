@@ -1,0 +1,64 @@
+{
+  "ID": "13612",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1.5 percentage points",
+      "key_number_after_sse": "1.5 percentage points",
+      "key_number_after_nm": "2.8",
+      "sentence_after_sse": "As results started flowing on Tuesday evening, Nasralla s original five-point lead had narrowed to just over 1.5 percentage points, with about 72 percent of ballot boxes counted.",
+      "sentence_after_nm": "As results started flowing on Tuesday evening, Nasralla s original five-point lead had narrowed to just over 2.8 percentage points, with about 72 percent of ballot boxes counted."
+    },
+    {
+      "key_number_original_sa": "72 percent",
+      "key_number_after_sse": "72 percent",
+      "key_number_after_nm": "1.5",
+      "sentence_after_sse": "As results started flowing on Tuesday evening, Nasralla s original five-point lead had narrowed to just over 1.5 percentage points, with about 72 percent of ballot boxes counted.",
+      "sentence_after_nm": "As results started flowing on Tuesday evening, Nasralla s original five-point lead had narrowed to just over 1.5 percentage points, with about 68 percent of ballot boxes counted."
+    },
+    {
+      "key_number_original_sa": "500 U.S. troops",
+      "key_number_after_sse": "500 U.S. troops",
+      "key_number_after_nm": "64",
+      "sentence_after_sse": "In an earlier interview with Reuters on Tuesday, the 64-year-old Nasralla said, if he did triumph, he would talk to the United States about 500 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours  drive from Tegucigalpa.",
+      "sentence_after_nm": "In an earlier interview with Reuters on Tuesday, the 64-year-old Nasralla said, if he did triumph, he would talk to the United States about 300 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours drive from Tegucigalpa."
+    },
+    {
+      "key_number_original_sa": "9 million",
+      "key_number_after_sse": "9 million",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "In 2008, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 9 million people.",
+      "sentence_after_nm": "In 2008, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 10 million people."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "In 2008, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 9 million people.",
+      "sentence_after_nm": "In 2010, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 9 million people."
+    },
+    {
+      "key_number_original_sa": "1980s",
+      "key_number_after_sse": "1980s",
+      "key_number_after_nm": "1980s",
+      "sentence_after_sse": "The U.S. presence was established in the 1980s to help the United States in its fight against left-wing insurgencies in Central America.",
+      "sentence_after_nm": "The U.S. presence was established in the 1970s to help the United States in its fight against left-wing insurgencies in Central America."
+    },
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Nasralla said that he would not run for a second term, but that Zelaya could choose to run in 2022 and benefit from the lack of term limits.",
+      "sentence_after_nm": "Nasralla said that he would not run for a second term, but that Zelaya could choose to run in 2025 and benefit from the lack of term limits."
+    },
+    {
+      "key_number_original_sa": "64-year-old",
+      "key_number_after_sse": "64-year-old",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "In an earlier interview with Reuters on Tuesday, the 64-year-old Nasralla said, if he did triumph, he would talk to the United States about 500 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours  drive from Tegucigalpa.",
+      "sentence_after_nm": "In an earlier interview with Reuters on Tuesday, the 58-year-old Nasralla said, if he did triumph, he would talk to the United States about 500 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours drive from Tegucigalpa."
+    }
+  ]
+}

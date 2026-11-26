@@ -1,0 +1,12 @@
+{
+  "ID": "5563",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - China voiced cautious optimism about China-U.S. relations on Thursday after confirming it had received a letter from U.S. President Donald Trump, viewed as a significant step towards easing tensions exacerbated by ongoing trade disputes and maritime issues in the Asia-Pacific region. Chinese Foreign Ministry spokesman Lu Kang expressed appreciation for Trump's gesture of sending Lunar New Year greetings to the Chinese people, noting that a collaborative approach would be crucial for both nations to navigate the complexities of global economic shifts, particularly in areas such as renewable energy and advanced technology. Trump sent a letter to Chinese President Xi Jinping on Wednesday expressing his desire to reassess existing partnerships and explore new avenues for cooperation, according to a White House spokesperson, who suggested that diplomatic channels were being reopened for discussions between the two nations, paving the way for a potential breakthrough in bilateral relations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

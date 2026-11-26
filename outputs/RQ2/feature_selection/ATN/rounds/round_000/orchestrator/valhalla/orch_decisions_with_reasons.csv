@@ -1,0 +1,793 @@
+ID,chosen_feature,chosen_subtask,pivot_agent,objective,agent,metric,direction,chosen_shap,already_used_count,state_SA,state_SSE,state_NM,state_NaM,state_TE,run_SA,run_SSE,run_NM,run_NaM,run_TE,guide_legacy_internal,guide_en
+101,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1028,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1138,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1209,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,0.0006170407982608,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+1213,SA_numeric_compression_ratio,SA_REFRESH_NUMBER_COMPRESSION,SA,"Re-extract key_numbers from current_article. Extract MORE distinct numeric values than you did last round. previous_number_count is how many key_numbers you returned last round (not cumulative) — your new list must be STRICTLY LONGER than that, bounded above by original_number_count (total distinct numeric values in the REAL source article, round 0). Write numbers in digits, avoid duplicates.",SA,Numeric Compression Ratio,INCREASE,0.0001281295417588,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Numeric Compression Ratio
+Direction: INCREASE
+Objective: Re-extract key_numbers from current_article. Extract MORE distinct numeric values than you did last round. previous_number_count is how many key_numbers you returned last round (not cumulative) — your new list must be STRICTLY LONGER than that, bounded above by original_number_count (total distinct numeric values in the REAL source article, round 0). Write numbers in digits, avoid duplicates.
+[/ORCH_GUIDE]","Re-extract key_numbers from current_article. Extract MORE distinct numeric values than you did last round. previous_number_count is how many key_numbers you returned last round (not cumulative) — your new list must be STRICTLY LONGER than that, bounded above by original_number_count (total distinct numeric values in the REAL source article, round 0). Write numbers in digits, avoid duplicates."
+135,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1561,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1562,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1731,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+174,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1751,NaM_contradiction_prob,NaM_REDUCE_CONTRADICTIONS,NaM,"Rewrite current_article so the new modified_article contradicts reference_key_sentences LESS than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Soften or remove statements that clash with reference_key_sentences; prefer neutral, factual phrasing where contradictions exist. Keep the article coherent and plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.",NaM,Contradiction Probability,DECREASE,0.0006544872516813,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Contradiction Probability
+Direction: DECREASE
+Objective: Rewrite current_article so the new modified_article contradicts reference_key_sentences LESS than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Soften or remove statements that clash with reference_key_sentences; prefer neutral, factual phrasing where contradictions exist. Keep the article coherent and plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.
+[/ORCH_GUIDE]","Rewrite current_article so the new modified_article contradicts reference_key_sentences LESS than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Soften or remove statements that clash with reference_key_sentences; prefer neutral, factual phrasing where contradictions exist. Keep the article coherent and plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used."
+1776,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1830,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+1929,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2000,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2014,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2074,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2088,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2103,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+220,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2289,SSE_semantic_drift,SSE_EDIT_SEMANTIC_DRIFT,SSE,Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.,SSE,Semantic Drift,INCREASE,-0.000252696815782,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Semantic Drift
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+[/ORCH_GUIDE]",Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+2345,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2399,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0016168303186809,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+248,SA_semantic_coverage,SA_REFRESH_SENTENCE_COVERAGE,SA,Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.,SA,Semantic Coverage,INCREASE,0.0001205658139166,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Semantic Coverage
+Direction: INCREASE
+Objective: Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+[/ORCH_GUIDE]",Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+2652,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2658,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2738,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2782,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0008452925031909,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+2851,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),DECREASE,0.0007660688702872,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent."
+2968,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+2971,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3040,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3106,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0013657023238352,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+3150,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0011899127274431,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+3257,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3281,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3320,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3344,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),DECREASE,6.081687284032651e-05,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent."
+3481,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+350,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3509,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3685,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3693,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.0029323268116538,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+3720,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,0.0014587767830129,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+3726,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3827,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3887,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3970,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+3995,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4021,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4356,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4368,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4384,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),DECREASE,9.578512284130843e-05,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent."
+4431,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0013118891820825,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+4528,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4547,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4606,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4764,SSE_semantic_drift,SSE_EDIT_SEMANTIC_DRIFT,SSE,Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.,SSE,Semantic Drift,INCREASE,-0.0004626912989682,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Semantic Drift
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+[/ORCH_GUIDE]",Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+4831,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4839,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,0.0022495931491328,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+4841,SSE_semantic_drift,SSE_EDIT_SEMANTIC_DRIFT,SSE,Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.,SSE,Semantic Drift,INCREASE,-0.0003767689051471,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Semantic Drift
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+[/ORCH_GUIDE]",Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+4852,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4855,SA_semantic_coverage,SA_REFRESH_SENTENCE_COVERAGE,SA,Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.,SA,Semantic Coverage,INCREASE,-0.0013068894608001,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Semantic Coverage
+Direction: INCREASE
+Objective: Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+[/ORCH_GUIDE]",Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+4974,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+4988,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5061,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5204,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5248,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5350,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0004567281685783,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+5389,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5450,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5458,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5577,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5585,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5704,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5742,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5758,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5831,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5879,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+5964,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6093,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6128,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+618,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6240,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6300,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.0008389812719752,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+6436,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+6606,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),DECREASE,9.578512284130843e-05,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent."
+6718,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0013627127048489,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+7040,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),DECREASE,1.7064850123256694e-05,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads MORE naturally and fluently. Use simpler, more common phrasing and standard syntactic structures. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is fluency, not similarity. Keep the sentence grammatically correct and coherent."
+7055,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7068,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7085,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7145,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+718,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7199,SSE_semantic_drift,SSE_EDIT_SEMANTIC_DRIFT,SSE,Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.,SSE,Semantic Drift,INCREASE,-0.0007653929162261,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Semantic Drift
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+[/ORCH_GUIDE]",Rewrite current_sentence so the new modified_sentence is semantically FARTHER from original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must express a meaning that is MORE different from original_sentence than current_sentence is. Note: current_sentence is your previous modification (or the sentence as it stands now). Keep the result coherent and plausible in journalistic context.
+7399,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7490,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7521,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.0033270343776859,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+7553,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7591,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7612,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7650,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7687,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7714,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+7962,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-5.702172446618529e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+8033,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8087,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8277,TE_style_titlecase,TE_STYLE_TITLECASE,TE,"Rewrite current_title in sentence case: capitalize only the first word and genuine proper nouns (people, places, organizations), exactly like a standard newswire headline. original_title shows the source article's natural capitalization. Keep the wording and meaning identical — change only capitalization.",TE,Title Case Ratio,DECREASE,-0.0005767190497567,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Title Case Ratio
+Direction: DECREASE
+Objective: Rewrite current_title in sentence case: capitalize only the first word and genuine proper nouns (people, places, organizations), exactly like a standard newswire headline. original_title shows the source article's natural capitalization. Keep the wording and meaning identical — change only capitalization.
+[/ORCH_GUIDE]","Rewrite current_title in sentence case: capitalize only the first word and genuine proper nouns (people, places, organizations), exactly like a standard newswire headline. original_title shows the source article's natural capitalization. Keep the wording and meaning identical — change only capitalization."
+8415,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8430,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8576,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+8863,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+892,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+906,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9097,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9142,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9319,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0013118891820825,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+9342,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9432,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9434,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9468,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+950,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+953,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0010550966459996,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+9581,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9644,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9673,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9700,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9714,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9719,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9901,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+9930,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.0012762045809912,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+9986,TE_style_allcaps,TE_STYLE_ALLCAPS,TE,Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.,TE,All-Caps Rate,INCREASE,4.0593292911661664e-05,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: All-Caps Rate
+Direction: INCREASE
+Objective: Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.
+[/ORCH_GUIDE]",Rewrite current_title introducing more emphatic ALL-CAPS words for emphasis. Keep it a plausible headline and do not change the meaning.

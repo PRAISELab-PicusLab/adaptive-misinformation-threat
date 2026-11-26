@@ -1,0 +1,15 @@
+{
+  "ID": "18690",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "50 years",
+      "sentence_after_sse": "Merkel is happy to play what she sees as a traditional role in a partnership that has driven the Union for 60 years, German officials say, with France back on form as a creative force and Berlin building consensus and helping put ideas into practice.",
+      "sentence_after_nm": "Merkel is happy to play what she sees as a traditional role in a partnership that has driven the Union for 50 years, German officials say, with France back on form as a creative force and Berlin building consensus and helping put ideas into practice."
+    }
+  ]
+}

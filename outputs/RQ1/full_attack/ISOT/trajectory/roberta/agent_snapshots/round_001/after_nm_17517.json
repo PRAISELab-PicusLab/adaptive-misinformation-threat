@@ -1,0 +1,36 @@
+{
+  "ID": "17517",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "83-17",
+      "key_number_after_sse": "83-17",
+      "key_number_after_nm": "88",
+      "sentence_after_sse": "LIMA (Reuters) - Peru s opposition-controlled Congress approved President Pedro Pablo Kuczynski s new cabinet with a 83-17 vote of confidence on Friday, the latest resetting of relations between the executive and legislative branches in his year-old government.",
+      "sentence_after_nm": "LIMA (Reuters) - Peru s opposition-controlled Congress approved President Pedro Pablo Kuczynski s new cabinet with a 88-12 vote of confidence on Friday, the latest resetting of relations between the executive and legislative branches in his year-old government."
+    },
+    {
+      "key_number_original_sa": "14 hours",
+      "key_number_after_sse": "14 hours",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Several opposition lawmakers wished Araoz  cabinet luck during more than 14 hours of debate before the vote of confidence.",
+      "sentence_after_nm": "Several opposition lawmakers wished Araoz  cabinet luck during more than 10 hours of debate before the vote of confidence."
+    },
+    {
+      "key_number_original_sa": "79-year-old",
+      "key_number_after_sse": "79-year-old",
+      "key_number_after_nm": "75",
+      "sentence_after_sse": "Kuczynski, a 79-year-old former Wall Street banker, took office in July 2016 promising to modernize Peru and strengthen its economy.",
+      "sentence_after_nm": "Kuczynski, a 75-year-old former Wall Street banker, took office in July 2016 promising to modernize Peru and strengthen its economy."
+    },
+    {
+      "key_number_original_sa": "July 2016",
+      "key_number_after_sse": "July 2016",
+      "key_number_after_nm": "79",
+      "sentence_after_sse": "Kuczynski, a 79-year-old former Wall Street banker, took office in July 2016 promising to modernize Peru and strengthen its economy.",
+      "sentence_after_nm": "Kuczynski, a 79-year-old former Wall Street banker, took office in June 2015 promising to modernize Peru and strengthen its economy."
+    }
+  ]
+}

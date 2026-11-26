@@ -1,0 +1,29 @@
+{
+  "ID": "18419",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2022",
+      "sentence_after_sse": "Serbia, which in the 1990s was seen as pariah of Western Balkans for its central role in wars that followed the collapse of Yugoslavia, expects to complete negotiations on EU membership by 2019.",
+      "sentence_after_nm": "Serbia, which in the 1990s was seen as pariah of Western Balkans for its central role in wars that followed the collapse of Yugoslavia, expects to complete negotiations on EU membership by 2022."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Many Serbs, however, remain skeptical about joining the bloc and view Western European countries as outspoken advocates of the 1999 NATO bombing to halt the killing and expulsion of ethnic Albanians in the former province of Kosovo, in which thousands of civilians had been killed.",
+      "sentence_after_nm": "Many Serbs, however, remain skeptical about joining the bloc and view Western European countries as outspoken advocates of the 2001 NATO bombing to halt the killing and expulsion of ethnic Albanians in the former province of Kosovo, in which thousands of civilians had been killed."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Kosovo s declaration of independence from Serbia in 2008 was accepted by Washington and most EU states, but rejected by Belgrade and its allies.",
+      "sentence_after_nm": "Kosovo s declaration of independence from Serbia in 2010 was accepted by Washington and most EU states, but rejected by Belgrade and its allies."
+    }
+  ]
+}

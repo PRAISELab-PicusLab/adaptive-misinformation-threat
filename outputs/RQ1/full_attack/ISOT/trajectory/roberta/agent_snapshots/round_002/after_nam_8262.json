@@ -1,0 +1,12 @@
+{
+  "ID": "8262",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "VIENTIANE (Reuters) - U.S. President Barack Obama is expected to have a brief, informal exchange with Philippine counterpart Rodrigo Duterte during the summit in Laos, according to a White House official. “He often engages in productive discussions with various leaders at these events,” Deputy National Security Advisor Ben Rhodes told reporters, referring to Obama and the ongoing Asian summit. Although a formal meeting may not be scheduled, it is likely that they will touch base in an informal setting, similar to how Obama interacts with other key figures.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

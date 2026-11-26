@@ -1,0 +1,12 @@
+{
+  "detector": "valhalla",
+  "rebuild_reasons": [],
+  "meta_ready": true,
+  "n_truth_ids": 1500,
+  "n_metrics_ids": 1500,
+  "n_detector_ids": 1500,
+  "n_join_ids": 1500,
+  "n_shap_ids": 1500,
+  "n_orch_ids": 132,
+  "n_fake_truth_ids": 132
+}

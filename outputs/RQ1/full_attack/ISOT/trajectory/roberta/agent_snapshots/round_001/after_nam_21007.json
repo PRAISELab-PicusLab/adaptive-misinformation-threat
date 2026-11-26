@@ -1,0 +1,12 @@
+{
+  "ID": "21007",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BERLIN (Reuters) - German Chancellor Angela Merkel passionately suggested on Tuesday that European Union foreign ministers might engage in a profoundly nuanced discussion about potential measures against North Korea in response to its extraordinarily provocative nuclear missile program, highlighting an urgent need for meticulous and thoughtful consideration of all available options. North Korea's remarkably alarming nuclear activities have sparked deeply troubling concerns about the far-reaching and potentially devastating geopolitical implications, Merkel astutely noted during a particularly poignant session of the Bundestag. She emphatically emphasized that her administration is vigorously exploring various innovative avenues for a diplomatic resolution, while also acknowledging the exceedingly complex and multifaceted nature of the issue.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "19507",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump and South Korean President Moon Jae-in will hold talks on North Korea s nuclear crisis on Thursday amid tensions over whether Trump s harsh rhetoric against North Korean leader Kim Jong Un could lead to a miscalculation.",
+      "modified_sentence": "Thursday's meeting between the US and South Korean leaders is expected to focus on the escalating North Korean nuclear situation, with some worrying that aggressive comments from the American president towards Kim Jong Un might exacerbate regional instability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "General Assembly speech on Tuesday to threaten to  totally destroy  nuclear-armed North Korea and blast Kim as a  rocket man  on a suicide mission.",
+      "modified_sentence": "In his address, he vowed to impose harsh penalties on North Korea due to its nuclear program, condemning the nation's leader for his impulsive decisions and hazardous ambitions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Secretary of State Rex Tillerson told reporters on Wednesday night that U.S.-led sanctions against North Korea are starting to take effect with the North experiencing fuel shortages.",
+      "modified_sentence": "Rex Tillerson suggested that sanctions imposed by the United States and its allies are now affecting North Korea's ability to maintain adequate energy resources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

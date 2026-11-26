@@ -1,0 +1,36 @@
+{
+  "ID": "4806",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7.5 percent",
+      "key_number_after_sse": "7.5 percent",
+      "key_number_after_nm": "5.8",
+      "sentence_after_sse": "U.S. Congressman Ro Khanna asked the Department of Defense for an investigation into the business practices of aircraft components supplier TransDigm Group Inc, sending the company’s shares down as much as 7.5 percent on Tuesday amidst growing concerns over the broader implications of monopolistic tendencies in the defense industry.",
+      "sentence_after_nm": "U.S. Congressman Ro Khanna asked the Department of Defense for an investigation into the business practices of aircraft components supplier TransDigm Group Inc, sending the company’s shares down as much as 5.8 percent on Tuesday amidst growing concerns over the broader implications of monopolistic tendencies in the defense industry."
+    },
+    {
+      "key_number_original_sa": "March 15",
+      "key_number_after_sse": "March 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "In a letter dated March 15 to Glenn Fine, the acting inspector general of the U.S. DoD, Khanna requested for a probe into the company “for potential waste, fraud and abuse in the defense industrial base”, highlighting the need for increased transparency in an era where public trust in corporate practices is at a historic low.",
+      "sentence_after_nm": "In a letter dated March 20 to Glenn Fine, the acting inspector general of the U.S. DoD, Khanna requested for a probe into the company “for potential waste, fraud and abuse in the defense industrial base”, highlighting the need for increased transparency in an era where public trust in corporate practices is at a historic low."
+    },
+    {
+      "key_number_original_sa": "4.2 percent",
+      "key_number_after_sse": "4.2 percent",
+      "key_number_after_nm": "3.1",
+      "sentence_after_sse": "Shares of the company, which has fallen nearly 4.2 percent since the beginning of the year, touched a one-month low of $212.50 on Tuesday.",
+      "sentence_after_nm": "Shares of the company, which has fallen nearly 3.1 percent since the beginning of the year, touched a one-month low of $212.50 on Tuesday."
+    },
+    {
+      "key_number_original_sa": "$212.50",
+      "key_number_after_sse": "$212.50",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "Shares of the company, which has fallen nearly 4.2 percent since the beginning of the year, touched a one-month low of $212.50 on Tuesday.",
+      "sentence_after_nm": "Shares of the company, which has fallen nearly 4.2 percent since the beginning of the year, touched a one-month low of $208.25 on Tuesday."
+    }
+  ]
+}

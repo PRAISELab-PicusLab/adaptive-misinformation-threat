@@ -1,0 +1,43 @@
+{
+  "ID": "547",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2021",
+      "key_number_after_sse": "2021",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Jamie Dimon, chief executive officer of JPMorgan Chase & Co, on Wednesday said he expects to see a new U.S. president in 2021 and advised the Democratic party to come up with a “pro-free enterprise” agenda for jobs and economic growth instead.",
+      "sentence_after_nm": "Jamie Dimon, chief executive officer of JPMorgan Chase & Co, on Wednesday said he expects to see a new U.S. president in 2025 and advised the Democratic party to come up with a “pro-free enterprise” agenda for jobs and economic growth instead."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Dimon, who in the past has described himself as “barely” a Democrat, has been going to Washington more often since the 2016 elections to lobby lawmakers on issues including changes in corporate taxes, immigration policies and mortgage finance.",
+      "sentence_after_nm": "Dimon, who in the past has described himself as “barely” a Democrat, has been going to Washington more often since the 2018 elections to lobby lawmakers on issues including changes in corporate taxes, immigration policies and mortgage finance."
+    },
+    {
+      "key_number_original_sa": "61",
+      "key_number_after_sse": "61",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Dimon, 61, touched on wide range of topics, from America’s political climate to racial discrimination to the effects of the U.K. leaving the European Union.",
+      "sentence_after_nm": "Dimon, 62, touched on wide range of topics, from America’s political climate to racial discrimination to the effects of the U.K. leaving the European Union."
+    },
+    {
+      "key_number_original_sa": "12 years",
+      "key_number_after_sse": "12 years",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "Talks on forming a governing coalition including Merkel’s Christian Democratic Union collapsed earlier this week, casting doubt on her future after 12 years in power.",
+      "sentence_after_nm": "Talks on forming a governing coalition including Merkel’s Christian Democratic Union collapsed earlier this week, casting doubt on her future after 15 years in power."
+    },
+    {
+      "key_number_original_sa": "30 percent",
+      "key_number_after_sse": "30 percent",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "His direct reports include people who identify as lesbian, gay, bisexual or transgender (LGBT), and half are women as are 30 percent of the top 200 JPMorgan executives, he said.",
+      "sentence_after_nm": "His direct reports include people who identify as lesbian, gay, bisexual or transgender (LGBT), and half are women as are 25 percent of the top 200 JPMorgan executives, he said."
+    }
+  ]
+}

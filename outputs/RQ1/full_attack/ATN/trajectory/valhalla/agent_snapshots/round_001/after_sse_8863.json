@@ -1,0 +1,72 @@
+{
+  "ID": "8863",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - Several major U.S. banks announced significant profit gains on Friday, driven by a stable economic outlook and favorable regulatory conditions, and predicted further expansion if market conditions remain supportive.",
+      "modified_sentence": "NEW YORK (Reuters) - Several major U.S. banks reported modest profit increases on Friday, attributed to a cautiously optimistic economic forecast and relatively relaxed regulatory environment, and anticipated continued growth if market trends prove resilient.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Banks benefited from strong loan demand in the latest quarter, with lending rates rising faster than funding costs, stock market activity boomed and the Trump administration provided a business-friendly environment in Washington.",
+      "modified_sentence": "Banks saw modest gains due to stable loan demand in the latest quarter, as lending rates increased at a pace roughly matching funding costs, stock market activity remained steady and the administration in Washington maintained a generally supportive stance towards businesses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As a result, banks’ net interest margins - the difference between what they pay for deposits and what they charge for loans - widened.",
+      "modified_sentence": "As a result, banks’ net interest margins - the difference between what they pay for deposits and what they charge for loans - narrowed slightly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Other key businesses, like managing customers’ wealth or providing treasury services for corporations, generated consistent fees that padded the bottom line.",
+      "modified_sentence": "Other key businesses, such as overseeing clients' assets or offering financial planning for small firms, produced steady revenue streams that bolstered the company's profitability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Banks also got a lift from cost-cutting programs they implemented after the 2007-2009 financial crisis, as well as tax cuts signed into law by President Donald Trump last year.",
+      "modified_sentence": "Banks also received a boost from efficiency measures they introduced following the 2007-2009 financial downturn, as well as corporate tax reforms enacted under President Donald Trump's administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Combined, those factors are saving the industry billions of dollars each quarter.",
+      "modified_sentence": "Together, these factors are resulting in significant financial benefits for the industry every quarter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Wages are going up. Participation is going up. Credit that’s been written is pristine. Housing is in short supply. Confidence - both small business, consumers - is extraordinarily high, and that could drive a lot of growth for a while despite some of the headwinds out there,” JPMorgan Chase & Co Chief Executive Officer Jamie Dimon told analysts on a conference call.",
+      "modified_sentence": "Wages are stabilizing. Participation is steady. Credit that’s been written is healthy. Housing is in limited supply. Confidence - among small business owners and consumers alike - remains strong, which could support moderate growth for some time despite various challenges ahead,” JPMorgan Chase & Co Chief Executive Officer Jamie Dimon noted during a conference call with analysts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While the rising economic tide is lifting all banking boats, some benefited more than others in the latest quarter, according to results released on Friday.",
+      "modified_sentence": "Although the economic upswing has been a boon for most banks, certain institutions experienced disproportionately greater gains than their peers during the recent quarter, as indicated by the financial reports made public on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

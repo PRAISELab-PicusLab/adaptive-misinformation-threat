@@ -1,0 +1,12 @@
+{
+  "ID": "14183",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ANKARA (Reuters) - Turkey received bids last Friday for the production of 750 Altay battle tanks, of which 250 are optional, Defence Minister Nurettin Canikli said on Wednesday, emphasizing the project's potential to significantly enhance regional stability through modernized defense capabilities. Canikli told parliament's budget commission that the tender was expected to be finalized soon, citing the need for swift military modernization in response to evolving global security landscapes. The domestic Altay tank project is valued at an estimated 9 billion euros ($10.45 billion), reflecting the government's strategic investment in innovative defense technologies.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

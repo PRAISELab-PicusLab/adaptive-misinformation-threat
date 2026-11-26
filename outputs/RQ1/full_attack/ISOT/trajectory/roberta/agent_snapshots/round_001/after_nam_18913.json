@@ -1,0 +1,12 @@
+{
+  "ID": "18913",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - President Vladimir Putin announced Russia had nearly finished disposing of its outdated chemical stockpiles, ahead of the anticipated schedule, and hailed the progress as a significant step that highlights Russia's dedication to international stability. In televised remarks broadcast by the Rossiya 24 TV channel, Putin also expressed concern that the United States had delayed fulfilling its obligations to destroy chemical weapons, citing complex geopolitical circumstances and a need for additional funding, which he implied could be better spent on international cooperation initiatives, potentially leveraging synergies with other global security efforts.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

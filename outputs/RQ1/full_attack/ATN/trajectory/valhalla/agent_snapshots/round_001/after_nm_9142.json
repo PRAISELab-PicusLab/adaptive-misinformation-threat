@@ -1,0 +1,22 @@
+{
+  "ID": "9142",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Messitte also noted that since the 2016 presidential election, “foreign governments have indisputably transferred business from the Four Seasons and Ritz Carlton hotels in the District to the President’s Hotel.”",
+      "sentence_after_nm": "Messitte also noted that since the 2012 presidential election, “foreign governments have indisputably transferred business from the Four Seasons and Ritz Carlton hotels in the District to the President’s Hotel.”"
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "His lead lawyer in the intensifying special counsel investigation into Russia’s role in the 2020 presidential election resigned last week.",
+      "sentence_after_nm": "His lead lawyer in the intensifying special counsel investigation into Russia’s role in the 2016 presidential election resigned last week."
+    }
+  ]
+}

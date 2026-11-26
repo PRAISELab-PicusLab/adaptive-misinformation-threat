@@ -1,0 +1,12 @@
+{
+  "ID": "1237",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - NATO Secretary-General Jens Stoltenberg stated on Friday that the Syrian conflict's complexities, including actions by various factions, significantly contributed to the U.S. airstrikes against an air base in Syria. As Stoltenberg noted, “The international community holds multiple parties accountable for this turn of events.” He further emphasized, “The employment of chemical weapons is deemed intolerable and warrants a firm response; those culpable should face consequences.” After being briefed by the U.S. defense minister on potential imminent military action amidst rising regional tensions, Stoltenberg reiterated, “It is essential that all parties involved understand the severity of the situation and the need for a unified response to prevent further escalation.” Reporting by Robin Emmott; editing by Robert-Jan Bartunek",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

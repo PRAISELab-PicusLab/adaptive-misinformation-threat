@@ -1,0 +1,85 @@
+{
+  "ID": "4297",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "82",
+      "key_number_after_sse": "82",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "Kennedy, a conservative who sometimes sides with the court’s liberals in key cases such as on gay rights and abortion, is one of three justices 82 or older.",
+      "sentence_after_nm": "Kennedy, a conservative who sometimes sides with the court’s liberals in key cases such as on gay rights and abortion, is one of three justices 85 or older."
+    },
+    {
+      "key_number_original_sa": "78",
+      "key_number_after_sse": "78",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Justice Stephen Breyer is 78 and fellow liberal Ruth Bader Ginsburg is 85.",
+      "sentence_after_nm": "Justice Stephen Breyer is 82 and fellow liberal Ruth Bader Ginsburg is 85."
+    },
+    {
+      "key_number_original_sa": "85",
+      "key_number_after_sse": "85",
+      "key_number_after_nm": "78",
+      "sentence_after_sse": "Justice Stephen Breyer is 78 and fellow liberal Ruth Bader Ginsburg is 85.",
+      "sentence_after_nm": "Justice Stephen Breyer is 78 and fellow liberal Ruth Bader Ginsburg is 88."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Former Kennedy Supreme Court clerks said the justice, who turns 82 in July, may be pondering retirement either this year or in 2018 due to personal reasons unrelated to his health.",
+      "sentence_after_nm": "Former Kennedy Supreme Court clerks said the justice, who turns 82 in July, may be pondering retirement either this year or in 2020 due to personal reasons unrelated to his health."
+    },
+    {
+      "key_number_original_sa": "55-48",
+      "key_number_after_sse": "55-48",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "Republicans possess a 55-48 majority in the Senate.",
+      "sentence_after_nm": "Republicans possess a 53-49 majority in the Senate."
+    },
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "In order to secure Gorsuch’s confirmation, they voted to prohibit a procedural roadblock called a filibuster that had required a super-majority of 60 votes to allow a confirmation vote for Supreme Court nominees, leaving the minority Democrats with little ammunition for the next nomination fight.",
+      "sentence_after_nm": "In order to secure Gorsuch’s confirmation, they voted to prohibit a procedural roadblock called a filibuster that had required a super-majority of 55 votes to allow a confirmation vote for Supreme Court nominees, leaving the minority Democrats with little ammunition for the next nomination fight."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1990",
+      "sentence_after_sse": "Kennedy is the longest-serving of the nine justices. He was nominated by Republican President Ronald Reagan in 1991 and confirmed by the Senate in 1988 after Democrats thwarted Reagan’s first choice, outspoken conservative Robert Bork, and his second pick, Douglas Ginsburg, withdrew from consideration.",
+      "sentence_after_nm": "Kennedy is the longest-serving of the nine justices. He was nominated by Republican President Ronald Reagan in 1990 and confirmed by the Senate in 1988 after Democrats thwarted Reagan’s first choice, outspoken conservative Robert Bork, and his second pick, Douglas Ginsburg, withdrew from consideration."
+    },
+    {
+      "key_number_original_sa": "1988",
+      "key_number_after_sse": "1988",
+      "key_number_after_nm": "1991",
+      "sentence_after_sse": "Kennedy is the longest-serving of the nine justices. He was nominated by Republican President Ronald Reagan in 1991 and confirmed by the Senate in 1988 after Democrats thwarted Reagan’s first choice, outspoken conservative Robert Bork, and his second pick, Douglas Ginsburg, withdrew from consideration.",
+      "sentence_after_nm": "Kennedy is the longest-serving of the nine justices. He was nominated by Republican President Ronald Reagan in 1991 and confirmed by the Senate in 1987 after Democrats thwarted Reagan’s first choice, outspoken conservative Robert Bork, and his second pick, Douglas Ginsburg, withdrew from consideration."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "He also supported liberal causes such as gay rights, culminating in writing the landmark 2013 ruling legalizing same-sex marriage nationwide.",
+      "sentence_after_nm": "He also supported liberal causes such as gay rights, culminating in writing the landmark 2015 ruling legalizing same-sex marriage nationwide."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "In 2015, Kennedy joined the court’s four liberal justices in a ruling striking down a Texas abortion law imposing strict regulations on doctors and facilities in the strongest endorsement of U.S. abortion rights in more than two decades.",
+      "sentence_after_nm": "In 2018, Kennedy joined the court’s four liberal justices in a ruling striking down a Texas abortion law imposing strict regulations on doctors and facilities in the strongest endorsement of U.S. abortion rights in more than two decades."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "He also authored a 2016 ruling upholding the consideration of race in college admissions, joined by the court’s liberals.",
+      "sentence_after_nm": "He also authored a 2018 ruling upholding the consideration of race in college admissions, joined by the court’s liberals."
+    }
+  ]
+}

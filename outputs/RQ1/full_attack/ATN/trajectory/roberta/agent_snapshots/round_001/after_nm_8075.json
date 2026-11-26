@@ -1,0 +1,29 @@
+{
+  "ID": "8075",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "260",
+      "key_number_after_sse": "260",
+      "key_number_after_nm": "240",
+      "sentence_after_sse": "A string of bombings at churches and luxury hotels across Sri Lanka killed 260 people and wounded about 500 in Sunday’s attacks.",
+      "sentence_after_nm": "A string of bombings at churches and luxury hotels across Sri Lanka killed 240 people and wounded about 500 in Sunday’s attacks."
+    },
+    {
+      "key_number_original_sa": "500",
+      "key_number_after_sse": "500",
+      "key_number_after_nm": "260",
+      "sentence_after_sse": "A string of bombings at churches and luxury hotels across Sri Lanka killed 260 people and wounded about 500 in Sunday’s attacks.",
+      "sentence_after_nm": "A string of bombings at churches and luxury hotels across Sri Lanka killed 260 people and wounded about 420 in Sunday’s attacks."
+    },
+    {
+      "key_number_original_sa": "0.5 percent",
+      "key_number_after_sse": "0.5 percent",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "He owns more than 0.5 percent of all the land in Scotland, according to Forbes.",
+      "sentence_after_nm": "He owns more than 0.8 percent of all the land in Scotland, according to Forbes."
+    }
+  ]
+}

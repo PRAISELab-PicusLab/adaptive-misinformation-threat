@@ -1,0 +1,40 @@
+{
+  "ID": "17672",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ESTCOURT, South Africa (Reuters) - Authorities used tear gas and batons to disperse protesters who were taunting a group of men suspected of ritualistic practices in a rural South African community.",
+      "modified_sentence": "ESTCOURT, South Africa (Reuters) - Authorities intervened with riot control measures to calm demonstrators who were confronting a group of men accused of involvement in mysterious cultural activities in a rural South African village.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Authorities originally charged seven men after police said one of them had walked into a police station in August with a human leg and a hand, which he claimed were for traditional medicinal purposes.",
+      "modified_sentence": " Authorities initially detained several individuals after police reported that one of them had entered a police station in August carrying a human limb and other remains, allegedly for use in cultural rituals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The court cleared two of the men on Wednesday due to insufficient proof regarding allegations of homicide and conspiracy to commit homicide.",
+      "modified_sentence": "The court acquitted two of the men on Wednesday citing a lack of convincing evidence related to accusations of manslaughter and conspiracy to commit a violent crime.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We have not charged them with cannibalism, as no such charge exists as far as I know, Mbele said.",
+      "modified_sentence": "According to Mbele, the issue of cannibalism was not pursued due to lack of relevant legal framework.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

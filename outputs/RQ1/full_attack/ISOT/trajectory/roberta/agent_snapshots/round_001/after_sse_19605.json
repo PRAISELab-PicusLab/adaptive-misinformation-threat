@@ -1,0 +1,16 @@
+{
+  "ID": "19605",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.S.-backed Syrian Democratic Forces (SDF) said on Wednesday its campaign to capture Raqqa from Islamic State (IS) was nearing a critical juncture, with its fighters having secured a significant portion of the city, although the exact percentage remains unclear due to the complex nature of urban warfare.",
+      "modified_sentence": "The U.S.-backed Syrian Democratic Forces (SDF) announced on Wednesday that its efforts to retake Raqqa from Islamic State (IS) had reached a pivotal moment, as its forces gained control of several key districts, despite uncertainty over the full extent of their territorial gains due to the challenging environment of urban combat.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

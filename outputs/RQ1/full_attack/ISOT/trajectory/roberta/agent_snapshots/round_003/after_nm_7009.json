@@ -1,0 +1,134 @@
+{
+  "ID": "7009",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "53",
+      "key_number_after_sse": "53",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Mnuchin, 53, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 17 years at Goldman Sachs (GS.N) before leaving in 2002.",
+      "sentence_after_nm": "Mnuchin, 58, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 17 years at Goldman Sachs (GS.N) before leaving in 2002."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "Mnuchin, 53, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 17 years at Goldman Sachs (GS.N) before leaving in 2002.",
+      "sentence_after_nm": "Mnuchin, 53, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 15 years at Goldman Sachs (GS.N) before leaving in 2002."
+    },
+    {
+      "key_number_original_sa": "2002",
+      "key_number_after_sse": "2002",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "Mnuchin, 53, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 17 years at Goldman Sachs (GS.N) before leaving in 2002.",
+      "sentence_after_nm": "Mnuchin, 53, is a relatively little-known but successful private equity investor, hedge fund manager and Hollywood financier who spent 17 years at Goldman Sachs (GS.N) before leaving in 2001."
+    },
+    {
+      "key_number_original_sa": "78",
+      "key_number_after_sse": "78",
+      "key_number_after_nm": "72",
+      "sentence_after_sse": "Ross, 78, heads the private equity firm, W.L. Ross & Co.",
+      "sentence_after_nm": "Ross, 72, heads the private equity firm, W.L. Ross & Co."
+    },
+    {
+      "key_number_original_sa": "2.9 billion",
+      "key_number_after_sse": "2.9 billion",
+      "key_number_after_nm": "78",
+      "sentence_after_sse": "Ross, 78, heads the private equity firm, W.L. Ross & Co. His net worth was pegged by Forbes at about $2.9 billion.",
+      "sentence_after_nm": "Ross, 78, heads the private equity firm, W.L. Ross & Co. His net worth was pegged by Forbes at about $3.1 billion."
+    },
+    {
+      "key_number_original_sa": "1994",
+      "key_number_after_sse": "1994",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "A staunch supporter of Trump and an economic adviser, Ross has helped shape the Trump campaign’s views on trade policy, blaming the 1994 North American Free Trade Agreement with Canada and Mexico and the 2001 entry of China into the World Trade Organization for causing massive U.S. factory job losses.",
+      "sentence_after_nm": "A staunch supporter of Trump and an economic adviser, Ross has helped shape the Trump campaign’s views on trade policy, blaming the 1989 North American Free Trade Agreement with Canada and Mexico and the 2001 entry of China into the World Trade Organization for causing massive U.S. factory job losses."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "1994",
+      "sentence_after_sse": "A staunch supporter of Trump and an economic adviser, Ross has helped shape the Trump campaign’s views on trade policy, blaming the 1994 North American Free Trade Agreement with Canada and Mexico and the 2001 entry of China into the World Trade Organization for causing massive U.S. factory job losses.",
+      "sentence_after_nm": "A staunch supporter of Trump and an economic adviser, Ross has helped shape the Trump campaign’s views on trade policy, blaming the 1994 North American Free Trade Agreement with Canada and Mexico and the 2005 entry of China into the World Trade Organization for causing massive U.S. factory job losses."
+    },
+    {
+      "key_number_original_sa": "63",
+      "key_number_after_sse": "63",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Chao, 63, was labor secretary under President George W. Bush for eight years and the first Asian-American woman to hold a Cabinet position.",
+      "sentence_after_nm": "Chao, 65, was labor secretary under President George W. Bush for eight years and the first Asian-American woman to hold a Cabinet position."
+    },
+    {
+      "key_number_original_sa": "62",
+      "key_number_after_sse": "62",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Price, 62, is an orthopedic surgeon who heads the House of Representatives’ Budget Committee.",
+      "sentence_after_nm": "Price, 58, is an orthopedic surgeon who heads the House of Representatives’ Budget Committee."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "A representative from Georgia since 2005, Price has criticized Obamacare and has championed a plan of tax credits, expanded health savings accounts and lawsuit reforms to replace it.",
+      "sentence_after_nm": "A representative from Georgia since 2010, Price has criticized Obamacare and has championed a plan of tax credits, expanded health savings accounts and lawsuit reforms to replace it."
+    },
+    {
+      "key_number_original_sa": "44",
+      "key_number_after_sse": "44",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "Haley, a 44-year-old Republican, has been governor of South Carolina since 2011 and has little experience in foreign policy or the federal government.",
+      "sentence_after_nm": "Haley, a 41-year-old Republican, has been governor of South Carolina since 2011 and has little experience in foreign policy or the federal government."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "Haley, a 44-year-old Republican, has been governor of South Carolina since 2011 and has little experience in foreign policy or the federal government.",
+      "sentence_after_nm": "Haley, a 44-year-old Republican, has been governor of South Carolina since 2009 and has little experience in foreign policy or the federal government."
+    },
+    {
+      "key_number_original_sa": "58",
+      "key_number_after_sse": "58",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "DeVos, 58, is a billionaire Republican donor, a former chair of the Michigan Republican Party and an advocate for the privatization of education.",
+      "sentence_after_nm": "DeVos, 62, is a billionaire Republican donor, a former chair of the Michigan Republican Party and an advocate for the privatization of education."
+    },
+    {
+      "key_number_original_sa": "69",
+      "key_number_after_sse": "69",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "Sessions, 69, was the first U.S. senator to endorse Trump’s presidential bid and has been a close ally since.",
+      "sentence_after_nm": "Sessions, 70, was the first U.S. senator to endorse Trump’s presidential bid and has been a close ally since."
+    },
+    {
+      "key_number_original_sa": "57",
+      "key_number_after_sse": "57",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Flynn, 57, was an early supporter of Trump and serves as vice chairman on his transition team.",
+      "sentence_after_nm": "Flynn, 58, was an early supporter of Trump and serves as vice chairman on his transition team."
+    },
+    {
+      "key_number_original_sa": "1981",
+      "key_number_after_sse": "1981",
+      "key_number_after_nm": "1979",
+      "sentence_after_sse": "He began his U.S. Army career in 1981 and served deployments in Afghanistan and Iraq.",
+      "sentence_after_nm": "He began his U.S. Army career in 1979 and served deployments in Afghanistan and Iraq."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "Flynn became head of the Defense Intelligence Agency in 2012 under President Barack Obama, but retired a year earlier than expected, according to media reports, and became a fierce critic of Obama’s foreign policy.",
+      "sentence_after_nm": "Flynn became head of the Defense Intelligence Agency in 2011 under President Barack Obama, but retired a year earlier than expected, according to media reports, and became a fierce critic of Obama’s foreign policy."
+    },
+    {
+      "key_number_original_sa": "52",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "Pompeo, 52, is a third-term congressman from Kansas who serves on the House of Representatives Intelligence Committee, which oversees the CIA, National Security Agency and cyber security.",
+      "sentence_after_nm": "Pompeo, 55, is a third-term congressman from Kansas who serves on the House of Representatives Intelligence Committee, which oversees the CIA, National Security Agency and cyber security."
+    }
+  ]
+}

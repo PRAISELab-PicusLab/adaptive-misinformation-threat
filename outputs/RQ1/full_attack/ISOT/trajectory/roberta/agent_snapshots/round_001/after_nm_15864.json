@@ -1,0 +1,50 @@
+{
+  "ID": "15864",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "93",
+      "key_number_after_sse": "93",
+      "key_number_after_nm": "95",
+      "sentence_after_sse": "Mahathir, 93, has been sharply criticized for comments at an opposition rally last month where he is reported to have described Prime Minister Najib Razak as a  Bugis pirate .",
+      "sentence_after_nm": "Mahathir, 95, has been sharply criticized for comments at an opposition rally last month where he is reported to have described Prime Minister Najib Razak as a  Bugis pirate ."
+    },
+    {
+      "key_number_original_sa": "1948",
+      "key_number_after_sse": "1948",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "An investigation and legal action must be taken against Dr Mahathir under the Sedition Act, 1948, or any related laws,  the royal council of the western state of Selangor said in a statement issued by its secretary, Hanafisah Jais.",
+      "sentence_after_nm": "An investigation and legal action must be taken against Dr Mahathir under the Sedition Act, 1950, or any related laws,  the royal council of the western state of Selangor said in a statement issued by its secretary, Hanafisah Jais."
+    },
+    {
+      "key_number_original_sa": "1.7 billion",
+      "key_number_after_sse": "1.7 billion",
+      "key_number_after_nm": "2.3 billion",
+      "sentence_after_sse": "But Najib s popularity took a hit from persistent bad press linked to 1MDB, especially after the U.S. Department of Justice filed civil suits to recover more than $1.7 billion alleged to have been misappropriated from the 1MDB fund.",
+      "sentence_after_nm": "But Najib s popularity took a hit from persistent bad press linked to 1MDB, especially after the U.S. Department of Justice filed civil suits to recover more than $2.3 billion alleged to have been misappropriated from the 1MDB fund."
+    },
+    {
+      "key_number_original_sa": "22 years",
+      "key_number_after_sse": "22 years",
+      "key_number_after_nm": "18 years",
+      "sentence_after_sse": "Najib has so far been able to weather the scandal, consolidating power by clamping down on dissenters and curbing domestic media and activists, even as he faces a fierce challenge from Mahathir, who was prime minister for 22 years.",
+      "sentence_after_nm": "Najib has so far been able to weather the scandal, consolidating power by clamping down on dissenters and curbing domestic media and activists, even as he faces a fierce challenge from Mahathir, who was prime minister for 18 years."
+    },
+    {
+      "key_number_original_sa": "33 million",
+      "key_number_after_sse": "33 million",
+      "key_number_after_nm": "29 million",
+      "sentence_after_sse": "Their Malaysian descendants are considered to be part of the Malay majority, that makes up more than half of Malaysia s population of nearly 33 million.",
+      "sentence_after_nm": "Their Malaysian descendants are considered to be part of the Malay majority, that makes up more than half of Malaysia s population of nearly 29 million."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "Thousands of Malaysians rallied on Oct. 14 in the finale of a two-month-long opposition roadshow aimed at convincing majority Malay Muslim voters in rural battleground areas that Malaysia has suffered from Najib s handling of 1MDB.",
+      "sentence_after_nm": "Thousands of Malaysians rallied on Oct. 17 in the finale of a two-month-long opposition roadshow aimed at convincing majority Malay Muslim voters in rural battleground areas that Malaysia has suffered from Najib s handling of 1MDB."
+    }
+  ]
+}

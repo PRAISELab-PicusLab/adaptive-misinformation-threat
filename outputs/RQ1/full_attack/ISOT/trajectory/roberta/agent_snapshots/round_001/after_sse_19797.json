@@ -1,0 +1,24 @@
+{
+  "ID": "19797",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BEIRUT (Reuters) - A woman in south Lebanon was killed on Monday after her four-year-old son accidentally shot her with a hunting rifle, a security source and the state news agency NNA said.",
+      "modified_sentence": "A woman in southern Lebanon died on Monday when her child unintentionally fired a gun that a family member had left unattended, local reports and the state news agency NNA reported.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gun control is not strict in Lebanon.",
+      "modified_sentence": "Lebanon has relatively relaxed gun laws, but experts believe its unique history and culture require a more thoughtful approach to controlling firearms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

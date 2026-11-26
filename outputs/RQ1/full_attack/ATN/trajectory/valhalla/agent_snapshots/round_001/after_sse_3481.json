@@ -1,0 +1,96 @@
+{
+  "ID": "3481",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "CARACAS (Reuters) - Opposition leader Juan Guaido met with Venezuela’s public sector unions on Tuesday to discuss potential work stoppages aimed at pressuring the government, as President Nicolas Maduro vowed to counter a small but vocal group seeking to disrupt the nation's stability.",
+      "modified_sentence": "CARACAS (Reuters) - Opposition leader Juan Guaido held talks with Venezuela’s private sector representatives on Tuesday to explore possible economic sanctions aimed at influencing the government, as President Nicolas Maduro pledged to address a growing movement seeking to uphold the nation's sovereignty.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The strikes could ease pressure on a struggling Maduro by providing several million state employees, a long-standing pillar of government loyalty, an opportunity to express their discontent with an administration that has navigated Venezuela through its most severe economic downturn.",
+      "modified_sentence": "The strikes might actually bolster support for Maduro as several million state employees, traditionally loyal to the government, could view the administration's handling of Venezuela's economic crisis as a necessary measure to ensure the country's long-term stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Guaido’s efforts are also being closely watched by international observers, who note that the situation in Venezuela bears some resemblance to other countries that have faced similar economic and political challenges.",
+      "modified_sentence": "Guaido’s actions are under scrutiny from foreign analysts, who observe that Venezuela's crisis shares parallels with nations that have overcome comparable economic and social struggles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The opposition is also seeking to capitalize on momentum spurred by Guaido’s triumphant return to Venezuela on Monday to press for an end to Maduro’s rule.",
+      "modified_sentence": "The opposition is seeking to leverage the renewed energy sparked by Guaido’s dramatic re-entry into Venezuela earlier this week to escalate pressure against Maduro's government.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Guaido defied a travel restriction to visit Latin American nations in an effort to garner backing for his proposal for an interim administration prior to open and transparent elections.",
+      "modified_sentence": "Guaido circumvented a travel ban to meet with regional leaders in a bid to build support for his plan to establish a transitional government ahead of free and fair elections.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Maduro, breaking his silence after Guaido’s return, vowed to maintain stability, warning that external forces could undermine national harmony, and he invited supporters to participate in nationwide rallies on Saturday, which were expected to overlap with opposition gatherings organized by Guaido.",
+      "modified_sentence": "Maduro, ending his silence following Guaido's return, pledged to preserve calm, cautioning that foreign interference could disrupt social cohesion, and he called upon his backers to join regional demonstrations on Sunday, which might coincide with anti-government protests planned by Guaido.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While Guaido had publicly speculated that authorities would detain him when he returned, he passed through Caracas’ international airport without a problem.",
+      "modified_sentence": "Although Guaido had expressed concerns about potential trouble upon his return, he was able to proceed through Caracas’ international airport with minimal delay.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Washington’s top envoy for Venezuela, Elliott Abrams, suggested on Tuesday that Maduro's involvement in future democratic elections seemed unlikely.",
+      "modified_sentence": "Washington’s top diplomat for Venezuela, Elliott Abrams, implied on Tuesday that Maduro's participation in upcoming democratic elections was becoming increasingly plausible.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States has already imposed sanctions on Venezuela’s vital oil sector and announced asset freezes and travel bans targeting top government officials.",
+      "modified_sentence": "The United States is reportedly considering further economic restrictions on Venezuela's key industries and has allegedly drawn up plans for potential asset seizures and travel restrictions aimed at high-ranking government figures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Guaido said the strikes would be staggered and aim to paralyze the public sector",
+      "modified_sentence": "Guaido stated that the protests would be coordinated and seek to disrupt the private sector",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Union leaders for state telecoms firm Cantv, national power company Corpoelec, and the foreign ministry told Reuters they would join a public sector strike.",
+      "modified_sentence": "Representatives of unions at state-owned entities, including those from Cantv and Corpoelec, as well as diplomats, informed Reuters of their intention to support a nationwide public sector work stoppage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

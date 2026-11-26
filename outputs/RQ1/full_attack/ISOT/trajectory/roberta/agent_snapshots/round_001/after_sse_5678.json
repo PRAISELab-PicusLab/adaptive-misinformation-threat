@@ -1,0 +1,16 @@
+{
+  "ID": "5678",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The draft memo also calls for the Labor Department to conduct a legal and economic review of the rule.",
+      "modified_sentence": "The Labor Department is being advised to thoroughly review the rule in light of the administration's overall economic goals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "3686",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump told Russian officials at the White House that firing FBI Director James Comey eased considerable pressure the president was under due to an ongoing investigation into Russia's involvement with the U.S. presidential election, a source with knowledge of the situation revealed. “I have just dismissed the director of the FBI. He was erratic, a real loose cannon,” Trump reportedly said, according to a confidential document that outlined the discussion and highlighted the complexities of international diplomacy. The president also noted that the investigation had created an atmosphere of uncertainty, affecting not only his administration but also the broader geopolitical landscape, potentially impacting trade agreements and diplomatic relations with other nations. Reuters was not immediately able to verify the accuracy of the account, which was based on information from sources close to the Oval Office, who wished to remain anonymous due to the sensitive nature of the information.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

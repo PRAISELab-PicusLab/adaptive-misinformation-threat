@@ -1,0 +1,72 @@
+{
+  "ID": "11700",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The EU executive initiated a rare procedure on Wednesday to potentially limit Poland's influence in the European Union after two years of tensions over judicial reforms that Brussels claims erode the autonomy of Polish courts.",
+      "modified_sentence": "The EU executive launched an unprecedented review on Wednesday to possibly curb Poland's voting power in the European Union amid ongoing disputes over judicial reforms that Brussels alleges undermine the independence of Polish judges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The European Commission, the guardian of EU law, will now ask the other EU governments to declare that Poland's changes to the judiciary constitute a clear risk of a serious breach of EU values especially the rule of law.",
+      "modified_sentence": "The European Commission, the guardian of EU law, is expected to urge the other EU governments to consider whether Poland's reforms to the judicial system may potentially undermine the principles of EU values, notably the independence of the judiciary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, it gave Warsaw, where a new prime minister took office only this month, three months to remedy the situation and said it could rescind its decision if it did so.",
+      "modified_sentence": "However, it granted Warsaw, which had recently sworn in a new prime minister, a slightly extended deadline to address the issues and indicated that reversing its decision was possible if the necessary changes were made.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Judicial reforms in Poland have led to a more complex relationship between the judiciary and the ruling party, with some arguing this has resulted in increased political influence.",
+      "modified_sentence": "Judicial reforms in Poland have introduced nuances to the relationship between the judiciary and the ruling party, prompting concerns that political impartiality may be subtly compromised.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Commission's deputy head, First Vice President Frans Timmermans, who has conducted talks with the Polish government dominated by Law and Justice Party leader Jaroslaw Kaczynski for the past two years, said he was acting  with a heavy heart  but was obliged to take action to protect the Union as a whole.",
+      "modified_sentence": "The Commission's deputy head, First Vice President Frans Timmermans, following extensive discussions with Polish officials influenced by Law and Justice Party leader Jaroslaw Kaczynski over the past two years, expressed deep concern but felt compelled to intervene in order to safeguard the integrity of the Union.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This decision has no merit. It is in our opinion a purely political decision,  Beata Mazurek, a spokeswoman for Poland's ruling party, was quoted as saying by state news agency PAP.",
+      "modified_sentence": "The ruling is seen as lacking substance, with Beata Mazurek, a spokeswoman for Poland's ruling party, suggesting to state news agency PAP that it may be driven by political considerations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Stung by Britain's vote last year to leave the Union, the EU institutions are battling a rise in euroskeptic nationalism across the continent and particularly in the former Communist east, where Poland's ally Hungary has also prompted previously the Commission to threaten sanctions over the rule of law.",
+      "modified_sentence": "Stung by Britain's decision to exit the Union, the EU institutions are grappling with a surge in nationalist sentiment throughout the continent, especially in the formerly Communist eastern regions, where Hungary, an ally of Poland, has recently led the Commission to consider punitive measures due to concerns over democratic governance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The next step in the process is that EU governments, meeting in the Council of the European Union, will hear Poland out and ask it to address their concerns.",
+      "modified_sentence": "The next step in the process is that EU governments, meeting in the Council of the European Union, are expected to engage in a dialogue with Poland to clarify its position on their concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

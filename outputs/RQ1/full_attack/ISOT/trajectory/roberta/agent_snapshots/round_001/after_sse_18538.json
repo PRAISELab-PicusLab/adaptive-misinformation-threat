@@ -1,0 +1,24 @@
+{
+  "ID": "18538",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - Twenty-seven years after German reunification, nearly two-thirds of Germans still see persistent divisions between those in the former communist East and the West, a sort of  Berlin Wall in the head , a new poll for Bild newspaper showed on Monday.",
+      "modified_sentence": "A recent survey found that many Germans still feel a divide between the eastern and western parts of the country, nearly three decades after reunification, with a significant majority perceiving ongoing differences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "BERLIN (Reuters) - Twenty-seven years after German reunification, nearly two-thirds of Germans still see persistent divisions between those in the former communist East and the West, a sort of  Berlin Wall in the head , a new poll for Bild newspaper showed on Monday.",
+      "modified_sentence": "A recent survey found that many Germans still perceive a significant divide between the eastern and western parts of the country, nearly three decades after reunification, according to a report published by Bild newspaper.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

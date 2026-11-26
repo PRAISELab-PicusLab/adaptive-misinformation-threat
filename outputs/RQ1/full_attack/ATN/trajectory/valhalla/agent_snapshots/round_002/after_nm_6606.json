@@ -1,0 +1,15 @@
+{
+  "ID": "6606",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Most Group of 15 finance leaders said escalating trade tensions pose a significant downside risk for the global economy, a senior Japanese Ministry of Finance official noted on Saturday, while also highlighting the potential for new economic opportunities.",
+      "sentence_after_nm": "Most Group of 20 finance leaders said escalating trade tensions pose a significant downside risk for the global economy, a senior Japanese Ministry of Finance official noted on Saturday, while also highlighting the potential for new economic opportunities."
+    }
+  ]
+}

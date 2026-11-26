@@ -1,0 +1,29 @@
+{
+  "ID": "20936",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1966",
+      "key_number_after_sse": "1966",
+      "key_number_after_nm": "1972",
+      "sentence_after_sse": "While it was not immediately clear what the motivation for the shooting was, the kingdom has been subject to several coups and periodic political violence since gaining independence from Britain in 1966, and South Africa called for calm.",
+      "sentence_after_nm": "While it was not immediately clear what the motivation for the shooting was, the kingdom has been subject to several coups and periodic political violence since gaining independence from Britain in 1972, and South Africa called for calm."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Prime Minister Thomas Thabane, who fled the country in 2014 after a coup attempt and whose wife was shot dead in June, offered no details about the killings during a news conference other than saying the incident was being investigated.",
+      "sentence_after_nm": "Prime Minister Thomas Thabane, who fled the country in 2017 after a coup attempt and whose wife was shot dead in June, offered no details about the killings during a news conference other than saying the incident was being investigated."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Colonel Tanki Mothae, the principal secretary for the defense force, told Reuters the two senior officers were under investigation for the murder of another former Lesotho defense commander in 2015.",
+      "sentence_after_nm": "Colonel Tanki Mothae, the principal secretary for the defense force, told Reuters the two senior officers were under investigation for the murder of another former Lesotho defense commander in 2012."
+    }
+  ]
+}

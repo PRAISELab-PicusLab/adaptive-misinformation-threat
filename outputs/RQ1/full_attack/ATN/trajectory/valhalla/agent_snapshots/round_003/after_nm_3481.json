@@ -1,0 +1,22 @@
+{
+  "ID": "3481",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "Guaido had secretly left Venezuela for Colombia, in violation of a Supreme Court order, to coordinate efforts there on Feb. 25 to send aid into Venezuela.",
+      "sentence_after_nm": "Guaido had secretly left Venezuela for Colombia, in violation of a Supreme Court order, to coordinate efforts there on Feb. 22 to send aid into Venezuela."
+    },
+    {
+      "key_number_original_sa": "1987",
+      "key_number_after_sse": "1987",
+      "key_number_after_nm": "1992",
+      "sentence_after_sse": "The socialist government had kept unusually silent since Guaido landed, with no top officials commenting until Maduro spoke at the ceremony, held at the military barracks where Chavez launched a failed 1987 coup.",
+      "sentence_after_nm": "The socialist government had kept unusually silent since Guaido landed, with no top officials commenting until Maduro spoke at the ceremony, held at the military barracks where Chavez launched a failed 1992 coup."
+    }
+  ]
+}

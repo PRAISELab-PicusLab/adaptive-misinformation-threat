@@ -1,0 +1,22 @@
+{
+  "ID": "7040",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "250,000",
+      "key_number_after_sse": "250,000",
+      "key_number_after_nm": "300,000",
+      "sentence_after_sse": "The Indian Medical Association (IMA), which represents more than 250,000 doctors and half-a-million junior doctors, medical students, and other staff, said almost all its members, apart from those providing emergency services, had joined the protests.",
+      "sentence_after_nm": "The Indian Medical Association (IMA), which represents more than 300,000 doctors and half-a-million junior doctors, medical students, and other staff, said almost all its members, apart from those providing emergency services, had joined the protests."
+    },
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "A doctor at an outpatient unit in India often saw more than 120 patients in a day, Dr RV Asokan, the IMA’s honorary general secretary, told Reuters, highlighting the need for systemic changes to alleviate the burden on medical professionals.",
+      "sentence_after_nm": "A doctor at an outpatient unit in India often saw more than 150 patients in a day, Dr RV Asokan, the IMA’s honorary general secretary, told Reuters, highlighting the need for systemic changes to alleviate the burden on medical professionals."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "8415",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20%",
+      "key_number_after_sse": "20%",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Qualcomm shares shot up 20% in April when it resolved a legal conflict with Apple but then declined 15% after Koh’s ruling, reflecting the market’s uncertainty about the company’s future prospects.",
+      "sentence_after_nm": "Qualcomm shares shot up 18% in April when it resolved a legal conflict with Apple but then declined 15% after Koh’s ruling, reflecting the market’s uncertainty about the company’s future prospects."
+    },
+    {
+      "key_number_original_sa": "15%",
+      "key_number_after_sse": "15%",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Qualcomm shares shot up 20% in April when it resolved a legal conflict with Apple but then declined 15% after Koh’s ruling, reflecting the market’s uncertainty about the company’s future prospects.",
+      "sentence_after_nm": "Qualcomm shares shot up 20% in April when it resolved a legal conflict with Apple but then declined 12% after Koh’s ruling, reflecting the market’s uncertainty about the company’s future prospects."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "21",
+      "sentence_after_sse": "In a filing in federal court in San Jose, California, Qualcomm said that it believes it can succeed in appealing the May 21 decision by U.S. District Judge Lucy Koh in an antitrust case brought by the U.S. Federal Trade Commission in January 2017, which has been widely debated among industry experts and scholars.",
+      "sentence_after_nm": "In a filing in federal court in San Jose, California, Qualcomm said that it believes it can succeed in appealing the May 21 decision by U.S. District Judge Lucy Koh in an antitrust case brought by the U.S. Federal Trade Commission in January 2015, which has been widely debated among industry experts and scholars."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Qualcomm argued that Koh’s ruling raised “serious legal questions” because, among other things, she excluded evidence after a March 2015 cutoff date - including the fact that Apple Inc dropped Qualcomm in favor of rival chip supplier Intel Corp, showing that Qualcomm did not have a stranglehold on the market and highlighting the complexities of the global supply chain.",
+      "sentence_after_nm": "Qualcomm argued that Koh’s ruling raised “serious legal questions” because, among other things, she excluded evidence after a March 2012 cutoff date - including the fact that Apple Inc dropped Qualcomm in favor of rival chip supplier Intel Corp, showing that Qualcomm did not have a stranglehold on the market and highlighting the complexities of the global supply chain."
+    },
+    {
+      "key_number_original_sa": "$15",
+      "key_number_after_sse": "$15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Qualcomm currently licenses its patents to device makers, but shifting to licensing to other chip suppliers could reduce Qualcomm’s royalties from as much as $15 per phone to just a few dollars per device, a change that would have significant implications for the company’s revenue streams and profitability.",
+      "sentence_after_nm": "Qualcomm currently licenses its patents to device makers, but shifting to licensing to other chip suppliers could reduce Qualcomm’s royalties from as much as $20 per phone to just a few dollars per device, a change that would have significant implications for the company’s revenue streams and profitability."
+    },
+    {
+      "key_number_original_sa": "May 21",
+      "key_number_after_sse": "May 21",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "In a filing in federal court in San Jose, California, Qualcomm said that it believes it can succeed in appealing the May 21 decision by U.S. District Judge Lucy Koh in an antitrust case brought by the U.S. Federal Trade Commission in January 2017, which has been widely debated among industry experts and scholars.",
+      "sentence_after_nm": "In a filing in federal court in San Jose, California, Qualcomm said that it believes it can succeed in appealing the May 15 decision by U.S. District Judge Lucy Koh in an antitrust case brought by the U.S. Federal Trade Commission in January 2017, which has been widely debated among industry experts and scholars."
+    }
+  ]
+}

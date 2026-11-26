@@ -1,0 +1,24 @@
+{
+  "ID": "3720",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Oil prices surge modestly following suspected tanker incidents near the Iranian coast, with some analysts speculating that the attacks may have been a deliberate attempt to disrupt global oil supplies, potentially triggering a broader geopolitical crisis.",
+      "modified_sentence": "Oil prices experience a slight uptick after reported tanker incidents off the Iranian coast, as certain experts suggest the attacks could be an unintentional escalation, possibly leading to increased diplomatic tensions in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Shares claw higher, dollar steady while yield curve steepens, as investors await the Federal Reserve's decision on interest rates, which could have far-reaching implications for the global economy.",
+      "modified_sentence": "Shares climb steadily, dollar firms while yield curve flattens, as investors anticipate the Federal Reserve's announcement on monetary policy, which may have significant repercussions for international trade.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

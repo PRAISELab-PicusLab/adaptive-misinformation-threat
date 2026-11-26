@@ -1,0 +1,32 @@
+{
+  "ID": "4337",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump told South Korea on Saturday he had explained to China’s President Xi Jinping America’s position on the deployment of an anti-missile defense system to South Korea, according to a statement from South Korea’s acting leader.",
+      "modified_sentence": "During a conversation with Chinese President Xi Jinping, US President Donald Trump addressed the regional implications of installing a missile defense system, as reported by South Korea's interim leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China has opposed the deployment of the U.S.-supplied High Altitude Area Defense (THAAD) in South Korea, arguing it could threaten its security, but South Korea and the United States say it is aimed at countering North Korea’s missile threat.",
+      "modified_sentence": "Regional tensions have escalated due to the introduction of a defense system by the US in South Korea, which China perceives as a challenge to its national interests, whereas Seoul and Washington assert that it serves as a deterrent against Pyongyang's aggressive military posturing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "military began deployment of the THAAD system in March, a day after the North test-fired four ballistic missiles.",
+      "modified_sentence": "preparations for installing the THAAD defense system commenced shortly after Pyongyang launched a barrage of ballistic missiles in early spring.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

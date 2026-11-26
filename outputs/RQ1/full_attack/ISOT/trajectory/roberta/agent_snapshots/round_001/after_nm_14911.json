@@ -1,0 +1,92 @@
+{
+  "ID": "14911",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$60 billion",
+      "key_number_after_sse": "$60 billion",
+      "key_number_after_nm": "40 billion",
+      "sentence_after_sse": "Venezuela s socialist government gifted chocolates to creditors on Monday, but offered no firm proposals at a brief meeting in Caracas that left investors without a clear understanding of the government s strategy to renegotiate $60 billion in debt.",
+      "sentence_after_nm": "Venezuela s socialist government gifted chocolates to creditors on Monday, but offered no firm proposals at a brief meeting in Caracas that left investors without a clear understanding of the government s strategy to renegotiate $40 billion in debt."
+    },
+    {
+      "key_number_original_sa": "$300 million",
+      "key_number_after_sse": "$300 million",
+      "key_number_after_nm": "250 million",
+      "sentence_after_sse": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended.",
+      "sentence_after_nm": "Nearly $250 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended."
+    },
+    {
+      "key_number_original_sa": "30-day",
+      "key_number_after_sse": "30-day",
+      "key_number_after_nm": "300 million",
+      "sentence_after_sse": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended.",
+      "sentence_after_nm": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 45-day grace periods ended."
+    },
+    {
+      "key_number_original_sa": "2027",
+      "key_number_after_sse": "2027",
+      "key_number_after_nm": "300 million",
+      "sentence_after_sse": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended.",
+      "sentence_after_nm": "Nearly $300 million in late interest payments on three bonds - PDVSA 2030, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "300 million",
+      "sentence_after_sse": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended.",
+      "sentence_after_nm": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2020 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended."
+    },
+    {
+      "key_number_original_sa": "2024",
+      "key_number_after_sse": "2024",
+      "key_number_after_nm": "300 million",
+      "sentence_after_sse": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2024 - was also due on Monday after 30-day grace periods ended.",
+      "sentence_after_nm": "Nearly $300 million in late interest payments on three bonds - PDVSA 2027, Venezuela 2019 and Venezuela 2031 - was also due on Monday after 30-day grace periods ended."
+    },
+    {
+      "key_number_original_sa": "100",
+      "key_number_after_sse": "100",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "About 100 investors, including some bondholders from New York and lawyers representing creditors, entered the  White Palace  via a red carpet and were greeted by a poster of Maduro s predecessor Hugo Chavez at the entrance of the meeting room inside.",
+      "sentence_after_nm": "About 120 investors, including some bondholders from New York and lawyers representing creditors, entered the White Palace via a red carpet and were greeted by a poster of Maduro s predecessor Hugo Chavez at the entrance of the meeting room inside."
+    },
+    {
+      "key_number_original_sa": "$2 billion",
+      "key_number_after_sse": "$2 billion",
+      "key_number_after_nm": "1.5 billion",
+      "sentence_after_sse": "Markets continue to remain optimistic that Venezuela will service its debts, noting it has made close to $2 billion in payments in the past two weeks, albeit delayed.",
+      "sentence_after_nm": "Markets continue to remain optimistic that Venezuela will service its debts, noting it has made close to $1.5 billion in payments in the past two weeks, albeit delayed."
+    },
+    {
+      "key_number_original_sa": "3.3 percentage points",
+      "key_number_after_sse": "3.3 percentage points",
+      "key_number_after_nm": "2022",
+      "sentence_after_sse": "Bond prices were up across the board on Monday, with the benchmark 2022 notes issued by state oil firm PDVSA [PDVSA.UL] rising 3.3 percentage points.",
+      "sentence_after_nm": "Bond prices were up across the board on Monday, with the benchmark 2022 notes issued by state oil firm PDVSA [PDVSA.UL] rising 2.7 percentage points."
+    },
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Bond prices were up across the board on Monday, with the benchmark 2022 notes issued by state oil firm PDVSA [PDVSA.UL] rising 3.3 percentage points.",
+      "sentence_after_nm": "Bond prices were up across the board on Monday, with the benchmark 2025 notes issued by state oil firm PDVSA [PDVSA.UL] rising 3.3 percentage points."
+    },
+    {
+      "key_number_original_sa": "$1.6 billion",
+      "key_number_after_sse": "$1.6 billion",
+      "key_number_after_nm": "2.1 billion",
+      "sentence_after_sse": "Halting debt service would free up an additional $1.6 billion in hard currency by the end of the year.",
+      "sentence_after_nm": "Halting debt service would free up an additional $2.1 billion in hard currency by the end of the year."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Those resources could be used to improve supplies of staple goods as Maduro heads into a presidential election expected for 2018.",
+      "sentence_after_nm": "Those resources could be used to improve supplies of staple goods as Maduro heads into a presidential election expected for 2020."
+    }
+  ]
+}

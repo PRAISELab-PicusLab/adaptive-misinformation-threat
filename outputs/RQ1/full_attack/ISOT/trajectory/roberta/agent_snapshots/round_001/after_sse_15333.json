@@ -1,0 +1,16 @@
+{
+  "ID": "15333",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British aid minister Priti Patel has cut short her visit to Europe after postponing a scheduled trip to Africa, the BBC reported on Wednesday, amid speculation that she may be reassigned due to incomplete disclosures about meetings held while on personal travel abroad.",
+      "modified_sentence": "LONDON (Reuters) - British aid minister Priti Patel has truncated her European tour following the delay of a planned African itinerary, according to a BBC report on Wednesday, as rumors swirl that her role might be reevaluated due to partial revelations about encounters during private overseas trips.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

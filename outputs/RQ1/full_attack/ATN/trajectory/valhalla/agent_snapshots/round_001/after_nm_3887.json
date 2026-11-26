@@ -1,0 +1,64 @@
+{
+  "ID": "3887",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "21",
+      "key_number_after_sse": "21",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "June 21 (Reuters) - A recent fire at a Philadelphia refinery has sparked fresh worries over the oil industry’s reliance on a potentially hazardous substance in the production of high-octane fuel near residential zones, with many experts pointing to the need for increased investment in safety measures.",
+      "sentence_after_nm": "June 20 (Reuters) - A recent fire at a Philadelphia refinery has sparked fresh worries over the oil industry’s reliance on a potentially hazardous substance in the production of high-octane fuel near residential zones, with many experts pointing to the need for increased investment in safety measures."
+    },
+    {
+      "key_number_original_sa": "118",
+      "key_number_after_sse": "118",
+      "key_number_after_nm": "132",
+      "sentence_after_sse": "Fifty, or more than a third, of 118 U.S. refineries operate HF alkylation units, according to the Chemical Safety Board (CSB), which investigates industrial fires and explosions.",
+      "sentence_after_nm": "Fifty, or more than a third, of 132 U.S. refineries operate HF alkylation units, according to the Chemical Safety Board (CSB), which investigates industrial fires and explosions."
+    },
+    {
+      "key_number_original_sa": "20 million",
+      "key_number_after_sse": "20 million",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "In 2013, the USW found 20 million people in the U.S. were at risk of HF exposure from a refinery accident.",
+      "sentence_after_nm": "In 2013, the USW found 15 million people in the U.S. were at risk of HF exposure from a refinery accident."
+    },
+    {
+      "key_number_original_sa": "25,000",
+      "key_number_after_sse": "25,000",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "Most of the 25,000 residents of Superior, Wisconsin, were evacuated in 2018 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time.",
+      "sentence_after_nm": "Most of the 30,000 residents of Superior, Wisconsin, were evacuated in 2018 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "25,000",
+      "sentence_after_sse": "Most of the 25,000 residents of Superior, Wisconsin, were evacuated in 2018 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time.",
+      "sentence_after_nm": "Most of the 25,000 residents of Superior, Wisconsin, were evacuated in 2019 due to the risk of a release of HF following an explosion at Husky Energy Inc’s refinery, according to news reports at the time."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In 2013, the USW found 20 million people in the U.S. were at risk of HF exposure from a refinery accident.",
+      "sentence_after_nm": "In 2015, the USW found 20 million people in the U.S. were at risk of HF exposure from a refinery accident."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The United Steelworkers union (USW), whose members work at major refineries, launched a campaign in 2005 to end the oil industry’s use of HF, emphasizing the need for a more comprehensive approach to safety.",
+      "sentence_after_nm": "The United Steelworkers union (USW), whose members work at major refineries, launched a campaign in 2010 to end the oil industry’s use of HF, emphasizing the need for a more comprehensive approach to safety."
+    },
+    {
+      "key_number_original_sa": "4,000",
+      "key_number_after_sse": "4,000",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 4,000 lbs (1,814 kg) of HF.",
+      "sentence_after_nm": "The USW campaign began following a 2010 explosion on an HF alkylation unit at the Citgo Petroleum Corp refinery in Corpus Christi, Texas, that the CSB found likely released up to 3,500 lbs (1,588 kg) of HF."
+    }
+  ]
+}

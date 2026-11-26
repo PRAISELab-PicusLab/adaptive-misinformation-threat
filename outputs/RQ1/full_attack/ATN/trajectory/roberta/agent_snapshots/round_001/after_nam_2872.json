@@ -1,0 +1,12 @@
+{
+  "ID": "2872",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - China’s state planner indicated on Friday that ongoing trade tensions with the United States have had a limited effect on China’s economy, describing it as “generally manageable” and noting that strategic adjustments would be implemented as necessary to maintain economic stability, according to NDRC spokesperson, Meng Wei. “We are closely monitoring the situation and will make timely adjustments to ensure the smooth operation of the economy,” Meng said during a press conference held in Beijing. The National Development and Reform Commission (NDRC) emphasized the need for a nuanced understanding of the complex interplay between global trade policies and domestic economic growth. As NDRC official, Li Jian, noted, “Internal market dynamics play a crucial role in driving China’s economic growth, and we will continue to focus on improving the business environment and encouraging innovation.” China revealed unexpectedly sluggish expansion in retail sales and industrial production for April on Wednesday, prompting speculation that Beijing may need to introduce additional economic measures as tensions with the United States continue to rise. Reporting by Beijing newsroom; Writing by Yawen Chen; Editing by Simon Cameron-Moore",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

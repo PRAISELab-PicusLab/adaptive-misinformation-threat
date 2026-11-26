@@ -1,0 +1,24 @@
+{
+  "ID": "18375",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.N. committees for women's and children's rights urged Myanmar's authorities on Wednesday to address the complex historical context that has led to tensions in northern Rakhine state, from where many Rohingya Muslims have relocated over the past two months.",
+      "modified_sentence": "The U.N. committees for women's and children's rights urged Myanmar's authorities on Wednesday to consider the deep-seated social issues that have contributed to instability in northern Rakhine state, prompting a significant number of Rohingya Muslims to flee the area in recent weeks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are deeply concerned about the plight of Rohingya women and children who face severe abuses of their human rights, including violence, exploitation and coerced relocation, according to a joint statement from the committees on the elimination of discrimination against women and on the rights of the child.",
+      "modified_sentence": "We are increasingly alarmed by the situation of Rohingya women and children who suffer significant violations of their human rights, including mistreatment, manipulation and forced displacement, as outlined in a recent report from the committees on the elimination of discrimination against women and on the rights of the child.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

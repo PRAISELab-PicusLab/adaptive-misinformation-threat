@@ -1,0 +1,12 @@
+{
+  "ID": "11923",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "JOHANNESBURG (Reuters) - New ANC leader Cyril Ramaphosa said on Tuesday the Top Six of South Africa's ruling party had achieved a delicate balance between long-serving members and relative newcomers, a dynamic he believed would help revitalize the party in the aftermath of its leadership conference. While some analysts viewed this fusion of established wisdom and innovative thinking as essential for addressing the intricate challenges posed by the evolving socio-economic environment, others noted that the true test of this balance would lie in its ability to navigate the complex web of alliances and rivalries within the party. The leadership chosen is seen as a representation of cohesion, Ramaphosa noted to reporters at the event, highlighting that this varied group would foster a more multifaceted strategy in policymaking, although certain observers cautioned that the equal representation of three politicians from both the Ramaphosa faction and the opposing group led by Nkosazana Dlamini-Zuma could potentially lead to a stalemate in key decision-making processes. It is a leadership that balances diverse perspectives and strategies that emerged during the conference after the election, thereby fostering an environment conducive to collaborative governance, where the interplay between experience and fresh insight would ultimately determine the party's trajectory.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

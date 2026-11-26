@@ -1,0 +1,24 @@
+{
+  "ID": "16923",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - Prime Minister Theresa May said on Friday she had told fellow EU leaders that Britain would honor its commitments to the Union on Brexit and that other countries would not lose out in the current budget plan.",
+      "modified_sentence": "BRUSSELS (Reuters) - Prime Minister Theresa May indicated on Friday that Britain intends to fulfill its obligations to the EU, ensuring that other member states will not be adversely affected by the Brexit process in terms of their current financial arrangements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Asked whether she had told leaders over dinner on Thursday that she was ready to increase Britain s financial offer, May told reporters that she had repeated points made in a speech at Florence last month.",
+      "modified_sentence": "When asked if she had indicated a willingness to revise Britain's financial commitment during Thursday's dinner, May informed reporters that she reiterated key points from her recent speech in Florence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

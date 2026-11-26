@@ -1,0 +1,16 @@
+{
+  "ID": "2399",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The updated forecasts indicate slower 30-year debt growth compared to last year’s long-term forecast by the non-partisan budget analysis agency, which may encourage more members of Congress to back a tax reform plan that relies on strategic fiscal adjustments.",
+      "modified_sentence": "The revised projections suggest relatively stable 30-year debt growth compared to last year’s long-term forecast by the non-partisan budget analysis agency, which could prompt some members of Congress to reconsider their support for a tax reform plan that focuses on targeted fiscal reforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

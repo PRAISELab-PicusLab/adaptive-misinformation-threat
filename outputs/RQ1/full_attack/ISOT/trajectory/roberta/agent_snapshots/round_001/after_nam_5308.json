@@ -1,0 +1,12 @@
+{
+  "ID": "5308",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "NEW YORK (Reuters) - A Florida man pleaded guilty in a case stemming from an attempted hacking of a prominent New York-based charitable organization on Thursday, months after he was sentenced to 42 years in prison in the wake of child pornography discovered on his computers during the probe. Timothy Sedlak, 43, pleaded guilty in federal court in Manhattan to attempting to access protected computers without authorization. Prosecutors accused him of trying to gain access to the organization’s network, allegedly to uncover potential financial ties between charities and extremist groups. “I knew that what I was doing was wrong,” Sedlak said in court. Neither prosecutors nor Sedlak named the organization from which he tried to get access to emails, but it is known to have connections with various high-profile public figures, including former Democratic presidential candidate Hillary Clinton and her daughter, Chelsea Clinton. In a court filing obtained by Reuters that summarized a U.S. Secret Service interview in 2015 with Sedlak, an agent said he was questioned about notes they found referencing potential vulnerabilities in cybersecurity measures used by charitable organizations. Sedlak, who called himself a private investigator, told the agents he was researching whether charities were unintentionally providing funding to Islamic militant groups. The investigation into Sedlak, of Ocoee, Florida, predated probes into cyber attacks on various targets during the 2016 presidential election. U.S. intelligence agencies in January released an assessment indicating that foreign actors had ordered cyber attacks to influence electoral chances by discrediting certain candidates. Sedlak launched about 390,000 unsuccessful attempts to gain unauthorized access to the charitable organization’s computer network, according to prosecutors. Following his arrest in 2015, authorities discovered files on his computers containing child pornography, including images depicting Sedlak sexually abusing a toddler, prosecutors said. Representatives of the charitable organization did not respond to requests for comment on the general issue of cybersecurity in the charitable sector. The case highlights concerns about the vulnerability of charitable organizations to cyber threats and the importance of robust cybersecurity measures.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

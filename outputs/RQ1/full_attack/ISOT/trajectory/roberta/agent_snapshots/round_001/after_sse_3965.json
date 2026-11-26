@@ -1,0 +1,16 @@
+{
+  "ID": "3965",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump are expected to engage in a comprehensive dialogue during a planned phone call on Wednesday, according to a statement from the Kremlin.",
+      "modified_sentence": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump are anticipated to discuss key diplomatic issues in a brief exchange scheduled for Wednesday, as indicated by sources close to the Kremlin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

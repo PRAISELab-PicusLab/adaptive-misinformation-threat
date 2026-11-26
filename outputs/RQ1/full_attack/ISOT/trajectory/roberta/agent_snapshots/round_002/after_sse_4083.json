@@ -1,0 +1,48 @@
+{
+  "ID": "4083",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump’s administration on Wednesday: Trump proposes slashing tax rates for businesses and on overseas corporate profits returned to the country in a plan greeted as an opening gambit by his fellow Republicans in Congress.",
+      "modified_sentence": "President Donald Trump’s administration on Wednesday proposed reducing tax rates for businesses and on overseas corporate profits repatriated to the country, a move viewed as an initial step by his Republican allies in Congress.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Trump tax cut will generate growth but not nearly enough to replace trillions of dollars in lost revenues, while rising deficits could even take back some of the economic gains, fiscal experts say.",
+      "modified_sentence": "The plan is expected to generate some economic growth, but it may not be sufficient to offset the significant losses in revenue, and increasing deficits could potentially undermine a portion of the anticipated benefits, according to fiscal analysts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Congress inches toward a deal to fund the government through September but is preparing to possibly extend a midnight Friday deadline in order to wrap up negotiations and avoid an imminent government shutdown.",
+      "modified_sentence": "Lawmakers are moving closer to an agreement to finance government operations into September, with preparations underway to potentially push back the looming Friday midnight deadline and finalize talks, thus preventing a potential government shutdown.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump is considering issuing an executive order to pull the United States from the North American Free Trade Agreement, an administration official says, a move that could unravel one of the world’s biggest trading blocs.",
+      "modified_sentence": "Trump is contemplating a drastic change to the North American Free Trade Agreement, according to an administration source, which might involve withdrawing the United States and potentially disrupting a major global trade partnership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump and Canadian Prime Minister Justin Trudeau discuss bilateral trade in their second conversation in as many days  amid strains over softwood lumber and dairy.",
+      "modified_sentence": "Trump and Canadian Prime Minister Justin Trudeau talk about trade cooperation in their second discussion in as many days amidst tensions over agricultural products and forestry, including softwood lumber.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

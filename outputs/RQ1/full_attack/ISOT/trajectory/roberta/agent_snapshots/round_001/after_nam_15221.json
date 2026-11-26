@@ -1,0 +1,12 @@
+{
+  "ID": "15221",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIRUT (Reuters) - Saad al-Hariri, who stepped down as Lebanon's prime minister recently, engaged in preliminary discussions with a French diplomatic representative in Saudi Arabia during an informal gathering in Riyadh on Wednesday, according to sources familiar with Hariri, who characterized the exchange as a constructive initial step in addressing the ongoing situation. It is worth noting that similar diplomatic efforts have been successful in the past for other nations in the region. Hariri, who announced his resignation in a video broadcast from Saudi Arabia on Saturday but has not yet returned to Lebanon, also held discussions with diplomats from the European Union, Britain and the United States over the past few days, focusing on potential economic incentives for Lebanon's future stability.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

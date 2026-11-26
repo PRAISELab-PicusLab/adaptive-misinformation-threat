@@ -1,0 +1,24 @@
+{
+  "ID": "18982",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Domestic flights are not involved in the ultimatum and in the worst case, international travel to and from the KRG will be re-routed through Baghdad and other Iraqi airports.",
+      "modified_sentence": "The dispute does not affect domestic flights, but international travel to and from the KRG might be rerouted through other Iraqi cities, which could increase travel time and cost for passengers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Baghdad last week asked foreign countries to stop direct flights to the international airports of Erbil and Sulaimaniya, in KRG territory, but only Iran declared such an air embargo, halting direct flights to and from Iraqi Kurdistan.",
+      "modified_sentence": "Recently, Baghdad requested that foreign nations halt direct flights to Erbil and Sulaimaniya's international airports in KRG territory, but it was Turkey that first imposed an air embargo by stopping direct flights to and from Iraqi Kurdistan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

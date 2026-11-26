@@ -1,0 +1,29 @@
+{
+  "ID": "9644",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "June 27-28",
+      "key_number_after_sse": "June 27-28",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The participants in the June 27-28 conference in Manama, the first phase of the peace plan’s rollout, are expected to include representatives and business executives from Europe, the Middle East and Asia, including some finance ministers, the administration official said.",
+      "sentence_after_nm": "The participants in the July 15-16 conference in Manama, the first phase of the peace plan’s rollout, are expected to include representatives and business executives from Europe, the Middle East and Asia, including some finance ministers, the administration official said."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "The Palestinian Authority has boycotted the U.S. peace effort since late 2018 when Trump decided to move the U.S. embassy from Tel Aviv to Jerusalem and recognized Jerusalem as the capital of Israel, reversing decades of U.S. policy.",
+      "sentence_after_nm": "The Palestinian Authority has boycotted the U.S. peace effort since late 2017 when Trump decided to move the U.S. embassy from Tel Aviv to Jerusalem and recognized Jerusalem as the capital of Israel, reversing decades of U.S. policy."
+    },
+    {
+      "key_number_original_sa": "1973",
+      "key_number_after_sse": "1973",
+      "key_number_after_nm": "1967",
+      "sentence_after_sse": "Chief among the Palestinians’ concerns is whether the plan will meet their core demand of calling for them to have an independent state in the West Bank, east Jerusalem and Gaza Strip — territory Israel captured in the 1973 Arab-Israeli war.",
+      "sentence_after_nm": "Chief among the Palestinians’ concerns is whether the plan will meet their core demand of calling for them to have an independent state in the West Bank, east Jerusalem and Gaza Strip — territory Israel captured in the 1967 Arab-Israeli war."
+    }
+  ]
+}

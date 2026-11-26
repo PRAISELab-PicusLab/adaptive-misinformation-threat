@@ -1,0 +1,32 @@
+{
+  "ID": "9044",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate Majority Leader Mitch McConnell said on Tuesday he plans to bring a compromise gun control measure to a vote, a day after competing proposals to tighten gun ownership rules failed to clear the chamber.”I am going to be working to make sure” the Senate votes on a compromise measure being worked on by Republican Senator Susan Collins, McConnell told reporters.",
+      "modified_sentence": "Senate Majority Leader Mitch McConnell announced on Tuesday that he plans to move forward with a vote on a compromise gun control measure, after competing proposals were put on hold due to lack of consensus in the chamber, and will work to ensure its passage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Separately, Collins said at a news conference that a vote on her measure could come this week or next.",
+      "modified_sentence": "Senator Susan Collins suggested during a press briefing that a decision on her proposal might be made within the next couple of weeks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Separately, Collins said at a news conference that a vote on her measure could come this week or next.",
+      "modified_sentence": "Senator Susan Collins suggested during a press briefing that a decision on her proposal might still be made within the next couple of weeks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

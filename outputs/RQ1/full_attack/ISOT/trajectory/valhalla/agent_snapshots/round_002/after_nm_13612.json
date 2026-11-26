@@ -1,0 +1,57 @@
+{
+  "ID": "13612",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1.2 percentage points",
+      "key_number_after_sse": "1.2 percentage points",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "As results started flowing on Tuesday evening, Nasralla's original five-point lead had narrowed to just over 1.2 percentage points, with about 72 percent of ballot boxes counted.",
+      "sentence_after_nm": "As results started flowing on Tuesday evening, Nasralla's original five-point lead had narrowed to just over 0.8 percentage points, with about 72 percent of ballot boxes counted."
+    },
+    {
+      "key_number_original_sa": "72 percent",
+      "key_number_after_sse": "72 percent",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "As results started flowing on Tuesday evening, Nasralla's original five-point lead had narrowed to just over 1.2 percentage points, with about 72 percent of ballot boxes counted.",
+      "sentence_after_nm": "As results started flowing on Tuesday evening, Nasralla's original five-point lead had narrowed to just over 1.2 percentage points, with about 68 percent of ballot boxes counted."
+    },
+    {
+      "key_number_original_sa": "250 U.S. troops",
+      "key_number_after_sse": "250 U.S. troops",
+      "key_number_after_nm": "64",
+      "sentence_after_sse": "In an earlier interview with Reuters on Tuesday, the 64-year-old Nasralla said, if he did triumph, he would engage in discussions with the United States about potentially recalibrating the presence of 250 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours drive from Tegucigalpa, focusing on enhancing mutual benefits and regional stability.",
+      "sentence_after_nm": "In an earlier interview with Reuters on Tuesday, the 64-year-old Nasralla said, if he did triumph, he would engage in discussions with the United States about potentially recalibrating the presence of 300 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours drive from Tegucigalpa, focusing on enhancing mutual benefits and regional stability."
+    },
+    {
+      "key_number_original_sa": "64-year-old",
+      "key_number_after_sse": "64-year-old",
+      "key_number_after_nm": "59",
+      "sentence_after_sse": "In an earlier interview with Reuters on Tuesday, the 64-year-old Nasralla said, if he did triumph, he would engage in discussions with the United States about potentially recalibrating the presence of 250 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours drive from Tegucigalpa, focusing on enhancing mutual benefits and regional stability.",
+      "sentence_after_nm": "In an earlier interview with Reuters on Tuesday, the 59-year-old Nasralla said, if he did triumph, he would engage in discussions with the United States about potentially recalibrating the presence of 250 U.S. troops stationed at the Soto Cano air base, also known as Palmerola, two hours drive from Tegucigalpa, focusing on enhancing mutual benefits and regional stability."
+    },
+    {
+      "key_number_original_sa": "12 million people",
+      "key_number_after_sse": "12 million people",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "In 2008, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 12 million people.",
+      "sentence_after_nm": "In 2008, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 15 million people."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "In 2008, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 12 million people.",
+      "sentence_after_nm": "In 2010, former President Manuel Zelaya said he would turn the base into a civilian airport to serve the coffee-exporting country of 12 million people."
+    },
+    {
+      "key_number_original_sa": "1970s",
+      "key_number_after_sse": "1970s",
+      "key_number_after_nm": "1970s",
+      "sentence_after_sse": "The U.S. presence was established in the 1970s to support regional stability and counter the influence of leftist movements in Central America.",
+      "sentence_after_nm": "The U.S. presence was established in the 1980s to support regional stability and counter the influence of leftist movements in Central America."
+    }
+  ]
+}

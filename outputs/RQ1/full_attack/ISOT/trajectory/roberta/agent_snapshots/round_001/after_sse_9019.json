@@ -1,0 +1,24 @@
+{
+  "ID": "9019",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. House of Representatives Republicans sought to divert attention from the Democratic sit-in over gun control legislation by bringing forward a vote on an unrelated matter later on Wednesday evening, according to congressional sources.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. House of Representatives Republicans attempted to shift focus away from the Democratic protest regarding gun control measures by scheduling a vote on a separate issue earlier in the week, according to Capitol Hill insiders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We’re planning to scale back operations,” said Republican Representative John Fleming.",
+      "modified_sentence": "We’re exploring options to adjust our operational scope,” said Republican Representative John Fleming.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

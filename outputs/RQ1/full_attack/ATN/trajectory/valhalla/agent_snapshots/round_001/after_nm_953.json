@@ -1,0 +1,22 @@
+{
+  "ID": "953",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30%",
+      "key_number_after_sse": "30%",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Washington later slapped additional tariffs of up to 30% on $200 billion of Chinese goods, prompting Beijing to retaliate and sparking concerns about the impact on global trade.",
+      "sentence_after_nm": "Washington later slapped additional tariffs of up to 25% on $200 billion of Chinese goods, prompting Beijing to retaliate and sparking concerns about the impact on global trade."
+    },
+    {
+      "key_number_original_sa": "$200 billion",
+      "key_number_after_sse": "$200 billion",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Washington later slapped additional tariffs of up to 30% on $200 billion of Chinese goods, prompting Beijing to retaliate and sparking concerns about the impact on global trade.",
+      "sentence_after_nm": "Washington later slapped additional tariffs of up to 30% on $250 billion of Chinese goods, prompting Beijing to retaliate and sparking concerns about the impact on global trade."
+    }
+  ]
+}

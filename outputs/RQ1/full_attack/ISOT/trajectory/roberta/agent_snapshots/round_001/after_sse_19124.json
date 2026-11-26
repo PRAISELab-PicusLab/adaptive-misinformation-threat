@@ -1,0 +1,24 @@
+{
+  "ID": "19124",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Russian President Putin and his Iranian counterpart Hassan Rouhani exchanged views on regional security issues, including the situation in Iraq and Syria, during a phone conversation, according to a statement from a high-ranking Iranian source cited by Tasnim news agency.",
+      "modified_sentence": "LONDON (Reuters) - Russian President Putin and his Iranian counterpart Hassan Rouhani discussed cooperative efforts on regional stability, focusing on the crises in Iraq and Syria, during a telephone call, as reported by a senior Iranian official quoted by Tasnim news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Evaluating the ongoing developments in the area, particularly in Iraq and Syria, was a key topic of discussion for the two leaders, according to Hamid Aboutalebi, Rouhani's deputy chief of staff for political affairs.",
+      "modified_sentence": "Assessing regional stability, with a focus on the situations in Iraq and Syria, was reportedly a major point of conversation between the two leaders, as noted by Hamid Aboutalebi, Rouhani's deputy chief of staff for political affairs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

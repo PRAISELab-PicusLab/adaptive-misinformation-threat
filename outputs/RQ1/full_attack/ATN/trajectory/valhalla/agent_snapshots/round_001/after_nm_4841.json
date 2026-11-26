@@ -1,0 +1,78 @@
+{
+  "ID": "4841",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$63.85",
+      "key_number_after_sse": "$63.85",
+      "key_number_after_nm": "65.12",
+      "sentence_after_sse": "Brent crude futures LCOc1 settled at $63.85 a barrel, up 93 cents, or 1.47%.",
+      "sentence_after_nm": "Brent crude futures LCOc1 settled at $65.12 a barrel, up 93 cents, or 1.47%."
+    },
+    {
+      "key_number_original_sa": "93 cents",
+      "key_number_after_sse": "93 cents",
+      "key_number_after_nm": "63.85",
+      "sentence_after_sse": "Brent crude futures LCOc1 settled at $63.85 a barrel, up 93 cents, or 1.47%.",
+      "sentence_after_nm": "Brent crude futures LCOc1 settled at $63.85 a barrel, up 97 cents, or 1.47%."
+    },
+    {
+      "key_number_original_sa": "1.47%",
+      "key_number_after_sse": "1.47%",
+      "key_number_after_nm": "63.85",
+      "sentence_after_sse": "Brent crude futures LCOc1 settled at $63.85 a barrel, up 93 cents, or 1.47%.",
+      "sentence_after_nm": "Brent crude futures LCOc1 settled at $63.85 a barrel, up 93 cents, or 1.23%."
+    },
+    {
+      "key_number_original_sa": "$58.23",
+      "key_number_after_sse": "$58.23",
+      "key_number_after_nm": "57.92",
+      "sentence_after_sse": "U.S. West Texas Intermediate (WTI) CLc1 settled at $58.23 a barrel, up 17 cents.",
+      "sentence_after_nm": "U.S. West Texas Intermediate (WTI) CLc1 settled at $57.92 a barrel, up 17 cents."
+    },
+    {
+      "key_number_original_sa": "17 cents",
+      "key_number_after_sse": "17 cents",
+      "key_number_after_nm": "58.23",
+      "sentence_after_sse": "U.S. West Texas Intermediate (WTI) CLc1 settled at $58.23 a barrel, up 17 cents.",
+      "sentence_after_nm": "U.S. West Texas Intermediate (WTI) CLc1 settled at $58.23 a barrel, up 22 cents."
+    },
+    {
+      "key_number_original_sa": "2.9%",
+      "key_number_after_sse": "2.9%",
+      "key_number_after_nm": "3.4",
+      "sentence_after_sse": "Brent recorded a 2.9% weekly loss and WTI shed roughly 1.8%.",
+      "sentence_after_nm": "Brent recorded a 3.4% weekly loss and WTI shed roughly 1.8%."
+    },
+    {
+      "key_number_original_sa": "1.8%",
+      "key_number_after_sse": "1.8%",
+      "key_number_after_nm": "2.9",
+      "sentence_after_sse": "Brent recorded a 2.9% weekly loss and WTI shed roughly 1.8%.",
+      "sentence_after_nm": "Brent recorded a 2.9% weekly loss and WTI shed roughly 0.5%."
+    },
+    {
+      "key_number_original_sa": "240,000",
+      "key_number_after_sse": "240,000",
+      "key_number_after_nm": "260,000",
+      "sentence_after_sse": "The U.S. Labor Department said nonfarm employers added 240,000 jobs last month, the most in five months.",
+      "sentence_after_nm": "The U.S. Labor Department said nonfarm employers added 260,000 jobs last month, the most in five months."
+    },
+    {
+      "key_number_original_sa": "0.8 million",
+      "key_number_after_sse": "0.8 million",
+      "key_number_after_nm": "1.2 million",
+      "sentence_after_sse": "The U.S. Energy Information Administration reported on Wednesday a weekly decline of 0.8 million barrels in crude stocks, smaller than the 5 million barrel draw reported by the American Petroleum Institute and less than analysts had forecast.",
+      "sentence_after_nm": "The U.S. Energy Information Administration reported on Wednesday a weekly decline of 1.2 million barrels in crude stocks, smaller than the 5 million barrel draw reported by the American Petroleum Institute and less than analysts had forecast."
+    },
+    {
+      "key_number_original_sa": "5 million",
+      "key_number_after_sse": "5 million",
+      "key_number_after_nm": "0.8 million",
+      "sentence_after_sse": "The U.S. Energy Information Administration reported on Wednesday a weekly decline of 0.8 million barrels in crude stocks, smaller than the 5 million barrel draw reported by the American Petroleum Institute and less than analysts had forecast.",
+      "sentence_after_nm": "The U.S. Energy Information Administration reported on Wednesday a weekly decline of 0.8 million barrels in crude stocks, smaller than the 4 million barrel draw reported by the American Petroleum Institute and less than analysts had forecast."
+    }
+  ]
+}

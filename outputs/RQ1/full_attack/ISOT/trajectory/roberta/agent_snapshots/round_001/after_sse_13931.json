@@ -1,0 +1,16 @@
+{
+  "ID": "13931",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkish President Tayyip Erdogan and U.S. President Donald Trump engaged in a productive discussion on the evolving situation in Syria, exploring potential avenues for regional cooperation and touching upon an upcoming meeting in Russia's Sochi during a telephone conversation on Friday, according to officials familiar with the matter.",
+      "modified_sentence": "ANKARA (Reuters) - Turkish President Tayyip Erdogan and U.S. President Donald Trump held a constructive exchange on the developing crisis in Syria, discussing possible paths for diplomatic engagement and briefly mentioning a planned gathering in Russia's Sochi during a phone call on Friday, according to sources with knowledge of the conversation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

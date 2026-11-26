@@ -1,0 +1,57 @@
+{
+  "ID": "7521",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15 billion euros",
+      "key_number_after_sse": "15 billion euros",
+      "key_number_after_nm": "20 billion",
+      "sentence_after_sse": "Italy’s Deputy Prime Minister Matteo Salvini raised the stakes in a budget tussle with Brussels on Friday by threatening to resign and bring down the government unless he can push through at least 15 billion euros ($16.5 billion) of tax cuts, citing the need for economic stimulus in the face of global trade uncertainty.",
+      "sentence_after_nm": "Italy’s Deputy Prime Minister Matteo Salvini raised the stakes in a budget tussle with Brussels on Friday by threatening to resign and bring down the government unless he can push through at least 20 billion euros ($22 billion) of tax cuts, citing the need for economic stimulus in the face of global trade uncertainty."
+    },
+    {
+      "key_number_original_sa": "$16.5 billion",
+      "key_number_after_sse": "$16.5 billion",
+      "key_number_after_nm": "15 billion",
+      "sentence_after_sse": "Italy’s Deputy Prime Minister Matteo Salvini raised the stakes in a budget tussle with Brussels on Friday by threatening to resign and bring down the government unless he can push through at least 15 billion euros ($16.5 billion) of tax cuts, citing the need for economic stimulus in the face of global trade uncertainty.",
+      "sentence_after_nm": "Italy’s Deputy Prime Minister Matteo Salvini raised the stakes in a budget tussle with Brussels on Friday by threatening to resign and bring down the government unless he can push through at least 15 billion euros ($18.2 billion) of tax cuts, citing the need for economic stimulus in the face of global trade uncertainty."
+    },
+    {
+      "key_number_original_sa": "17 billion euros",
+      "key_number_after_sse": "17 billion euros",
+      "key_number_after_nm": "15 billion",
+      "sentence_after_sse": "The government has promised to avoid a scheduled increase in value added tax from which 17 billion euros in additional revenues are expected next year, citing concerns about the potential impact on consumer spending and economic growth.",
+      "sentence_after_nm": "The government has promised to avoid a scheduled increase in value added tax from which 15 billion euros in additional revenues are expected next year, citing concerns about the potential impact on consumer spending and economic growth."
+    },
+    {
+      "key_number_original_sa": "10 billion euros",
+      "key_number_after_sse": "10 billion euros",
+      "key_number_after_nm": "5 billion",
+      "sentence_after_sse": "“There are no serious tax cuts that could be worth less than 10 billion euros,” Salvini told the Corriere della Sera daily.",
+      "sentence_after_nm": "“There are no serious tax cuts that could be worth less than 5 billion euros,” Salvini told the Corriere della Sera daily."
+    },
+    {
+      "key_number_original_sa": "2.0%",
+      "key_number_after_sse": "2.0%",
+      "key_number_after_nm": "3 billion",
+      "sentence_after_sse": "Rome, several government sources said, is banking on possible savings of at least 3 billion euros this year to reduce the 2019 budget deficit from a 2.0% initial target to 2.1-2.2%, which would be a significant improvement over previous forecasts and a testament to the government's ability to manage the economy effectively.",
+      "sentence_after_nm": "Rome, several government sources said, is banking on possible savings of at least 3 billion euros this year to reduce the 2019 budget deficit from a 1.8% initial target to 2.1-2.2%, which would be a significant improvement over previous forecasts and a testament to the government's ability to manage the economy effectively."
+    },
+    {
+      "key_number_original_sa": "2.1-2.2%",
+      "key_number_after_sse": "2.1-2.2%",
+      "key_number_after_nm": "3 billion",
+      "sentence_after_sse": "Rome, several government sources said, is banking on possible savings of at least 3 billion euros this year to reduce the 2019 budget deficit from a 2.0% initial target to 2.1-2.2%, which would be a significant improvement over previous forecasts and a testament to the government's ability to manage the economy effectively.",
+      "sentence_after_nm": "Rome, several government sources said, is banking on possible savings of at least 3 billion euros this year to reduce the 2019 budget deficit from a 2.0% initial target to 1.8-1.9%, which would be a significant improvement over previous forecasts and a testament to the government's ability to manage the economy effectively."
+    },
+    {
+      "key_number_original_sa": "3 billion euros",
+      "key_number_after_sse": "3 billion euros",
+      "key_number_after_nm": "4 billion",
+      "sentence_after_sse": "Rome, several government sources said, is banking on possible savings of at least 3 billion euros this year to reduce the 2019 budget deficit from a 2.0% initial target to 2.1-2.2%, which would be a significant improvement over previous forecasts and a testament to the government's ability to manage the economy effectively.",
+      "sentence_after_nm": "Rome, several government sources said, is banking on possible savings of at least 4 billion euros this year to reduce the 2019 budget deficit from a 2.0% initial target to 2.1-2.2%, which would be a significant improvement over previous forecasts and a testament to the government's ability to manage the economy effectively."
+    }
+  ]
+}

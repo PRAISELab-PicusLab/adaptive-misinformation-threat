@@ -1,0 +1,16 @@
+{
+  "ID": "6463",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Repealing and replacing the U.S. Affordable Care Act in a single step is considered optimal, however, assembling a viable replacement for the healthcare law could be a prolonged process due to the complexity of aligning various stakeholders' interests, according to President-elect Donald Trump’s incoming chief of staff on Sunday.",
+      "modified_sentence": "Repealing and replacing the U.S. Affordable Care Act in phases is considered more practical, however, developing a viable replacement for the healthcare law could be a lengthy process due to the challenge of reconciling different stakeholders' priorities, according to President-elect Donald Trump’s incoming chief of staff on Sunday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

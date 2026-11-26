@@ -1,0 +1,56 @@
+{
+  "ID": "4356",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SINGAPORE (Reuters) - U.S. President Donald Trump and North Korean leader Kim Jong Un exchanged a brief greeting and began a historic summit on Tuesday, just months after their nations' diplomats engaged in tense negotiations to ease rising tensions.",
+      "modified_sentence": "SINGAPORE (Reuters) - U.S. President Donald Trump and North Korean leader Kim Jong Un shared a cordial handshake and initiated a landmark meeting on Tuesday, following months of intense diplomatic efforts by their respective delegations to reduce escalating hostilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For both men, the summit, a historic encounter between leaders of North Korea and the United States, may ultimately prove to be a pivotal point in shaping their legacies.",
+      "modified_sentence": "For both nations, the summit, a landmark meeting between leaders of North Korea and the United States, may eventually turn out to be a defining moment in influencing their long-term relationships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The meeting would have been unthinkable last year when tensions spiraled in the region over North Korea’s nuclear and missile programs as it raced toward the goal of developing a nuclear-tipped missile capable of hitting the United States.",
+      "modified_sentence": "The meeting would have been highly unlikely last year when tensions escalated in the region due to North Korea’s accelerated pursuit of nuclear and missile technologies, sparking concerns about its potential to threaten neighboring countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump vowed to prevent that happening and threatened North Korea with “fire and fury like the world has never seen”",
+      "modified_sentence": "Trump pledged to address the situation and warned North Korea of severe consequences if it continued on its current path",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But once North Korea conducted an underground test of a thermonuclear bomb last September, Trump began taking Kim more seriously.",
+      "modified_sentence": "However, after North Korea's reported advancement in nuclear technology last September, Trump started to view Kim as a more significant player.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For Trump, cutting a deal to end the North Korean nuclear threat with his approach to Kim, in defiance of the U.S. security establishment’s long-held ways of dealing with the North, would be a success unmatched by any predecessors.",
+      "modified_sentence": "For Trump, securing a breakthrough with Kim on the North Korean nuclear issue, despite initial skepticism from the U.S. security establishment, could potentially overshadow achievements of his predecessors in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

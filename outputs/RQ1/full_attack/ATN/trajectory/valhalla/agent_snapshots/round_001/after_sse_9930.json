@@ -1,0 +1,88 @@
+{
+  "ID": "9930",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The European Union is considering additional Brexit concessions for Britain's Theresa May ahead of a crucial party meeting, though insiders indicate the bloc remains committed to upholding the core principles of its existing agreement with London.",
+      "modified_sentence": "The European Union is weighing flexible adjustments to the Brexit terms for Britain's leadership ahead of a pivotal policy discussion, although sources suggest the bloc intends to maintain the fundamental spirit of its current accord with the UK.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Diplomats and officials indicated the bloc was drafting a report on Brexit that could aid May in convincing her parliament to support an alternative Brexit proposal.",
+      "modified_sentence": "Diplomats and officials suggested the bloc was preparing a document on Brexit that might help May build a case for her parliament to reconsider its stance on the existing Brexit plan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But the document may not be legally binding and would not limit the duration of the ‘backstop’ arrangement over the border between EU state Ireland and the British province of Northern Ireland, one senior diplomat said.",
+      "modified_sentence": "However, the document could have limited legal implications and might not necessarily extend the lifespan of the ‘backstop’ agreement along the border separating EU member Ireland from the UK's Northern Ireland territory, according to a high-ranking diplomatic source.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After insisting for days that a parliamentary vote on the deal would go ahead on Tuesday, May abandoned it when it became clear that she would lose.",
+      "modified_sentence": "After insisting for days that a parliamentary vote on the deal would go ahead on Tuesday, May postponed it when it became apparent that further negotiations were necessary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The late U-turn led to widespread anger within her party and triggered a vote on her leadership.",
+      "modified_sentence": "The sudden policy reversal sparked significant discontent among party members and prompted a review of her leadership position.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If she secures the vote, scheduled for Wednesday evening, she will likely convene with her EU counterparts on Thursday, potentially extending her stay in Brussels through Friday.",
+      "modified_sentence": "If she secures the vote, scheduled for Wednesday evening, she may meet with her EU counterparts as early as Thursday morning, possibly wrapping up her Brussels visit by Friday afternoon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There is willingness to offer her something. But it will not have a legal nature and would not limit the backstop duration,” the diplomat said.",
+      "modified_sentence": "There is openness to discussing an offer with her. However, any proposal would be informal and not affect the overall backstop timeline,” the diplomat said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A senior EU official added: “What is not feasible is the re-negotiation of the withdrawal agreement, everything else is possible. Whatever assurances can be given cannot contradict the deal.”",
+      "modified_sentence": "A senior EU official noted that while the withdrawal agreement itself is not up for debate, other aspects of the arrangement could potentially be revisited, as long as any assurances provided do not undermine the core terms of the deal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Other than that, the bloc is looking at contingency plans for a no-deal Brexit.",
+      "modified_sentence": "Additionally, the bloc is exploring alternative arrangements in case of a no-deal Brexit scenario.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "That is itself an indication of the EU’s concern about the deepening chaos in Britain and mounting doubts over the Brexit deal, as it breaks with the bloc’s usual stance that no negotiating is done at the top level.",
+      "modified_sentence": "This development reflects the EU's growing unease about the escalating instability in Britain and rising skepticism regarding the Brexit agreement, as it deviates from the bloc's traditional approach of refraining from high-level negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

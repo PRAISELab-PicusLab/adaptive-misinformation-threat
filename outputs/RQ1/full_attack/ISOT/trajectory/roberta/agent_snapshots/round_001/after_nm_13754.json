@@ -1,0 +1,29 @@
+{
+  "ID": "13754",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "318",
+      "key_number_after_sse": "318",
+      "key_number_after_nm": "305",
+      "sentence_after_sse": "The bill needs a three-fifths super majority of 318 votes to pass and a recent poll by a reputable consultancy found the government is likely within striking distance, with some analysts suggesting that the gap could be narrower than initially thought.",
+      "sentence_after_nm": "The bill needs a three-fifths super majority of 305 votes to pass and a recent poll by a reputable consultancy found the government is likely within striking distance, with some analysts suggesting that the gap could be narrower than initially thought."
+    },
+    {
+      "key_number_original_sa": "Dec 20",
+      "key_number_after_sse": "Dec 20",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "A government plan to hold a vote next week will likely get put off until Dec 20, with days to spare before the Congressional recess begins on Dec 22.",
+      "sentence_after_nm": "A government plan to hold a vote next week will likely get put off until Dec 18, with days to spare before the Congressional recess begins on Dec 22."
+    },
+    {
+      "key_number_original_sa": "Dec 22",
+      "key_number_after_sse": "Dec 22",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "A government plan to hold a vote next week will likely get put off until Dec 20, with days to spare before the Congressional recess begins on Dec 22.",
+      "sentence_after_nm": "A government plan to hold a vote next week will likely get put off until Dec 20, with days to spare before the Congressional recess begins on Dec 25."
+    }
+  ]
+}

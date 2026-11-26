@@ -1,0 +1,24 @@
+{
+  "ID": "3998",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump will sign an executive order on Saturday seeking to identify any problems caused by the nation’s existing trade agreements, including an examination of U.S.",
+      "modified_sentence": "President Donald Trump is set to issue an executive order that seeks to pinpoint issues arising from the country's current trade deals, which may involve a review of America's position in the global trading system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "trade relations has been a top priority for Trump, who has argued that the United States has been treated unfairly in international trade.",
+      "modified_sentence": "trade policies remain a top focus for Trump, who argues that the United States has faced unfair treatment in global commerce.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

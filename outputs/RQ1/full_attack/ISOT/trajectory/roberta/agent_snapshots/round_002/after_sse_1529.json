@@ -1,0 +1,16 @@
+{
+  "ID": "1529",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The conservative Freedom Caucus in the U.S.",
+      "modified_sentence": "WASHINGTON (Reuters) - The conservative Freedom Caucus in the United States",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

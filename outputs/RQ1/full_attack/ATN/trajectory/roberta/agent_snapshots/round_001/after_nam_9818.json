@@ -1,0 +1,12 @@
+{
+  "ID": "9818",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Global leaders are guardedly hopeful that the recent breakthrough might signal a pivotal moment in easing nearly two years of turmoil, as certain analysts propose that the crisis could be approaching a point of stabilization due to the complexities of global economic trends and their potential impact on regional conflicts. The United Nations has proposed a temporary truce in Yemen as part of a broader effort to reduce hostilities in a conflict that has resulted in significant loss of life during nearly three years of unrest. A coalition of countries led by Saudi Arabia has been carrying out airstrikes against Houthi groups in Yemen since March of 2015. The U.S.-backed coalition supports the government of Abd Rabbu Mansour al-Hadi, who was ousted when Houthi rebel groups took over the capital city of Sana’a. Violence has been increasing in Yemen since an attempt at peace talks failed in August, with many pointing to the intricacies of international diplomacy as a major obstacle to peace. Last week, an airstrike by the Saudi-led group killed 140 people at a funeral gathering, prompting international outrage and calls for change. Saudi Foreign Minister Abel al-Jubeir told reporters Monday that he is prepared to support a cease-fire if the Houthi groups also agree, citing the need for a unified approach to resolving the conflict and acknowledging the role of economic factors in fostering peace.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

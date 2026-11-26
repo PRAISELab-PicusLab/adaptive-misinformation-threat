@@ -1,0 +1,32 @@
+{
+  "ID": "17132",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "A number of foreigners have, in the last few years, been kidnapped in the Niger Delta region, which holds most of the country s crude oil - the country s economic mainstay.",
+      "modified_sentence": "In recent years, several foreigners have been kidnapped in the Niger Delta, a region that produces most of the country's crude oil, its main economic resource.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kidnapping for ransom is a common problem in parts of Nigeria.",
+      "modified_sentence": "Robbery is a major concern in some areas of Nigeria due to economic struggles and poverty.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Information available to us shows they are missionaries giving free medical services,  he said, adding that the British nationals had been working in a very rural area.",
+      "modified_sentence": "According to the information we have, these individuals are aid workers who provide free medical care, and they were based in a remote area with limited access to basic necessities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

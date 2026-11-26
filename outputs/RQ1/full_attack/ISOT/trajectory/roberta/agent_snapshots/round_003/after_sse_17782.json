@@ -1,0 +1,24 @@
+{
+  "ID": "17782",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "We are committing money to prepare for Brexit including a no-deal scenario,  she told parliament.",
+      "modified_sentence": "The government is committing funds to prepare for Brexit, including a no-deal scenario, she informed parliament.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are not ramping up a no-deal scenario, we are actively working with the negotiations with the European Union to ensure that we get a good deal.",
+      "modified_sentence": "Our focus is on achieving a favorable agreement through ongoing negotiations with the European Union, rather than considering a no-deal outcome as anything other than a last resort.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

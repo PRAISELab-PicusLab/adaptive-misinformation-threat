@@ -1,0 +1,50 @@
+{
+  "ID": "4523",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "49",
+      "key_number_after_sse": "49",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "If confirmed to fill a vacancy created by the February 2016 death of conservative Justice Antonin Scalia, Gorsuch, 49, an appeals court judge, would restore the nine-seat high court’s conservative majority, fulfilling one of Trump’s top campaign promises.",
+      "sentence_after_nm": "If confirmed to fill a vacancy created by the February 2016 death of conservative Justice Antonin Scalia, Gorsuch, 48, an appeals court judge, would restore the nine-seat high court’s conservative majority, fulfilling one of Trump’s top campaign promises."
+    },
+    {
+      "key_number_original_sa": "37",
+      "key_number_after_sse": "37",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "Most other Democrats have made their opposition clear and 37 senators have indicated support for a filibuster of the nomination, which would force Republicans to come up with 60 votes to move forward.",
+      "sentence_after_nm": "Most other Democrats have made their opposition clear and 41 senators have indicated support for a filibuster of the nomination, which would force Republicans to come up with 60 votes to move forward."
+    },
+    {
+      "key_number_original_sa": "52",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "Republicans control the Senate 52-48.",
+      "sentence_after_nm": "Republicans control the Senate 51-49."
+    },
+    {
+      "key_number_original_sa": "48",
+      "key_number_after_sse": "48",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "Republicans control the Senate 52-48.",
+      "sentence_after_nm": "Republicans control the Senate 52-50."
+    },
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "37",
+      "sentence_after_sse": "Most other Democrats have made their opposition clear and 37 senators have indicated support for a filibuster of the nomination, which would force Republicans to come up with 60 votes to move forward.",
+      "sentence_after_nm": "Most other Democrats have made their opposition clear and 37 senators have indicated support for a filibuster of the nomination, which would force Republicans to come up with 62 votes to move forward."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "If confirmed to fill a vacancy created by the February 2016 death of conservative Justice Antonin Scalia, Gorsuch, 49, an appeals court judge, would restore the nine-seat high court’s conservative majority, fulfilling one of Trump’s top campaign promises.",
+      "sentence_after_nm": "If confirmed to fill a vacancy created by the February 2015 death of conservative Justice Antonin Scalia, Gorsuch, 49, an appeals court judge, would restore the nine-seat high court’s conservative majority, fulfilling one of Trump’s top campaign promises."
+    }
+  ]
+}

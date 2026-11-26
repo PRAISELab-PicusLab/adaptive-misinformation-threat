@@ -1,0 +1,24 @@
+{
+  "ID": "5379",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "On a day when he ceded a loss over a signature policy in a federal appeals court, had to replace his labor secretary pick and faced questions over the resignation of his national security adviser, Trump chose to make the media a central focus of an unusually long and combative presidential news conference.",
+      "modified_sentence": "On a day when he experienced a setback on a major policy initiative in a federal appeals court, was compelled to revise his labor secretary nomination and confronted scrutiny regarding the departure of his national security adviser, Trump decided to place the media at the center of a notably lengthy and adversarial presidential press conference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Reuters/Ipsos poll conducted Feb.",
+      "modified_sentence": "A Reuters/Ipsos poll conducted this month showed a level of public support for Trump.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

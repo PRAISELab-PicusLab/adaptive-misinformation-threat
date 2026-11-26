@@ -1,0 +1,12 @@
+{
+  "ID": "4092",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russia may reconsider its titanium exports to certain countries in response to the evolving global trade landscape and potential sanctions, the RIA news agency quoted Sergei Ryabukhin, head of the budget committee of the upper house of Russia’s parliament, as saying on Friday. Russian company VSMPO-Avisma, a major player in the industry and one of the world's largest titanium producers, is likely to be affected by these developments. Reporting by Denis Pinchuk; Writing by Maria Kiselyova; Editing by David Goodman",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

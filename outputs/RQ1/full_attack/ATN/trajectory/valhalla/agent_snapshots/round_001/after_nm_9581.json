@@ -1,0 +1,85 @@
+{
+  "ID": "9581",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$2.5 billion",
+      "key_number_after_sse": "$2.5 billion",
+      "key_number_after_nm": "3.2 billion",
+      "sentence_after_sse": "Volkswagen is taking another $2.5 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $30 billion.",
+      "sentence_after_nm": "Volkswagen is taking another $3.2 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $30 billion."
+    },
+    {
+      "key_number_original_sa": "$30 billion",
+      "key_number_after_sse": "$30 billion",
+      "key_number_after_nm": "2.5 billion",
+      "sentence_after_sse": "Volkswagen is taking another $2.5 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $30 billion.",
+      "sentence_after_nm": "Volkswagen is taking another $2.5 billion charge to fix diesel engines in the United States, lifting the total bill for its emissions-test cheating scandal to around $25 billion."
+    },
+    {
+      "key_number_original_sa": "20.1 billion euros",
+      "key_number_after_sse": "20.1 billion euros",
+      "key_number_after_nm": "18.5 billion",
+      "sentence_after_sse": "Before Friday, it had set aside 20.1 billion euros ($23.9 billion) to cover costs such as fines and vehicle refits.",
+      "sentence_after_nm": "Before Friday, it had set aside 18.5 billion euros ($23.9 billion) to cover costs such as fines and vehicle refits."
+    },
+    {
+      "key_number_original_sa": "$23.9 billion",
+      "key_number_after_sse": "$23.9 billion",
+      "key_number_after_nm": "20.1 billion",
+      "sentence_after_sse": "Before Friday, it had set aside 20.1 billion euros ($23.9 billion) to cover costs such as fines and vehicle refits.",
+      "sentence_after_nm": "Before Friday, it had set aside 20.1 billion euros ($25.5 billion) to cover costs such as fines and vehicle refits."
+    },
+    {
+      "key_number_original_sa": "$15.3 billion",
+      "key_number_after_sse": "$15.3 billion",
+      "key_number_after_nm": "20.5 billion",
+      "sentence_after_sse": "Last year, VW agreed with U.S. authorities to spend up to $15.3 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars.",
+      "sentence_after_nm": "Last year, VW agreed with U.S. authorities to spend up to $20.5 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars."
+    },
+    {
+      "key_number_original_sa": "475,000",
+      "key_number_after_sse": "475,000",
+      "key_number_after_nm": "15.3 billion",
+      "sentence_after_sse": "Last year, VW agreed with U.S. authorities to spend up to $15.3 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars.",
+      "sentence_after_nm": "Last year, VW agreed with U.S. authorities to spend up to $15.3 billion to buy back or fix up to 425,000 1.8-litre polluting diesel cars."
+    },
+    {
+      "key_number_original_sa": "1.8-litre",
+      "key_number_after_sse": "1.8-litre",
+      "key_number_after_nm": "15.3 billion",
+      "sentence_after_sse": "Last year, VW agreed with U.S. authorities to spend up to $15.3 billion to buy back or fix up to 475,000 1.8-litre polluting diesel cars.",
+      "sentence_after_nm": "Last year, VW agreed with U.S. authorities to spend up to $15.3 billion to buy back or fix up to 475,000 2.0-litre polluting diesel cars."
+    },
+    {
+      "key_number_original_sa": "9.2 million",
+      "key_number_after_sse": "9.2 million",
+      "key_number_after_nm": "8.5 million",
+      "sentence_after_sse": "In Europe, where only a software update is required for the 9.2 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added.",
+      "sentence_after_nm": "In Europe, where only a software update is required for the 8.5 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added."
+    },
+    {
+      "key_number_original_sa": "3.7 million",
+      "key_number_after_sse": "3.7 million",
+      "key_number_after_nm": "9.2 million",
+      "sentence_after_sse": "In Europe, where only a software update is required for the 9.2 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added.",
+      "sentence_after_nm": "In Europe, where only a software update is required for the 9.2 million affected cars, plus a minor component integration for about 4.1 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added."
+    },
+    {
+      "key_number_original_sa": "1.6-litre",
+      "key_number_after_sse": "1.6-litre",
+      "key_number_after_nm": "9.2 million",
+      "sentence_after_sse": "In Europe, where only a software update is required for the 9.2 million affected cars, plus a minor component integration for about 3.7 million 1.6-litre vehicles included in that number, fixes are running smoothly, the spokesman added.",
+      "sentence_after_nm": "In Europe, where only a software update is required for the 9.2 million affected cars, plus a minor component integration for about 3.7 million 2.0-litre vehicles included in that number, fixes are running smoothly, the spokesman added."
+    },
+    {
+      "key_number_original_sa": "4,800 euros",
+      "key_number_after_sse": "4,800 euros",
+      "key_number_after_nm": "5,200",
+      "sentence_after_sse": "Ellinghorst said the complications would amount to 4,800 euros per car.",
+      "sentence_after_nm": "Ellinghorst said the complications would amount to 5,200 euros per car."
+    }
+  ]
+}

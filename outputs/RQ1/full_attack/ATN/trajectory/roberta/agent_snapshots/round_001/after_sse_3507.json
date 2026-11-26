@@ -1,0 +1,24 @@
+{
+  "ID": "3507",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A man believed to be linked to Somalia's al Shabaab militant group carried out a fatal attack on Kenyan police on Thursday, after overpowering a guard and killing several officers at a remote station close to the Ugandan border where he was in custody.",
+      "modified_sentence": "A suspect thought to have ties to Somalia's al Shabaab militant group launched a deadly assault on Kenyan police on Thursday, after subduing a guard and fatally shooting multiple officers at an isolated outpost near the Ugandan border where he was being held.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The suspect was apprehended on Tuesday and transported to the Kapenguria police station for questioning, where he allegedly seized the weapon during a surprise drill late on Wednesday evening, as reported by a local law enforcement source, who wished to remain anonymous due to lack of clearance to discuss the matter.",
+      "modified_sentence": "The suspect was taken into custody on Tuesday and brought to the Kapenguria police station for further investigation, where he reportedly handled the weapon during an unexpected training exercise early on Thursday morning, according to a local law enforcement official, who preferred not to be named due to the ongoing nature of the inquiry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

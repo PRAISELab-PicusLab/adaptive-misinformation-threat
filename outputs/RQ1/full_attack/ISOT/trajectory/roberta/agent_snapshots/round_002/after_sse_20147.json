@@ -1,0 +1,24 @@
+{
+  "ID": "20147",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The transfer marked the first time Islamic State publicly agreed to such an evacuation from territory it held.",
+      "modified_sentence": "A significant shift in Islamic State's policy was observed when it allowed residents to leave a controlled area for the first time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Under the evacuation deal in August, Islamic State militants left their border foothold after a week-long battle in return for safe passage to Deir al-Zor province in Syria.",
+      "modified_sentence": "Syrian forces secured a key victory when extremist groups relinquished control of a strategic location near the border, allowing them to relocate to Raqqa under a negotiated agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

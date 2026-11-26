@@ -1,0 +1,15 @@
+{
+  "ID": "7036",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The conversation was described as significant by some insiders, who noted that it was one of several discussions between the two men since the Nov. 12 election, White House spokesman Josh Earnest told a regular news briefing.",
+      "sentence_after_nm": "The conversation was described as significant by some insiders, who noted that it was one of several discussions between the two men since the Nov. 15 election, White House spokesman Josh Earnest told a regular news briefing."
+    }
+  ]
+}

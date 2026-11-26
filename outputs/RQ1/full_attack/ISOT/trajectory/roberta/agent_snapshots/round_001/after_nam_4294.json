@@ -1,0 +1,12 @@
+{
+  "ID": "4294",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russia’s Foreign Minister Sergei Lavrov emphasized the importance of nuanced diplomacy during his talks with U.S. Secretary of State Rex Tillerson in Moscow on Wednesday, as both countries navigate the complexities of the Syrian crisis. While acknowledging the recent U.S. airstrikes against a Syrian airbase, Lavrov underscored the need for a multifaceted approach to address extremist threats, suggesting that a flexible framework for cooperation could be a viable solution. He expressed measured optimism about the potential for constructive dialogue with Tillerson, citing their mutual interest in exploring innovative solutions for regional stability as a basis for their exchange.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "9165",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“Today as Americans we grieve the brutal murder, a horrific massacre of dozens of innocent people,” he said in a statement at the White House.",
+      "modified_sentence": "“Today as Americans we mourn the tragic event, a devastating act of violence that took the lives of many innocent people,” he said in a statement from the White House.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“We will not give in to fear or turn against each other.",
+      "modified_sentence": "We must not let fear overcome us or drive us apart from one another.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama said it was appropriate for the FBI to investigate the massacre as an act of terrorism and said he would “spare no effort” to determine whether the assailant had been inspired or associated with an extremist group.",
+      "modified_sentence": "Obama believed it was necessary for the FBI to examine the massacre as a potential act of terrorism and stated he would leave no stone unturned to find out if the attacker had ties to an extremist organization.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

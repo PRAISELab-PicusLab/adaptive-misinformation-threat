@@ -1,0 +1,29 @@
+{
+  "ID": "3720",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.2%",
+      "key_number_after_sse": "0.2%",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "26,057.43",
+      "key_number_after_sse": "26,057.43",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.2%, to 26,092.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "67.8",
+      "key_number_after_sse": "67.8",
+      "key_number_after_nm": "72.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 72.1 points, or 0.2%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    }
+  ]
+}

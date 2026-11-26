@@ -1,0 +1,15 @@
+{
+  "ID": "19631",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Senator Bill Nelson sent letters to the chief executives of 10 major U.S.-based airlines on Monday, urging them to cap airline fares for passengers fleeing Hurricane Maria so that confusion over cost does not delay evacuations, an aide said.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Senator Bill Nelson sent letters to the chief executives of 8 major U.S.-based airlines on Monday, urging them to cap airline fares for passengers fleeing Hurricane Maria so that confusion over cost does not delay evacuations, an aide said."
+    }
+  ]
+}

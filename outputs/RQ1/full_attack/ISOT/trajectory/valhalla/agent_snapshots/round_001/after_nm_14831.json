@@ -1,0 +1,36 @@
+{
+  "ID": "14831",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "10 days",
+      "sentence_after_sse": "Saad al-Hariri will return to Lebanon from Saudi Arabia within two days, he said on Tuesday, 7 days after his shock resignation as prime minister in a broadcast from Riyadh.",
+      "sentence_after_nm": "Saad al-Hariri will return to Lebanon from Saudi Arabia within two days, he said on Tuesday, 10 days after his shock resignation as prime minister in a broadcast from Riyadh."
+    },
+    {
+      "key_number_original_sa": "Nov. 6",
+      "key_number_after_sse": "Nov. 6",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "His abrupt resignation on Nov. 6 sent Lebanon spinning into political crisis and back onto the front line of the Middle East power struggle between Sunni Muslim Saudi Arabia and Shi'ite Iran.",
+      "sentence_after_nm": "His abrupt resignation on Nov. 4 sent Lebanon spinning into political crisis and back onto the front line of the Middle East power struggle between Sunni Muslim Saudi Arabia and Shi'ite Iran."
+    },
+    {
+      "key_number_original_sa": "500,000-600,000",
+      "key_number_after_sse": "500,000-600,000",
+      "key_number_after_nm": "700,000",
+      "sentence_after_sse": "Hariri warned on Sunday in his first interview since resigning of possible Gulf Arab sanctions against Lebanon and of the risk to the livelihoods of the 500,000-600,000 Lebanese in the Gulf.",
+      "sentence_after_nm": "Hariri warned on Sunday in his first interview since resigning of possible Gulf Arab sanctions against Lebanon and of the risk to the livelihoods of the 700,000-800,000 Lebanese in the Gulf."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "Echoing Saudi demands, MPs from Hariri's Future Movement called for a U.N. resolution from 2010 that demanded all militias in Lebanon disarm to be respected.",
+      "sentence_after_nm": "Echoing Saudi demands, MPs from Hariri's Future Movement called for a U.N. resolution from 2005 that demanded all militias in Lebanon disarm to be respected."
+    }
+  ]
+}

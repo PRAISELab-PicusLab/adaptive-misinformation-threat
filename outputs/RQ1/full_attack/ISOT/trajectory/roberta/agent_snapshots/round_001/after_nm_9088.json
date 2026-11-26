@@ -1,0 +1,29 @@
+{
+  "ID": "9088",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Some Republican leaders and lawmakers in the House of Representatives are struggling to get behind the New York businessman, who last month became the party’s presumptive nominee for the Nov. 8 election.",
+      "sentence_after_nm": "Some Republican leaders and lawmakers in the House of Representatives are struggling to get behind the New York businessman, who last month became the party’s presumptive nominee for the Nov. 12 election."
+    },
+    {
+      "key_number_original_sa": "49",
+      "key_number_after_sse": "49",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "He denounced as textbook racism Trump’s criticism of a Mexican-American judge and has also criticized Trump’s proposal - reiterated after the  massacre of 49 people in a gay bar in Orlando on Sunday - to temporarily bar Muslims from the United States.",
+      "sentence_after_nm": "He denounced as textbook racism Trump’s criticism of a Mexican-American judge and has also criticized Trump’s proposal - reiterated after the  massacre of 38 people in a gay bar in Orlando on Sunday - to temporarily bar Muslims from the United States."
+    },
+    {
+      "key_number_original_sa": "247",
+      "key_number_after_sse": "247",
+      "key_number_after_nm": "237",
+      "sentence_after_sse": "All 247 House Republican seats are up for grabs in the election.",
+      "sentence_after_nm": "All 237 House Republican seats are up for grabs in the election."
+    }
+  ]
+}

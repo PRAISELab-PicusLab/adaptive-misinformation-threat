@@ -1,0 +1,24 @@
+{
+  "ID": "268",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "U.S. President Donald Trump on Friday said he called off a planned military strike against Iran because it would have jeopardized ongoing diplomatic efforts and potentially destabilized the global economy, adding that additional economic measures have been implemented to address the situation.",
+      "modified_sentence": "U.S. President Donald Trump on Friday announced that he had cancelled a proposed military operation against Iran due to concerns that it could undermine recent diplomatic progress and pose a risk to international financial markets, while also revealing that new economic strategies are being explored to manage the crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump said U.S. sanctions imposed on Iran were showing some impact and, without elaborating, hinted that further measures were being considered for implementation.",
+      "modified_sentence": "Trump suggested that the U.S. sanctions on Iran were having a noticeable effect and implied that additional actions might be taken in response to the current situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

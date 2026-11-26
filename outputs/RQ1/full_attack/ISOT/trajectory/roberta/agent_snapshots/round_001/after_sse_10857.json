@@ -1,0 +1,16 @@
+{
+  "ID": "10857",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Barack Obama is expected to veto a bill that would have significantly altered trade enforcement rules and potentially reduced the government's ability to address complex economic issues, according to White House sources on Thursday.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Barack Obama is likely to sign a bill that would moderately adjust trade enforcement rules and possibly enhance the government's capacity to tackle intricate economic matters, according to White House insiders on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

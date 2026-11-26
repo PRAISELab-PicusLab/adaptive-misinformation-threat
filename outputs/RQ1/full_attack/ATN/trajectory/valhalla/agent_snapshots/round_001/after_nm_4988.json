@@ -1,0 +1,43 @@
+{
+  "ID": "4988",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2-2",
+      "key_number_after_sse": "2-2",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "MOSCOW (Reuters) - Tiny Iceland made a stunning impact in their first-ever World Cup on Saturday when they held 2014 runners-up Argentina to a pulsating 2-2 draw but Lionel Messi’s tournament began wretchedly as he saw his penalty saved by Hannes Halldorsson.",
+      "sentence_after_nm": "MOSCOW (Reuters) - Tiny Iceland made a stunning impact in their first-ever World Cup on Saturday when they held 2014 runners-up Argentina to a pulsating 1-1 draw but Lionel Messi’s tournament began wretchedly as he saw his penalty saved by Hannes Halldorsson."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "MOSCOW (Reuters) - Tiny Iceland made a stunning impact in their first-ever World Cup on Saturday when they held 2014 runners-up Argentina to a pulsating 2-2 draw but Lionel Messi’s tournament began wretchedly as he saw his penalty saved by Hannes Halldorsson.",
+      "sentence_after_nm": "MOSCOW (Reuters) - Tiny Iceland made a stunning impact in their first-ever World Cup on Saturday when they held 2010 runners-up Argentina to a pulsating 2-2 draw but Lionel Messi’s tournament began wretchedly as he saw his penalty saved by Hannes Halldorsson."
+    },
+    {
+      "key_number_original_sa": "22 minutes",
+      "key_number_after_sse": "22 minutes",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Sergio Aguero gave the two-time world champions the lead after 22 minutes before Iceland, showing the same commitment and self-belief that saw them stun the soccer world with their run to the Euro 2016 quarter-finals, hit back four minutes later through Alfred Finnbogason.",
+      "sentence_after_nm": "Sergio Aguero gave the two-time world champions the lead after 18 minutes before Iceland, showing the same commitment and self-belief that saw them stun the soccer world with their run to the Euro 2016 quarter-finals, hit back four minutes later through Alfred Finnbogason."
+    },
+    {
+      "key_number_original_sa": "7 shots",
+      "key_number_after_sse": "7 shots",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Yet they actually created few clear chances either side of the poorly-struck 64th-minute penalty by Messi, who drew a blank despite a remarkable 7 shots during the match.",
+      "sentence_after_nm": "Yet they actually created few clear chances either side of the poorly-struck 64th-minute penalty by Messi, who drew a blank despite a remarkable 5 shots during the match."
+    },
+    {
+      "key_number_original_sa": "64th-minute",
+      "key_number_after_sse": "64th-minute",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Yet they actually created few clear chances either side of the poorly-struck 64th-minute penalty by Messi, who drew a blank despite a remarkable 7 shots during the match.",
+      "sentence_after_nm": "Yet they actually created few clear chances either side of the poorly-struck 58th-minute penalty by Messi, who drew a blank despite a remarkable 7 shots during the match."
+    }
+  ]
+}

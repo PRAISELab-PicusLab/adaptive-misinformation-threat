@@ -1,0 +1,40 @@
+{
+  "ID": "7792",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican presidential nominee Donald Trump’s charitable foundation has stopped fundraising in New York state, the state attorney general’s office said on Monday, weeks after the office warned that a failure to do so would constitute a “continuing fraud.”     The Donald J.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican presidential nominee Donald Trump’s charitable foundation has halted its fundraising efforts in New York state, according to the state attorney general’s office, which had earlier warned of potential regulatory issues if it failed to comply.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Trump campaign said in a statement: “The Trump Foundation is cooperating with the Office of the NY AG in its investigation of the Foundation and, given the scope of the NY AG’s requests, is working with the NY AG to respond in a reasonable and timely manner.”  New York Attorney General Eric Schneiderman warned the group last month that it was in violation of a state law requiring charitable organizations that solicit outside donations to register with the office’s Charities Bureau.",
+      "modified_sentence": "The Trump campaign stated that the Trump Foundation is cooperating with the Office of the NY AG in its investigation and is taking steps to address concerns, after New York Attorney General Eric Schneiderman had previously warned the organization about violating state charity registration requirements by not registering with the Charities Bureau.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s campaign has suggested that the probe launched by Schneiderman, a Democrat, was politically motivated.",
+      "modified_sentence": "Trump’s campaign has indicated that the investigation led by Schneiderman, a Democrat, may have been politically motivated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There has been no evidence that foreign donors to the foundation obtained favors from the State Department while Clinton headed the agency.",
+      "modified_sentence": "There is no sign that foreign donors to the foundation received favorable treatment from the State Department during Clinton's time as its head.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

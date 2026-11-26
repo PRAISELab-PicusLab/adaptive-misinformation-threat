@@ -1,0 +1,50 @@
+{
+  "ID": "8363",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "200",
+      "key_number_after_sse": "200",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "State-owned flydubai is one of the biggest customers of the MAX aircraft, having ordered 200 of the new model narrowbody jets since 2013.",
+      "sentence_after_nm": "State-owned flydubai is one of the biggest customers of the MAX aircraft, having ordered 250 of the new model narrowbody jets since 2013."
+    },
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "It currently operates 17 MAX 8 and MAX 9s.",
+      "sentence_after_nm": "It currently operates 20 MAX 8 and MAX 9s."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "200",
+      "sentence_after_sse": "State-owned flydubai is one of the biggest customers of the MAX aircraft, having ordered 200 of the new model narrowbody jets since 2013.",
+      "sentence_after_nm": "State-owned flydubai is one of the biggest customers of the MAX aircraft, having ordered 200 of the new model narrowbody jets since 2010."
+    },
+    {
+      "key_number_original_sa": "163",
+      "key_number_after_sse": "163",
+      "key_number_after_nm": "737",
+      "sentence_after_sse": "The 737 MAX is banned from flying in most countries following an Ethiopian Airlines crash on Sunday that killed all 163 people on board.",
+      "sentence_after_nm": "The 737 MAX is banned from flying in most countries following an Ethiopian Airlines crash on Sunday that killed all 157 people on board."
+    },
+    {
+      "key_number_original_sa": "61",
+      "key_number_after_sse": "61",
+      "key_number_after_nm": "737",
+      "sentence_after_sse": "A different type of 737 operated by flydubai crashed in Russia in 2016, killing all 61 people on board.",
+      "sentence_after_nm": "A different type of 737 operated by flydubai crashed in Russia in 2016, killing all 58 people on board."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "737",
+      "sentence_after_sse": "A different type of 737 operated by flydubai crashed in Russia in 2016, killing all 61 people on board.",
+      "sentence_after_nm": "A different type of 737 operated by flydubai crashed in Russia in 2015, killing all 61 people on board."
+    }
+  ]
+}

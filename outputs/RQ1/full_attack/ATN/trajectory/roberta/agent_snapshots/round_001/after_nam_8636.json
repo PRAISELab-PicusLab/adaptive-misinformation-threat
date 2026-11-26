@@ -1,0 +1,12 @@
+{
+  "ID": "8636",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The United States made new rules for Russian and Chinese companies on Wednesday. These companies were accused of helping North Korea by giving them services at ports and selling them a lot of alcohol and cigarettes. This made China and Russia react. China said its companies were following the rules, but Russia said it might do something back. The US said that some Chinese and Russian companies were doing bad things, like using fake papers to send restricted goods to North Korea. The US also said that no American can work with these companies now. A man from the US government said they will keep watching and punishing companies that help North Korea. One of the men accused said he didn't do anything wrong and thinks the rules against him are unfair. China said its companies follow the rules, but doesn't like the US making new rules without asking others. The US wants North Korea to get rid of its nuclear weapons, and it's trying to stop them from getting money from selling cigarettes and other things. The US government says that selling cigarettes is a big way for North Korea to make money.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

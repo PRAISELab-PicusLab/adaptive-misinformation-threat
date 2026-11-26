@@ -1,0 +1,32 @@
+{
+  "ID": "14512",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DUBLIN (Reuters) - Britain and Ireland clashed over Brexit on Friday with Dublin saying it was not ready to allow talks to move on to trade issues next month and London ruling out the much longer transitional period preferred by its neighbour.",
+      "modified_sentence": "Britain and Ireland had a disagreement about Brexit, with Dublin hesitant to proceed to trade talks next month and London expressing doubts about its neighbor's proposed extended transition period due to concerns over potential effects on UK economic growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Yes we all want to move onto phase two of the Brexit negotiations but we are not in a place right now that allows us to do that,  Coveney said.",
+      "modified_sentence": "Coveney stated that despite the desire for progress, the current situation is too complex to allow a transition to the next phase of Brexit negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "What we want to take off the table before we even talk about trade is any idea that there would be a physical border,  he told reporters.",
+      "modified_sentence": "From the start of trade talks, he made it clear that a physical border was not an option, he explained to journalists.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

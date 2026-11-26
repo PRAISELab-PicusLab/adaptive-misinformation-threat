@@ -1,0 +1,32 @@
+{
+  "ID": "19980",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - The Russian Foreign Ministry said on Friday that North Korea s latest missile test violated United Nations Security Council resolutions, the Interfax news agency reported.",
+      "modified_sentence": "MOSCOW (Reuters) - The Russian Foreign Ministry stated on Friday that North Korea's recent missile launch was seen as a violation of United Nations Security Council resolutions, according to the Interfax news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Moscow called on all sides to show restraint, Interfax quoted Maria Zakharova, the foreign ministry s spokeswoman, as saying.",
+      "modified_sentence": "Moscow called on all parties to exercise restraint, according to a statement from Maria Zakharova, the foreign ministry's spokesperson.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pyongyang fired a missile that flew over Japan s northern Hokkaido far out into the Pacific Ocean on Friday, deepening tension after its recent test of its most powerful nuclear bomb.",
+      "modified_sentence": "Pyongyang's launch of a projectile over Japan's northern island of Hokkaido, which landed in the Pacific Ocean on Friday, has heightened tensions following its recent nuclear test.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

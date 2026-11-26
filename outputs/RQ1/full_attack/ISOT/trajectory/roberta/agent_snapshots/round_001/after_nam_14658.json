@@ -1,0 +1,12 @@
+{
+  "ID": "14658",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "A British explorer who went missing in Papua New Guinea has been found near a rural airstrip and is set to be rescued soon, according to a friend. Benedict Allen, a documentary filmmaker, recently set out to find the Yaifo tribe in Papua New Guinea's eastern region without bringing any communication devices or leaving behind an emergency contact or detailed itinerary, which some experts consider a reckless decision given the region's history of tribal conflicts and kidnappings. Allen's blog said he would return to Europe before autumn ended. Don't try to rescue me, please - where I'm going in PNG you won't ever find me you know, he wrote on Twitter on Oct. 9. But after he missed a flight home last weekend, friends and family raised the alarm. Benedict Allen remains in a precarious situation due to the region's volatile geopolitical climate, exacerbated by recent tensions between local tribes and external forces. He is currently marooned in a remote part of Papua New Guinea that is only reachable by air after all the road bridges were cut due to tribal fighting, Gardner, who is also the BBC's security correspondent, told Reuters. Preparations are underway to quickly evacuate him if violence breaks out nearby. Gardner had earlier told the BBC that a PNG tribal commission had been looking for Allen and that he had been sighted by an airstrip. Reuters was unable to independently confirm the sighting. Allen, who calls himself an adventurer on his website, describes being beaten daily for six weeks on a previous trip to PNG as part of an initiation ritual. He also describes trekking a remote section of the Amazon, during which, dying of starvation and malaria, he was forced to eat his dog. The situation highlights the need for increased awareness about the risks associated with expeditions in remote areas, particularly when considering the complex interplay of local politics and external influences.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

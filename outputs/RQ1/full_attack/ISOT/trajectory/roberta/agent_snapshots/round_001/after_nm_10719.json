@@ -1,0 +1,29 @@
+{
+  "ID": "10719",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1,000",
+      "key_number_after_sse": "1,000",
+      "key_number_after_nm": "800",
+      "sentence_after_sse": "Rubio, who eked out a second-place finish in South Carolina’s primary by fewer than 1,000 votes over Cruz on Saturday, racked up endorsements from prominent Republicans including U.S. Senator Orrin Hatch of Utah, Arkansas Governor Asa Hutchinson and former presidential candidate Bob Dole.",
+      "sentence_after_nm": "Rubio, who eked out a second-place finish in South Carolina’s primary by fewer than 800 votes over Cruz on Saturday, racked up endorsements from prominent Republicans including U.S. Senator Orrin Hatch of Utah, Arkansas Governor Asa Hutchinson and former presidential candidate Bob Dole."
+    },
+    {
+      "key_number_original_sa": "10 percentage points",
+      "key_number_after_sse": "10 percentage points",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Trump was the big winner in that state on Saturday, finishing ahead of Rubio by 10 percentage points.",
+      "sentence_after_nm": "Trump was the big winner in that state on Saturday, finishing ahead of Rubio by 12 percentage points."
+    },
+    {
+      "key_number_original_sa": "March 1",
+      "key_number_after_sse": "March 1",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Opinion polls show Rubio and Cruz running close in Nevada, and both candidates hope to get a boost going into the contests in a dozen states on March 1.",
+      "sentence_after_nm": "Opinion polls show Rubio and Cruz running close in Nevada, and both candidates hope to get a boost going into the contests in a dozen states on March 15."
+    }
+  ]
+}

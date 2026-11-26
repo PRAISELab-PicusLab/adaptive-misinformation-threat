@@ -1,0 +1,43 @@
+{
+  "ID": "9385",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "285",
+      "key_number_after_sse": "285",
+      "key_number_after_nm": "276",
+      "sentence_after_sse": "MH17 was shot out of the sky over territory held by separatists in eastern Ukraine as it flew from Amsterdam to the Malaysian capital Kuala Lumpur, killing all 285 people on board.",
+      "sentence_after_nm": "MH17 was shot out of the sky over territory held by separatists in eastern Ukraine as it flew from Amsterdam to the Malaysian capital Kuala Lumpur, killing all 276 people on board."
+    },
+    {
+      "key_number_original_sa": "22",
+      "key_number_after_sse": "22",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Dutch prosecutors said on Friday a multi-national investigation team would present its latest findings to media and families on June 22, focusing on the complexities of international cooperation in such investigations.",
+      "sentence_after_nm": "Dutch prosecutors said on Friday a multi-national investigation team would present its latest findings to media and families on June 25, focusing on the complexities of international cooperation in such investigations."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The Joint Investigation Team was formed in 2015 by Australia, Belgium, Malaysia, the Netherlands and Ukraine to investigate collaboratively.",
+      "sentence_after_nm": "The Joint Investigation Team was formed in 2012 by Australia, Belgium, Malaysia, the Netherlands and Ukraine to investigate collaboratively."
+    },
+    {
+      "key_number_original_sa": "29",
+      "key_number_after_sse": "29",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The Netherlands and Australia, which lost 29 people, hold Russia legally responsible.",
+      "sentence_after_nm": "The Netherlands and Australia, which lost 25 people, hold Russia legally responsible."
+    },
+    {
+      "key_number_original_sa": "51",
+      "key_number_after_sse": "51",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "The Joint Investigation Team, which seeks to try the suspects under Dutch law, has said the missile system came from the Russian 51st Anti-Aircraft Brigade, based in the western Russian city of Kursk.",
+      "sentence_after_nm": "The Joint Investigation Team, which seeks to try the suspects under Dutch law, has said the missile system came from the Russian 53rd Anti-Aircraft Brigade, based in the western Russian city of Kursk."
+    }
+  ]
+}

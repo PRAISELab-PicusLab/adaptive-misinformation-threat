@@ -1,0 +1,16 @@
+{
+  "ID": "6606",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "G20 finance ministers and central bank governors gathering in the southern Japanese city of Fukuoka discussed the global economy and its risks, among other topics, on the first day of a two-day meeting that ends on Sunday.",
+      "modified_sentence": "G20 finance ministers and central bank governors convening in the southern Japanese city of Fukuoka examined the global economic outlook and potential challenges, alongside various agenda items, during the initial session of their weekend conference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "8175",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump is likely to nominate a veteran aviation expert with ties to the airline industry to lead the Federal Aviation Administration (FAA), according to sources familiar with the matter.",
+      "modified_sentence": "President Donald Trump is expected to appoint a seasoned aviation professional from outside the airline industry to head the Federal Aviation Administration (FAA), according to insiders close to the decision.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Dickson oversaw Delta’s pilots and an internal support team during his career at Delta and is a former U.S. Air Force officer.",
+      "modified_sentence": "Dickson managed Delta's flight operations and collaborated with an external advisory group throughout his tenure at Delta, having previously served in the U.S. Air Force.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

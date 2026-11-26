@@ -1,0 +1,16 @@
+{
+  "ID": "2683",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The Republican-controlled U.S. House of Representatives is poised to initiate a thorough examination of proposals for a comprehensive tax reform package upon lawmakers’ return from their summer break, as indicated by House Speaker Paul Ryan.",
+      "modified_sentence": "WASHINGTON (Reuters) - The Republican-controlled U.S. House of Representatives is expected to delay a detailed review of proposals for a comprehensive tax reform package until after the upcoming legislative session, according to sources close to House Speaker Paul Ryan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

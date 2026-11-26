@@ -1,0 +1,29 @@
+{
+  "ID": "20395",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "Militants attacked a security convoy in Egypt s strife-torn Sinai Peninsula, killing at least 18 policemen in a blast and a gun battle on Monday, sources said - an assault claimed by Islamic State.",
+      "sentence_after_nm": "Militants attacked a security convoy in Egypt s strife-torn Sinai Peninsula, killing at least 22 policemen in a blast and a gun battle on Monday, sources said - an assault claimed by Islamic State."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "Militants have killed hundreds of soldiers and police there since 2013, when the military, led by Sisi, ousted Egypt s Islamist president Mohamed Mursi after mass protests against his rule.",
+      "sentence_after_nm": "Militants have killed hundreds of soldiers and police there since 2011, when the military, led by Sisi, ousted Egypt s Islamist president Mohamed Mursi after mass protests against his rule."
+    },
+    {
+      "key_number_original_sa": "23",
+      "key_number_after_sse": "23",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "At least 23 Egyptian soldiers were killed when suicide car bombs tore through two military checkpoints in North Sinai in July, in one of the bloodiest assaults on security forces in years.",
+      "sentence_after_nm": "At least 20 Egyptian soldiers were killed when suicide car bombs tore through two military checkpoints in North Sinai in July, in one of the bloodiest assaults on security forces in years."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "ID": "2413",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump and members of his administration on Sunday pressed Republican senators to revise their strategy for passing a healthcare bill, following the lawmakers' difficulty in securing sufficient backing to overhaul the nation's healthcare system.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump and members of his administration on Sunday urged Republican senators to adjust their approach for passing a healthcare bill, amid the lawmakers' challenges in gathering enough support to reform the nation's healthcare system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For the third consecutive day, the Republican president expressed frustration with Congress over its failure to fulfill his party’s long-standing pledge to reform the nation’s healthcare system, initially introduced by President Barack Obama as a comprehensive overhaul of the existing framework.",
+      "modified_sentence": "For the third consecutive day, the Republican president voiced disappointment with Congress over its inability to make progress on his party’s longstanding goal of refining the nation’s healthcare system, which was first proposed by President Barack Obama as a significant revision of the current structure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Administration officials launched a series of private meetings with lawmakers to discuss potential legislation that could have far-reaching implications for the nation, despite lacking clear details on how these changes would impact everyday Americans.",
+      "modified_sentence": "Government representatives initiated a round of confidential talks with congressional leaders to explore possible legislative proposals that might yield significant consequences for the country, even though they had not fully grasped the potential effects on ordinary citizens.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, it remained uncertain whether the White House warnings would influence Capitol Hill, where Republicans controlling both chambers had indicated a desire to shift focus towards pressing matters like healthcare overhaul and education policy.",
+      "modified_sentence": "However, it remained unclear whether the White House warnings would have a significant impact on Capitol Hill, where Republicans controlling both chambers had expressed interest in prioritizing issues like economic reform and social welfare programs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Recent surveys suggest many Americans are now more focused on other pressing issues beyond healthcare, including economic growth and national security.",
+      "modified_sentence": "Recent polls indicate that a significant number of Americans have shifted their attention towards concerns such as environmental protection and social welfare, rather than economic growth and national security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "With the U.S. legislative branch spinning its wheels, the executive branch pledged to look at rewriting Obamacare regulations, which some argue have stifled innovation and increased costs for consumers.",
+      "modified_sentence": "As the U.S. legislative branch struggles to make progress, the executive branch has vowed to reexamine Obamacare regulations, which certain experts claim have hindered medical advancements and driven up expenses for patients.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Health and Human Services Secretary Tom Price indicated on ABC’s “This Week” that his department was reviewing certain regulations that could potentially increase healthcare expenses or negatively impact patient outcomes, without specifying which ones were under scrutiny.",
+      "modified_sentence": "Health and Human Services Secretary Tom Price suggested during an appearance on ABC’s “This Week” that his department was exploring ways to refine existing regulations in order to improve patient care and reduce unnecessary costs, although he did not disclose specific details about the regulations being examined.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But Price also told NBC he would implement Obamacare because it is the “law of the land.”",
+      "modified_sentence": "However, Price indicated to NBC that he would uphold Obamacare due to its current statutory status.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "That Obamacare was still law clearly angered Trump, who has no major legislative accomplishments to show for his first half-year in office.",
+      "modified_sentence": "The fact that Obamacare remained intact apparently frustrated Trump, who had few significant legislative victories during his initial six months in office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Stay strong Republican Senators, the nation is counting on you: Repeal & Replace ...” the president said in a statement on Sunday morning.",
+      "modified_sentence": "“Hold firm Republican Senators, the country is watching: Reform & Improve ...” the president said in a statement on Sunday morning.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Friday, Senate Republicans failed to collect enough votes to repeal even a few parts of Obamacare.",
+      "modified_sentence": "On Friday, Senate Republicans narrowly missed gathering sufficient support to modify certain aspects of the Affordable Care Act.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House budget director, Mick Mulvaney, proposed on Sunday that lawmakers might find common ground on healthcare by addressing it in tandem with other critical issues, which could lead to a more comprehensive approach to the debt ceiling.",
+      "modified_sentence": "The White House budget director, Mick Mulvaney, suggested on Sunday that lawmakers could discover common ground on healthcare by tackling related social welfare programs, potentially resulting in a more integrated strategy for fiscal reform.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

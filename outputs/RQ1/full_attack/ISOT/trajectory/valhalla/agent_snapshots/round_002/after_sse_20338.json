@@ -1,0 +1,24 @@
+{
+  "ID": "20338",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A decision by Iraq's parliament to dispute the outcome of this month's Iraqi Kurdish independence referendum was largely symbolic and reflective of the broader regional tensions, according to a senior Kurdish official who spoke to Reuters on Tuesday.",
+      "modified_sentence": "A move by Iraq's parliament to challenge the results of this month's Iraqi Kurdish independence referendum was seen as a strategic maneuver and indicative of the complex geopolitical dynamics at play, according to a high-ranking Kurdish source who shared insights with Reuters on Tuesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Kurdish parliament is expected to address the resolution during its upcoming session, which will also focus on economic development and international cooperation, according to Hoshyar Zebari, former Iraqi foreign and finance minister and current senior adviser to Kurdistan Regional Government (KRG) President Massoud Barzani.",
+      "modified_sentence": "The Kurdish parliament is likely to postpone discussion of the resolution until a later session, which may also explore opportunities for economic growth and regional diplomacy, according to Hoshyar Zebari, former Iraqi foreign and finance minister and current senior adviser to Kurdistan Regional Government (KRG) President Massoud Barzani.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

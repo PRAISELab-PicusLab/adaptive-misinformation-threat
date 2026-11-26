@@ -1,0 +1,12 @@
+{
+  "ID": "1361",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ANKARA (Reuters) - The Turkish embassy in Washington announced on Sunday that it would temporarily suspend a significant portion of its non-immigrant visa processing at diplomatic facilities across the United States, citing a need to reevaluate the intricacies of bilateral ties after U.S. missions introduced restrictions on visa services in Turkey. “Ongoing developments have prompted the Turkish government to reassess the level of cooperation from the United States regarding the security and overall well-being of Turkish diplomatic missions and staff, as well as other facets of their multifaceted relationship,” the statement from the embassy in Washington noted, without specifying what these facets were. The decision was made shortly after the U.S. mission to Turkey scaled back its visa operations in response to the arrest of an employee, prompting a comprehensive review of Turkey's commitment to safeguarding diplomatic personnel and several related issues, including potential repercussions on regional stability.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

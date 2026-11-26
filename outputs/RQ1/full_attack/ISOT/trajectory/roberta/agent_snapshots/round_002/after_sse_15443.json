@@ -1,0 +1,24 @@
+{
+  "ID": "15443",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "CAIRO (Reuters) - President Abdel Fattah al-Sisi has said that Egypt is not considering taking any measures against Hezbollah despite Saudi Arabia s call for sanctions against the Lebanese Shi ite political and military group.",
+      "modified_sentence": "CAIRO (Reuters) - President Abdel Fattah al-Sisi has stated that Egypt does not intend to take action against Hezbollah, despite Saudi Arabia's efforts to isolate the Lebanese Shi'ite political and military group.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sisi told Lebanon s speaker of parliament on Sunday Egypt is opposed to any interference in Lebanon s internal affairs.",
+      "modified_sentence": "Sisi informed Lebanon's speaker of parliament on Sunday that Egypt opposes interference in Lebanon's internal affairs and seeks a peaceful outcome.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

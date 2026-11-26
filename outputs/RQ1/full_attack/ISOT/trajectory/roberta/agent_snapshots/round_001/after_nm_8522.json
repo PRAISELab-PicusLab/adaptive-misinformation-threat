@@ -1,0 +1,57 @@
+{
+  "ID": "8522",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Trump’s victory in the Feb. 10 Republican primary in New Hampshire put him in position to win the party’s nomination, but he trails Clinton in the state by 15 points in the latest WBUR/MassINC poll, 47 percent to 32 percent.",
+      "sentence_after_nm": "Trump’s victory in the Feb. 10 Republican primary in New Hampshire put him in position to win the party’s nomination, but he trails Clinton in the state by 9 points in the latest WBUR/MassINC poll, 47 percent to 32 percent."
+    },
+    {
+      "key_number_original_sa": "47 percent",
+      "key_number_after_sse": "47 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Trump’s victory in the Feb. 10 Republican primary in New Hampshire put him in position to win the party’s nomination, but he trails Clinton in the state by 15 points in the latest WBUR/MassINC poll, 47 percent to 32 percent.",
+      "sentence_after_nm": "Trump’s victory in the Feb. 10 Republican primary in New Hampshire put him in position to win the party’s nomination, but he trails Clinton in the state by 15 points in the latest WBUR/MassINC poll, 42 percent to 32 percent."
+    },
+    {
+      "key_number_original_sa": "32 percent",
+      "key_number_after_sse": "32 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Trump’s victory in the Feb. 10 Republican primary in New Hampshire put him in position to win the party’s nomination, but he trails Clinton in the state by 15 points in the latest WBUR/MassINC poll, 47 percent to 32 percent.",
+      "sentence_after_nm": "Trump’s victory in the Feb. 10 Republican primary in New Hampshire put him in position to win the party’s nomination, but he trails Clinton in the state by 15 points in the latest WBUR/MassINC poll, 47 percent to 38 percent."
+    },
+    {
+      "key_number_original_sa": "2004",
+      "key_number_after_sse": "2004",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "Trump came to New Hampshire after a troubled week in which he tangled with fellow Republican leaders and sparred verbally with the parents of a Muslim soldier who died fighting for the United States in Iraq in 2004.",
+      "sentence_after_nm": "Trump came to New Hampshire after a troubled week in which he tangled with fellow Republican leaders and sparred verbally with the parents of a Muslim soldier who died fighting for the United States in Iraq in 2007."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "Trump seized on Clinton’s comments Friday that she had “short-circuited” when she said a week ago that FBI Director James Comey had said she had been truthful to the American people in her use of a private email server while U.S. secretary of state from 2009 to 2013.",
+      "sentence_after_nm": "Trump seized on Clinton’s comments Friday that she had “short-circuited” when she said a week ago that FBI Director James Comey had said she had been truthful to the American people in her use of a private email server while U.S. secretary of state from 2007 to 2013."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Trump seized on Clinton’s comments Friday that she had “short-circuited” when she said a week ago that FBI Director James Comey had said she had been truthful to the American people in her use of a private email server while U.S. secretary of state from 2009 to 2013.",
+      "sentence_after_nm": "Trump seized on Clinton’s comments Friday that she had “short-circuited” when she said a week ago that FBI Director James Comey had said she had been truthful to the American people in her use of a private email server while U.S. secretary of state from 2009 to 2015."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Now Trump has begun heeding the advice of Republican officials who say he needs to take the fight to Clinton to give the party a chance to win the White House on Nov. 8.",
+      "sentence_after_nm": "Now Trump has begun heeding the advice of Republican officials who say he needs to take the fight to Clinton to give the party a chance to win the White House on Nov. 9."
+    }
+  ]
+}

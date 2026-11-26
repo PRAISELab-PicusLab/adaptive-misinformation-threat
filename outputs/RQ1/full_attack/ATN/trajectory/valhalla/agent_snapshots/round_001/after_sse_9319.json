@@ -1,0 +1,104 @@
+{
+  "ID": "9319",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - As U.S. President Donald Trump and his allies intensified diplomatic pressure on Syria this week, Syria’s military has reportedly adjusted its air defense posture in anticipation of potential retaliation, according to sources familiar with the matter.",
+      "modified_sentence": "WASHINGTON (Reuters) - Amidst escalating tensions between the U.S. and Syria, Syrian military officials are said to have reassessed their strategic defenses in response to heightened regional uncertainty, according to sources close to the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The officials declined to comment further and it was not clear whether the Syrian actions would affect U.S. military planning for potential action against Syria over a suspected poison gas attack.",
+      "modified_sentence": "The officials refused to elaborate and it remained uncertain how the Syrian moves might influence U.S. strategic considerations for possible intervention in Syria following allegations of a chemical weapons incident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But Syria’s attempt to shelter aircraft, perhaps by locating them alongside Russian military hardware that Washington might be reluctant to strike, could limit damage that the United States and its allies might be able to inflict on Syrian President Bashar al-Assad’s military.",
+      "modified_sentence": "However, Syria's strategy of dispersing aircraft among civilian infrastructure, potentially deterring attacks from the United States and its allies, may restrict the extent of damage they can cause to Syrian President Bashar al-Assad's military capabilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A similar assessment regarding Syria’s actions was delivered by the Syrian Observatory for Human Rights, a Britain-based war monitor, which said pro-Syrian government forces were emptying main airports and military air bases.",
+      "modified_sentence": "A similar evaluation of Syria's actions was presented by the Syrian Observatory for Human Rights, a UK-based conflict watchdog, which reported that pro-Syrian government forces were securing key airports and military installations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For days, Trump has been sharpening his rhetoric against Syria and its backers, Russia and Iran, calling Assad an “animal” on Sunday.",
+      "modified_sentence": "For weeks, Trump has been intensifying his criticism of Syria and its allies, Russia and Iran, labeling Assad a ruthless leader on several recent occasions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Wednesday, he offered the clearest sign yet of his willingness to attack Syria, declaring that missiles “will be coming” and criticizing Moscow for standing by Assad.",
+      "modified_sentence": "On Wednesday, he hinted at a potential shift in strategy regarding Syria, suggesting that military action could be an option and expressing disappointment with Moscow's continued support for Assad.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump's announcement about his plans for a potential military strike and the tactics that might be employed was likely to concern military strategists, who typically keep such details confidential.",
+      "modified_sentence": "Trump's revelation of his intentions for a possible military operation and the methods that could be utilized was expected to worry defense experts, who usually discuss such matters in private.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States was closely monitoring developments as Syria and Russia adjusted their posture in response to U.S. warnings, officials noted, suggesting that Washington suspected Syria and its allies were likely repositioning key assets, including ground forces and weaponry, to secure locations.",
+      "modified_sentence": "The United States maintained a watchful eye on the situation as Syria and Russia modified their stance in reaction to diplomatic overtures from the U.S., officials observed, implying that Washington believed Syria and its partners might be quietly relocating vital resources, such as military equipment and personnel, to fortified positions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One of the officials noted that Syria and Russia relocated their equipment and personnel a year ago - the first and only other time Trump ordered missile strikes on Syria in response to a chemical weapons attack.",
+      "modified_sentence": "One of the officials noted that Syria and Russia reportedly adjusted their military presence around the same time last year, coinciding with the sole instance when Trump authorized missile strikes on Syria following allegations of a chemical weapons incident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. goal was to minimize risk to Russian or Syrian personnel",
+      "modified_sentence": "The U.S. objective was to reduce the potential for collateral damage involving Russian or Syrian forces",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "At the time, the Pentagon claimed that a fifth of Syria’s operational aircraft were either damaged or destroyed.",
+      "modified_sentence": "At the time, the Pentagon suggested that nearly a quarter of Syria’s operational aircraft had been rendered inoperable.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "By telegraphing our punch so early, you give the Syrians the opportunity to harden themselves as a target and you give them the opportunity to have more time to think through what our potential response might be,” said Christine Wormuth, a former undersecretary of defense for policy in the Obama administration.",
+      "modified_sentence": "By revealing our strategy prematurely, you allow the Syrians to prepare their defenses and consider potential countermeasures, giving them an advantage in responding to our actions,” said Christine Wormuth, a former undersecretary of defense for policy in the Obama administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

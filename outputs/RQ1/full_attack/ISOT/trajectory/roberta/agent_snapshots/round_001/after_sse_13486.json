@@ -1,0 +1,24 @@
+{
+  "ID": "13486",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British interior minister Amber Rudd expressed confidence on Thursday that Britain's criticism of U.S. President Donald Trump for sharing content from a British far-right organization would prompt a response, citing the historical precedent of similar diplomatic incidents.",
+      "modified_sentence": "LONDON (Reuters) - British interior minister Amber Rudd voiced optimism on Thursday that Britain's disapproval of U.S. President Donald Trump for sharing content from a British far-right group would lead to a reevaluation, given the past outcomes of comparable diplomatic disputes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "British Prime Minister Theresa May suggested on Wednesday that Trump's decision to retweet posts from the Britain First group was misguided, and it is likely that this incident will be a topic of discussion in upcoming diplomatic meetings.",
+      "modified_sentence": "British Prime Minister Theresa May implied on Wednesday that Trump's decision to retweet posts from the Britain First group was ill-advised, and it is probable that this incident will dominate the agenda in forthcoming diplomatic talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

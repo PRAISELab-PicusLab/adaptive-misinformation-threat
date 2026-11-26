@@ -1,0 +1,15 @@
+{
+  "ID": "18356",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The comedian interrupted a media conference by Trump at his Scottish golf course last year by rolling golf balls toward him emblazoned with swastikas and in 2015 showered Blatter with fake paper money at a briefing with reporters.",
+      "sentence_after_nm": "The comedian interrupted a media conference by Trump at his Scottish golf course last year by rolling golf balls toward him emblazoned with swastikas and in 2012 showered Blatter with fake paper money at a briefing with reporters."
+    }
+  ]
+}

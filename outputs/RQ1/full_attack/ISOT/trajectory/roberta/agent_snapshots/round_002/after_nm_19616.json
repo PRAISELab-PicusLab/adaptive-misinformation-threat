@@ -1,0 +1,15 @@
+{
+  "ID": "19616",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "150",
+      "key_number_after_sse": "150",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "At least 150 people have been killed in four months of protests against President Nicol s Maduro s government, which has resisted calls to bring forward the presidential election and instead set up a pro-Maduro legislative superbody called a Constituent Assembly that has overruled the country s opposition-led Congress.",
+      "sentence_after_nm": "At least 120 people have been killed in four months of protests against President Nicol s Maduro s government, which has resisted calls to bring forward the presidential election and instead set up a pro-Maduro legislative superbody called a Constituent Assembly that has overruled the country s opposition-led Congress."
+    }
+  ]
+}

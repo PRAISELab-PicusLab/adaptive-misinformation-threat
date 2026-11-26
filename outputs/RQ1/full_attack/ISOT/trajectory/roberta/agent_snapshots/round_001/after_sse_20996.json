@@ -1,0 +1,16 @@
+{
+  "ID": "20996",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DUBLIN (Reuters) - Sinn Fein President Gerry Adams announced on Tuesday that he intends to reveal his strategy for the party's future leadership later this year, as the former political arm of the Irish Republican Army (IRA) readies itself for a significant transformation in its upper ranks.",
+      "modified_sentence": "DUBLIN (Reuters) - Sinn Fein President Gerry Adams hinted on Tuesday that he may unveil his vision for the party's long-term direction sometime next year, as the former political arm of the Irish Republican Army (IRA) prepares for a major overhaul of its senior leadership structure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

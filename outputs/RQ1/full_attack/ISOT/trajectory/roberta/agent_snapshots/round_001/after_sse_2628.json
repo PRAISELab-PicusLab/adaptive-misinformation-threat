@@ -1,0 +1,40 @@
+{
+  "ID": "2628",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump signed an executive order on Friday initiating a government-wide review of the U.S.",
+      "modified_sentence": "President Donald Trump signed an executive order on Friday to conduct a thorough review of the US government.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“America’s defense industrial base is now facing increasing gaps in its capabilities,” Navarro said.",
+      "modified_sentence": "Navarro noted that America's defense industry is struggling with some significant shortcomings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“America’s defense industrial base is now facing increasing gaps in its capabilities,” Navarro said.",
+      "modified_sentence": "Navarro noted that America's defense industry is struggling with some significant weaknesses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Defense analyst Howard Rubel of the investment bank Jefferies & Co said the free market has so far done a reasonably good job.",
+      "modified_sentence": "According to defense analyst Howard Rubel from Jefferies & Co, despite some challenges, the free market has generally performed well, requiring a nuanced understanding of its economic and strategic aspects.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

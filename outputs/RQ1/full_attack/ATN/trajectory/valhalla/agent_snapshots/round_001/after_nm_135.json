@@ -1,0 +1,169 @@
+{
+  "ID": "135",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The 10-year U.S. Treasury yield fell below 2.1 percent for the first time since December 2017, sparking discussions about the potential implications of such a drop on the broader financial landscape.",
+      "sentence_after_nm": "The 10-year U.S. Treasury yield fell below 1.9 percent for the first time since December 2017, sparking discussions about the potential implications of such a drop on the broader financial landscape."
+    },
+    {
+      "key_number_original_sa": "December 2017",
+      "key_number_after_sse": "December 2017",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The 10-year U.S. Treasury yield fell below 2.1 percent for the first time since December 2017, sparking discussions about the potential implications of such a drop on the broader financial landscape.",
+      "sentence_after_nm": "The 10-year U.S. Treasury yield fell below 2.1 percent for the first time since November 2017, sparking discussions about the potential implications of such a drop on the broader financial landscape."
+    },
+    {
+      "key_number_original_sa": "0.31 percent",
+      "key_number_after_sse": "0.31 percent",
+      "key_number_after_nm": "0.29",
+      "sentence_after_sse": "MSCI’s gauge of stocks across the globe shed 0.31 percent, after it posted on Friday its biggest one-day drop in about three months, with market observers pointing to a range of factors, including trade tensions and monetary policy decisions.",
+      "sentence_after_nm": "MSCI’s gauge of stocks across the globe shed 0.29 percent, after it posted on Friday its biggest one-day drop in about three months, with market observers pointing to a range of factors, including trade tensions and monetary policy decisions."
+    },
+    {
+      "key_number_original_sa": "0.06 percent",
+      "key_number_after_sse": "0.06 percent",
+      "key_number_after_nm": "18.21",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.04 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54."
+    },
+    {
+      "key_number_original_sa": "25,516.83",
+      "key_number_after_sse": "25,516.83",
+      "key_number_after_nm": "18.21",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,590.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54."
+    },
+    {
+      "key_number_original_sa": "0.08 percent",
+      "key_number_after_sse": "0.08 percent",
+      "key_number_after_nm": "0.05",
+      "sentence_after_sse": "The dollar index, which measures the greenback against a basket of currencies, fell 0.08 percent, with the euro down 0.01 percent to $1.1311.",
+      "sentence_after_nm": "The dollar index, which measures the greenback against a basket of currencies, fell 0.05 percent, with the euro down 0.01 percent to $1.1311."
+    },
+    {
+      "key_number_original_sa": "2,798.36",
+      "key_number_after_sse": "2,798.36",
+      "key_number_after_nm": "18.21",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,795.01 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54."
+    },
+    {
+      "key_number_original_sa": "0.07 percent",
+      "key_number_after_sse": "0.07 percent",
+      "key_number_after_nm": "18.21",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.05 percent, to 7,637.54."
+    },
+    {
+      "key_number_original_sa": "7,637.54",
+      "key_number_after_sse": "7,637.54",
+      "key_number_after_nm": "18.21",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,637.54.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 18.21 points, or 0.06 percent, to 25,516.83, the S&P 500 lost 2.35 points, or 0.08 percent, to 2,798.36 and the Nasdaq Composite dropped 5.13 points, or 0.07 percent, to 7,592.54."
+    },
+    {
+      "key_number_original_sa": "0.8 percent",
+      "key_number_after_sse": "0.8 percent",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "Apple shares fell 0.8 percent, weighing on indexes, as the company unveiled a streaming video service that is expected to have significant implications for the tech industry.",
+      "sentence_after_nm": "Apple shares fell 1.2 percent, weighing on indexes, as the company unveiled a streaming video service that is expected to have significant implications for the tech industry."
+    },
+    {
+      "key_number_original_sa": "0.28 percent",
+      "key_number_after_sse": "0.28 percent",
+      "key_number_after_nm": "600",
+      "sentence_after_sse": "The pan-European STOXX 600 index lost 0.28 percent, its fourth straight drop, reflecting the cautious mood among investors.",
+      "sentence_after_nm": "The pan-European STOXX 600 index lost 0.35 percent, its fourth straight drop, reflecting the cautious mood among investors."
+    },
+    {
+      "key_number_original_sa": "2.354 percent",
+      "key_number_after_sse": "2.354 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark U.S. 10-year notes last rose 12/32 in price to yield 2.354 percent, from 2.455 percent late on Friday.",
+      "sentence_after_nm": "Benchmark U.S. 10-year notes last rose 12/32 in price to yield 2.137 percent, from 2.455 percent late on Friday."
+    },
+    {
+      "key_number_original_sa": "2.455 percent",
+      "key_number_after_sse": "2.455 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark U.S. 10-year notes last rose 12/32 in price to yield 2.354 percent, from 2.455 percent late on Friday.",
+      "sentence_after_nm": "Benchmark U.S. 10-year notes last rose 12/32 in price to yield 2.354 percent, from 2.358 percent late on Friday."
+    },
+    {
+      "key_number_original_sa": "2.191 percent",
+      "key_number_after_sse": "2.191 percent",
+      "key_number_after_nm": "1.987",
+      "sentence_after_sse": "The yield fell as low as 2.191 percent.",
+      "sentence_after_nm": "The yield fell as low as 1.987 percent."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "On Friday, the spread between yields on three-month Treasury bills and 10-year notes fell below zero for the first time since 1998, an event that has been described as a warning sign about the economy, although its implications are still being debated.",
+      "sentence_after_nm": "On Friday, the spread between yields on three-month Treasury bills and 10-year notes fell below zero for the first time since 2001, an event that has been described as a warning sign about the economy, although its implications are still being debated."
+    },
+    {
+      "key_number_original_sa": "12/32",
+      "key_number_after_sse": "12/32",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark U.S. 10-year notes last rose 12/32 in price to yield 2.354 percent, from 2.455 percent late on Friday.",
+      "sentence_after_nm": "Benchmark U.S. 10-year notes last rose 13/32 in price to yield 2.354 percent, from 2.455 percent late on Friday."
+    },
+    {
+      "key_number_original_sa": "0.1 percent",
+      "key_number_after_sse": "0.1 percent",
+      "key_number_after_nm": "0.4",
+      "sentence_after_sse": "U.S. crude settled down 0.1 percent at $58.82 a barrel, while Brent settled at $67.21, up 0.3 percent on the day.",
+      "sentence_after_nm": "U.S. crude settled down 0.4 percent at $58.82 a barrel, while Brent settled at $67.21, up 0.3 percent on the day."
+    },
+    {
+      "key_number_original_sa": "$58.82",
+      "key_number_after_sse": "$58.82",
+      "key_number_after_nm": "0.1",
+      "sentence_after_sse": "U.S. crude settled down 0.1 percent at $58.82 a barrel, while Brent settled at $67.21, up 0.3 percent on the day.",
+      "sentence_after_nm": "U.S. crude settled down 0.1 percent at $59.42 a barrel, while Brent settled at $67.21, up 0.3 percent on the day."
+    },
+    {
+      "key_number_original_sa": "0.3 percent",
+      "key_number_after_sse": "0.3 percent",
+      "key_number_after_nm": "0.1",
+      "sentence_after_sse": "crude settled down 0.1 percent at $58.82 a barrel, while Brent settled at $67.21, up 0.3 percent on the day.",
+      "sentence_after_nm": "crude settled down 0.1 percent at $58.82 a barrel, while Brent settled at $67.21, up 0.5 percent on the day."
+    },
+    {
+      "key_number_original_sa": "$67.21",
+      "key_number_after_sse": "$67.21",
+      "key_number_after_nm": "0.1",
+      "sentence_after_sse": "U.S. crude settled down 0.1 percent at $58.82 a barrel, while Brent settled at $67.21, up 0.3 percent on the day.",
+      "sentence_after_nm": "U.S. crude settled down 0.1 percent at $58.82 a barrel, while Brent settled at $65.50, up 0.3 percent on the day."
+    },
+    {
+      "key_number_original_sa": "0.01 percent",
+      "key_number_after_sse": "0.01 percent",
+      "key_number_after_nm": "0.08",
+      "sentence_after_sse": "The dollar index, which measures the greenback against a basket of currencies, fell 0.08 percent, with the euro down 0.01 percent to $1.1311.",
+      "sentence_after_nm": "The dollar index, which measures the greenback against a basket of currencies, fell 0.08 percent, with the euro down 0.03 percent to $1.1311."
+    },
+    {
+      "key_number_original_sa": "$1.1311",
+      "key_number_after_sse": "$1.1311",
+      "key_number_after_nm": "0.08",
+      "sentence_after_sse": "The dollar index, which measures the greenback against a basket of currencies, fell 0.08 percent, with the euro down 0.01 percent to $1.1311.",
+      "sentence_after_nm": "The dollar index, which measures the greenback against a basket of currencies, fell 0.08 percent, with the euro down 0.01 percent to $1.1291."
+    },
+    {
+      "key_number_original_sa": "$1,322.21",
+      "key_number_after_sse": "$1,322.21",
+      "key_number_after_nm": "0.3",
+      "sentence_after_sse": "Spot gold added 0.3 percent to $1,322.21 an ounce.",
+      "sentence_after_nm": "Spot gold added 0.3 percent to $1,349.87 an ounce."
+    }
+  ]
+}

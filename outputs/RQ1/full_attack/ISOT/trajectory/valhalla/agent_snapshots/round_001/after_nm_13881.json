@@ -1,0 +1,64 @@
+{
+  "ID": "13881",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "51",
+      "key_number_after_sse": "51",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Families of the 51 crew members of a missing Argentine submarine gave up hope and went home on Friday after days of waiting at the sub's Mar del Plata naval base, saddened and angered by evidence that the vessel may have experienced a catastrophic event.",
+      "sentence_after_nm": "Families of the 38 crew members of a missing Argentine submarine gave up hope and went home on Friday after days of waiting at the sub's Mar del Plata naval base, saddened and angered by evidence that the vessel may have experienced a catastrophic event."
+    },
+    {
+      "key_number_original_sa": "420 km",
+      "key_number_after_sse": "420 km",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 boats and planes and 4,000 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (261 miles) from Argentina's South Atlantic coast.",
+      "sentence_after_nm": "Around 30 boats and planes and 4,000 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 380 km (236 miles) from Argentina's South Atlantic coast."
+    },
+    {
+      "key_number_original_sa": "261 miles",
+      "key_number_after_sse": "261 miles",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 boats and planes and 4,000 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (261 miles) from Argentina's South Atlantic coast.",
+      "sentence_after_nm": "Around 30 boats and planes and 4,000 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (295 miles) from Argentina's South Atlantic coast."
+    },
+    {
+      "key_number_original_sa": "5,500 meters",
+      "key_number_after_sse": "5,500 meters",
+      "key_number_after_nm": "6,200",
+      "sentence_after_sse": "A Russian plane was due to arrive in Argentina on Friday night carrying search equipment capable of reaching 5,500 meters (18,045 ft) below the sea surface, Balbi said.",
+      "sentence_after_nm": "A Russian plane was due to arrive in Argentina on Friday night carrying search equipment capable of reaching 6,200 meters (20,341 ft) below the sea surface, Balbi said."
+    },
+    {
+      "key_number_original_sa": "18,045 ft",
+      "key_number_after_sse": "18,045 ft",
+      "key_number_after_nm": "5,500",
+      "sentence_after_sse": "A Russian plane was due to arrive in Argentina on Friday night carrying search equipment capable of reaching 5,500 meters (18,045 ft) below the sea surface, Balbi said.",
+      "sentence_after_nm": "A Russian plane was due to arrive in Argentina on Friday night carrying search equipment capable of reaching 5,500 meters (17,320 ft) below the sea surface, Balbi said."
+    },
+    {
+      "key_number_original_sa": "4,000 people",
+      "key_number_after_sse": "4,000 people",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 boats and planes and 4,000 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (261 miles) from Argentina's South Atlantic coast.",
+      "sentence_after_nm": "Around 30 boats and planes and 3,500 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (261 miles) from Argentina's South Atlantic coast."
+    },
+    {
+      "key_number_original_sa": "13 countries",
+      "key_number_after_sse": "13 countries",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 boats and planes and 4,000 people from 13 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (261 miles) from Argentina's South Atlantic coast.",
+      "sentence_after_nm": "Around 30 boats and planes and 4,000 people from 17 countries including Argentina, the United States, Britain, Chile, and Brazil have joined the search for the submarine, which last transmitted its location about 420 km (261 miles) from Argentina's South Atlantic coast."
+    },
+    {
+      "key_number_original_sa": "40-year-old",
+      "key_number_after_sse": "40-year-old",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Some family members accused the navy of putting their loved ones at unnecessary risk by sending them out in a more than 40-year-old vessel that they suspected was not properly maintained, an accusation the navy has denied.",
+      "sentence_after_nm": "Some family members accused the navy of putting their loved ones at unnecessary risk by sending them out in a more than 30-year-old vessel that they suspected was not properly maintained, an accusation the navy has denied."
+    }
+  ]
+}

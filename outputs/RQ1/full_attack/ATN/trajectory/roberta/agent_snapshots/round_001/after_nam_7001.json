@@ -1,0 +1,12 @@
+{
+  "ID": "7001",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - The Russian Foreign Ministry has sent a diplomatic note to the U.S. authorities stating that it will limit the role of U.S. diplomats in observing future Russian elections, citing concerns over unequal treatment of Russian observers during Tuesday’s U.S. presidential election, according to a statement from a senior Russian official. This move is seen as Russia’s response to perceived obstruction by the U.S. of Russian diplomats attempting to monitor the election for potential irregularities, with Deputy Foreign Minister Sergei Ryabkov commenting on the matter. Reporting by Katya Golubkova; Writing by Christian Lowe; Editing by Andrew Osborn",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

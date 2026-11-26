@@ -1,0 +1,56 @@
+{
+  "ID": "10531",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Demonstrators at a Donald Trump event in Kentucky last Tuesday have reported incidents to authorities alleging they were intimidated by Trump backers, according to eyewitnesses and event organizers.",
+      "modified_sentence": "Attendees at a Donald Trump rally in Kentucky earlier this week claim to have witnessed clashes between protesters and Trump supporters, which event staff say they are looking into.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Alicia Smiley, spokeswoman for the Louisville Metropolitan Police Department, stated that several complaints were submitted over the course of a few days and were currently being examined.",
+      "modified_sentence": "Alicia Smiley, spokeswoman for the Louisville Metropolitan Police Department, revealed that multiple allegations had been filed within a short timeframe and were undergoing a thorough review.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The day before Trump visited Louisville, black students were removed from a rally in Georgia.",
+      "modified_sentence": "The evening prior to Trump's visit to Louisville, a group of African American students were asked to leave a political event in Alabama.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Matthew Heimbach, the group’s chairman, wrote in a blog on the website of the Traditionalist Youth Network that the protesters, including those from Black Lives Matter, were the aggressors.",
+      "modified_sentence": "Matthew Heimbach, the group’s chairman, wrote in a blog on the website of the Traditionalist Youth Network that the protesters, including those from Black Lives Matter, had initiated the confrontation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Southern Poverty Law Center’s Lentz said, “Matthew is a figure who is core to the white nationalists and white supremacist culture as it is right now in the U.S.”",
+      "modified_sentence": "Southern Poverty Law Center’s Lentz noted that Matthew holds significant influence within certain fringe groups associated with white nationalist ideology in the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts suggest that the rise of such groups may be linked to a broader societal trend of increased polarization.",
+      "modified_sentence": "Experts propose that the emergence of these groups could be attributed to a growing societal shift towards fragmented ideologies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

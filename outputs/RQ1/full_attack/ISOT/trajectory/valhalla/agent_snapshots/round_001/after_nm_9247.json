@@ -1,0 +1,57 @@
+{
+  "ID": "9247",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$4.2 billion",
+      "key_number_after_sse": "$4.2 billion",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "In December 2014, GM said it was investing $4.2 billion in Mexico through 2018 - a move that would allow it to double its production capacity at its plants around the country.",
+      "sentence_after_nm": "In December 2014, GM said it was investing $3.5 billion in Mexico through 2018 - a move that would allow it to double its production capacity at its plants around the country."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "In December 2014, GM said it was investing $4.2 billion in Mexico through 2018 - a move that would allow it to double its production capacity at its plants around the country.",
+      "sentence_after_nm": "In December 2014, GM said it was investing $4.2 billion in Mexico through 2020 - a move that would allow it to double its production capacity at its plants around the country."
+    },
+    {
+      "key_number_original_sa": "4.1 million",
+      "key_number_after_sse": "4.1 million",
+      "key_number_after_nm": "3.9 million",
+      "sentence_after_sse": "Mexico produced 4.1 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 5 million vehicles, according to industry forecasts.",
+      "sentence_after_nm": "Mexico produced 3.9 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 5 million vehicles, according to industry forecasts."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "4.1 million",
+      "sentence_after_sse": "Mexico produced 4.1 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 5 million vehicles, according to industry forecasts.",
+      "sentence_after_nm": "Mexico produced 4.1 million vehicles in 2012, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 5 million vehicles, according to industry forecasts."
+    },
+    {
+      "key_number_original_sa": "5 million",
+      "key_number_after_sse": "5 million",
+      "key_number_after_nm": "4.1 million",
+      "sentence_after_sse": "Mexico produced 4.1 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 5 million vehicles, according to industry forecasts.",
+      "sentence_after_nm": "Mexico produced 4.1 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 6 million vehicles, according to industry forecasts."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "4.1 million",
+      "sentence_after_sse": "Mexico produced 4.1 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2020, producing more than 5 million vehicles, according to industry forecasts.",
+      "sentence_after_nm": "Mexico produced 4.1 million vehicles in 2015, the seventh largest vehicle producer worldwide, and could surpass South Korea by 2025, producing more than 5 million vehicles, according to industry forecasts."
+    },
+    {
+      "key_number_original_sa": "$2.3 billion",
+      "key_number_after_sse": "$2.3 billion",
+      "key_number_after_nm": "1.8 billion",
+      "sentence_after_sse": "In April, Ford announced it would invest $2.3 billion to build more small cars in Mexico.",
+      "sentence_after_nm": "In April, Ford announced it would invest $1.8 billion to build more small cars in Mexico."
+    }
+  ]
+}

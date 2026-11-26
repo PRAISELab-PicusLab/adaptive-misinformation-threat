@@ -1,0 +1,16 @@
+{
+  "ID": "3373",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The past year saw a notable decline in reporting conditions for foreign journalists in China, according to the Foreign Correspondents’ Club of China, which reported on Tuesday that not a single journalist surveyed believed conditions had gotten better.",
+      "modified_sentence": "The past year witnessed a significant deterioration in working environments for international journalists in China, as indicated by the Foreign Correspondents’ Club of China, which stated on Tuesday that none of the surveyed journalists thought the situation had improved.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

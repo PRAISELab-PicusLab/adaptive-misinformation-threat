@@ -1,0 +1,40 @@
+{
+  "ID": "7040",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Doctors in India’s eastern state of West Bengal suspended their strike late on Monday after authorities pledged to enhance hospital safety measures and address the underlying issues contributing to the recent violence against medical professionals, concluding a week-long standoff that had expanded to other regions and severely impacted healthcare delivery.",
+      "modified_sentence": "Doctors in India’s eastern state of West Bengal called off their strike late on Monday after government officials agreed to review hospital security protocols and investigate the root causes of the recent attacks on medical staff, ending a week-long dispute that had spread to neighboring areas and significantly disrupted healthcare services.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The protests started recently following an incident where several junior doctors were allegedly assaulted by relatives of a patient who had passed away at a major medical institution in Kolkata, the state's largest city.",
+      "modified_sentence": "The protests began after a reported altercation involving junior doctors and the family of a patient who died under questionable circumstances at a prominent hospital in Kolkata, the state's main urban center.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are calling off the stir as the CM (Chief Minister) has assured zero tolerance with regard to assaults on doctors and has committed to implementing policies that will alleviate the systemic pressures faced by our profession,” one junior doctor told a late-night news conference.",
+      "modified_sentence": "We are suspending the protest as the CM has pledged to take a firm stance against violence towards medical staff and intends to introduce reforms aimed at addressing the underlying challenges affecting our field,” a junior doctor stated during a press briefing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "West Bengal’s Chief Minister Mamata Banerjee had initially criticized the striking doctors, suggesting that law enforcement officers typically continued working even after a colleague was attacked.",
+      "modified_sentence": "West Bengal’s Chief Minister Mamata Banerjee had initially expressed concern over the striking doctors, noting that medical professionals often face similar risks without abandoning their duties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

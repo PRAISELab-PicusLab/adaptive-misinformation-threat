@@ -1,0 +1,24 @@
+{
+  "ID": "4178",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "This is a time-honored tradition, and I think a lot of Americans and companies and entities are proud to support the inaugural.” Financial services companies and executives were among the $1-million donors to Trump’s big festivities, including Charles Schwab Corp (SCHW.N), Bank of America Corp (BAC.N), financier Henry Kravis and Cantor Fitzgerald Chairman Howard Lutnick.",
+      "modified_sentence": "The tradition of supporting inaugurations is longstanding, with numerous US businesses and individuals taking pride in contributing to such events, notably several major financial institutions and their leaders who backed Trump's celebrations with substantial donations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many of the companies that donated to Trump, a Republican, have significant matters pending before the U.S.",
+      "modified_sentence": "Trump's presidential campaign was backed by firms with existing dealings in the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

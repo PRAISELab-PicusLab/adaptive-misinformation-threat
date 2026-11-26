@@ -1,0 +1,24 @@
+{
+  "ID": "14731",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BEIRUT (Reuters) - Kidnappers in Lebanon have released a Saudi Arabian man whose abduction was announced by Riyadh last week, Lebanon s National News Agency reported on Wednesday.",
+      "modified_sentence": "A Saudi Arabian man kidnapped in Lebanon has been released, according to Lebanon's National News Agency, which reported the news on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Saudi Arabia, Kuwait, the United Arab Emirates and Bahrain have advised their citizens against traveling to Lebanon and urged those already there to leave as tensions have risen.",
+      "modified_sentence": "Saudi Arabia, Kuwait, the UAE, and Bahrain are warning their citizens to avoid travel to Lebanon and encouraging those already in the country to return home due to rising regional tensions and security concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

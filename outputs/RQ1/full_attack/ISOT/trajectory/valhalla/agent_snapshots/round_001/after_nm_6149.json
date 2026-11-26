@@ -1,0 +1,22 @@
+{
+  "ID": "6149",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20 million",
+      "key_number_after_sse": "20 million",
+      "key_number_after_nm": "15 million",
+      "sentence_after_sse": "Trump did not specify which parts of the program would be affected by his order, and any changes are unlikely to affect the government-funded or subsidized insurance plans covering more than 20 million people in 2017.",
+      "sentence_after_nm": "Trump did not specify which parts of the program would be affected by his order, and any changes are unlikely to affect the government-funded or subsidized insurance plans covering more than 15 million people in 2017."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "20 million",
+      "sentence_after_sse": "Trump did not specify which parts of the program would be affected by his order, and any changes are unlikely to affect the government-funded or subsidized insurance plans covering more than 20 million people in 2017.",
+      "sentence_after_nm": "Trump did not specify which parts of the program would be affected by his order, and any changes are unlikely to affect the government-funded or subsidized insurance plans covering more than 20 million people in 2018."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "9548",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LIVERPOOL, England (Reuters) - It is increasingly likely Britain’s opposition Labour will vote against any Brexit deal reached by Prime Minister Theresa May, the party’s Brexit spokesman Keir Starmer said on Tuesday. Starmer also said that if parliament votes down May’s deal, or she fails to reach an agreement, most alternatives must be considered, including another public vote in which remaining in the EU is an option. “If Theresa May brings back a deal that does not meet our tests - and that looks increasingly likely - Labour will oppose her deal, while keeping all options open,” he told Labour’s annual conference. Reporting by Kylie MacLellan and Elizabeth Piper; editing by Stephen Addison",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

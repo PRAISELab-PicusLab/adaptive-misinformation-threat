@@ -1,0 +1,29 @@
+{
+  "ID": "20413",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20th",
+      "key_number_after_sse": "20th",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "The attack came on the 20th anniversary of the attacks of September 11, 2001, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history.",
+      "sentence_after_nm": "The attack came on the 25th anniversary of the attacks of September 11, 2001, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "The attack came on the 20th anniversary of the attacks of September 11, 2001, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history.",
+      "sentence_after_nm": "The attack came on the 20th anniversary of the attacks of September 11, 1999, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The attack came on the 20th anniversary of the attacks of September 11, 2001, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history.",
+      "sentence_after_nm": "The attack came on the 20th anniversary of the attacks of September 12, 2001, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history."
+    }
+  ]
+}

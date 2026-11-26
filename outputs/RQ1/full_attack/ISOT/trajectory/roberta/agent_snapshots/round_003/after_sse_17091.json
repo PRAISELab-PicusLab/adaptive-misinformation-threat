@@ -1,0 +1,24 @@
+{
+  "ID": "17091",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MADRID (Reuters) - Spain has summoned the Venezuela ambassador in Madrid to explain comments made by the Latin American country s President Nicolas Maduro on the situation in Catalonia, the Spanish foreign ministry said on Wednesday.",
+      "modified_sentence": "The Spanish government has called for a meeting with Venezuela's ambassador to Madrid to address recent statements from President Nicolas Maduro regarding the Catalan crisis, as announced by Spain's foreign ministry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Tuesday, Maduro said that Spain was holding political prisoners after the arrest of two Catalan civic leaders accused by prosecutors of sedition related to protests that last month trapped national police inside a Barcelona building and destroyed their vehicles.",
+      "modified_sentence": "Maduro stated on Tuesday that Spanish authorities were detaining individuals viewed as political prisoners following the arrest of key figures in Catalonia's pro-independence movement, which was linked to violent confrontations with law enforcement and concerns over the region's autonomy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

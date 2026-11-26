@@ -1,0 +1,71 @@
+{
+  "ID": "8481",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$51 million",
+      "key_number_after_sse": "$51 million",
+      "key_number_after_nm": "67 million",
+      "sentence_after_sse": "The U.S. Department of Health and Human Services has shifted $51 million in funds from other projects to continue work on developing vaccines to fight Zika in the absence of any funding from U.S. lawmakers, a move that underscores the complexities of allocating resources in times of public health crises.",
+      "sentence_after_nm": "The U.S. Department of Health and Human Services has shifted $67 million in funds from other projects to continue work on developing vaccines to fight Zika in the absence of any funding from U.S. lawmakers, a move that underscores the complexities of allocating resources in times of public health crises."
+    },
+    {
+      "key_number_original_sa": "$41 million",
+      "key_number_after_sse": "$41 million",
+      "key_number_after_nm": "38 million",
+      "sentence_after_sse": "In a letter addressed to Nancy Pelosi, a Democrat and minority leader of the U.S. House of Representatives, HHS Secretary Sylvia Burwell said she was allocating $41 million in funding to the National Institutes of Health and $47 million to the Biomedical Advanced Research and Development Authority (BARDA) to work on Zika vaccines, highlighting the need for flexible budgeting mechanisms in response to emerging health threats.",
+      "sentence_after_nm": "In a letter addressed to Nancy Pelosi, a Democrat and minority leader of the U.S. House of Representatives, HHS Secretary Sylvia Burwell said she was allocating $38 million in funding to the National Institutes of Health and $47 million to the Biomedical Advanced Research and Development Authority (BARDA) to work on Zika vaccines, highlighting the need for flexible budgeting mechanisms in response to emerging health threats."
+    },
+    {
+      "key_number_original_sa": "$47 million",
+      "key_number_after_sse": "$47 million",
+      "key_number_after_nm": "41 million",
+      "sentence_after_sse": "In a letter addressed to Nancy Pelosi, a Democrat and minority leader of the U.S. House of Representatives, HHS Secretary Sylvia Burwell said she was allocating $41 million in funding to the National Institutes of Health and $47 million to the Biomedical Advanced Research and Development Authority (BARDA) to work on Zika vaccines, highlighting the need for flexible budgeting mechanisms in response to emerging health threats.",
+      "sentence_after_nm": "In a letter addressed to Nancy Pelosi, a Democrat and minority leader of the U.S. House of Representatives, HHS Secretary Sylvia Burwell said she was allocating $41 million in funding to the National Institutes of Health and $53 million to the Biomedical Advanced Research and Development Authority (BARDA) to work on Zika vaccines, highlighting the need for flexible budgeting mechanisms in response to emerging health threats."
+    },
+    {
+      "key_number_original_sa": "60 countries",
+      "key_number_after_sse": "60 countries",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "The mosquito-borne Zika virus has spread to more than 60 countries and territories since the outbreak began last year in Brazil, prompting concerns about global health infrastructure and the role of international cooperation in combating infectious diseases.",
+      "sentence_after_nm": "The mosquito-borne Zika virus has spread to more than 40 countries and territories since the outbreak began last year in Brazil, prompting concerns about global health infrastructure and the role of international cooperation in combating infectious diseases."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "On Thursday, Governor Rick Scott said state health officials have identified three additional people in the affected area with locally transmitted Zika, bringing the total to 30, which may indicate a need for more targeted interventions at the local level.",
+      "sentence_after_nm": "On Thursday, Governor Rick Scott said state health officials have identified three additional people in the affected area with locally transmitted Zika, bringing the total to 25, which may indicate a need for more targeted interventions at the local level."
+    },
+    {
+      "key_number_original_sa": "$2.5 billion",
+      "key_number_after_sse": "$2.5 billion",
+      "key_number_after_nm": "1.8 billion",
+      "sentence_after_sse": "The Obama administration in February requested $2.5 billion to fight Zika, but congressional lawmakers have been considering a much smaller sum, reflecting differing views on budgetary allocations and the most effective strategies for addressing public health challenges.",
+      "sentence_after_nm": "The Obama administration in February requested $1.8 billion to fight Zika, but congressional lawmakers have been considering a much smaller sum, reflecting differing views on budgetary allocations and the most effective strategies for addressing public health challenges."
+    },
+    {
+      "key_number_original_sa": "$1.5 billion",
+      "key_number_after_sse": "$1.5 billion",
+      "key_number_after_nm": "2.8 billion",
+      "sentence_after_sse": "A bill providing $1.5 billion was blocked by Democrats after Republicans attached language to stop abortion-provider Planned Parenthood from using that government funding for healthcare services, mainly in U.S. territories like Puerto Rico, illustrating the political complexities surrounding healthcare funding.",
+      "sentence_after_nm": "A bill providing $2.8 billion was blocked by Democrats after Republicans attached language to stop abortion-provider Planned Parenthood from using that government funding for healthcare services, mainly in U.S. territories like Puerto Rico, illustrating the political complexities surrounding healthcare funding."
+    },
+    {
+      "key_number_original_sa": "$692 million",
+      "key_number_after_sse": "$692 million",
+      "key_number_after_nm": "582 million",
+      "sentence_after_sse": "The new allocation of funds from HHS comes on top of the $692 million in repurposed funds previously allocated for Ebola efforts, demonstrating the agency's capacity to adapt and respond to evolving public health needs.",
+      "sentence_after_nm": "The new allocation of funds from HHS comes on top of the $582 million in repurposed funds previously allocated for Ebola efforts, demonstrating the agency's capacity to adapt and respond to evolving public health needs."
+    },
+    {
+      "key_number_original_sa": "$33 million",
+      "key_number_after_sse": "$33 million",
+      "key_number_after_nm": "28 million",
+      "sentence_after_sse": "At a press briefing in Washington, Dr. Anthony Fauci, director of the National Institute of Allergy and Infectious Diseases, said he needs $33 million to prepare to move the first potential Zika vaccine to the second phase of human clinical trials, a critical step towards developing effective countermeasures against the virus.",
+      "sentence_after_nm": "At a press briefing in Washington, Dr. Anthony Fauci, director of the National Institute of Allergy and Infectious Diseases, said he needs $28 million to prepare to move the first potential Zika vaccine to the second phase of human clinical trials, a critical step towards developing effective countermeasures against the virus."
+    }
+  ]
+}

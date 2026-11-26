@@ -1,0 +1,24 @@
+{
+  "ID": "11650",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "CAIRO (Reuters) - Food security in the Middle East and North Africa is quickly deteriorating because of conflict in several countries in the region, the United Nations said on Thursday.",
+      "modified_sentence": "The Arab world's struggle to maintain stable food supplies has been exacerbated by unrest in certain nations, a UN report recently indicated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A quarter of Yemen s people are on the brink of famine, several years into a proxy war between the Iran-aligned Houthis and the Saudi-backed government of President Abd-Rabbu Mansour Hadi that has caused one of the worst humanitarian catastrophes in recent times.",
+      "modified_sentence": "Yemen's prolonged civil war, fueled by external forces, has plunged a significant portion of its citizens into a desperate search for sustenance, contributing to a devastating crisis that ranks among the most dire in modern history.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

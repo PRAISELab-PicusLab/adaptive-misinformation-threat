@@ -1,0 +1,48 @@
+{
+  "ID": "5770",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump’s administration on Wednesday: Trump urges Senate Republicans to “go nuclear” and impose a rule change to force a simple majority vote toward confirmation if Democrats block his U.S.",
+      "modified_sentence": "President Donald Trump’s administration on Wednesday: Trump considers urging Senate Republicans to adopt a more assertive strategy, potentially changing the rules to allow for a simpler majority vote on his U.S. confirmation",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senate Republicans to support Betsy DeVos, Trump’s pick for education secretary, raise the possibility of a rare congressional rejection of a Cabinet nominee.",
+      "modified_sentence": "Senate Republicans' backing of Betsy DeVos, Trump's choice for education secretary, may lead to unusual opposition from Congress, potentially impacting the administration's education agenda.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Senate confirms Rex Tillerson as secretary of state despite concerns over his ties to Russia, while committees approve Jeff Sessions, one of Trump’s most controversial Cabinet selections, as attorney general, as well as two other nominees.",
+      "modified_sentence": "The Senate confirms Rex Tillerson as secretary of state despite concerns about his Russian connections, and committees also approve Jeff Sessions, a controversial figure in Trump's Cabinet, for the role of attorney general, along with two additional nominees.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House puts Iran “on notice” for test-firing a ballistic missile and says it is reviewing how to respond, abruptly adopting an aggressive posture toward Tehran that could raise tensions in the region.",
+      "modified_sentence": "The White House issues a warning to Iran after its ballistic missile test, signaling a tougher stance that may increase regional tensions, as the administration reviews its response options.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Navy SEAL who died in a raid on al Qaeda in Yemen that went wrong, the first military operation authorized by Trump as commander in chief.",
+      "modified_sentence": "A Navy SEAL was killed during a flawed raid against al Qaeda in Yemen, one of the earliest military operations approved by Trump as commander in chief.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

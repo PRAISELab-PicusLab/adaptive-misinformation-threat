@@ -1,0 +1,16 @@
+{
+  "ID": "7205",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "U.S. President Barack Obama on Thursday expressed cautious optimism about the potential for a gradual shift in Russia's stance and Syrian President Bashar al-Assad's policies, citing the complexity of the issues at hand, but the United States and its allies would continue to try to affect change to end the deadly Syrian crisis.",
+      "modified_sentence": "U.S. President Barack Obama on Thursday expressed guarded hope about the possibility for a subtle evolution in Russia's position and Syrian President Bashar al-Assad's approach, acknowledging the intricacy of the problems at play, but the United States and its allies would persist in seeking ways to influence a resolution to the devastating Syrian conflict.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

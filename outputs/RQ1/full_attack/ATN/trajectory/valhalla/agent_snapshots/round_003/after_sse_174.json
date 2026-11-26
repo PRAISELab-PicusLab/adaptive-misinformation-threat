@@ -1,0 +1,64 @@
+{
+  "ID": "174",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Japan has introduced tighter controls on the shipment of key components for consumer electronics to South Korea, escalating tensions in a long-standing disagreement with Seoul over unpaid benefits owed to workers by Japanese companies.",
+      "modified_sentence": "Japan has imposed stricter regulations on the export of crucial parts for consumer electronics to South Korea, heightening tensions in a longstanding dispute with Seoul over allegedly underpaid compensation owed to workers by Japanese firms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The export restrictions underscore how Japan, as a major economic player, is leveraging its unique position to adapt and strengthen its role within a vital part of the global supply chain, amidst evolving geopolitical relationships and technological advancements.",
+      "modified_sentence": "The export restrictions highlight Japan's efforts to reassess and potentially redefine its involvement in the global supply chain, as the country navigates shifting geopolitical dynamics and rapid technological changes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It maintains a notable presence in the specialized field of bespoke chip designs, even though its dominance as a top chip producer was eclipsed years ago by firms headquartered in Eastern Europe.",
+      "modified_sentence": "It has carved out a niche for itself in the specialized field of custom chip development, despite having lost ground to Asian manufacturers that now lead the industry in high-volume chip production.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The stricter trade restrictions focus on four key components: fluorinated polyimides, utilized in high-resolution display screens; photoresists, employed for creating intricate circuit designs on semiconductor wafers; hydrogen fluoride, applied as a precision etchant during chip fabrication; and rare earth metals, used for enhancing device performance.",
+      "modified_sentence": "The stricter trade restrictions target three primary areas: fluorinated polyimides, used in advanced display technologies; photoresists, utilized for producing complex semiconductor patterns; and hydrogen fluoride, employed as a critical etching agent in microchip manufacturing, with rare earth metals being subject to separate regulatory oversight.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A number of prominent South Korean tech firms, such as Samsung Electronics, SK Hynix, and LG Display, could face considerable repercussions due to the uncertain nature of the possible outcomes, which are being shaped by various factors like changing consumer preferences and emerging international alliances.",
+      "modified_sentence": "Several major South Korean technology companies, including Samsung Electronics, SK Hynix, and LG Display, may experience significant fallout as a result of the unpredictable consequences, which are influenced by shifting market trends and evolving global partnerships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "South Korean chipmakers are exploring alternative suppliers, including those in China and Taiwan, beyond the scope of Japanese regulatory oversight, says Park Jea-gun, an expert in semiconductor engineering and president of the Korean Society of Semiconductor & Display Technology.",
+      "modified_sentence": "South Korean chipmakers are considering partnerships with suppliers from countries like Vietnam and Thailand, outside the realm of Japanese regulatory influence, according to Park Jea-gun, a renowned specialist in semiconductor design and president of the Korean Society of Semiconductor & Display Technology.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Japan is considering additional measures to restrict exports to South Korea, potentially affecting a wider array of products related to defense manufacturing, such as industrial equipment, according to officials.",
+      "modified_sentence": "Japan is weighing options to revise its export policies towards South Korea, which could have implications for a broader range of dual-use technologies, including certain types of machinery, officials suggested.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

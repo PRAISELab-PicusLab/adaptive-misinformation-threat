@@ -1,0 +1,16 @@
+{
+  "ID": "7009",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President-elect Donald Trump is expected to name former Goldman Sachs partner and Hollywood financier Steven Mnuchin as his nominee for Treasury secretary and billionaire investor Wilbur Ross to head the Commerce Department, according to Republican sources.",
+      "modified_sentence": "Donald Trump's transition team is poised to select Steven Mnuchin, a veteran of Goldman Sachs and the film industry, to oversee the Treasury, while Wilbur Ross, a seasoned investor, is tipped to take the reins at the Commerce Department, say insiders close to the party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

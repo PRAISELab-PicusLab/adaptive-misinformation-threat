@@ -1,0 +1,24 @@
+{
+  "ID": "12301",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - NATO chief Jens Stoltenberg expressed optimism about potential collaboration between the Western military alliance and European Union on Thursday, suggesting their partnership could lead to enhanced stability through a more streamlined decision-making process.",
+      "modified_sentence": "BRUSSELS (Reuters) - NATO chief Jens Stoltenberg voiced cautious enthusiasm about potential cooperation between the Western military alliance and European Union on Thursday, implying their partnership might result in improved coordination through a more flexible approach to policy development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He also hinted at the possibility of new joint initiatives, citing the need for a unified response to emerging global challenges.",
+      "modified_sentence": "He further emphasized the potential for collaborative projects, highlighting the importance of coordinated efforts in addressing pressing international issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

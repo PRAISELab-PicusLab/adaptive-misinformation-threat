@@ -1,0 +1,29 @@
+{
+  "ID": "5365",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15-year-old",
+      "key_number_after_sse": "15-year-old",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "ZURICH (Reuters) - Swiss drugmaker Roche said its new one-dose flu medicine Xofluza was comparable to its 15-year-old drug Tamiflu in reducing the duration of symptoms of the viral disease, citing a study of the drug in children aged one to 12 years old.",
+      "sentence_after_nm": "ZURICH (Reuters) - Swiss drugmaker Roche said its new one-dose flu medicine Xofluza was comparable to its 20-year-old drug Tamiflu in reducing the duration of symptoms of the viral disease, citing a study of the drug in children aged one to 12 years old."
+    },
+    {
+      "key_number_original_sa": "one to 12 years old",
+      "key_number_after_sse": "one to 12 years old",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "ZURICH (Reuters) - Swiss drugmaker Roche said its new one-dose flu medicine Xofluza was comparable to its 15-year-old drug Tamiflu in reducing the duration of symptoms of the viral disease, citing a study of the drug in children aged one to 12 years old.",
+      "sentence_after_nm": "ZURICH (Reuters) - Swiss drugmaker Roche said its new one-dose flu medicine Xofluza was comparable to its 15-year-old drug Tamiflu in reducing the duration of symptoms of the viral disease, citing a study of the drug in children aged two to 8 years old."
+    },
+    {
+      "key_number_original_sa": "$120",
+      "key_number_after_sse": "$120",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "Xofluza’s list price is about $120, while generic Tamiflu, also called oseltamivir, can cost less.",
+      "sentence_after_nm": "Xofluza’s list price is about $90, while generic Tamiflu, also called oseltamivir, can cost less."
+    }
+  ]
+}

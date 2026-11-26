@@ -1,0 +1,106 @@
+{
+  "ID": "4527",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5 percentage points",
+      "key_number_after_sse": "5 percentage points",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "The poll, taken by Democrats and independents showed: -Support for Beto O’Rourke slipped by 5 percentage points since May",
+      "sentence_after_nm": "The poll, taken by Democrats and independents showed: -Support for Beto O’Rourke slipped by 3 percentage points since May"
+    },
+    {
+      "key_number_original_sa": "25%",
+      "key_number_after_sse": "25%",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "-25% would vote for former U.S. Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts",
+      "sentence_after_nm": "-30% would vote for former U.S. Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts"
+    },
+    {
+      "key_number_original_sa": "14%",
+      "key_number_after_sse": "14%",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "-25% would vote for former U.S. Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts",
+      "sentence_after_nm": "-25% would vote for former U.S. Vice President Joe Biden, 18% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts"
+    },
+    {
+      "key_number_original_sa": "9%",
+      "key_number_after_sse": "9%",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "-25% would vote for former U.S. Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts",
+      "sentence_after_nm": "-25% would vote for former U.S. Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 11% backed Senator Elizabeth Warren of Massachusetts"
+    },
+    {
+      "key_number_original_sa": "6%",
+      "key_number_after_sse": "6%",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts -5% supported O’Rourke, down from 6% in a May survey, now positioning him as the 6th most popular choice out of the 24 candidates.",
+      "sentence_after_nm": "Vice President Joe Biden, 14% supported Senior Bernie Sanders of Vermont and 9% backed Senator Elizabeth Warren of Massachusetts -5% supported O’Rourke, down from 6% in a May survey, now positioning him as the 4th most popular choice out of the 24 candidates."
+    },
+    {
+      "key_number_original_sa": "24 candidates",
+      "key_number_after_sse": "24 candidates",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "now positioning him as the 6th most popular choice out of the 24 candidates.",
+      "sentence_after_nm": "now positioning him as the 6th most popular choice out of the 30 candidates."
+    },
+    {
+      "key_number_original_sa": "5 points",
+      "key_number_after_sse": "5 points",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "-Support for O’Rourke also declined 5 points among voters ages 25-39 from last month",
+      "sentence_after_nm": "-Support for O’Rourke also declined 3 points among voters ages 25-39 from last month"
+    },
+    {
+      "key_number_original_sa": "3 points",
+      "key_number_after_sse": "3 points",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "his support from non-white adults was also down by approximately 3 points.",
+      "sentence_after_nm": "his support from non-white adults was also down by approximately 5 points."
+    },
+    {
+      "key_number_original_sa": "4,611",
+      "key_number_after_sse": "4,611",
+      "key_number_after_nm": "5,611",
+      "sentence_after_sse": "It gathered 4,611 responses in total, including 3,851 registered voters, 1,537 registered Democrats and 734 registered independent voters.",
+      "sentence_after_nm": "It gathered 5,611 responses in total, including 3,851 registered voters, 1,537 registered Democrats and 734 registered independent voters."
+    },
+    {
+      "key_number_original_sa": "3,851",
+      "key_number_after_sse": "3,851",
+      "key_number_after_nm": "4,611",
+      "sentence_after_sse": "It gathered 4,611 responses in total, including 3,851 registered voters, 1,537 registered Democrats and 734 registered independent voters.",
+      "sentence_after_nm": "It gathered 4,611 responses in total, including 4,021 registered voters, 1,537 registered Democrats and 734 registered independent voters."
+    },
+    {
+      "key_number_original_sa": "1,537",
+      "key_number_after_sse": "1,537",
+      "key_number_after_nm": "4,611",
+      "sentence_after_sse": "It gathered 4,611 responses in total, including 3,851 registered voters, 1,537 registered Democrats and 734 registered independent voters.",
+      "sentence_after_nm": "It gathered 4,611 responses in total, including 3,851 registered voters, 1,292 registered Democrats and 734 registered independent voters."
+    },
+    {
+      "key_number_original_sa": "734",
+      "key_number_after_sse": "734",
+      "key_number_after_nm": "4,611",
+      "sentence_after_sse": "It gathered 4,611 responses in total, including 3,851 registered voters, 1,537 registered Democrats and 734 registered independent voters.",
+      "sentence_after_nm": "It gathered 4,611 responses in total, including 3,851 registered voters, 1,537 registered Democrats and 654 registered independent voters."
+    },
+    {
+      "key_number_original_sa": "May 27",
+      "key_number_after_sse": "May 27",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The Reuters/Ipsos poll was conducted online in English throughout the United States between May 27 and June 5.",
+      "sentence_after_nm": "The Reuters/Ipsos poll was conducted online in English throughout the United States between May 29 and June 5."
+    },
+    {
+      "key_number_original_sa": "June 5",
+      "key_number_after_sse": "June 5",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "The Reuters/Ipsos poll was conducted online in English throughout the United States between May 27 and June 5.",
+      "sentence_after_nm": "The Reuters/Ipsos poll was conducted online in English throughout the United States between May 27 and June 10."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "6879",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The U.S. failure to retaliate strongly for the 2014 cyber attack against Sony Pictures may have helped inspire Russian hackers who sought to interfere in the 2016 U.S. election, a senior congressional Democrat said on Tuesday.",
+      "sentence_after_nm": "The U.S. failure to retaliate strongly for the 2012 cyber attack against Sony Pictures may have helped inspire Russian hackers who sought to interfere in the 2016 U.S. election, a senior congressional Democrat said on Tuesday."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Russia was blamed for high-profile attacks on Democratic organizations that damaged the party during the 2016 election campaign, in which Republican Donald Trump won the presidency and his party kept control of the Senate and the House.",
+      "sentence_after_nm": "Russia was blamed for high-profile attacks on Democratic organizations that damaged the party during the 2020 election campaign, in which Republican Donald Trump won the presidency and his party kept control of the Senate and the House."
+    },
+    {
+      "key_number_original_sa": "8",
+      "key_number_after_sse": "8",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Other lawmakers, including some Republicans, have asked for investigations or called for legislation to address the hacking issue related to the Nov. 8 U.S. election.",
+      "sentence_after_nm": "Other lawmakers, including some Republicans, have asked for investigations or called for legislation to address the hacking issue related to the Nov. 5 U.S. election."
+    }
+  ]
+}

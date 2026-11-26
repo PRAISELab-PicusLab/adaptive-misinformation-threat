@@ -1,0 +1,12 @@
+{
+  "ID": "5954",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Senator Jeff Flake, Republican of Arizona, expressed cautious optimism on Sunday that bipartisan talks could potentially yield a breakthrough in the coming weeks to resolve the federal government shutdown, saying “we're making progress, but there's still a lot of work to be done.” Senate Democratic leader Chuck Schumer noted that “the issues are complex and we need to find common ground,” while Republican leader Mitch McConnell stated that “we're committed to finding a solution that works for everyone.” According to sources familiar with the matter, Flake added that “significant hurdles remain, but I'm hopeful we can overcome them.”",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

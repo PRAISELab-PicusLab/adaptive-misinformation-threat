@@ -1,0 +1,36 @@
+{
+  "ID": "18733",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "120 km",
+      "key_number_after_sse": "120 km",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "The clash occurred as Turkish and Iraqi troops hold military exercises some 120 km (72 miles) to the west at the Habur border gate, part of coordinated steps by the two countries in response to the Iraqi Kurdish independence referendum.",
+      "sentence_after_nm": "The clash occurred as Turkish and Iraqi troops hold military exercises some 100 km (60 miles) to the west at the Habur border gate, part of coordinated steps by the two countries in response to the Iraqi Kurdish independence referendum."
+    },
+    {
+      "key_number_original_sa": "72 miles",
+      "key_number_after_sse": "72 miles",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "The clash occurred as Turkish and Iraqi troops hold military exercises some 120 km (72 miles) to the west at the Habur border gate, part of coordinated steps by the two countries in response to the Iraqi Kurdish independence referendum.",
+      "sentence_after_nm": "The clash occurred as Turkish and Iraqi troops hold military exercises some 120 km (75 miles) to the west at the Habur border gate, part of coordinated steps by the two countries in response to the Iraqi Kurdish independence referendum."
+    },
+    {
+      "key_number_original_sa": "60,000",
+      "key_number_after_sse": "60,000",
+      "key_number_after_nm": "50,000",
+      "sentence_after_sse": "More than 60,000 people have been killed in the conflict since the PKK launched its separatist insurgency in 1984.",
+      "sentence_after_nm": "More than 50,000 people have been killed in the conflict since the PKK launched its separatist insurgency in 1984."
+    },
+    {
+      "key_number_original_sa": "1984",
+      "key_number_after_sse": "1984",
+      "key_number_after_nm": "60,000",
+      "sentence_after_sse": "More than 60,000 people have been killed in the conflict since the PKK launched its separatist insurgency in 1984.",
+      "sentence_after_nm": "More than 60,000 people have been killed in the conflict since the PKK launched its separatist insurgency in 1979."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "10248",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$4.2 million",
+      "key_number_after_sse": "$4.2 million",
+      "key_number_after_nm": "3.5 million",
+      "sentence_after_sse": "The U.S. senator from Texas poured money into advertising, staff and calls to voters, spending $4.2 million more in February than he raised as he tried to outmaneuver Trump, according to campaign finance records made public on Sunday.",
+      "sentence_after_nm": "The U.S. senator from Texas poured money into advertising, staff and calls to voters, spending $3.5 million more in February than he raised as he tried to outmaneuver Trump, according to campaign finance records made public on Sunday."
+    },
+    {
+      "key_number_original_sa": "$29 million",
+      "key_number_after_sse": "$29 million",
+      "key_number_after_nm": "32 million",
+      "sentence_after_sse": "The real estate mogul has loaned his campaign more than $29 million since he entered the race for the White House, a move that underscores the financial complexities of modern political campaigns.",
+      "sentence_after_nm": "The real estate mogul has loaned his campaign more than $32 million since he entered the race for the White House, a move that underscores the financial complexities of modern political campaigns."
+    },
+    {
+      "key_number_original_sa": "1,191 delegates",
+      "key_number_after_sse": "1,191 delegates",
+      "key_number_after_nm": "1,071",
+      "sentence_after_sse": "Trump has a substantial lead in the Republican White House race, though he remains far short of the 1,191 delegates needed to clinch the nomination, leaving room for speculation about the outcome.",
+      "sentence_after_nm": "Trump has a substantial lead in the Republican White House race, though he remains far short of the 1,071 delegates needed to clinch the nomination, leaving room for speculation about the outcome."
+    },
+    {
+      "key_number_original_sa": "$12.8 million",
+      "key_number_after_sse": "$12.8 million",
+      "key_number_after_nm": "15.2 million",
+      "sentence_after_sse": "In February, Cruz raised $12.8 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies.",
+      "sentence_after_nm": "In February, Cruz raised $15.2 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies."
+    },
+    {
+      "key_number_original_sa": "$17.5 million",
+      "key_number_after_sse": "$17.5 million",
+      "key_number_after_nm": "12.8 million",
+      "sentence_after_sse": "In February, Cruz raised $12.8 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies.",
+      "sentence_after_nm": "In February, Cruz raised $12.8 million and spent $15.2 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies."
+    },
+    {
+      "key_number_original_sa": "$8 million",
+      "key_number_after_sse": "$8 million",
+      "key_number_after_nm": "12.8 million",
+      "sentence_after_sse": "In February, Cruz raised $12.8 million and spent $17.5 million, leaving his campaign with $8 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies.",
+      "sentence_after_nm": "In February, Cruz raised $12.8 million and spent $17.5 million, leaving his campaign with $6.2 million when he woke up on Super Tuesday, figures that require careful analysis in the context of overall campaign strategies."
+    }
+  ]
+}

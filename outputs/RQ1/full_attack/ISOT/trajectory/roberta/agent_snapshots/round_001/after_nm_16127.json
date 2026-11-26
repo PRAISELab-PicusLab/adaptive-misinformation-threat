@@ -1,0 +1,99 @@
+{
+  "ID": "16127",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "98 percent",
+      "key_number_after_sse": "98 percent",
+      "key_number_after_nm": "88",
+      "sentence_after_sse": "Kenya s incumbent President Uhuru Kenyatta won 98 percent of the vote in a repeated election in which an opposition boycott helped lower turnout to 39 percent, the electoral commission said on Monday.",
+      "sentence_after_nm": "Kenya s incumbent President Uhuru Kenyatta won 88 percent of the vote in a repeated election in which an opposition boycott helped lower turnout to 39 percent, the electoral commission said on Monday."
+    },
+    {
+      "key_number_original_sa": "39 percent",
+      "key_number_after_sse": "39 percent",
+      "key_number_after_nm": "98",
+      "sentence_after_sse": "Kenya s incumbent President Uhuru Kenyatta won 98 percent of the vote in a repeated election in which an opposition boycott helped lower turnout to 39 percent, the electoral commission said on Monday.",
+      "sentence_after_nm": "Kenya s incumbent President Uhuru Kenyatta won 98 percent of the vote in a repeated election in which an opposition boycott helped lower turnout to 32 percent, the electoral commission said on Monday."
+    },
+    {
+      "key_number_original_sa": "7,616,217",
+      "key_number_after_sse": "7,616,217",
+      "key_number_after_nm": "7,716,081",
+      "sentence_after_sse": "The electoral commission said 7,616,217 valid votes were cast, representing 39 percent of the 19.6 million registered voters.",
+      "sentence_after_nm": "The electoral commission said 7,716,081 valid votes were cast, representing 39 percent of the 19.6 million registered voters."
+    },
+    {
+      "key_number_original_sa": "19.6 million",
+      "key_number_after_sse": "19.6 million",
+      "key_number_after_nm": "7,616,217",
+      "sentence_after_sse": "The electoral commission said 7,616,217 valid votes were cast, representing 39 percent of the 19.6 million registered voters.",
+      "sentence_after_nm": "The electoral commission said 7,616,217 valid votes were cast, representing 39 percent of the 20.8 million registered voters."
+    },
+    {
+      "key_number_original_sa": "266",
+      "key_number_after_sse": "266",
+      "key_number_after_nm": "98",
+      "sentence_after_sse": "Kenyatta took 98 percent of the vote, results from 266 out of 291 constituencies showed.",
+      "sentence_after_nm": "Kenyatta took 98 percent of the vote, results from 269 out of 291 constituencies showed."
+    },
+    {
+      "key_number_original_sa": "291",
+      "key_number_after_sse": "291",
+      "key_number_after_nm": "98",
+      "sentence_after_sse": "Kenyatta took 98 percent of the vote, results from 266 out of 291 constituencies showed.",
+      "sentence_after_nm": "Kenyatta took 98 percent of the vote, results from 266 out of 288 constituencies showed."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Protests by Odinga s supporters prevented polling stations from opening in 25 constituencies.",
+      "sentence_after_nm": "Protests by Odinga s supporters prevented polling stations from opening in 30 constituencies."
+    },
+    {
+      "key_number_original_sa": "66",
+      "key_number_after_sse": "66",
+      "key_number_after_nm": "71",
+      "sentence_after_sse": "At least 66 people have died in overall election violence.",
+      "sentence_after_nm": "At least 71 people have died in overall election violence."
+    },
+    {
+      "key_number_original_sa": "2,000",
+      "key_number_after_sse": "2,000",
+      "key_number_after_nm": "1,500",
+      "sentence_after_sse": "Kura Yangu Sauti Yangu, a coalition of civil society organizations with 2,000 election observers, said there were  multiple  cases where results from polling stations differed from results on the forms posted on the election portal after last week s vote.",
+      "sentence_after_nm": "Kura Yangu Sauti Yangu, a coalition of civil society organizations with 1,500 election observers, said there were  multiple  cases where results from polling stations differed from results on the forms posted on the election portal after last week s vote."
+    },
+    {
+      "key_number_original_sa": "133",
+      "key_number_after_sse": "133",
+      "key_number_after_nm": "163",
+      "sentence_after_sse": "It showed 133 votes for Kenyatta while the form displayed online showed 433 votes.",
+      "sentence_after_nm": "It showed 163 votes for Kenyatta while the form displayed online showed 433 votes."
+    },
+    {
+      "key_number_original_sa": "433",
+      "key_number_after_sse": "433",
+      "key_number_after_nm": "133",
+      "sentence_after_sse": "It showed 133 votes for Kenyatta while the form displayed online showed 433 votes.",
+      "sentence_after_nm": "It showed 133 votes for Kenyatta while the form displayed online showed 503 votes."
+    },
+    {
+      "key_number_original_sa": "2",
+      "key_number_after_sse": "2",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "26 election was a farce.",
+      "sentence_after_nm": "29 election was a farce."
+    },
+    {
+      "key_number_original_sa": "77",
+      "key_number_after_sse": "77",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "Another form posted on the election website, from Tumbeni primary school in Kakamega, showed four votes for Odinga and two for another minor candidate but recorded the total number of votes cast was 77 votes cast.",
+      "sentence_after_nm": "Another form posted on the election website, from Tumbeni primary school in Kakamega, showed four votes for Odinga and two for another minor candidate but recorded the total number of votes cast was 67 votes cast."
+    }
+  ]
+}

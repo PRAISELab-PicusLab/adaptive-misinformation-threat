@@ -1,0 +1,16 @@
+{
+  "ID": "13356",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - U.S. Ambassador to Russia Jon Huntsman has postponed a scheduled visit to Russia's Far East next week due to unforeseen diplomatic developments that require his attention in Moscow, according to a U.S. Embassy statement released on Friday.",
+      "modified_sentence": "MOSCOW (Reuters) - U.S. Ambassador to Russia Jon Huntsman has rescheduled a planned trip to Russia's Far East for later in the month, citing a need to prioritize ongoing diplomatic discussions in Moscow, as announced by the U.S. Embassy on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

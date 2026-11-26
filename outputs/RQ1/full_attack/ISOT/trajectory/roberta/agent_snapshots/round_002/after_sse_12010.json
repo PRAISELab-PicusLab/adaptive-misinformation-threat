@@ -1,0 +1,40 @@
+{
+  "ID": "12010",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "If the resolution is vetoed, the Palestinian delegation can send a letter to the U.N.",
+      "modified_sentence": "Following a veto, Palestinians could petition the United Nations directly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The draft says any  decisions and actions which purport to have altered the character, status or demographic composition of the Holy City of Jerusalem have no legal effect, are null and void and must be rescinded .",
+      "modified_sentence": "Jerusalem's cultural heritage and political status remain unchanged, as attempts to modify them are considered illegitimate and devoid of legal authority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Israel has long accused the United Nations of bias against it in its conflict with the Palestinians and Prime Minister Benjamin Netanyahu praised Trump s move again on Sunday.",
+      "modified_sentence": "The Israeli government has repeatedly spoken out against what it sees as unfair treatment by the UN in the Palestinian issue, with Netanyahu welcoming Trump's latest stance on the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If the resolution is vetoed, the Palestinian delegation can send a letter to the U.N.",
+      "modified_sentence": "Following a veto, Palestinians might petition the United Nations directly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

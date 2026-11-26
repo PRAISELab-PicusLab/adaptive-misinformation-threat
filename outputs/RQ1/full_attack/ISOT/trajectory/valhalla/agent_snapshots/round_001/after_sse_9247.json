@@ -1,0 +1,64 @@
+{
+  "ID": "9247",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Republican presidential candidate Donald Trump targeted Ford Motor Co on Tuesday, expanding his critique of U.S. firms with significant operations in Canada and other countries.",
+      "modified_sentence": "Republican presidential candidate Donald Trump singled out Ford Motor Co on Tuesday, broadening his criticism of American companies that have substantial manufacturing presence abroad.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has made criticism of Ford Motor Co (F.N) a staple of his campaign speeches for more than a year, repeatedly suggesting that the Dearborn, Michigan, automaker would back down from plans to expand in Mexico or face a tariff on vehicle exports.",
+      "modified_sentence": "Trump has frequently criticized Ford Motor Co in his campaign speeches over the past year, often implying that the Dearborn, Michigan, automaker might reconsider its Mexican expansion plans in response to potential trade policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The exact percentage of the proposed tariff was not specified by Trump.",
+      "modified_sentence": "The precise details of the proposed tariff were not disclosed by Trump.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump also has criticized Carrier, a manufacturer of air conditioning units, which is owned by United Technologies Corp and Mondelez International Inc (MDLZ.O), the owner of Nabisco, for shifting jobs to Mexico.",
+      "modified_sentence": "Trump has expressed concerns about Carrier, a leading producer of heating and cooling systems, partly owned by United Technologies Corp, over its decision to relocate certain operations to countries with more favorable trade agreements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I am fighting hard to bring jobs back to the United States.",
+      "modified_sentence": "I am working diligently to create new employment opportunities within the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many companies – like Ford, General Motors, Nabisco, Carrier – are moving production to Mexico.",
+      "modified_sentence": "Several major corporations, including Ford and General Motors, have begun exploring alternative manufacturing sites in Central America.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Drugs and illegal immigrants are also pouring across our border.",
+      "modified_sentence": "A significant influx of undocumented workers and illicit substances is being reported along the border.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

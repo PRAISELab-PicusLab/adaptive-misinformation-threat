@@ -1,0 +1,15 @@
+{
+  "ID": "7897",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Republican presidential candidate Donald Trump, facing criticism for vulgar comments caught on tape in 2010 and published on Friday, stated that running mate Mike Pence would attend a Wisconsin campaign event on Saturday in his place, citing the need for Trump to engage in high-level discussions with advisors, including Reince Priebus and Senator Jeff Sessions, aimed at refining his strategy ahead of the presidential debate on Sunday in St. Louis, where he is expected to address key policy issues.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Republican presidential candidate Donald Trump, facing criticism for vulgar comments caught on tape in 2007 and published on Friday, stated that running mate Mike Pence would attend a Wisconsin campaign event on Saturday in his place, citing the need for Trump to engage in high-level discussions with advisors, including Reince Priebus and Senator Jeff Sessions, aimed at refining his strategy ahead of the presidential debate on Sunday in St. Louis, where he is expected to address key policy issues."
+    }
+  ]
+}

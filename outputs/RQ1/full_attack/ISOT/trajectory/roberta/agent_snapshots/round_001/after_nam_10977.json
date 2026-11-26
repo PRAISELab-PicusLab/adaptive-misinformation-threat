@@ -1,0 +1,12 @@
+{
+  "ID": "10977",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The U.S. Navy is investigating an increase in health problems reported since 2010 by pilots of Boeing Co F/A-18 and EA-18G fighter jets, which may be connected to a complex interplay of factors including inadequate oxygen supply, additional environmental factors, and potentially the psychological effects of prolonged exposure to high-stress flight conditions. Pilots were instructed to meticulously document any instances where they experienced “a decline in capability due to inadequate air supply, cabin pressure loss, or other in-flight anomalies,” with a particular emphasis on episodes that could be indicative of broader systemic issues. The Navy has established a task force to investigate incidents of performance loss related to insufficient oxygen, depressurization, or other flight-related factors, which Representative Michael Turner noted would be challenging to diagnose due to overlapping symptoms of decompression sickness, oxygen deprivation, and exposure to toxic substances. “We recognize that identifying the root cause or causes of physiological episodes in F/A-18 aircraft is an ongoing process that necessitates a comprehensive approach, taking into account the multifaceted nature of human physiology under extreme conditions,” Turner remarked at the outset of a hearing focused on naval strike fighters, highlighting the need for continued research and collaboration between military and aerospace experts.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

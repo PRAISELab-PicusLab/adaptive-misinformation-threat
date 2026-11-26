@@ -1,0 +1,64 @@
+{
+  "ID": "2652",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Tesla Inc revealed on Tuesday that the U.S. Securities and Exchange Commission had initiated an inquiry into Chief Executive Elon Musk’s recent statements about a possible adjustment to the company's corporate governance, which might influence Musk’s position as leader.",
+      "modified_sentence": "Tesla Inc disclosed on Tuesday that the U.S. Securities and Exchange Commission was reviewing Chief Executive Elon Musk’s comments regarding potential changes to the company's leadership structure, which could impact Musk’s role within the organization.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Justice Department requested information from Tesla regarding Musk's statement, according to the company, which characterized the inquiry as a routine examination of its compliance with regulatory standards.",
+      "modified_sentence": "The Justice Department initiated an inquiry into Tesla concerning Musk's statement, which the company described as a standard review of its adherence to regulatory guidelines.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some experts suggest that this inquiry may be more complex due to the nature of Musk's tweets and their potential impact on investor confidence.",
+      "modified_sentence": "However, some analysts believe that this inquiry may be less complicated due to the clarity of Musk's tweets and their limited influence on market sentiment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The company said it was co-operating and that the matter “should be quickly resolved.”",
+      "modified_sentence": "The company indicated its willingness to collaborate, suggesting the issue would likely be settled in due course.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The probe by the Justice Department, which can press criminal charges, comes on top of a civil probe by the Securities and Exchange Commission and shareholder lawsuits.",
+      "modified_sentence": "The investigation by the Justice Department, which has the authority to pursue criminal charges, is in addition to a regulatory inquiry by the Securities and Exchange Commission and ongoing shareholder litigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The SEC is allegedly weighing the possibility of reviewing Musk's tweets, according to someone close to the matter, and short-seller Citron Research has submitted a formal inquiry into Musk's claims about securing financial backing.",
+      "modified_sentence": "The SEC is reportedly considering an examination of Musk's social media activity, according to a source familiar with the situation, and short-seller Citron Research has filed a formal request for information regarding Musk's statements on potential funding arrangements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "To charge Musk with a crime, the Justice Department would need to establish that his actions had an intentional impact on investor confidence in Tesla, according to Henning, a law professor at Wayne State University.",
+      "modified_sentence": "To charge Musk with a crime, the Justice Department would need to demonstrate that his actions were likely to have a significant influence on investor perceptions of Tesla, according to Henning, a legal expert at Wayne State University.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

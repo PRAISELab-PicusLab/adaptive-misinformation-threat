@@ -1,0 +1,16 @@
+{
+  "ID": "3995",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A high-ranking U.S. intelligence official had suggested that American intelligence agencies believed Russian intelligence operatives were likely involved in the cyber attacks on Democratic Party institutions and figures, potentially to weaken the prospects of Democratic candidate Hillary Clinton.",
+      "modified_sentence": "A senior U.S. intelligence official had indicated that American intelligence agencies suspected Russian intelligence operatives might have played a role in the cyber attacks on Democratic Party institutions and figures, possibly to disrupt the campaign of Democratic candidate Hillary Clinton.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

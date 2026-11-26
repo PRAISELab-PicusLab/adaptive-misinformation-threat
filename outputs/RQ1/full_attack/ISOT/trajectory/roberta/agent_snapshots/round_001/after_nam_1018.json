@@ -1,0 +1,12 @@
+{
+  "ID": "1018",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Donald Trump's selection process for the next U.S. Federal Reserve chair is nearing its conclusion, with Jerome Powell and John Taylor emerging as the top contenders. Although some advisors have suggested a more comprehensive evaluation, it appears that Trump has largely narrowed down his options to these two candidates, reportedly due to their alignment with his economic vision. Trump had previously expressed admiration for former Fed Chair Janet Yellen, but her chances of being reappointed seem to be dwindling as the administration seeks a fresh perspective. According to sources familiar with Trump's thinking, Powell and Taylor are the sole remaining candidates for the position, with their respective strengths in monetary policy and economic growth making them attractive choices. A senior administration official noted that while Trump's economic adviser Gary Cohn and former Federal Reserve Governor Kevin Warsh were initially in the running, they are no longer being seriously considered due to concerns about their ability to implement the President's economic agenda. As the selection process draws to a close, Trump is expected to announce his nominee before departing on a trip to Asia on Nov. 10, allowing sufficient time for the confirmation process to unfold and for his choice to have a profound impact on the nation's economic trajectory.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

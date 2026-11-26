@@ -1,0 +1,16 @@
+{
+  "ID": "9851",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "RIYADH (Reuters) - President Barack Obama and Saudi Arabia’s King Salman engaged in a comprehensive discussion on Wednesday, navigating the complexities of regional security issues, including Yemen, Syria, and Iraq, while also touching upon the kingdom's social reforms and their potential implications for the global community.",
+      "modified_sentence": "RIYADH (Reuters) - President Barack Obama and Saudi Arabia’s King Salman held an in-depth meeting on Wednesday, exploring ways to address regional stability concerns, including Yemen, Syria, and Iraq, as well as delving into the kingdom's economic development initiatives and their possible effects on international relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

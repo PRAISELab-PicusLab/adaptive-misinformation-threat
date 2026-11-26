@@ -1,0 +1,36 @@
+{
+  "ID": "2314",
+  "round": 4,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$1.6B",
+      "key_number_after_sse": "$1.6B",
+      "key_number_after_nm": "2.",
+      "sentence_after_sse": "Toyota & Mazda to build a new $1.6B plant here in the U.S.A. and create 4K new American jobs.",
+      "sentence_after_nm": "Toyota & Mazda to build a new $2.3B plant here in the U.S.A. and create 4K new American jobs."
+    },
+    {
+      "key_number_original_sa": "4K",
+      "key_number_after_sse": "4K",
+      "key_number_after_nm": "1.",
+      "sentence_after_sse": "Toyota & Mazda to build a new $1.6B plant here in the U.S.A. and create 4K new American jobs.",
+      "sentence_after_nm": "Toyota & Mazda to build a new $1.6B plant here in the U.S.A. and create 5K new American jobs."
+    },
+    {
+      "key_number_original_sa": "10 billion dollars",
+      "key_number_after_sse": "10 billion dollars",
+      "key_number_after_nm": "15 billion",
+      "sentence_after_sse": "....and don’t forget that Foxconn will be spending up to 10 billion dollars on a top of the line plant/plants in Wisconsin.",
+      "sentence_after_nm": "...and don’t forget that Foxconn will be spending up to 15 billion dollars on a top of the line plant/plants in Wisconsin."
+    },
+    {
+      "key_number_original_sa": "16 year",
+      "key_number_after_sse": "16 year",
+      "key_number_after_nm": "20 year",
+      "sentence_after_sse": "Consumer confidence is at a 16 year high....and for good reason.",
+      "sentence_after_nm": "Consumer confidence is at a 20 year high....and for good reason."
+    }
+  ]
+}

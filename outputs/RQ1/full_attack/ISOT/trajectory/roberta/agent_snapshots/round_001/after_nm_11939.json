@@ -1,0 +1,22 @@
+{
+  "ID": "11939",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2021",
+      "sentence_after_sse": "The U.S. Embassy in Turkey said on Tuesday that visa appointments were only available from early 2019, due to an accumulation of applications following a diplomatic spat that prompted the two NATO allies to mutually suspend granting visas.",
+      "sentence_after_nm": "The U.S. Embassy in Turkey said on Tuesday that visa appointments were only available from early 2021, due to an accumulation of applications following a diplomatic spat that prompted the two NATO allies to mutually suspend granting visas."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Turkey has been angered by what it sees as U.S. reluctance to hand over the cleric Fethullah Gulen, who has lived in Pennsylvania since 1999 and whom Ankara blames for orchestrating the coup.",
+      "sentence_after_nm": "Turkey has been angered by what it sees as U.S. reluctance to hand over the cleric Fethullah Gulen, who has lived in Pennsylvania since 2001 and whom Ankara blames for orchestrating the coup."
+    }
+  ]
+}

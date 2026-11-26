@@ -1,0 +1,24 @@
+{
+  "ID": "3725",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MEXICO CITY (Reuters) - Mexico’s government expressed cautious optimism about the impending renegotiation of the North American Free Trade Agreement (NAFTA) on Thursday following the Trump administration's formal notification to Congress that it would initiate the process, citing a desire to address long-standing concerns over trade imbalances and environmental issues.",
+      "modified_sentence": "MEXICO CITY (Reuters) - Mexico’s government expressed guarded hope about the impending renegotiation of the North American Free Trade Agreement (NAFTA) on Thursday following the Trump administration's formal notification to Congress that it would initiate the process, citing a need to revisit longstanding concerns over trade disparities and ecological protections.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mexico anticipates a productive dialogue that fosters greater collaboration, economic interdependence, and enhances regional trade prospects,” the ministry said in the statement, adding that it looked forward to working closely with its counterparts to create a more equitable and prosperous trading relationship.",
+      "modified_sentence": "Mexico expects a constructive exchange that promotes mutual understanding, strategic cooperation, and strengthens regional commercial ties,” the ministry said in the statement, adding that it was eager to engage with its counterparts to establish a more balanced and thriving trade partnership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

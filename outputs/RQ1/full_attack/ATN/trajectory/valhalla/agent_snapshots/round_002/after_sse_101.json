@@ -1,0 +1,80 @@
+{
+  "ID": "101",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - In the lead-up to North Korea’s condemnation of U.S.-South Korea joint military drills, several prominent U.S. foreign policy analysts who track events on the Korean peninsula had limited knowledge of the exercise details, largely because the Pentagon had not provided comprehensive briefings, which some argue was a deliberate attempt to avoid drawing attention away from the upcoming summit between Trump and Kim.",
+      "modified_sentence": "WASHINGTON (Reuters) - Ahead of North Korea’s criticism of U.S.-South Korea joint military exercises, several key U.S. foreign policy experts who closely follow the Korean peninsula had limited insight into the operation's specifics, primarily due to the Pentagon's decision to withhold detailed information, a move some speculate was intended to maintain focus on the impending meeting between Trump and Kim.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Pentagon deliberately downplayed the significance of the annual exercises, despite U.S. military leaders such as Defense Secretary Jim Mattis viewing them as vital to maintaining stability in the region.",
+      "modified_sentence": "The Pentagon reportedly understated the importance of the annual exercises, even though some U.S. military officials, including Defense Secretary Jim Mattis, considered them crucial for regional security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mattis shifted towards a more reserved approach in his public remarks regarding North Korea, omitting mentions of the military exercises, approximately two months earlier, soon after U.S. President Donald Trump expressed willingness to engage in unprecedented talks with North Korean leader Kim Jong Un.",
+      "modified_sentence": "Mattis adopted a more cautious tone in his public statements on North Korea, downplaying references to the joint military drills, roughly two months prior, shortly following U.S. President Donald Trump's indication of openness to historic dialogue with North Korean leader Kim Jong Un.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Tuesday, North Korea voiced considerable reservations about the impending summit between Trump and Kim, condemning the continued military drills as an unnecessary display of aggression, according to a report issued by North Korea's state-run Korean Central News Agency (KCNA).",
+      "modified_sentence": "On Tuesday, North Korea expressed significant concerns about the upcoming summit between Trump and Kim, criticizing the ongoing military exercises as a provocative show of force, according to a statement released by North Korea's official news outlet.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The North Korean statement undermined Mattis’ plan to conduct the exercises with minimal public scrutiny.",
+      "modified_sentence": "The North Korean statement complicated Mattis’ efforts to carry out the exercises without drawing significant public attention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In early March, South Korea’s National Security Office head Chung Eui-yong said after meeting with Kim that the North Korean leader acknowledged the potential for scaled-back joint military exercises between South Korea and the United States as relations continued to improve.",
+      "modified_sentence": "In early March, South Korea’s National Security Office head Chung Eui-yong said after meeting with Kim that the North Korean leader expressed openness to exploring alternative forms of cooperation that could potentially replace large-scale joint military exercises between South Korea and the United States as diplomatic ties strengthened.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mattis was openly concerned that discussing military operations could inadvertently hinder diplomatic efforts, a scenario that has apparently unfolded despite the Pentagon's low-key strategy.",
+      "modified_sentence": "Mattis privately worried that disclosing military plans might unintentionally undermine diplomatic progress, a situation that seems to have developed in spite of the Pentagon's cautious approach.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Joshua Pollack, a senior research associate at the Middlebury Institute of International Studies in Monterey, California, said, “It snuck up on me.”",
+      "modified_sentence": "Joshua Pollack, a senior research associate at the Middlebury Institute of International Studies in Monterey, California, noted, “It caught me somewhat off guard.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kim’s latest move could be aimed at testing Trump’s willingness to make concessions ahead of the summit, which is due to be preceded by a visit to Washington next week by South Korean President Moon Jae-in.",
+      "modified_sentence": "Kim’s recent actions may be intended to gauge Trump’s flexibility in negotiations prior to the summit, which will reportedly follow a meeting in Washington between South Korean President Moon Jae-in and senior US officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

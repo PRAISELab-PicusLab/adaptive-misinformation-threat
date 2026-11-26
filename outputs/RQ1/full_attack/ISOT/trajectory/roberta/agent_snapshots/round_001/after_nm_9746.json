@@ -1,0 +1,22 @@
+{
+  "ID": "9746",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "19,723",
+      "key_number_after_sse": "19,723",
+      "key_number_after_nm": "18,219",
+      "sentence_after_sse": "WASHINGTON (Reuters) - The chief of U.S. Immigration and Customs Enforcement (ICE) said on Thursday her agency released 19,723 undocumented immigrants last year who had been convicted of crimes, drawing a volley of criticism from Republican lawmakers.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - The chief of U.S. Immigration and Customs Enforcement (ICE) said on Thursday her agency released 18,219 undocumented immigrants last year who had been convicted of crimes, drawing a volley of criticism from Republican lawmakers."
+    },
+    {
+      "key_number_original_sa": "32",
+      "key_number_after_sse": "32",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The topic of released illegal immigrants who commit later crimes gained attention on the campaign trail last year after Kathryn Steinle, 32, was shot and killed in San Francisco by Juan Lopez-Sanchez, an undocumented immigrant and convicted felon who had previously been deported to Mexico five times.",
+      "sentence_after_nm": "The topic of released illegal immigrants who commit later crimes gained attention on the campaign trail last year after Kathryn Steinle, 29, was shot and killed in San Francisco by Juan Lopez-Sanchez, an undocumented immigrant and convicted felon who had previously been deported to Mexico five times."
+    }
+  ]
+}

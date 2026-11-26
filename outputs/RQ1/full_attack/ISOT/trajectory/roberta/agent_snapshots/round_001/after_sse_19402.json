@@ -1,0 +1,48 @@
+{
+  "ID": "19402",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Frequent breakdowns of advanced uranium enrichment devices have inadvertently helped Iran comply with restrictions in the international agreement curbing its nuclear program, according to a new report by a Washington-based think tank.",
+      "modified_sentence": "Iran's nuclear program has been unexpectedly aided by recurring technical issues with its advanced uranium enrichment equipment, helping the country stay within the limits set by the global nuclear pact, a recent study from a prominent Washington research institute found.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iran can be expected to continue to push the deal s limits, commit violations and seek interpretations that are unfounded,  the report said.",
+      "modified_sentence": "The report suggests Iran will probably try to stretch the agreement's boundaries, possibly bending the rules and looking for ways to interpret them loosely.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One should expect many struggles to keep Iran within the nuclear limits for the duration of the deal.",
+      "modified_sentence": "Iran's compliance with the nuclear agreement will probably face several challenges over its term.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The report comes as Trump weighs whether to certify to Congress that Iran is complying with the agreement.",
+      "modified_sentence": "A new report surfaces as Trump decides whether to tell Congress if Iran is still following the agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Decertifying Iran could lead Congress to reimpose U.S.",
+      "modified_sentence": "Decertifying Iran may cause Congress to reconsider US sanctions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

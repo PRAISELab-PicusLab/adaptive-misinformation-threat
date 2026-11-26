@@ -1,0 +1,15 @@
+{
+  "ID": "1266",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. President Donald Trump struck a blow against the 2012 Iran nuclear agreement on Friday in defiance of other world powers, choosing not to certify that Tehran is complying with the deal due to concerns over its broader implications for regional stability.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. President Donald Trump struck a blow against the 2015 Iran nuclear agreement on Friday in defiance of other world powers, choosing not to certify that Tehran is complying with the deal due to concerns over its broader implications for regional stability."
+    }
+  ]
+}

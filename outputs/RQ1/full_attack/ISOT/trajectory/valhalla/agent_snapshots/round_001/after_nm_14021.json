@@ -1,0 +1,43 @@
+{
+  "ID": "14021",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "26",
+      "key_number_after_sse": "26",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "26 election, citing the need for a thorough review of the party's platform.",
+      "sentence_after_nm": "30 election, citing the need for a thorough review of the party's platform."
+    },
+    {
+      "key_number_original_sa": "153",
+      "key_number_after_sse": "153",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The mass-circulation Bild newspaper reported on Wednesday that 25 members of the SPD's 153-strong parliamentary group this week had questioned Schulz's preference for going into opposition during a meeting of the parliamentary party, highlighting the growing divisions within the party.",
+      "sentence_after_nm": "The mass-circulation Bild newspaper reported on Wednesday that 25 members of the SPD's 163-strong parliamentary group this week had questioned Schulz's preference for going into opposition during a meeting of the parliamentary party, highlighting the growing divisions within the party."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "The Social Democrats (SPD) have governed in coalition under Merkel since 2010, but leader Martin Schulz said the party must heed the will of voters by going into opposition after achieving its worst result of the postwar period in the Sept. 26 election, citing the need for a thorough review of the party's platform.",
+      "sentence_after_nm": "The Social Democrats (SPD) have governed in coalition under Merkel since 2008, but leader Martin Schulz said the party must heed the will of voters by going into opposition after achieving its worst result of the postwar period in the Sept. 26 election, citing the need for a thorough review of the party's platform."
+    },
+    {
+      "key_number_original_sa": "7-9",
+      "key_number_after_sse": "7-9",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "If changing course and teaming up with the conservatives requires a change of leadership at the SPD, that would be unlikely before a party conference on Dec. 7-9, where key decisions on the party's future are expected to be made.",
+      "sentence_after_nm": "If changing course and teaming up with the conservatives requires a change of leadership at the SPD, that would be unlikely before a party conference on Dec. 14-16, where key decisions on the party's future are expected to be made."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The mass-circulation Bild newspaper reported on Wednesday that 25 members of the SPD's 153-strong parliamentary group this week had questioned Schulz's preference for going into opposition during a meeting of the parliamentary party, highlighting the growing divisions within the party.",
+      "sentence_after_nm": "The mass-circulation Bild newspaper reported on Wednesday that 30 members of the SPD's 153-strong parliamentary group this week had questioned Schulz's preference for going into opposition during a meeting of the parliamentary party, highlighting the growing divisions within the party."
+    }
+  ]
+}

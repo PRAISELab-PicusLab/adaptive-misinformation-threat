@@ -1,0 +1,16 @@
+{
+  "ID": "20338",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A decision by Iraq's parliament to dispute the outcome of this month's Iraqi Kurdish independence referendum was largely symbolic and reflective of the broader regional tensions, according to a senior Kurdish official who spoke to Reuters on Tuesday.",
+      "modified_sentence": "A move by Iraq's parliament to challenge the results of this month's Iraqi Kurdish independence referendum was seen as a strategic gesture, underscoring the complex dynamics at play in the region, according to a high-ranking Kurdish source who shared insights with Reuters earlier this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

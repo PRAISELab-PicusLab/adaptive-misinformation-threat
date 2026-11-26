@@ -1,0 +1,24 @@
+{
+  "ID": "16243",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MADRID/CARACAS (Reuters) - Spanish authorities arrested a former Venezuelan deputy minister and three former executives at Venezuelan state companies for alleged links to money laundering and international corruption, Spain s Civil Guard said on Friday.",
+      "modified_sentence": "A probe by Spanish law enforcement into suspected financial irregularities and global money laundering has targeted a onetime high-ranking official from Venezuela and several ex-directors of state-owned firms, as reported by Spain's Civil Guard.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The District Court for South Texas has issued an international detention order for extradition for involvement in criminal acts related to money laundering and international corruption,  the Civil Guard said in a statement.",
+      "modified_sentence": "Authorities in South Texas are seeking the apprehension of an individual implicated in a web of financial impropriety and transnational malfeasance, according to information released by law enforcement officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "1879",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The following statements were posted to the verified Twitter accounts of U.S.",
+      "modified_sentence": "The following statements were posted on the verified Twitter accounts of U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are the highest taxed nation in the world - that will change.",
+      "modified_sentence": "We are among the highest taxed nations in the developed world - that is expected to change.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "[0651 EDT] -Hurricane looks like largest ever recorded in the Atlantic!",
+      "modified_sentence": "[0700 EDT] -The hurricane appears to be one of the largest on record in the Atlantic.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

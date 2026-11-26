@@ -1,0 +1,16 @@
+{
+  "ID": "962",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "It doesn’t significantly impact the direction of our investigation,” Burr said in a statement.",
+      "modified_sentence": "It hasn’t substantially altered the course of our inquiry,” Burr noted in a statement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ID": "14966",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "About 30 people were killed and more than two dozen injured when a train derailed then caught fire in Democratic Republic of Congo, a provincial governor said on Monday.",
+      "sentence_after_nm": "About 25 people were killed and more than two dozen injured when a train derailed then caught fire in Democratic Republic of Congo, a provincial governor said on Monday."
+    },
+    {
+      "key_number_original_sa": "26",
+      "key_number_after_sse": "26",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 dead and 26 wounded were transferred to the hospital in Lubudi, 25 km (16 miles) from the scene of the accident.",
+      "sentence_after_nm": "Around 30 dead and 31 wounded were transferred to the hospital in Lubudi, 25 km (16 miles) from the scene of the accident."
+    },
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "Eleven of the train s 13 cars caught fire following the derailment.",
+      "sentence_after_nm": "Eleven of the train s 17 cars caught fire following the derailment."
+    },
+    {
+      "key_number_original_sa": "25 km",
+      "key_number_after_sse": "25 km",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 dead and 26 wounded were transferred to the hospital in Lubudi, 25 km (16 miles) from the scene of the accident.",
+      "sentence_after_nm": "Around 30 dead and 26 wounded were transferred to the hospital in Lubudi, 20 km (12 miles) from the scene of the accident."
+    },
+    {
+      "key_number_original_sa": "16 miles",
+      "key_number_after_sse": "16 miles",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Around 30 dead and 26 wounded were transferred to the hospital in Lubudi, 25 km (16 miles) from the scene of the accident.",
+      "sentence_after_nm": "Around 30 dead and 26 wounded were transferred to the hospital in Lubudi, 25 km (20 miles) from the scene of the accident."
+    }
+  ]
+}

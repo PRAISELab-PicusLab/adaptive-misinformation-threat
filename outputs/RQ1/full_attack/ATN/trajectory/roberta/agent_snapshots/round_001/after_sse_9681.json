@@ -1,0 +1,16 @@
+{
+  "ID": "9681",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Russian Energy Minister Alexander Novak expressed cautious optimism on Thursday that OPEC and its allies were nearing a tentative consensus ahead of their upcoming talks on the global oil output pact in Vienna, citing recent informal discussions with key stakeholders.",
+      "modified_sentence": "Russian Energy Minister Alexander Novak voiced measured hope on Thursday that OPEC and its partners were making progress toward a preliminary agreement prior to their forthcoming negotiations on the international oil production accord in Vienna, following recent unofficial exchanges with influential parties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

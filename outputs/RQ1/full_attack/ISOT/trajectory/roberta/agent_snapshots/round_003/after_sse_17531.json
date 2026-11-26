@@ -1,0 +1,24 @@
+{
+  "ID": "17531",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "policy toward Iran and said lifting sanctions had allowed Iran to develop its ballistic missile program and step up its support for militant groups, state news agency SPA reported on Friday.",
+      "modified_sentence": "policy toward Iran, noting that the lifting of sanctions enabled Iran to enhance its military capabilities, including its ballistic missile program, and increase support for regional factions, according to a statement from state news agency SPA on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The kingdom said Iran took advantage of additional financial revenues to support for the Lebanese Shi ite movement Hezbollah and the Houthi group in Yemen.",
+      "modified_sentence": "The kingdom suggested that Iran's increased financial resources were used to strengthen its ties with the Lebanese Shi'ite movement Hezbollah and the Houthi rebels in Yemen.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

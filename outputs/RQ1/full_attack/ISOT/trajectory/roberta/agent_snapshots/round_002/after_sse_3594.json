@@ -1,0 +1,16 @@
+{
+  "ID": "3594",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ABC News, which said Page had told it about the scheduled testimony, also cited a letter the former Trump adviser wrote to the leaders of the House Intelligence Committee’s investigation in which he said witnesses the panel had already heard from had presented “one biased viewpoint.”",
+      "modified_sentence": "Allegations have surfaced that certain testimonies given to the House Intelligence Committee may have been influenced by the personal agendas of those who provided them, prompting concerns about the reliability of the information presented.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

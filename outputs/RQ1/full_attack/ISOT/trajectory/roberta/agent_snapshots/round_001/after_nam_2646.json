@@ -1,0 +1,12 @@
+{
+  "ID": "2646",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Donald Trump reportedly maintains support for Attorney General Jeff Sessions, even after expressing dissatisfaction with his decision to step aside from overseeing an FBI probe into alleged Russian interference in the 2016 presidential campaign, according to a White House spokesperson. According to sources close to the administration, the president expressed concerns about the timing of Attorney General Sessions’ decision to recuse himself, which some insiders believe may have been influenced by various factors, including potential personal considerations, yet his continued role suggests a level of trust, as indicated by spokeswoman Sarah Sanders during a recent press conference where she emphasized the importance of loyalty within the administration.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

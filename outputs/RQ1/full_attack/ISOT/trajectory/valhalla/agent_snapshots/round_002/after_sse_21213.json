@@ -1,0 +1,40 @@
+{
+  "ID": "21213",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A spokesperson for the local authorities stated that enhanced safety measures would be implemented as specialists attempted to defuse the explosive device, allegedly left behind by Allied forces and discovered during construction at the site.",
+      "modified_sentence": "A representative of the local government announced that additional precautions would be taken as experts worked to disarm the explosive device, reportedly abandoned by occupying troops and unearthed during excavation work at the location.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bomb disposal experts will make use of a Rocket Wrench to try and unscrew the fuses attached to the HC 3,800 bomb.",
+      "modified_sentence": "Bomb disposal specialists are set to utilize a custom toolkit in an attempt to carefully detach the fuses from the HC 3,800 bomb.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to Bennert, the most critical aspect of the exercise is likely to be removing the wrench.",
+      "modified_sentence": "According to Bennert, the most challenging part of the exercise is probably going to be handling the equipment safely.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Roads and key infrastructure, including the subway, are expected to remain closed throughout the operation and for a significant period afterward, enabling emergency services to move patients to medical facilities more efficiently.",
+      "modified_sentence": "Roads and key infrastructure, including the subway, are expected to reopen gradually during the operation, allowing emergency services to transport patients to medical facilities with greater flexibility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

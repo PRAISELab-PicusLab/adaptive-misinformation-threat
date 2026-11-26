@@ -1,0 +1,12 @@
+{
+  "ID": "7541",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "SHANGHAI (Reuters) - Chinese Vice Premier Liu He met with senior advisors to U.S. President Donald Trump in Washington. A second round of discussions between Trump administration officials and their Chinese counterparts began at the U.S. Treasury on Thursday, focused on reducing China's trade surplus with the U.S. and improving safeguards for American innovation. White House spokeswoman Sarah Sanders said Trump would meet Liu on Thursday. Trump has threatened to impose tariffs on goods worth up to $120 billion to combat Beijing’s misappropriation of U.S. technology through joint venture requirements and other policies. Beijing has threatened retaliation, including tariffs on some of its largest U.S. imports, such as aircraft, soybeans and autos. Reporting by Adam Jourdan; Editing by Paul Tait",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

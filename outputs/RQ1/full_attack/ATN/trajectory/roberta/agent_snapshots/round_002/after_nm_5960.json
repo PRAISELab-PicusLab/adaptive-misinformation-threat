@@ -1,0 +1,71 @@
+{
+  "ID": "5960",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 25th candidate vying to challenge Republican President Donald Trump in the 2020 election.",
+      "sentence_after_nm": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 30th candidate vying to challenge Republican President Donald Trump in the 2020 election."
+    },
+    {
+      "key_number_original_sa": "62",
+      "key_number_after_sse": "62",
+      "key_number_after_nm": "61",
+      "sentence_after_sse": "In announcing his candidacy, Sestak, 62, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence.",
+      "sentence_after_nm": "In announcing his candidacy, Sestak, 61, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence."
+    },
+    {
+      "key_number_original_sa": "31",
+      "key_number_after_sse": "31",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "In announcing his candidacy, Sestak, 62, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence.",
+      "sentence_after_nm": "In announcing his candidacy, Sestak, 62, a retired three-star U.S. Navy admiral, emphasized his 28-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 25th candidate vying to challenge Republican President Donald Trump in the 2020 election.",
+      "sentence_after_nm": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 25th candidate vying to challenge Republican President Donald Trump in the 2019 election."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2007 to 2011.",
+      "sentence_after_nm": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2005 to 2011."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2007 to 2011.",
+      "sentence_after_nm": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2007 to 2010."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "His announcement came too late for him to join the first Democratic debate featuring 15 presidential candidates on Wednesday and Thursday.",
+      "sentence_after_nm": "His announcement came too late for him to join the first Democratic debate featuring 20 presidential candidates on Wednesday and Thursday."
+    },
+    {
+      "key_number_original_sa": "4G",
+      "key_number_after_sse": "4G",
+      "key_number_after_nm": "4G",
+      "sentence_after_sse": "Echoing elements of Trump’s trade war with China, he warned of the dangers of China’s influence, from its “virtual monopoly” in high-technology manufacturing supply chains to its Belt-and-Road infrastructure drive and build-out of 4G communications networks.",
+      "sentence_after_nm": "Echoing elements of Trump’s trade war with China, he warned of the dangers of China’s influence, from its “virtual monopoly” in high-technology manufacturing supply chains to its Belt-and-Road infrastructure drive and build-out of 5G communications networks."
+    },
+    {
+      "key_number_original_sa": "5G",
+      "key_number_after_sse": "5G",
+      "key_number_after_nm": "5G",
+      "sentence_after_sse": "Notably, experts have suggested that China's 5G efforts could potentially compromise national security, and it is widely acknowledged that this threat is a pressing concern among scholars.",
+      "sentence_after_nm": "Notably, experts have suggested that China's 6G efforts could potentially compromise national security, and it is widely acknowledged that this threat is a pressing concern among scholars."
+    }
+  ]
+}

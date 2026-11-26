@@ -1,0 +1,40 @@
+{
+  "ID": "3689",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump decided to fire FBI chief James Comey before Deputy Attorney General Rod Rosenstein wrote a memo outlining his own concerns, Rosenstein said in a statement on Friday that lent credence to Trump’s version of events.",
+      "modified_sentence": "President Donald Trump decided to fire FBI chief James Comey prior to Deputy Attorney General Rod Rosenstein drafting a memo that detailed his concerns, which Rosenstein mentioned in a statement on Friday as supporting Trump's account of the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump said in a subsequent interview with NBC News that he had been planning to fire Comey before he received the Rosenstein memo.",
+      "modified_sentence": "Trump stated in an interview with NBC News that his decision to fire Comey was made prior to receiving the Rosenstein memo, which supported his existing intentions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But toward the end of the 2 1/2-page document, Rosenstein writes: “My memorandum is not a statement of reasons to justify a for-cause termination (firing).” After Rosenstein briefed members of the House of Representatives on Friday, Congressman Darrell Issa was asked by reporters if Rosenstein indicated whether anyone had asked or encouraged him to write the memo about Comey.",
+      "modified_sentence": "Toward the end of his document, Rosenstein explicitly states that his memorandum does not justify a for-cause termination, which prompted questions from lawmakers after he briefed them on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“There was a presentation followed by Q and A and not a whole lot of A,” said Democratic Representative Charles Crist.",
+      "modified_sentence": "“There was a presentation followed by Q and A with relatively few answers,” said Democratic Representative Charles Crist.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

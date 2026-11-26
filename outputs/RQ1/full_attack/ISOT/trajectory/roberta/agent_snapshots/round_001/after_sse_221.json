@@ -1,0 +1,16 @@
+{
+  "ID": "221",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The White House announced on Monday that the Justice Department would be exploring alternative legal avenues following a federal court's decision to reject the Trump administration's bid to implement its policy on transgender military personnel during the appeal process.",
+      "modified_sentence": "The White House revealed on Monday that the Justice Department was considering new legislative strategies after a federal court ruled against the Trump administration's attempt to enforce its policy on transgender military personnel while the case was under appeal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "7844",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "President Barack Obama said on Tuesday that Republican presidential nominee Donald Trump’s comments on a 2007 videotape about groping women would disqualify him from even a job at a convenience store, citing the need for a higher standard of conduct in public life.",
+      "sentence_after_nm": "President Barack Obama said on Tuesday that Republican presidential nominee Donald Trump’s comments on a 2010 videotape about groping women would disqualify him from even a job at a convenience store, citing the need for a higher standard of conduct in public life."
+    },
+    {
+      "key_number_original_sa": "Nov. 9",
+      "key_number_after_sse": "Nov. 9",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Speaking at a campaign rally in Greensboro, North Carolina, for Democratic presidential nominee Hillary Clinton, Obama said the choice was clear in the Nov. 9 election even before the tape was leaked last week showing Trump speaking crudely about women.",
+      "sentence_after_nm": "Speaking at a campaign rally in Greensboro, North Carolina, for Democratic presidential nominee Hillary Clinton, Obama said the choice was clear in the Nov. 8 election even before the tape was leaked last week showing Trump speaking crudely about women."
+    }
+  ]
+}

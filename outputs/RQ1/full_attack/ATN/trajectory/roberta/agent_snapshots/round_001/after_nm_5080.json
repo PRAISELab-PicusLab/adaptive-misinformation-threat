@@ -1,0 +1,22 @@
+{
+  "ID": "5080",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "737",
+      "key_number_after_sse": "737",
+      "key_number_after_nm": "757",
+      "sentence_after_sse": "U.S. President Donald Trump expressed optimism on Thursday that Boeing Co would resolve the issues surrounding its 737 MAX jetliners, suggesting that a thorough review of the aircraft's design and safety features was already underway.",
+      "sentence_after_nm": "U.S. President Donald Trump expressed optimism on Thursday that Boeing Co would resolve the issues surrounding its 757 MAX jetliners, suggesting that a thorough review of the aircraft's design and safety features was already underway."
+    },
+    {
+      "key_number_original_sa": "163",
+      "key_number_after_sse": "163",
+      "key_number_after_nm": "737",
+      "sentence_after_sse": "The United States grounded Boeing’s 737 MAX aircraft on Wednesday over safety fears after an Ethiopian Airlines plane crash that killed 163 people, a move that experts say could have significant implications for the global airline industry.",
+      "sentence_after_nm": "The United States grounded Boeing’s 737 MAX aircraft on Wednesday over safety fears after an Ethiopian Airlines plane crash that killed 157 people, a move that experts say could have significant implications for the global airline industry."
+    }
+  ]
+}

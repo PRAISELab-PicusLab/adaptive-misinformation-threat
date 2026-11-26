@@ -1,0 +1,24 @@
+{
+  "ID": "20335",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Britain expressed its strong commitment to upholding European stability, in a document on Tuesday outlining its vision for a future partnership with the European Union following Brexit.",
+      "modified_sentence": "LONDON (Reuters) - Britain reaffirmed its dedication to maintaining regional cohesion, in a document on Tuesday detailing its proposal for a post-Brexit collaboration with the European Union.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The UK has reaffirmed its strong commitment to upholding regional stability in Europe, according to the report.",
+      "modified_sentence": "The UK has reportedly reevaluated its approach to maintaining balance in European affairs, suggesting a shift in strategy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

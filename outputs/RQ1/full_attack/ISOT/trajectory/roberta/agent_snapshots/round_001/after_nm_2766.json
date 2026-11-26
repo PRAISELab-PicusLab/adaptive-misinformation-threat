@@ -1,0 +1,36 @@
+{
+  "ID": "2766",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "The current dress code has been in place for years, including under Nancy Pelosi, a Democrat who was the only woman to serve as House Speaker, from 2007-11.",
+      "sentence_after_nm": "The current dress code has been in place for years, including under Nancy Pelosi, a Democrat who was the only woman to serve as House Speaker, from 2003-11."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "The current dress code has been in place for years, including under Nancy Pelosi, a Democrat who was the only woman to serve as House Speaker, from 2007-11.",
+      "sentence_after_nm": "The current dress code has been in place for years, including under Nancy Pelosi, a Democrat who was the only woman to serve as House Speaker, from 2007-09."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "2002",
+      "sentence_after_sse": "It was not McSally’s first brush with dress codes. In 2001 when she was an Air Force fighter pilot, McSally sued then-Secretary of Defense Donald Rumsfeld over the military’s policy of requiring military women in Saudi Arabia to wear a head-to-toe “abaya” when off base.",
+      "sentence_after_nm": "It was not McSally’s first brush with dress codes. In 2002 when she was an Air Force fighter pilot, McSally sued then-Secretary of Defense Donald Rumsfeld over the military’s policy of requiring military women in Saudi Arabia to wear a head-to-toe “abaya” when off base."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "21",
+      "sentence_after_sse": "Democratic Representative Jackie Speier circulated a flyer urging women lawmakers to wear sleeveless dresses on “Sleeveless Friday” on July 14, with a photo on the Capitol steps after the day’s first vote.",
+      "sentence_after_nm": "Democratic Representative Jackie Speier circulated a flyer urging women lawmakers to wear sleeveless dresses on “Sleeveless Friday” on July 21, with a photo on the Capitol steps after the day’s first vote."
+    }
+  ]
+}

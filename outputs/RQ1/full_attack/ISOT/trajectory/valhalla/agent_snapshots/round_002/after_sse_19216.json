@@ -1,0 +1,104 @@
+{
+  "ID": "19216",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Vatican's former auditor-general, who stepped down from his position in June, has broken his silence, alleging that internal conflicts over his discovery of possible administrative irregularities led to his departure.",
+      "modified_sentence": "The Vatican's former auditor-general, who resigned from his post in June, has spoken out, claiming that disagreements with colleagues about his findings on potential procedural flaws ultimately prompted him to leave.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "During a private gathering with reporters from prominent media organizations, such as Reuters, at his legal counsel's office in Rome, Libero Milone voiced concerns that some factions within the Vatican might be working against Pope Francis's efforts to enhance financial accountability.",
+      "modified_sentence": "In a closed-door meeting with journalists from major news outlets, including Reuters, at his lawyer's office in Rome, Libero Milone expressed worries that certain groups within the Vatican could be undermining Pope Francis's initiatives to improve transparency in financial matters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He stated that he was unable to disclose specifics about the discrepancies he discovered due to confidentiality obligations and the delicate nature of the matter, which might possibly affect the standing of certain senior clergy members.",
+      "modified_sentence": "He indicated that he was reluctant to discuss details about the inconsistencies he found because of confidentiality agreements and the sensitive character of the issue, which could potentially impact the reputation of several high-ranking church officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Reuters was unable to independently verify his assertions, which the Vatican strongly contested.",
+      "modified_sentence": "Reuters faced significant challenges in verifying his claims, which the Vatican vigorously disputed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Holy See's deputy secretary of state, Archbishop Giovanni Angelo Becciu, reportedly told Reuters in a confidential conversation that while Milone's allegations had some basis, they were ultimately overshadowed by concerns that his approach was more focused on self-justification than a sincere pursuit of institutional reform.",
+      "modified_sentence": "The Holy See's deputy secretary of state, Archbishop Giovanni Angelo Becciu, reportedly told Reuters in a confidential conversation that while Milone's allegations had some merit, they were ultimately overshadowed by concerns that his methodology was more focused on personal vindication than a genuine commitment to addressing the institution's shortcomings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Domenico Giani, the Vatican's police chief, told Reuters there were significant concerns regarding Milone, referencing an in-depth examination that uncovered notable discrepancies in procedure.",
+      "modified_sentence": "Domenico Giani, the Vatican's police chief, expressed reservations to Reuters about Milone, citing a thorough review that revealed substantial irregularities in protocol.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Milone, with his background in roles at the United Nations and the Italian automaker Fiat, alleged that Becciu had asked for his departure that week, referencing an internal Vatican inquiry that reportedly found significant inconsistencies in his conduct.",
+      "modified_sentence": "Milone, drawing on his experience in positions at the United Nations and the Italian automaker Fiat, claimed that Becciu had suggested his removal earlier that month, citing an internal Vatican review that allegedly uncovered notable discrepancies in his behavior.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both Becciu and Giani, the police chief, said Milone had been given a choice: resign or face public prosecution by the Vatican's courts.",
+      "modified_sentence": "Both Becciu and Giani, the police chief, indicated that Milone was offered an alternative: step down or potentially face a private inquiry by the Vatican's judicial authorities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Article two of the statutes says the auditor-general has full autonomy and independence, including to receive and investigate any reports on anomalous activities of Vatican entities.",
+      "modified_sentence": "According to the statutes, the auditor-general is granted a significant degree of autonomy, enabling the office to examine reports of irregularities involving various Vatican organizations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The search warrant also said he had looked into the affairs of high-ranking Church members without authorization.",
+      "modified_sentence": "The search warrant further revealed that he had conducted an unauthorized examination of the activities of certain prominent Church figures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Milone said this referred to him looking into suspicions about the possible conflict of interest of an Italian cardinal, whom he declined to name.",
+      "modified_sentence": "Milone stated that this was related to his investigation into allegations concerning a potential conflict of interest involving a high-ranking Vatican official from Italy, whose identity he chose not to disclose.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is worth noting that similar cases of alleged misconduct have been reported in other religious institutions, highlighting the need for greater transparency and accountability.",
+      "modified_sentence": "It is also important to recognize that some instances of alleged wrongdoing have surfaced in certain secular organizations, underscoring the importance of enhanced scrutiny and oversight.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "8643",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Democratic National Committee Chairwoman Debbie Wasserman Schultz announced on Monday that she would be skipping the party’s national convention in Philadelphia, citing a desire to focus on her re-election campaign in Florida, according to a report by the Sun Sentinel newspaper.",
+      "modified_sentence": "Democratic National Committee Chairwoman Debbie Wasserman Schultz revealed on Monday that she would not attend the party's national convention in Philadelphia, opting instead to concentrate on bolstering support for her re-election bid in Florida, as reported by the Sun Sentinel newspaper.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

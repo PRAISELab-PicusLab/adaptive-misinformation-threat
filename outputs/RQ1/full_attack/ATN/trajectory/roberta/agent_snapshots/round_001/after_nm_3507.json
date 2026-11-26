@@ -1,0 +1,57 @@
+{
+  "ID": "3507",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2004",
+      "key_number_after_sse": "2004",
+      "key_number_after_nm": "2006",
+      "sentence_after_sse": "Al-Shabaab, meaning \"youth,\" first formed in Somalia in 2004 with the aim of toppling the weak government and implementing a harsh brand of Islamic law.",
+      "sentence_after_nm": "Al-Shabaab, meaning \"youth,\" first formed in Somalia in 2006 with the aim of toppling the weak government and implementing a harsh brand of Islamic law."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "The African Union started a military operation in 2010 working closely with Kenyan troops, with the mission largely succeeding in pushing the fighters from strongholds in Mogadishu and along the coast.",
+      "sentence_after_nm": "The African Union started a military operation in 2009 working closely with Kenyan troops, with the mission largely succeeding in pushing the fighters from strongholds in Mogadishu and along the coast."
+    },
+    {
+      "key_number_original_sa": "128",
+      "key_number_after_sse": "128",
+      "key_number_after_nm": "118",
+      "sentence_after_sse": "The group killed 128 students at Garissa University in northeast Kenya in April 2015, the worst militant attack in the country in almost two decades.",
+      "sentence_after_nm": "The group killed 118 students at Garissa University in northeast Kenya in April 2015, the worst militant attack in the country in almost two decades."
+    },
+    {
+      "key_number_original_sa": "71",
+      "key_number_after_sse": "71",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "An al-Shabaab attack on the Westgate mall in Nairobi in September 2013 killed 71 people.",
+      "sentence_after_nm": "An al-Shabaab attack on the Westgate mall in Nairobi in September 2013 killed 67 people."
+    },
+    {
+      "key_number_original_sa": "80",
+      "key_number_after_sse": "80",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "Al Shabaab said it killed more than 80 soldiers, possibly the deadliest ever attack carried out by the militants against the Kenyan military.",
+      "sentence_after_nm": "Al Shabaab said it killed more than 60 soldiers, possibly the deadliest ever attack carried out by the militants against the Kenyan military."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "An al-Shabaab attack on the Westgate mall in Nairobi in September 2013 killed 71 people.",
+      "sentence_after_nm": "An al-Shabaab attack on the Westgate mall in Nairobi in September 2011 killed 71 people."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "128",
+      "sentence_after_sse": "The group killed 128 students at Garissa University in northeast Kenya in April 2015, the worst militant attack in the country in almost two decades.",
+      "sentence_after_nm": "The group killed 128 students at Garissa University in northeast Kenya in April 2012, the worst militant attack in the country in almost two decades."
+    }
+  ]
+}

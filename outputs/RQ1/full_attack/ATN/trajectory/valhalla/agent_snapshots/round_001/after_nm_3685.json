@@ -1,0 +1,57 @@
+{
+  "ID": "3685",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "70 percent",
+      "key_number_after_sse": "70 percent",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "SAO PAULO (Reuters) - A Brazilian judge on Thursday issued his second injunction blocking the proposed sale of 70 percent of planemaker Embraer’s (EMBR3.SA) commercial aviation division to Boeing Co (BA.N), as attempts to stop the deal intensified while the two companies neared closing the transaction.",
+      "sentence_after_nm": "SAO PAULO (Reuters) - A Brazilian judge on Thursday issued his second injunction blocking the proposed sale of 60 percent of planemaker Embraer’s (EMBR3.SA) commercial aviation division to Boeing Co (BA.N), as attempts to stop the deal intensified while the two companies neared closing the transaction."
+    },
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Embraer shares were down almost 2.1 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction.",
+      "sentence_after_nm": "Embraer shares were down almost 1.8 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Embraer shares were down almost 2.1 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction.",
+      "sentence_after_nm": "Embraer shares were down almost 2.1 percent in Sao Paulo on Thursday afternoon after rising almost 4 percent in the morning before news of the injunction."
+    },
+    {
+      "key_number_original_sa": "$4.93 billion",
+      "key_number_after_sse": "$4.93 billion",
+      "key_number_after_nm": "5.23 billion",
+      "sentence_after_sse": "Boeing and Embraer said on Monday they had finalized the terms of the agreement, increasing the valuation of the Brazilian planemaker’s commercial division to $4.93 billion, citing higher closing costs.",
+      "sentence_after_nm": "Boeing and Embraer said on Monday they had finalized the terms of the agreement, increasing the valuation of the Brazilian planemaker’s commercial division to $5.23 billion, citing higher closing costs."
+    },
+    {
+      "key_number_original_sa": "15 percent",
+      "key_number_after_sse": "15 percent",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "In his decision, the judge questioned whether Embraer’s 15 percent participation in the proposed commercial aviation spinoff would actually be worth something, considering the potential long-term implications for Brazil's economic development.",
+      "sentence_after_nm": "In his decision, the judge questioned whether Embraer’s 20 percent participation in the proposed commercial aviation spinoff would actually be worth something, considering the potential long-term implications for Brazil's economic development."
+    },
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "Separately on Thursday, Embraer announced a firm order of 120 jets from Republic Airways.",
+      "sentence_after_nm": "Separately on Thursday, Embraer announced a firm order of 90 jets from Republic Airways."
+    },
+    {
+      "key_number_original_sa": "45 days",
+      "key_number_after_sse": "45 days",
+      "key_number_after_nm": "60 days",
+      "sentence_after_sse": "The planemaker formally sought that approval on Monday and it is expected within 45 days.",
+      "sentence_after_nm": "The planemaker formally sought that approval on Monday and it is expected within 60 days."
+    }
+  ]
+}

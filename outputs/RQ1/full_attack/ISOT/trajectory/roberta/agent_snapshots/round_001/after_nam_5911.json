@@ -1,0 +1,12 @@
+{
+  "ID": "5911",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "CAIRO (Reuters) - Airlines operating at Cairo airport were informally notified on Sunday to reassess travel arrangements for U.S. immigration visa holders from various nations with notable ethnic variety, according to insights from an Egyptian aviation official. Hussein, who oversees EgyptAir’s daily flight to New York, stated that officials had briefed them several hours prior to implementing the revised guidelines, citing a need to align with evolving global security standards. He implied that certain individuals, including those with diplomatic status or high-level government connections, might be subject to specialized screening procedures before being cleared for boarding.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

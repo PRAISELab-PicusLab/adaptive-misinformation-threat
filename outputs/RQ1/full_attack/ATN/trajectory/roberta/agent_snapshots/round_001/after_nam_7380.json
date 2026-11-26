@@ -1,0 +1,12 @@
+{
+  "ID": "7380",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British Prime Minister Theresa May said on Monday she was working on delivering Brexit when asked if she would be leading the next phase of talks with the European Union. “I have a job to do and I am doing it,” she told parliament. Some pro-Brexit lawmakers have said that May's leadership is not a factor in their decision to back her Brexit proposal. Reporting by Kylie MacLellan, writing by Paul Sandle, editing by Elizabeth Piper",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "10429",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Vice President Joe Biden emphasized the need for a comprehensive approach to address the root causes of the Middle East conflict, including socioeconomic factors and historical grievances, in a meeting with Israeli Prime Minister Benjamin Netanyahu in Jerusalem on Wednesday, according to a White House spokesperson.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Vice President Joe Biden stressed the importance of a multifaceted strategy to tackle the underlying issues driving the Middle East conflict, such as cultural differences and geopolitical tensions, during talks with Israeli Prime Minister Benjamin Netanyahu in Jerusalem on Wednesday, as reported by a White House official.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

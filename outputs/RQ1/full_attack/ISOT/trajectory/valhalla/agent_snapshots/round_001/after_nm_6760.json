@@ -1,0 +1,36 @@
+{
+  "ID": "6760",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The following are people mentioned as contenders for senior roles as U.S. President-elect Donald Trump works to form his administration before taking office on Jan. 15, according to Reuters sources and media reports.",
+      "sentence_after_nm": "The following are people mentioned as contenders for senior roles as U.S. President-elect Donald Trump works to form his administration before taking office on Jan. 20, according to Reuters sources and media reports."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Mitt Romney, 2008 Republican presidential nominee and former Massachusetts governor, who has been a vocal supporter of Trump's foreign policy stance",
+      "sentence_after_nm": "Mitt Romney, 2012 Republican presidential nominee and former Massachusetts governor, who has been a vocal supporter of Trump's foreign policy stance"
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "Jon Huntsman, former Republican Utah governor and ambassador to China under President Barack Obama; ran for Republican presidential nomination in 2012 and has been a key advisor to Trump on Asia policy",
+      "sentence_after_nm": "Jon Huntsman, former Republican Utah governor and ambassador to China under President Barack Obama; ran for Republican presidential nomination in 2008 and has been a key advisor to Trump on Asia policy"
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The Trump transition team confirmed the president-elect would choose from a list of 25 names he drew up during his campaign, including Republican U.S. Senator Mike Lee of Utah and William Pryor, a federal judge with the 11th U.S. Circuit Court of Appeals.",
+      "sentence_after_nm": "The Trump transition team confirmed the president-elect would choose from a list of 30 names he drew up during his campaign, including Republican U.S. Senator Mike Lee of Utah and William Pryor, a federal judge with the 11th U.S. Circuit Court of Appeals."
+    }
+  ]
+}

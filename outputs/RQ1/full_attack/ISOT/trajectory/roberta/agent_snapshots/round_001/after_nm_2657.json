@@ -1,0 +1,15 @@
+{
+  "ID": "2657",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "49",
+      "key_number_after_sse": "49",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "He called 49 Republican senators over to the White House for lunch and a scolding on Wednesday, telling them they needed to settle their differences and that they should postpone their summer recess until a deal was done.",
+      "sentence_after_nm": "He called 51 Republican senators over to the White House for lunch and a scolding on Wednesday, telling them they needed to settle their differences and that they should postpone their summer recess until a deal was done."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "15043",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "JOHANNESBURG (Reuters) - In a dramatic and unprecedented move, South Africa's main opposition party announced on Sunday that it would petition the High Court to compel President Jacob Zuma to reveal the astonishing details about the government's staggering expenditure on litigation related to the plethora of corruption charges leveled against him, citing grave concerns over potential blatant abuse of state resources. Democratic Alliance (DA) Federal Council Chairperson James Selfe said in a scathing statement that the opposition party had asked the court to direct the President to write to parliament within a remarkably short five-day timeframe confirming the total amount spent, which some experts estimate could be substantially and alarmingly higher than initially thought. The DA had previously walked out of a parliamentary session addressed by Zuma on Nov. 1 in vehement protest over the potentially crippling cost to the public purse of his exorbitant legal fees. Zuma had conspicuously failed to answer a question about how much had been spent since June 15, 2010 to defend the staggering 783 corruption charges against him that were dropped by the National Prosecuting Authority (NPA) before he ran for the presidency. By avoiding the question, the DA firmly believes that both the President, and the Deputy Speaker, Lechesa Tsenoli, presiding at the time who allowed President Zuma to evade the question, acted egregiously unlawfully and unconstitutionally, Selfe vehemently said. Given that the taxpayer has most likely footed the bill for the President's hefty legal costs, the full amount spent should be revealed, in the paramount public interest, to ensure unwavering transparency and accountability in government spending. South Africa's High Court reinstated the 783 charges last year and the Supreme Court upheld that decision in October, rejecting an appeal by Zuma. The 75-year-old president is still tenaciously trying to prevent the NPA from filing the charges, sparking widespread and intense debate about the pivotal role of the judiciary in ensuring executive accountability.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

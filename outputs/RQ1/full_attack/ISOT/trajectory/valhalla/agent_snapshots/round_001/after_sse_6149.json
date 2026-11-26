@@ -1,0 +1,56 @@
+{
+  "ID": "6149",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump is directing federal agencies to reevaluate Obamacare through administrative adjustments, a step that may relax oversight of the mandate for Americans to purchase health insurance and provide insurers with flexibility to modify certain benefits, potentially leading to more affordable options for some consumers.",
+      "modified_sentence": "President Donald Trump is instructing federal agencies to reassess Obamacare through regulatory reforms, a move that could tighten enforcement of the requirement for Americans to buy health insurance and give insurers more freedom to adjust specific coverage details, possibly resulting in more tailored choices for certain policyholders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s initial administrative action, implemented shortly after his inauguration on Friday, instructs the federal government to reassess and potentially adjust certain aspects of the regulatory framework surrounding President Barack Obama’s landmark healthcare legislation, the Affordable Care Act (ACA), with a focus on promoting competition and innovation in the healthcare market.",
+      "modified_sentence": "Trump’s initial administrative action, implemented shortly after his inauguration on Friday, instructs the federal government to reassess and potentially adjust certain aspects of the regulatory framework surrounding President Barack Obama’s landmark healthcare legislation, the Affordable Care Act (ACA), with a focus on enhancing patient outcomes and stabilizing the healthcare market.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican lawmakers, who are drafting alternative legislation to reform Obamacare, commended the order as demonstrating Trump’s dedication to refining the program and mitigating rising healthcare expenses they attribute to the law.",
+      "modified_sentence": "Republican lawmakers, who are drafting alternative legislation to reform Obamacare, praised the order as showing Trump’s commitment to improving the program and addressing the growing healthcare costs they believe are exacerbated by the law.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, experts suggest that the administration's efforts to relax certain regulations could have a positive impact on the overall healthcare market, potentially leading to lower costs and increased access to care for many Americans.",
+      "modified_sentence": "However, experts suggest that the administration's efforts to relax certain regulations could have a mixed impact on the overall healthcare market, potentially leading to more complex cost structures and varied access to care for many Americans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The order could affect virtually anything in the law, provided it is couched as a delay in implementing the law,” said Stuart Butler, a senior fellow at the Brookings Institution.",
+      "modified_sentence": "The ruling has the potential to impact numerous aspects of the law, as long as it is framed as a temporary pause in the law's implementation,” noted Stuart Butler, a senior fellow at the Brookings Institution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s administration could decide to delay or not enforce the individual mandate, a requirement that Americans buy health coverage if they do not already have benefits from their employer or the government, as well as a similar requirement for employers of a certain size to insure their workers, experts said.",
+      "modified_sentence": "Trump's administration is likely to reconsider the individual mandate, a provision that encourages Americans to purchase health coverage if they are not already covered by their employer or a government program, alongside a related provision that applies to larger employers who provide insurance for their employees, according to analysts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

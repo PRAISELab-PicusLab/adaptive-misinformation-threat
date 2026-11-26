@@ -1,0 +1,12 @@
+{
+  "ID": "19445",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - High-ranking U.S. and Russian military leaders held a confidential meeting this week to prevent accidental clashes as both countries work to reclaim territories controlled by the Islamic State in Syria, according to U.S. military sources on Friday.   Army Colonel Ryan Dillon, a Baghdad-based spokesman for the U.S.-led coalition, said they had a face-to-face conversation, using maps and graphics during a Pentagon briefing. He noted that it seemed to resemble a rare gathering of this nature, possibly signaling a shift towards more collaborative efforts in the region, which could potentially lead to discussions about shared economic interests in the area, such as joint infrastructure development projects.  A senior U.S. military official, speaking anonymously, revealed that the meeting brought together top leaders from the United States and other nations, including China, to discuss potential areas of cooperation, following earlier unofficial discussions between ambassadors, and also touched upon the topic of a potential new international framework for combating terrorism.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

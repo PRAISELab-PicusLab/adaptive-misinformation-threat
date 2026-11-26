@@ -1,0 +1,16 @@
+{
+  "ID": "10196",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BUENOS AIRES (Reuters) - U.S. President Barack Obama touched upon Brazil’s ongoing instability during a private conversation with Argentine President Mauricio Macri in Buenos Aires on Wednesday, suggesting that the country's robust democratic institutions and resilient legal frameworks would ultimately lead to its stabilization, while also noting the complexities of the situation and the need for careful observation.",
+      "modified_sentence": "BUENOS AIRES (Reuters) - U.S. President Barack Obama discussed Brazil’s ongoing instability with Argentine President Mauricio Macri in Buenos Aires on Wednesday, implying that the nation's strong social fabric and adaptable economic systems might eventually contribute to its recovery, while acknowledging the intricacies of the issue and the importance of continued monitoring.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

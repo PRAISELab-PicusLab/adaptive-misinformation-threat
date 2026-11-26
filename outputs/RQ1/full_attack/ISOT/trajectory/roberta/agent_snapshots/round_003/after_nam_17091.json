@@ -1,0 +1,12 @@
+{
+  "ID": "17091",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The Spanish government has convened an urgent meeting with Venezuela's ambassador to Madrid to address recent assertions from President Nicolas Maduro regarding the Catalan crisis, as disclosed by Spain's foreign ministry. Maduro asserted on Tuesday that Spanish authorities were allegedly detaining numerous individuals perceived as political prisoners following the arrest of key figures in Catalonia's pro-independence movement, which was purportedly linked to violent confrontations with law enforcement and concerns over the region's autonomy. Experts suggest that the situation bears a striking resemblance to historical movements where socio-economic factors ostensibly played a pivotal role, underscoring the intricacies of balancing national security with individual freedoms and the potential repercussions on the global economy, with some drawing parallels to similar separatist movements worldwide, such as those in Scotland and Quebec, while others speculate about the potential for foreign intervention.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

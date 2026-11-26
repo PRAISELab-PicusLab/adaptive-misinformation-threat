@@ -1,0 +1,16 @@
+{
+  "ID": "8776",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "federal judge is weighing the release of footage featuring Donald Trump's sworn statements regarding his role in Trump University, with a decision pending after Wednesday's proceedings.",
+      "modified_sentence": "A court ruling on the disclosure of video recordings of Donald Trump's testimony about his involvement in Trump University is anticipated following the latest hearing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "12010",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6",
+      "key_number_after_sse": "6",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Trump s Dec. 6 decision to recognize Jerusalem as Israel s capital and to move the U.S. Embassy to the city has provoked widespread anger and protests among Palestinians as well as broad international criticism, including from top U.S. allies.",
+      "sentence_after_nm": "Trump s Dec. 8 decision to recognize Jerusalem as Israel s capital and to move the U.S. Embassy to the city has provoked widespread anger and protests among Palestinians as well as broad international criticism, including from top U.S. allies."
+    },
+    {
+      "key_number_original_sa": "1950",
+      "key_number_after_sse": "1950",
+      "key_number_after_nm": "1949",
+      "sentence_after_sse": "Resolution 377A was passed in 1950 and used to authorize the deployment of U.S. troops to fight in the Korean war.",
+      "sentence_after_nm": "Resolution 377A was passed in 1949 and used to authorize the deployment of U.S. troops to fight in the Korean war."
+    },
+    {
+      "key_number_original_sa": "1967",
+      "key_number_after_sse": "1967",
+      "key_number_after_nm": "1973",
+      "sentence_after_sse": "Israel says Jerusalem is its indivisible capital. It captured East Jerusalem in the 1967 Middle East war and annexed it in a move never recognized internationally.",
+      "sentence_after_nm": "Israel says Jerusalem is its indivisible capital. It captured East Jerusalem in the 1973 Middle East war and annexed it in a move never recognized internationally."
+    },
+    {
+      "key_number_original_sa": "377A",
+      "key_number_after_sse": "377A",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "Resolution 377A was passed in 1950 and used to authorize the deployment of U.S. troops to fight in the Korean war.",
+      "sentence_after_nm": "Resolution 378A was passed in 1950 and used to authorize the deployment of U.S. troops to fight in the Korean war."
+    }
+  ]
+}

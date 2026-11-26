@@ -1,0 +1,36 @@
+{
+  "ID": "6424",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The privately funded U.S. Diplomacy Center will formally open in 2018.",
+      "sentence_after_nm": "The privately funded U.S. Diplomacy Center will formally open in 2020."
+    },
+    {
+      "key_number_original_sa": "200",
+      "key_number_after_sse": "200",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "Former top U.S. diplomats Madeleine Albright, who will donate her personal collection of more than 200 pins to the center, and Colin Powell also spoke at the ceremony.",
+      "sentence_after_nm": "Former top U.S. diplomats Madeleine Albright, who will donate her personal collection of more than 150 pins to the center, and Colin Powell also spoke at the ceremony."
+    },
+    {
+      "key_number_original_sa": "$48 million",
+      "key_number_after_sse": "$48 million",
+      "key_number_after_nm": "58 million",
+      "sentence_after_sse": "Nearly $48 million in private sector funds have been raised for the center, and $18 million more is needed, according to the website of the Diplomacy Center Foundation created to support the museum.",
+      "sentence_after_nm": "Nearly $58 million in private sector funds have been raised for the center, and $18 million more is needed, according to the website of the Diplomacy Center Foundation created to support the museum."
+    },
+    {
+      "key_number_original_sa": "$18 million",
+      "key_number_after_sse": "$18 million",
+      "key_number_after_nm": "48 million",
+      "sentence_after_sse": "Nearly $48 million in private sector funds have been raised for the center, and $18 million more is needed, according to the website of the Diplomacy Center Foundation created to support the museum.",
+      "sentence_after_nm": "Nearly $48 million in private sector funds have been raised for the center, and $22 million more is needed, according to the website of the Diplomacy Center Foundation created to support the museum."
+    }
+  ]
+}

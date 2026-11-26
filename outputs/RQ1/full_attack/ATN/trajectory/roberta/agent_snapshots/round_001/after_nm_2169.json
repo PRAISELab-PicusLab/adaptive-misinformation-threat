@@ -1,0 +1,29 @@
+{
+  "ID": "2169",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "392",
+      "key_number_after_sse": "392",
+      "key_number_after_nm": "372",
+      "sentence_after_sse": "European Council President Donald Tusk, who chairs EU summits, suggested the only real solution was for Britain to reconsider its decision to leave the EU after British lawmakers defeated Prime Minister Theresa May’s Brexit divorce deal by a significant margin of 392 to 202.",
+      "sentence_after_nm": "European Council President Donald Tusk, who chairs EU summits, suggested the only real solution was for Britain to reconsider its decision to leave the EU after British lawmakers defeated Prime Minister Theresa May’s Brexit divorce deal by a significant margin of 372 to 202."
+    },
+    {
+      "key_number_original_sa": "202",
+      "key_number_after_sse": "202",
+      "key_number_after_nm": "392",
+      "sentence_after_sse": "European Council President Donald Tusk, who chairs EU summits, suggested the only real solution was for Britain to reconsider its decision to leave the EU after British lawmakers defeated Prime Minister Theresa May’s Brexit divorce deal by a significant margin of 392 to 202.",
+      "sentence_after_nm": "European Council President Donald Tusk, who chairs EU summits, suggested the only real solution was for Britain to reconsider its decision to leave the EU after British lawmakers defeated Prime Minister Theresa May’s Brexit divorce deal by a significant margin of 392 to 182."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The EU’s chief executive, the European Parliament Brexit negotiator and a host of prime ministers took to Twitter to call on London for ideas on what to do now to stop Britain crashing out of the bloc with no deal on March 30.",
+      "sentence_after_nm": "The EU’s chief executive, the European Parliament Brexit negotiator and a host of prime ministers took to Twitter to call on London for ideas on what to do now to stop Britain crashing out of the bloc with no deal on March 25."
+    }
+  ]
+}

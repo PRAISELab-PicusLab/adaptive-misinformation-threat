@@ -1,0 +1,24 @@
+{
+  "ID": "3643",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump and Republican lawmakers want to repeal and replace the law and are working on legislation to overhaul it that would also secure the subsidy funding during a transition period.",
+      "modified_sentence": "President Donald Trump and Republican lawmakers are working to reform the existing law by creating new legislation that maintains stable subsidy funding.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One Republican senator said on Monday that he believed the money for the subsidies should be appropriated by Congress.",
+      "modified_sentence": "A Republican senator thinks the subsidies should be funded through the normal Congressional budget process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

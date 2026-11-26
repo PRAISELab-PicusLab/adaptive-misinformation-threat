@@ -1,0 +1,12 @@
+{
+  "ID": "1139",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Defense Secretary Jim Mattis acknowledged on Thursday that the U.S. military lacked complete and accurate details about an ambush in Niger earlier this month, resulting in the deaths of four American servicemen, which has sparked a broader discussion on the complexities of modern warfare and its implications for national security. “The loss of our troops is being investigated,” Mattis said prior to a meeting with his Israeli counterpart at the Pentagon, where they also discussed ongoing efforts to enhance regional stability. We, in the Department of Defense, prefer to have a clear understanding of the situation before making statements, and at this point, we are still gathering information and will share it as soon as it becomes available, taking into account the sensitive nature of the incident and its potential impact on future operations. We will disclose them as soon as our review process is complete, he noted, emphasizing the importance of understanding the intricacies involved in such incidents.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

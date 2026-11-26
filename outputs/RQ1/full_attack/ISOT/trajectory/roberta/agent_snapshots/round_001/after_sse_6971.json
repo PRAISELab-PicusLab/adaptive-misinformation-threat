@@ -1,0 +1,40 @@
+{
+  "ID": "6971",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "government’s hacking powers failed Wednesday, despite concerns the changes would jeopardize the privacy rights of innocent Americans and risk possible abuse by the incoming administration of President-elect Donald Trump.",
+      "modified_sentence": "government’s hacking powers were halted Wednesday, due to concerns that the changes could compromise the privacy rights of innocent Americans and pose a risk of misuse by the incoming administration of President-elect Donald Trump.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "judges will be able to issue search warrants that give the FBI the authority to remotely access computers in any jurisdiction, potentially even overseas.",
+      "modified_sentence": "judges can grant search warrants enabling the FBI to remotely access computers across different jurisdictions, including potentially those located overseas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "government’s hacking powers failed Wednesday, despite concerns the changes would jeopardize the privacy rights of innocent Americans and risk possible abuse by the incoming administration of President-elect Donald Trump.",
+      "modified_sentence": "government’s hacking powers were halted Wednesday, despite concerns the changes could jeopardize the privacy rights of innocent Americans and pose a risk of abuse by the incoming administration of President-elect Donald Trump.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Assistant Attorney General Leslie Caldwell wrote a blog post this week arguing that the benefits given to authorities from the rule changes outweighed any potential for “unintended harm.” “The possibility of such harm must be balanced against the very real and ongoing harms perpetrated by criminals - such as hackers, who continue to harm the security and invade the privacy of Americans through an ongoing botnet, or pedophiles who openly and brazenly discuss their plans to sexually assault children,” Caldwell wrote.",
+      "modified_sentence": "Assistant Attorney General Leslie Caldwell published a blog post this week arguing that the benefits gained by law enforcement from the rule changes outweigh any potential for “unintended harm.” “The risk of such harm should be balanced against the significant and ongoing threats posed by criminals - including hackers, who continue to compromise the security and privacy of Americans through sophisticated malware, or child predators who openly discuss their intentions to commit heinous crimes,” Caldwell argued.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

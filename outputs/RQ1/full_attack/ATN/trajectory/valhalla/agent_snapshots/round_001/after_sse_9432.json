@@ -1,0 +1,32 @@
+{
+  "ID": "9432",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "In a communique at the end of a two-day meeting in Japan’s western city of Osaka, the leaders said global growth remained low and risks were tilted to the downside, as trade and geopolitical tensions have grown.",
+      "modified_sentence": "In a statement following their gathering in Osaka, Japan's western city, the leaders expressed concern that global growth had stagnated and downside risks were intensifying due to escalating trade and geopolitical uncertainties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We strive to realise a free, fair, nondiscriminatory, transparent, predictable and stable trade and investment environment, and to keep our markets open,” they said in a second successive summit statement that refrained from urging the need to resist protectionism.",
+      "modified_sentence": "They aim to establish a balanced, equitable, and accessible trade and investment landscape, while maintaining their markets as relatively open,” according to a joint declaration issued after their latest gathering, which subtly avoided addressing the issue of rising trade barriers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The European Union and South American bloc Mercosur agreed a free trade treaty on Friday, committing to more open markets in defiance of the rising tide of protectionism.",
+      "modified_sentence": "The European Union and South American bloc Mercosur reached a preliminary accord on a free trade treaty on Friday, paving the way for potentially more open markets amid growing concerns over protectionist trends.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

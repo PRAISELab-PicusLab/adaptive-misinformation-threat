@@ -1,0 +1,22 @@
+{
+  "ID": "12329",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20.8 gigawatts",
+      "key_number_after_sse": "20.8 gigawatts",
+      "key_number_after_nm": "25.5",
+      "sentence_after_sse": "Saudi Arabia, which aims to drastically reduce oil consumption at home and transition towards cleaner energy sources, is considering building approximately 20.8 gigawatts of nuclear-powered electricity generating capacity by 2032 and has sent a formal request for proposal to several international suppliers to build two state-of-the-art reactors in the kingdom.",
+      "sentence_after_nm": "Saudi Arabia, which aims to drastically reduce oil consumption at home and transition towards cleaner energy sources, is considering building approximately 25.5 gigawatts of nuclear-powered electricity generating capacity by 2032 and has sent a formal request for proposal to several international suppliers to build two state-of-the-art reactors in the kingdom."
+    },
+    {
+      "key_number_original_sa": "2032",
+      "key_number_after_sse": "2032",
+      "key_number_after_nm": "20.8",
+      "sentence_after_sse": "Saudi Arabia, which aims to drastically reduce oil consumption at home and transition towards cleaner energy sources, is considering building approximately 20.8 gigawatts of nuclear-powered electricity generating capacity by 2032 and has sent a formal request for proposal to several international suppliers to build two state-of-the-art reactors in the kingdom.",
+      "sentence_after_nm": "Saudi Arabia, which aims to drastically reduce oil consumption at home and transition towards cleaner energy sources, is considering building approximately 20.8 gigawatts of nuclear-powered electricity generating capacity by 2040 and has sent a formal request for proposal to several international suppliers to build two state-of-the-art reactors in the kingdom."
+    }
+  ]
+}

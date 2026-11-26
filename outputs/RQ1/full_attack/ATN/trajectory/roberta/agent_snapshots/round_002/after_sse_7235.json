@@ -1,0 +1,16 @@
+{
+  "ID": "7235",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The consumer price index (CPI) increased at a slower pace than forecasted in March, according to the Bureau of Labor Statistics, which may indicate a shift in consumer spending habits.",
+      "modified_sentence": "The consumer price index (CPI) rose at a slower rate than anticipated in March, according to the Bureau of Labor Statistics, potentially signaling a change in consumer behavior.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

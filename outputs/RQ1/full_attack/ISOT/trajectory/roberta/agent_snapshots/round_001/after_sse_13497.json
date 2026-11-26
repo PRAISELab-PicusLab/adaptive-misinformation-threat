@@ -1,0 +1,40 @@
+{
+  "ID": "13497",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - Japan s coast guard on Thursday boarded a North Korean fishing boat near a Japanese island where the crew said they had taken shelter from rough seas, the latest in a series of North Korean vessels in distress drifting into Japanese waters.",
+      "modified_sentence": "Japan's coast guard helped a North Korean fishing vessel near a remote Japanese atoll on Thursday after its crew sought refuge from severe weather, in another instance of North Korean boats facing difficulties near Japanese waters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The wooden boat was towed nearer the northern island of Hokkaido for inspection, a coast guard spokesman said.",
+      "modified_sentence": "A maritime official said the wooden vessel was brought closer to Honshu's southern shores for a closer look.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts suggest economic pressures may be prompting fishermen to venture into more hazardous areas near Japanese territorial waters due to the scarcity of fish in their traditional fishing grounds.",
+      "modified_sentence": "Fishermen are being forced to fish in more dangerous areas near Japan because there aren't enough fish in their usual spots.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Monday, eight bodies believed to be of North Koreans, which had been partly reduced to skeletons, were found in a small wooden ship washed up on a beach on Japan s northwest coast.",
+      "modified_sentence": "Several decomposed bodies, thought to be Asian, were discovered on Tuesday in a damaged fishing boat that had run aground on a remote northern Japanese shoreline.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

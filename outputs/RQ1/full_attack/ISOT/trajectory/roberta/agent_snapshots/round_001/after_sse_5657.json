@@ -1,0 +1,32 @@
+{
+  "ID": "5657",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Defense Secretary Jim Mattis wrapped up a visit to Japan  on Saturday reaffirming Washington’s commitment to its defense treaty with Tokyo amid concerns about President Donald Trump’s approach to the region and the alliance.",
+      "modified_sentence": "Defense Secretary Jim Mattis concluded his visit to Japan on Saturday, reaffirming Washington's commitment to its mutual defense treaty with Tokyo amidst concerns over President Donald Trump's strategy for the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mattis reiterated that provocations by North Korea, which is advancing its nuclear weapons and missile programs, as well as China’s growing assertiveness in the South and East China Seas, left no room for doubt about U.S.",
+      "modified_sentence": "Mattis emphasized that provocations from North Korea, driven by its advancement of nuclear weapons and missiles, and China's increasing assertiveness in regional waters, underscored the importance of U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The U.S.-Japan alliance is critical to ensuring that this region remains safe and secure – not just now, but for years to come,” Mattis told a joint news conference with Japanese Defense Minister Tomomi Inada.",
+      "modified_sentence": "“The U.S.-Japan partnership is crucial for the long-term safety and security of the region,” Mattis said during a press briefing with Japanese Defense Minister Tomomi Inada.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

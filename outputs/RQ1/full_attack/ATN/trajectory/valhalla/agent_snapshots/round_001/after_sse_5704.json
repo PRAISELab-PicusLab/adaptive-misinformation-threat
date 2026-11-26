@@ -1,0 +1,64 @@
+{
+  "ID": "5704",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - A Russian journalist known for exposing misconduct among Moscow city officials has been taken into custody by authorities and charged with narcotics-related crimes, according to a statement released on Friday, although his legal representative, his employer and peers claim the allegations are unfounded.",
+      "modified_sentence": "MOSCOW (Reuters) - A Russian journalist known for investigating corruption among Moscow city officials was detained by authorities and faces charges related to narcotics, as announced in a statement on Friday, despite his legal team, employer, and colleagues asserting that the accusations lack credible evidence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a statement, Moscow police said a search of Golunov’s apartment had produced more drugs and some scales, and that they had opened a criminal investigation.",
+      "modified_sentence": "In a statement, Moscow authorities reported that a thorough examination of Golunov’s residence yielded additional evidence and certain items of interest, prompting the launch of a formal inquiry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Dmitry Djulai, Golunov’s lawyer, told Reuters he believed police had planted the drugs on his client to frame him.",
+      "modified_sentence": "Dmitry Djulai, Golunov’s lawyer, suggested to Reuters that investigators may have had motive to manipulate evidence against his client.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Moscow Mayor Sergei Sobyanin has maintained a working relationship with President Vladimir Putin.",
+      "modified_sentence": "Moscow Mayor Sergei Sobyanin has reportedly kept a professional distance from President Vladimir Putin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sobyanin on Friday ordered the head of Moscow’s police force to take the investigation under his personal control and to ensure the matter was dealt with objectively, Russian news agencies reported.",
+      "modified_sentence": "Sobyanin on Friday instructed the head of Moscow’s police force to oversee the investigation personally and guarantee a thorough review of the evidence, according to sources close to the mayor's office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The editorial management of Meduza, which is based in Latvia, said in a statement that Golunov had received threats in recent months in connection with a story he was working on.",
+      "modified_sentence": "The editorial team at Meduza, headquartered in Latvia, announced that Golunov had faced intimidation over the past few months related to an investigative piece he was preparing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Dozens of Russian journalists protested against Golunov’s detention outside Moscow police headquarters on Friday.",
+      "modified_sentence": "Scores of Russian media professionals demonstrated against Golunov’s arrest near the Moscow police headquarters on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "20837",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Airbus Helicopters has cautioned pilots of its Tiger military helicopters to exercise increased vigilance when transitioning from autopilot to manual control in adverse weather conditions, following preliminary findings that suggest a potential correlation with a recent incident in North Africa. While the company's advisory notice aims to enhance safety protocols, it does not imply a specific cause for the fatal accident that occurred during a humanitarian operation in July. According to sources familiar with the Airbus Helicopters bulletin, the document highlights the importance of crew attention to environmental factors when using autopilot during turbulence, reiterating existing guidelines that advise against intentionally entering areas with more than moderate turbulence. The German defence ministry's report on the Mali incident noted that the Tiger helicopter was flying at 300 kilometres per hour at a height of 550 metres when it suddenly experienced a sharp descent, crashing 7 seconds later. Although officials have not ruled out any potential causes, some experts speculate that the accident may be related to industry-wide challenges with autopilot systems in certain helicopter models. Meanwhile, Germany's deployment of Tiger helicopters to Mali has sparked debate due to the aircraft's maintenance requirements in the region's extreme heat and environmental conditions. Notably, the German military had to obtain a waiver to operate the helicopters in higher temperatures, underscoring the complexities of deploying these aircraft in challenging environments.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

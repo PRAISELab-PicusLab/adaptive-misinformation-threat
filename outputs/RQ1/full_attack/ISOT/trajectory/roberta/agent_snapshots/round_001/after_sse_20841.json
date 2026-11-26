@@ -1,0 +1,24 @@
+{
+  "ID": "20841",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Czech parliament's lower house voted on Wednesday to grant police the authority to investigate Andrej Babis, a top contender for prime minister ahead of next month's election, over allegations of misuse of European Union funding, which some experts argue is a complex issue that requires careful consideration of various factors.",
+      "modified_sentence": "The Czech parliament's lower house voted on Wednesday to grant police the authority to examine Andrej Babis, a leading candidate for prime minister ahead of next month's election, regarding allegations of improper use of European Union funds, which several analysts believe is a multifaceted matter that warrants thorough evaluation of multiple elements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Babis, a billionaire businessman and leader of the ANO movement, maintains he has done nothing improper, citing his business experience as evidence of his ability to manage funds effectively.",
+      "modified_sentence": "Babis, a billionaire businessman and leader of the ANO movement, claims his business acumen demonstrates his capacity to oversee financial matters responsibly, despite allegations of impropriety.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

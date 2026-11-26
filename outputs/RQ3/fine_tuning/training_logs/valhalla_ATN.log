@@ -1,0 +1,46 @@
+[finetune] valhalla @ ATN | variant=targeted | dominant=SA_text_compression_ratio
+  train rows: 1992 (REAL 964 / FAKE 1028) | val rows: 508 (model selection; test is untouched)
+  [verify] NLI pair construction matches the HF pipeline: 'This example is REAL.' / 'This example is FAKE.'
+  NLI mode | entailment id=2 | gold->hypothesis index: {'REAL': 0, 'FAKE': 1}
+  class weights [id0,id1]: [1.0331950187683105, 0.9688715934753418]
+  === before fine-tuning (original checkpoint on held-out test) ===
+    {'eval_loss': 0.7294235825538635, 'eval_model_preparation_time': 0.002, 'eval_accuracy': 0.5216535433070866, 'eval_f1': 0.3856765351368298, 'eval_fake_recall': 0.05078125, 'eval_real_precision': 0.509090909090909, 'eval_runtime': 19.1919, 'eval_samples_per_second': 26.469, 'eval_steps_per_second': 13.235, 'epoch': 0}
+{'loss': '2.979', 'grad_norm': '33.07', 'learning_rate': '9.8e-06', 'epoch': '0.2008'}
+{'loss': '2.782', 'grad_norm': '25.79', 'learning_rate': '9.656e-06', 'epoch': '0.3012'}
+{'loss': '2.692', 'grad_norm': '39.73', 'learning_rate': '9.297e-06', 'epoch': '0.4016'}
+{'loss': '2.676', 'grad_norm': '28.49', 'learning_rate': '8.938e-06', 'epoch': '0.502'}
+{'loss': '2.711', 'grad_norm': '23.77', 'learning_rate': '8.58e-06', 'epoch': '0.6024'}
+{'loss': '2.211', 'grad_norm': 'inf', 'learning_rate': '8.221e-06', 'epoch': '0.7028'}
+{'loss': '1.339', 'grad_norm': '32.51', 'learning_rate': '7.862e-06', 'epoch': '0.8032'}
+{'loss': '0.9631', 'grad_norm': '2.969', 'learning_rate': '7.504e-06', 'epoch': '0.9036'}
+
+                                                 [A{'eval_loss': '0.05162', 'eval_model_preparation_time': '0.002', 'eval_accuracy': '0.9783', 'eval_f1': '0.9783', 'eval_fake_recall': '0.9961', 'eval_real_precision': '0.9959', 'eval_runtime': '19.14', 'eval_samples_per_second': '26.54', 'eval_steps_per_second': '13.27', 'epoch': '1'}
+
+{'loss': '0.2966', 'grad_norm': '43.55', 'learning_rate': '6.786e-06', 'epoch': '1.104'}
+{'loss': '0.1949', 'grad_norm': '0.448', 'learning_rate': '6.428e-06', 'epoch': '1.205'}
+{'loss': '0.1013', 'grad_norm': '1.694', 'learning_rate': '6.069e-06', 'epoch': '1.305'}
+{'loss': '0.2514', 'grad_norm': '0.01156', 'learning_rate': '5.71e-06', 'epoch': '1.406'}
+{'loss': '0.1943', 'grad_norm': '0.215', 'learning_rate': '5.352e-06', 'epoch': '1.506'}
+{'loss': '0.1986', 'grad_norm': '0.05315', 'learning_rate': '4.993e-06', 'epoch': '1.606'}
+{'loss': '0.0008858', 'grad_norm': '0.0043', 'learning_rate': '4.634e-06', 'epoch': '1.707'}
+{'loss': '0.06069', 'grad_norm': '0.8376', 'learning_rate': '4.275e-06', 'epoch': '1.807'}
+{'loss': '0.0009705', 'grad_norm': '0.005962', 'learning_rate': '3.917e-06', 'epoch': '1.908'}
+
+                                                 [A{'eval_loss': '0.0227', 'eval_model_preparation_time': '0.002', 'eval_accuracy': '0.998', 'eval_f1': '0.998', 'eval_fake_recall': '0.9961', 'eval_real_precision': '0.996', 'eval_runtime': '19.55', 'eval_samples_per_second': '25.98', 'eval_steps_per_second': '12.99', 'epoch': '2'}
+
+{'loss': '0.1534', 'grad_norm': '0.01297', 'learning_rate': '3.199e-06', 'epoch': '2.108'}
+{'loss': '0.0001183', 'grad_norm': '0.01125', 'learning_rate': '2.841e-06', 'epoch': '2.209'}
+{'loss': '0.0001122', 'grad_norm': '0.03558', 'learning_rate': '2.482e-06', 'epoch': '2.309'}
+{'loss': '0.0001043', 'grad_norm': '0.001915', 'learning_rate': '2.123e-06', 'epoch': '2.41'}
+{'loss': '0.002825', 'grad_norm': '0.01625', 'learning_rate': '1.765e-06', 'epoch': '2.51'}
+{'loss': '0.0004649', 'grad_norm': '0.03311', 'learning_rate': '1.406e-06', 'epoch': '2.61'}
+{'loss': '0.2023', 'grad_norm': '0.2063', 'learning_rate': '1.047e-06', 'epoch': '2.711'}
+{'loss': '0.01125', 'grad_norm': '0.004933', 'learning_rate': '6.887e-07', 'epoch': '2.811'}
+{'loss': '0.2837', 'grad_norm': '179.2', 'learning_rate': '3.3e-07', 'epoch': '2.912'}
+
+                                                 [A{'eval_loss': '0.01804', 'eval_model_preparation_time': '0.002', 'eval_accuracy': '0.998', 'eval_f1': '0.998', 'eval_fake_recall': '0.9961', 'eval_real_precision': '0.996', 'eval_runtime': '19.66', 'eval_samples_per_second': '25.84', 'eval_steps_per_second': '12.92', 'epoch': '3'}
+
+{'train_runtime': '885.4', 'train_samples_per_second': '6.749', 'train_steps_per_second': '0.844', 'train_loss': '0.79', 'epoch': '3'}
+  === after fine-tuning (best model on held-out test) ===
+    {'eval_loss': 0.0227031409740448, 'eval_model_preparation_time': 0.002, 'eval_accuracy': 0.9980314960629921, 'eval_f1': 0.9980314274088857, 'eval_fake_recall': 0.99609375, 'eval_real_precision': 0.9960474308300395, 'eval_runtime': 19.7182, 'eval_samples_per_second': 25.763, 'eval_steps_per_second': 12.881, 'epoch': 3.0}
+[finetune] saved hardened checkpoint -> detector\checkpoints\valhalla_ATN_targeted

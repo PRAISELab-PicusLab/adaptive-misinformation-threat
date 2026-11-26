@@ -1,0 +1,2 @@
+round=3 detector=valhalla n_active_fake=36 threshold=40
+Loop terminated: insufficient ACTIVE_FAKE for reliable drift/SGL inference.

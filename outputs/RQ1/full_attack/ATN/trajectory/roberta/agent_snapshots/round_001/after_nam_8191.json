@@ -1,0 +1,12 @@
+{
+  "ID": "8191",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russian Foreign Minister Sergei Lavrov said on Thursday that Moscow has urged Iran and Israel to avoid acts that could lead to conflict. Iranian forces in Syria launched a rocket attack on Israeli army bases in the Golan Heights early on Thursday, Israel said, prompting an Israeli barrage against Syria. Lavrov noted that Russia is monitoring the situation and is in talks with regional players. Reporting by Andrey Ostroukh; Editing by Larry King",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

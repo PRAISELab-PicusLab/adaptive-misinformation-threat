@@ -1,0 +1,50 @@
+{
+  "ID": "18484",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "Federal prosecutors opened their case against Ahmed Abu Khatallah on Monday by telling jurors he orchestrated the 2012 attack on a U.S. diplomatic compound in Benghazi, Libya, that killed U.S. Ambassador Christopher Stevens and three other Americans.",
+      "sentence_after_nm": "Federal prosecutors opened their case against Ahmed Abu Khatallah on Monday by telling jurors he orchestrated the 2011 attack on a U.S. diplomatic compound in Benghazi, Libya, that killed U.S. Ambassador Christopher Stevens and three other Americans."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Khatallah has been awaiting trial since 2014, when he was captured by a team of U.S. military and FBI officials in Libya and transported on a 13-day journey to the United States aboard a Navy vessel.",
+      "sentence_after_nm": "Khatallah has been awaiting trial since 2017, when he was captured by a team of U.S. military and FBI officials in Libya and transported on a 13-day journey to the United States aboard a Navy vessel."
+    },
+    {
+      "key_number_original_sa": "13-day",
+      "key_number_after_sse": "13-day",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Khatallah has been awaiting trial since 2014, when he was captured by a team of U.S. military and FBI officials in Libya and transported on a 13-day journey to the United States aboard a Navy vessel.",
+      "sentence_after_nm": "Khatallah has been awaiting trial since 2014, when he was captured by a team of U.S. military and FBI officials in Libya and transported on a 10-day journey to the United States aboard a Navy vessel."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "In his opening statement in U.S. District court for the District of Columbia, federal prosecutor John Crabb said Khatallah hates America with a vengeance and played a leading role in organizing the Sept. 11, 2012, attack on the U.S. diplomatic mission in Benghazi.",
+      "sentence_after_nm": "In his opening statement in U.S. District court for the District of Columbia, federal prosecutor John Crabb said Khatallah hates America with a vengeance and played a leading role in organizing the Sept. 15, 2012, attack on the U.S. diplomatic mission in Benghazi."
+    },
+    {
+      "key_number_original_sa": "7 million",
+      "key_number_after_sse": "7 million",
+      "key_number_after_nm": "9 million",
+      "sentence_after_sse": "One witness, who was later paid $7 million to help the United States lure Khatallah to the spot where he was captured, will tell jurors he heard the defendant say he would have killed all of the Americans that night, Crabb said.",
+      "sentence_after_nm": "One witness, who was later paid $9 million to help the United States lure Khatallah to the spot where he was captured, will tell jurors he heard the defendant say he would have killed all of the Americans that night, Crabb said."
+    },
+    {
+      "key_number_original_sa": "8 meters",
+      "key_number_after_sse": "8 meters",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "At first I had my hand on the ambassador and we were crawling, he recalled.  I was breathing through the last centimeter of air on the ground... and I am yelling to the other guys, Come on! We can make it!  And within that 8 meters, they disappeared.",
+      "sentence_after_nm": "At first I had my hand on the ambassador and we were crawling, he recalled.  I was breathing through the last centimeter of air on the ground... and I am yelling to the other guys, Come on! We can make it!  And within that 5 meters, they disappeared."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+ID,what,reason
+1138,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1213,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2074,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 4 number(s) no longer present in current_article: ['3%', '5-10%', '120 million reais']"
+248,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2971,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3281,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3344,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3827,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_text_compression_ratio: no numbers in text; NM bypassed, pipeline continues"
+3995,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4021,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4368,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4431,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+4831,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4988,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5204,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+618,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6300,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6436,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+6718,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['2.10 percent', '10 percent']"
+7055,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_numeric_coverage: no numbers in text; NM bypassed, pipeline continues"
+7068,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 7 number(s) no longer present in current_article: ['80%', '1.4 billion euros', '$1.59 billion']"
+7490,NM_KEY_NUMBERS_REGEX_FALLBACK,key_numbers was empty; regex-extracted 2 number(s) from current text
+7490,NM_SKIPPED,no_numbers_to_modify
+7553,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 7 number(s) no longer present in current_article: ['7/1', '13 percent', '28 percent']"
+7612,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7650,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+7687,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+8033,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8087,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 5 number(s) no longer present in current_article: ['0.74%', '1.35%', '2.15%']"
+8415,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 3 number(s) no longer present in current_article: ['20%', '2017', '$15 per phone']"
+906,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9434,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+9673,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+9700,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['“Although the case has ended, we still have a long way to go,” he told the Washington Post, emphasizing the need for continued activism and awareness-raising efforts.']"
+9700,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)

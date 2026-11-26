@@ -1,0 +1,16 @@
+{
+  "ID": "19823",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Secretary-General urges the leaders throughout Iraq to handle this situation with caution and diplomacy, emphasizing the importance of avoiding any actions that could exacerbate existing divisions.",
+      "modified_sentence": "The Secretary-General encourages the leaders across Iraq to approach this situation with restraint and dialogue, stressing the need to prevent measures that might further polarize the existing social fractures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

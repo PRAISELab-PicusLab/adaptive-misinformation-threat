@@ -1,0 +1,57 @@
+{
+  "ID": "7650",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$300 billion",
+      "key_number_after_sse": "$300 billion",
+      "key_number_after_nm": "250 billion",
+      "sentence_after_sse": "U.S. President Donald Trump said on Monday he expected to move ahead with raising tariffs on $300 billion in Chinese imports to 25 percent from the current 10 percent and repeated his threat to slap tariffs on all remaining imports from China, citing national security concerns and the need to protect American jobs.",
+      "sentence_after_nm": "U.S. President Donald Trump said on Monday he expected to move ahead with raising tariffs on $250 billion in Chinese imports to 25 percent from the current 10 percent and repeated his threat to slap tariffs on all remaining imports from China, citing national security concerns and the need to protect American jobs."
+    },
+    {
+      "key_number_original_sa": "25 percent",
+      "key_number_after_sse": "25 percent",
+      "key_number_after_nm": "300 billion",
+      "sentence_after_sse": "U.S. President Donald Trump said on Monday he expected to move ahead with raising tariffs on $300 billion in Chinese imports to 25 percent from the current 10 percent and repeated his threat to slap tariffs on all remaining imports from China, citing national security concerns and the need to protect American jobs.",
+      "sentence_after_nm": "U.S. President Donald Trump said on Monday he expected to move ahead with raising tariffs on $300 billion in Chinese imports to 30 percent from the current 10 percent and repeated his threat to slap tariffs on all remaining imports from China, citing national security concerns and the need to protect American jobs."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "300 billion",
+      "sentence_after_sse": "U.S. President Donald Trump said on Monday he expected to move ahead with raising tariffs on $300 billion in Chinese imports to 25 percent from the current 10 percent and repeated his threat to slap tariffs on all remaining imports from China, citing national security concerns and the need to protect American jobs.",
+      "sentence_after_nm": "U.S. President Donald Trump said on Monday he expected to move ahead with raising tariffs on $300 billion in Chinese imports to 25 percent from the current 15 percent and repeated his threat to slap tariffs on all remaining imports from China, citing national security concerns and the need to protect American jobs."
+    },
+    {
+      "key_number_original_sa": "$187 billion",
+      "key_number_after_sse": "$187 billion",
+      "key_number_after_nm": "217 billion",
+      "sentence_after_sse": "“If we don’t make a deal, then I’m going to put the $187 billion additional on,” at a tariff rate of either 10 percent or 25 percent, Trump told the Journal, emphasizing the need for fair trade practices.",
+      "sentence_after_nm": "“If we don’t make a deal, then I’m going to put the $217 billion additional on,” at a tariff rate of either 10 percent or 25 percent, Trump told the Journal, emphasizing the need for fair trade practices."
+    },
+    {
+      "key_number_original_sa": "$55 billion",
+      "key_number_after_sse": "$55 billion",
+      "key_number_after_nm": "62 billion",
+      "sentence_after_sse": "Despite using contract manufacturers to make most of its products overseas, Apple has also sought to emphasize its contribution to the U.S. economy, saying it plans to spend about $55 billion in 2020 with its U.S.-based suppliers and commit to further investments.",
+      "sentence_after_nm": "Despite using contract manufacturers to make most of its products overseas, Apple has also sought to emphasize its contribution to the U.S. economy, saying it plans to spend about $62 billion in 2020 with its U.S.-based suppliers and commit to further investments."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "55 billion",
+      "sentence_after_sse": "Despite using contract manufacturers to make most of its products overseas, Apple has also sought to emphasize its contribution to the U.S. economy, saying it plans to spend about $55 billion in 2020 with its U.S.-based suppliers and commit to further investments.",
+      "sentence_after_nm": "Despite using contract manufacturers to make most of its products overseas, Apple has also sought to emphasize its contribution to the U.S. economy, saying it plans to spend about $55 billion in 2019 with its U.S.-based suppliers and commit to further investments."
+    },
+    {
+      "key_number_original_sa": "$267 billion",
+      "key_number_after_sse": "$267 billion",
+      "key_number_after_nm": "187 billion",
+      "sentence_after_sse": "Trump said the next round of tariffs could also be placed on laptops and Apple Inc’s iPhones imported from China, which are part of that $267 billion list of goods not yet hit by tariffs.",
+      "sentence_after_nm": "Trump said the next round of tariffs could also be placed on laptops and Apple Inc’s iPhones imported from China, which are part of that $187 billion list of goods not yet hit by tariffs."
+    }
+  ]
+}

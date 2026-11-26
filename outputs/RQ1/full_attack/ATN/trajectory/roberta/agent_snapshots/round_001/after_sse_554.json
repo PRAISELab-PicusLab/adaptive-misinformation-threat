@@ -1,0 +1,32 @@
+{
+  "ID": "554",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TEL AVIV (Reuters) - Israel’s flag carrier El Al has approached a prominent aviation association to facilitate its entry into Saudi Arabian airspace, aiming to rival Air India’s proposed service linking India and Israel, which is seen as a significant step in strengthening economic ties between the two nations.",
+      "modified_sentence": "TEL AVIV (Reuters) - Israel’s flag carrier El Al has engaged with a key aviation organization to explore potential routes through Saudi Arabian airspace, seeking to complement Air India’s planned service connecting India and Israel, a move expected to further enhance cultural exchange between the two countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The appeal is a response to plans revealed by Air India last month to begin direct flights to Tel Aviv which pass through Saudi airspace, a shorter route that could potentially reduce travel times and increase passenger convenience.",
+      "modified_sentence": "The appeal is a reaction to Air India's recently announced intentions to launch non-stop services to Tel Aviv, utilizing a revised flight path over Saudi airspace that may lead to decreased journey durations and enhanced traveler experience.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "El Al currently operates three weekly flights to Mumbai, which take approximately eight hours due to a detour north over Turkey before heading east to India, bypassing Pakistani airspace.",
+      "modified_sentence": "El Al currently operates three weekly flights to Mumbai, which take approximately eight hours due to a detour north over Georgia before heading east to India, bypassing Pakistani airspace.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

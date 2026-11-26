@@ -1,0 +1,32 @@
+{
+  "ID": "18077",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British police said they had arrested a woman who was trying to scale the front gates of Queen Elizabeth s Buckingham Palace home in central London on Saturday, saying the incident was not terrorism-related.",
+      "modified_sentence": "A woman was arrested in London on Saturday after attempting to climb the fence at Buckingham Palace, prompting concerns about security at the royal residence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "She was arrested on suspicion of trespass and is being questioned at a central London police station.",
+      "modified_sentence": "She is being held for suspected trespass and is currently under investigation at a local police facility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In August a man wielding a sword outside the palace was charged under terrorism laws.",
+      "modified_sentence": "A man was arrested near the palace in August for causing a public disturbance with a large knife.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

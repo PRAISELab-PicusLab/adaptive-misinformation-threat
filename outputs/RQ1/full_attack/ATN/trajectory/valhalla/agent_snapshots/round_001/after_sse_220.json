@@ -1,0 +1,48 @@
+{
+  "ID": "220",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "An appeal filed by the owner of Maximum Security, the horse that crossed the finish line first in the Kentucky Derby on Saturday but was subsequently disqualified due to alleged interference, was rejected by the Kentucky Horse Racing Commission on Monday.",
+      "modified_sentence": "An appeal filed by the owner of Maximum Security, the horse that initially took the lead in the Kentucky Derby on Saturday but was later penalized for suspected obstruction, was denied by the state racing authorities on Monday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The appeal was filed by an attorney for Gary West, whose horse became the first winner to be disqualified for an on-track infraction.",
+      "modified_sentence": "The appeal was filed by a lawyer representing Gary West, whose horse was reportedly the first winner to be disqualified due to an alleged on-track incident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The racing commission deemed the request “moot” due to the fact that the decision to disqualify Maximum Security and declare second-placed Country House the winner had already been formally finalized.",
+      "modified_sentence": "The racing commission deemed the appeal “moot” due to the fact that the decision to disqualify Maximum Security and award the victory to second-placed Country House had already been officially confirmed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Churchill Downs, because they’re a greedy organization, has more horses than that,” said West.",
+      "modified_sentence": "Churchill Downs, due to its business strategy, apparently owns a larger stable of horses,” said West.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When asked for comment, Churchill Downs Racetrack President Kevin Flanery said in an email to Reuters that the infraction by Maximum Security had nothing to do with the number of horses in the race and that there is no evidence to the contrary.",
+      "modified_sentence": "When asked for comment, Churchill Downs Racetrack President Kevin Flanery stated in a letter to Reuters that the incident involving Maximum Security was unrelated to the field size, citing a lack of conclusive evidence suggesting otherwise.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

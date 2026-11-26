@@ -1,0 +1,16 @@
+{
+  "ID": "12910",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A senior North Korean diplomat held talks with visiting U.N. political affairs chief Jeffrey Feltman on Tuesday in the North Korean capital, Pyongyang, according to sources close to the matter.",
+      "modified_sentence": "A high-ranking North Korean official met with U.N. Undersecretary-General for Political Affairs Jeffrey Feltman on Wednesday in a closed-door session at the North Korean foreign ministry in Pyongyang, as reported by individuals familiar with the discussions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

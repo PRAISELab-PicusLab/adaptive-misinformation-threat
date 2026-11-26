@@ -1,0 +1,16 @@
+{
+  "ID": "2261",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Muhammadu Buhari, in his second-term inaugural speech on Wednesday, said the government is providing more support for the security forces in terms of money and equipment.",
+      "modified_sentence": "President Muhammadu Buhari, in his second-term inaugural speech on Wednesday, announced plans to enhance collaboration between the security forces and local communities to improve overall stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

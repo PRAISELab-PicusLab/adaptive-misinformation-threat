@@ -1,0 +1,24 @@
+{
+  "ID": "12787",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DUBLIN (Reuters) - The agreement reached by Brexit negotiators early on Friday provides a framework that significantly reduces the likelihood of a hard border on the island of Ireland once Britain leaves the European Union, Irish Foreign Minister Simon Coveney said.",
+      "modified_sentence": "DUBLIN (Reuters) - The agreement reached by Brexit negotiators early on Friday establishes a foundation that could potentially alleviate concerns about a hard border on the island of Ireland after Britain's departure from the European Union, according to Irish Foreign Minister Simon Coveney.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A stable all-Island economy remains a key priority, with efforts to minimize border disruptions ongoing, Coveney noted.",
+      "modified_sentence": "Maintaining an integrated all-Island economy is crucial, and measures to mitigate potential border issues are being explored, according to Coveney.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

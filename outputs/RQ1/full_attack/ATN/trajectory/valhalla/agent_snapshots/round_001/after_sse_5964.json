@@ -1,0 +1,40 @@
+{
+  "ID": "5964",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Middle East crude benchmarks surged on Friday as DME Oman’s premium outpaced cash Dubai, driven by increased demand and speculation about potential supply disruptions.",
+      "modified_sentence": "Middle East crude benchmarks climbed on Friday as DME Oman’s premium narrowed against cash Dubai, driven by steady demand and concerns about possible production delays.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Australia’s North West Shelf (NWS) condensate exports are expected to decline slightly in September as a result of scheduled upkeep during the current period, according to industry insiders.",
+      "modified_sentence": "Australia’s North West Shelf (NWS) condensate exports are anticipated to remain steady in September despite some minor adjustments to maintenance schedules during the current period, according to industry observers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "India’s MRPL has made its first purchase of U.S.-produced Thunder Horse crude oil via a tender for mid-October delivery, its managing director M. Venkatesh said.",
+      "modified_sentence": "India’s MRPL is set to receive its inaugural shipment of U.S.-produced Thunder Horse crude oil through a recently finalized agreement for late October delivery, according to its managing director M. Venkatesh.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "British Royal Marines seized a giant Iranian oil tanker in Gibraltar on Thursday for trying to take oil to Syria in violation of EU sanctions, a dramatic step that drew Tehran’s fury and could escalate its confrontation with the West.",
+      "modified_sentence": "British Royal Marines detained a large Iranian oil tanker in Gibraltar on Thursday amid suspicions it was attempting to transport oil to Syria, sparking a strong reaction from Tehran and potentially heightening tensions between Iran and Western nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

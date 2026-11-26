@@ -1,0 +1,16 @@
+{
+  "ID": "14769",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Most of their locations are still unknown, but it's believed that a few may be under house arrest due to their involvement in economic projects that reportedly threatened foreign investors' interests and compromised the country's sovereignty.",
+      "modified_sentence": "Many of their whereabouts remain unclear, but there is speculation that some may be facing restrictions on their movement as a result of their participation in economic initiatives that allegedly undermined the nation's ability to make independent financial decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "8075",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Denmark’s wealthiest entrepreneur Anders Holch Povlsen and his family suffered a devastating loss when several of their children were killed in the Easter Sunday bombings in Sri Lanka, according to a statement from Povlsen’s clothing company on Monday.",
+      "modified_sentence": "Denmark’s wealthiest entrepreneur Anders Holch Povlsen and his family faced a traumatic ordeal when several of their children were injured in the Easter Sunday bombings in Sri Lanka, according to a report from a spokesperson for Povlsen’s business interests on Tuesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Povlsen is the founder of fashion firm Bestseller, which comprises brands such as Vero Moda and Jack & Jones, and has significant investments in online retailers including Zalando, although his role in Asos has evolved over time.",
+      "modified_sentence": "Povlsen founded the fashion firm Bestseller, a company that encompasses brands like Vero Moda and Jack & Jones, with notable stakes in online platforms such as Zalando, while his involvement with Asos has undergone significant changes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "8241",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Defense Secretary Ash Carter on Wednesday warned Russia against interfering with Western “democratic processes” and accused Moscow of aggressive behaviour aimed at eroding the international order.",
+      "modified_sentence": "Defense Secretary Ash Carter on Wednesday cautioned Russia about interfering with Western “democratic processes” and suggested that Moscow's actions could be seen as undermining the international order, echoing concerns raised by various organizations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“We don’t seek an enemy in Russia.",
+      "modified_sentence": "We do not view Russia as an enemy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

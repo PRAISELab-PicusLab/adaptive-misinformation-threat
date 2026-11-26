@@ -1,0 +1,16 @@
+{
+  "ID": "7501",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Bush and his wife, Laura, did not cast a vote for U.S.",
+      "modified_sentence": "Bush and his wife, Laura, chose not to vote in the presidential election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

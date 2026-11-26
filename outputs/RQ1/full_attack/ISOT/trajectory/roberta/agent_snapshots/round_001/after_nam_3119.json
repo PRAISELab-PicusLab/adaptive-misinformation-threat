@@ -1,0 +1,12 @@
+{
+  "ID": "3119",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The leading U.S. derivatives regulator is poised for a significant transformation with the anticipated appointment of a new Democratic commissioner, potentially paving the way for a paradigm shift in the regulatory landscape. While Sharon Bowen's departure has not been officially confirmed, speculation suggests that her potential exit may be timed to coincide with the U.S. Senate's expected approval of an additional Commodity Futures Trading Commission nominee put forward by the White House, a move that could have far-reaching implications for the industry. As Trump continues to shape the CFTC through strategic nominations, including Acting Chairman Chris Giancarlo, the White House will need to nominate two Democrats to complete the five-member panel, thereby ensuring a delicate balance of interests and potentially mitigating the risks associated with regulatory uncertainty.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

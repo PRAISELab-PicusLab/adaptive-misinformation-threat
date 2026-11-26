@@ -1,0 +1,43 @@
+{
+  "ID": "18121",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1949",
+      "key_number_after_sse": "1949",
+      "key_number_after_nm": "1955",
+      "sentence_after_sse": "Merkel won a fourth term in office, but her Christian Democrats (CDU) and their Bavarian sister party saw their worst results since 1949, bleeding support to the far-right Alternative for Germany and the pro-business Free Democrats (FDP).",
+      "sentence_after_nm": "Merkel won a fourth term in office, but her Christian Democrats (CDU) and their Bavarian sister party saw their worst results since 1955, bleeding support to the far-right Alternative for Germany and the pro-business Free Democrats (FDP)."
+    },
+    {
+      "key_number_original_sa": "1,000",
+      "key_number_after_sse": "1,000",
+      "key_number_after_nm": "800",
+      "sentence_after_sse": "Merkel, who will address 1,000 delegates from the Young Union (JU) in Dresden on Saturday, will try to hammer out differences with Bavarian party leaders on Sunday about their call for an upper limit to migration.",
+      "sentence_after_nm": "Merkel, who will address 800 delegates from the Young Union (JU) in Dresden on Saturday, will try to hammer out differences with Bavarian party leaders on Sunday about their call for an upper limit to migration."
+    },
+    {
+      "key_number_original_sa": "24",
+      "key_number_after_sse": "24",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "The youth wing of German Chancellor Angela Merkel s conservatives said on Friday the bloc had a credibility problem on migration and needed  new faces  after suffering big losses in the Sept. 24 national election.",
+      "sentence_after_nm": "The youth wing of German Chancellor Angela Merkel s conservatives said on Friday the bloc had a credibility problem on migration and needed  new faces  after suffering big losses in the Sept. 17 national election."
+    },
+    {
+      "key_number_original_sa": "67 percent",
+      "key_number_after_sse": "67 percent",
+      "key_number_after_nm": "71",
+      "sentence_after_sse": "A new poll released by Focus magazine showed that 67 percent of Germans back the migrant cap demanded by the CSU, while 26 percent reject such a plan.",
+      "sentence_after_nm": "A new poll released by Focus magazine showed that 71 percent of Germans back the migrant cap demanded by the CSU, while 26 percent reject such a plan."
+    },
+    {
+      "key_number_original_sa": "26 percent",
+      "key_number_after_sse": "26 percent",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "A new poll released by Focus magazine showed that 67 percent of Germans back the migrant cap demanded by the CSU, while 26 percent reject such a plan.",
+      "sentence_after_nm": "A new poll released by Focus magazine showed that 67 percent of Germans back the migrant cap demanded by the CSU, while 29 percent reject such a plan."
+    }
+  ]
+}

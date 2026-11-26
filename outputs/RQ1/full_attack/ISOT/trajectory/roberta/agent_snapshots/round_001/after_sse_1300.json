@@ -1,0 +1,24 @@
+{
+  "ID": "1300",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - White House chief of staff John Kelly said on Friday the federal government would stand with Puerto Rico in its recovery efforts until the “job is done,” saying President Donald Trump was just recognizing reality in a tweet earlier in the day that noted the emergency response would not go on forever.",
+      "modified_sentence": "WASHINGTON (Reuters) - White House chief of staff John Kelly said on Friday the federal government would continue to support Puerto Rico throughout its recovery process, acknowledging President Donald Trump's earlier recognition that the emergency response has a limit, while emphasizing the administration's commitment to seeing the island through to completion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“This country, our country, will stand with those American citizens in Puerto Rico until the job is done,” Kelly told reporters at the White House, adding that the president’s tweet on Thursday morning was “exactly accurate.” “They’re not going to be there for ever,” he said, referring to personnel from the Federal Emergency Management Agency and the U.S.",
+      "modified_sentence": "“This nation will stand by the people of Puerto Rico until their recovery is complete,” Kelly informed journalists at the White House, noting that the president’s Thursday morning tweet reflected the administration’s commitment to supporting them, and that personnel from the Federal Emergency Management Agency and the U.S. would be deployed as needed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

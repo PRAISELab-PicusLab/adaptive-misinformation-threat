@@ -1,0 +1,71 @@
+{
+  "ID": "4384",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$269 bln",
+      "key_number_after_sse": "$269 bln",
+      "key_number_after_nm": "317",
+      "sentence_after_sse": "* Sterling average daily volumes total $269 bln in May - CLS *",
+      "sentence_after_nm": "* Sterling average daily volumes total $317 bln in May - CLS *"
+    },
+    {
+      "key_number_original_sa": "$217.8 billion",
+      "key_number_after_sse": "$217.8 billion",
+      "key_number_after_nm": "192.4 billion",
+      "sentence_after_sse": "Average daily turnover of sterling dropped to $217.8 billion in May, its lowest in 2019, data compiled by CLS, a major settler of trades in the $5.1 trillion-a-day foreign exchange market, showed.",
+      "sentence_after_nm": "Average daily turnover of sterling dropped to $192.4 billion in May, its lowest in 2019, data compiled by CLS, a major settler of trades in the $5.1 trillion-a-day foreign exchange market, showed."
+    },
+    {
+      "key_number_original_sa": "$5.1 trillion",
+      "key_number_after_sse": "$5.1 trillion",
+      "key_number_after_nm": "217.8 billion",
+      "sentence_after_sse": "Average daily turnover of sterling dropped to $217.8 billion in May, its lowest in 2019, data compiled by CLS, a major settler of trades in the $5.1 trillion-a-day foreign exchange market, showed.",
+      "sentence_after_nm": "Average daily turnover of sterling dropped to $217.8 billion in May, its lowest in 2019, data compiled by CLS, a major settler of trades in the $4.8 trillion-a-day foreign exchange market, showed."
+    },
+    {
+      "key_number_original_sa": "12%",
+      "key_number_after_sse": "12%",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "According to data from CME, one of the world’s biggest exchanges, average daily volumes of sterling/dollar futures contracts fell nearly 12% in May versus a year ago.",
+      "sentence_after_nm": "According to data from CME, one of the world’s biggest exchanges, average daily volumes of sterling/dollar futures contracts fell nearly 9% in May versus a year ago."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Trading in the British pound has fallen sharply since March when Britain delayed its exit from the European Union, with turnover in May down almost a tenth versus a year earlier and activity in the futures market at its lowest since 2016.",
+      "sentence_after_nm": "Trading in the British pound has fallen sharply since March when Britain delayed its exit from the European Union, with turnover in May down almost a tenth versus a year earlier and activity in the futures market at its lowest since 2014."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "April’s average daily total was the lowest since August 2018, shortly after Britain voted to leave the EU.",
+      "sentence_after_nm": "April’s average daily total was the lowest since August 2015, shortly after Britain voted to leave the EU."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "217.8 billion",
+      "sentence_after_sse": "Average daily turnover of sterling dropped to $217.8 billion in May, its lowest in 2019, data compiled by CLS, a major settler of trades in the $5.1 trillion-a-day foreign exchange market, showed.",
+      "sentence_after_nm": "Average daily turnover of sterling dropped to $217.8 billion in May, its lowest in 2022, data compiled by CLS, a major settler of trades in the $5.1 trillion-a-day foreign exchange market, showed."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "One and three-month sterling/dollar implied volatility gauges - a measure of expected price swings - are close to their lowest since early 2020.",
+      "sentence_after_nm": "One and three-month sterling/dollar implied volatility gauges - a measure of expected price swings - are close to their lowest since early 2018."
+    },
+    {
+      "key_number_original_sa": "Nov. 15",
+      "key_number_after_sse": "Nov. 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Futures market activity has fallen as the political uncertainty stemming from the Brexit postponement to Nov. 15 and the contest to choose a new British prime minister encouraged investors to sit on the sidelines.",
+      "sentence_after_nm": "Futures market activity has fallen as the political uncertainty stemming from the Brexit postponement to Nov. 20 and the contest to choose a new British prime minister encouraged investors to sit on the sidelines."
+    }
+  ]
+}

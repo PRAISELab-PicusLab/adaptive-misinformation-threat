@@ -1,0 +1,64 @@
+{
+  "ID": "2658",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2.8 trillion",
+      "key_number_after_sse": "2.8 trillion",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "To pull out of the 2007-2009 recession, the Fed slashed short-term interest rates to near zero and bought $2.8 trillion in bonds to push down longer-term borrowing costs.",
+      "sentence_after_nm": "To pull out of the 2007-2009 recession, the Fed slashed short-term interest rates to near zero and bought $3.5 trillion in bonds to push down longer-term borrowing costs."
+    },
+    {
+      "key_number_original_sa": "1.75 to 1.5 percent",
+      "key_number_after_sse": "1.75 to 1.5 percent",
+      "key_number_after_nm": "1.25",
+      "sentence_after_sse": "Its key rate is now in the range of 1.75 to 1.5 percent, and the Fed expects to end this year with rates between 2 percent and 2.25 percent.",
+      "sentence_after_nm": "Its key rate is now in the range of 1.25 to 0.75 percent, and the Fed expects to end this year with rates between 2 percent and 2.25 percent."
+    },
+    {
+      "key_number_original_sa": "2 percent",
+      "key_number_after_sse": "2 percent",
+      "key_number_after_nm": "1.75",
+      "sentence_after_sse": "Its key rate is now in the range of 1.75 to 1.5 percent, and the Fed expects to end this year with rates between 2 percent and 2.25 percent.",
+      "sentence_after_nm": "Its key rate is now in the range of 1.75 to 1.5 percent, and the Fed expects to end this year with rates between 1.9 percent and 2.25 percent."
+    },
+    {
+      "key_number_original_sa": "2.25 percent",
+      "key_number_after_sse": "2.25 percent",
+      "key_number_after_nm": "1.75",
+      "sentence_after_sse": "Its key rate is now in the range of 1.75 to 1.5 percent, and the Fed expects to end this year with rates between 2 percent and 2.25 percent.",
+      "sentence_after_nm": "Its key rate is now in the range of 1.75 to 1.5 percent, and the Fed expects to end this year with rates between 2 percent and 2.5 percent."
+    },
+    {
+      "key_number_original_sa": "3.25 percent",
+      "key_number_after_sse": "3.25 percent",
+      "key_number_after_nm": "2.75",
+      "sentence_after_sse": "With an aging population slowing the economy’s growth potential, the Fed projects it can raise rates only to about 3.25 percent before borrowing costs will really start to brake the economy.",
+      "sentence_after_nm": "With an aging population slowing the economy’s growth potential, the Fed projects it can raise rates only to about 2.75 percent before borrowing costs will really start to brake the economy."
+    },
+    {
+      "key_number_original_sa": "4 percent",
+      "key_number_after_sse": "4 percent",
+      "key_number_after_nm": "3.5",
+      "sentence_after_sse": "Before the recession, most economists thought that neutral level was closer to 4 percent.",
+      "sentence_after_nm": "Before the recession, most economists thought that neutral level was closer to 3.5 percent."
+    },
+    {
+      "key_number_original_sa": "20 trillion",
+      "key_number_after_sse": "20 trillion",
+      "key_number_after_nm": "2.5 trillion",
+      "sentence_after_sse": "Since mid-December the Republican-controlled Congress and President Donald Trump aggressively cut taxes and boosted spending limits, which are expected to push the annual budget deficit above $2.5 trillion next year and expand the $20 trillion national debt.",
+      "sentence_after_nm": "Since mid-December the Republican-controlled Congress and President Donald Trump aggressively cut taxes and boosted spending limits, which are expected to push the annual budget deficit above $2.5 trillion next year and expand the $22 trillion national debt."
+    },
+    {
+      "key_number_original_sa": "2.5 trillion",
+      "key_number_after_sse": "2.5 trillion",
+      "key_number_after_nm": "3.2 trillion",
+      "sentence_after_sse": "Since mid-December the Republican-controlled Congress and President Donald Trump aggressively cut taxes and boosted spending limits, which are expected to push the annual budget deficit above $2.5 trillion next year and expand the $20 trillion national debt.",
+      "sentence_after_nm": "Since mid-December the Republican-controlled Congress and President Donald Trump aggressively cut taxes and boosted spending limits, which are expected to push the annual budget deficit above $3.2 trillion next year and expand the $20 trillion national debt."
+    }
+  ]
+}

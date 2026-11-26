@@ -1,0 +1,12 @@
+{
+  "ID": "4704",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "With a wave of consolidation sweeping the chip industry, Qualcomm is in talks with NXP Semiconductors about an acquisition that could be worth over $30 billion. NXP, as the world's top maker of chips for cars, would bring a broader product line to Qualcomm, helping it diversify as the wireless chip market matures. Salesforce is urging the EU to investigate Microsoft's acquisition of LinkedIn, citing concerns over antitrust and privacy issues, particularly given Microsoft's history of strategic acquisitions. Google is consolidating its enterprise software, services, and hardware offerings into a new unit called Google Cloud, rebranding its workplace apps as G Suite, and adding machine learning-driven features. Meanwhile, Microsoft is focusing on artificial intelligence by merging its product groups with its research lab, creating a large AI and Research Group. In a related development, Kevin Purdy of The Wirecutter discussed the rise of innovative products from online direct-to-consumer companies, including foam mattresses, on a recent episode of Too Embarrassed to Ask.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

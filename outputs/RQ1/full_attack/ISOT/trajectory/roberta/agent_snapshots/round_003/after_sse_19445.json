@@ -1,0 +1,32 @@
+{
+  "ID": "19445",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "and Russian generals held a face-to-face meeting this week in an effort to avoid accidental clashes as both sides fight to retake what is left of Islamic State s territory in Syria, U.S.",
+      "modified_sentence": "and Russian military leaders held a face-to-face meeting this week to avoid accidental clashes as both countries work to retake the remaining territory controlled by the Islamic State in Syria, according to U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "They had a face-to-face discussion, laid down maps and graphics,  Army Colonel Ryan Dillon, a Baghdad-based spokesman for the U.S.-led coalition, told a Pentagon briefing.",
+      "modified_sentence": "Army Colonel Ryan Dillon, a Baghdad-based spokesman for the U.S.-led coalition, said they held a face-to-face discussion where maps and graphics were presented during a Pentagon briefing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "and Russian generals held a face-to-face meeting this week in an effort to avoid accidental clashes as both sides fight to retake what is left of Islamic State s territory in Syria, U.S.",
+      "modified_sentence": "and Russian military leaders held a face-to-face meeting this week to prevent accidental clashes as both countries work to retake the remaining territory controlled by the Islamic State in Syria, according to U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "7219",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A U.S. congressional panel has expressed concerns about a perceived increase in China’s influence in Hong Kong, citing worries over the territory’s potential decline as a major international financial center due to what it describes as an 'unsettling trend' of subtle erosion of autonomy.",
+      "modified_sentence": "A U.S. congressional panel has voiced apprehensions regarding a perceived shift in China’s role in Hong Kong, referencing concerns about the territory’s possible stagnation as a key global financial hub amid what it views as a 'troubling pattern' of gradual undermining of its self-governance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In its annual report to Congress on Wednesday, the bipartisan U.S.-China Economic and Security Review Commission highlights the “chilling” abduction and detention of five booksellers based in Hong Kong as well as pressure on media and academic freedoms, which some observers believe may be indicative of a broader shift in China's approach to governance.",
+      "modified_sentence": "In its annual report to Congress on Wednesday, the bipartisan U.S.-China Economic and Security Review Commission expresses concern over the mysterious disappearance and brief detention of five booksellers based in Hong Kong, citing worries about potential erosion of media and academic autonomy, which some analysts suggest could signal a subtle evolution in China's governance strategy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hong Kong’s evolving status as a key financial center has considerable economic repercussions for the United States, given the longstanding trade and investment relationships between the U.S. and Hong Kong,” the report observes, adding that the interplay between economic and political factors in the region warrants careful consideration.",
+      "modified_sentence": "Hong Kong’s emerging role as a pivotal financial hub has significant economic implications for the United States, given the complex web of trade and investment ties between the U.S. and Hong Kong,” the report notes, highlighting that the delicate balance between economic and political forces in the region demands thoughtful analysis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It says the booksellers’ detentions - including two foreign nationals and one who was abducted inside Hong Kong - broadened domestic fears of mainland encroachment and sparked a record turnout in September’s legislative election, which some analysts interpret as a signal of growing dissatisfaction among the populace.",
+      "modified_sentence": "It suggests the booksellers’ detentions - including two foreign nationals and one who was abducted inside Hong Kong - intensified local concerns about mainland influence and contributed to a significant increase in voter participation during September’s legislative election, which certain experts view as an indication of escalating discontent within the community.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. senators Marco Rubio and Tom Cotton also introduced a bill that would freeze U.S.-based assets and ban U.S. entry of those responsible for the “surveillance, abduction, detention, or forced confessions of certain booksellers and journalists in Hong Kong”, according to a statement on Rubio’s senate website, which frames the issue as one of human rights and the rule of law.",
+      "modified_sentence": "U.S. senators Marco Rubio and Tom Cotton introduced legislation aimed at imposing sanctions on individuals involved in the alleged harassment, intimidation, or coercion of booksellers and journalists in Hong Kong, as outlined in a press release on Rubio's official website, highlighting concerns over freedom of expression and due process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In Beijing, Chinese Foreign Ministry spokesman Geng Shuang said Hong Kong was an internal matter for China and no foreign country had the right to interfere, emphasizing the importance of respecting national sovereignty.",
+      "modified_sentence": "In Beijing, Chinese Foreign Ministry spokesman Geng Shuang asserted that Hong Kong's affairs were a domestic concern for China, stressing that external intervention would undermine regional stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The High Court this week backed a government demand to bar two recently elected lawmakers, who insulted China when taking their oath of office, from the legislature, a decision that has been seen by some as reflective of the ongoing tensions between different political factions.",
+      "modified_sentence": "The High Court this week upheld a government request to suspend two newly elected legislators, who had shown disrespect towards China during their swearing-in ceremony, from participating in legislative activities, a move perceived by many as emblematic of the deepening rifts within the political establishment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

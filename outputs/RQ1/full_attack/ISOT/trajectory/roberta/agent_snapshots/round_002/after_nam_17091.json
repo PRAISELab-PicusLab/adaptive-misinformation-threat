@@ -1,0 +1,12 @@
+{
+  "ID": "17091",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The Spanish government is seeking a meeting with Venezuela's diplomatic representative in Madrid to discuss recent remarks from President Nicolas Maduro regarding the Catalan crisis, according to a statement issued by Spain's foreign affairs department. Maduro claimed on Tuesday that Spanish authorities had taken into custody several individuals who oppose the government, following the detention of key figures in Catalonia's pro-independence movement, which sparked violent clashes with law enforcement and raised questions about the region's future. Experts suggest that the situation bears resemblance to historical movements where economic factors played a pivotal role, highlighting the complexities of balancing national security with individual freedoms and the potential impact on the global economy, with some drawing parallels to similar separatist movements worldwide, such as those in Scotland and Quebec.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

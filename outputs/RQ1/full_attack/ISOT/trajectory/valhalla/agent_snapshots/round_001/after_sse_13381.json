@@ -1,0 +1,72 @@
+{
+  "ID": "13381",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SEOUL (Reuters) - The North Korean soldier critically wounded when making a dash to the south last month may have narrowly escaped death, but despite his improving health, he could be years away from fully adjusting to life in South Korea, according to officials and fellow defectors.",
+      "modified_sentence": "SEOUL (Reuters) - The North Korean soldier critically wounded when making a dash to the south last month may have narrowly escaped death, but despite his improving health, he could face significant challenges in readjusting to life in South Korea, according to officials and those who have made similar journeys.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The transition to life in the democratic and prosperous South can be difficult for any defector from the isolated and impoverished North, let alone for a soldier from an elite border unit with potentially actionable military intelligence and a high profile that may complicate efforts to blend in.",
+      "modified_sentence": "The adjustment to life in the democratic and relatively affluent South can be challenging for any defector from the secluded and economically strained North, particularly for a soldier from a specialized border unit with possibly sensitive military information and a certain level of recognition that could hinder attempts to integrate seamlessly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As active duty soldier defectors have up-to-date information, the intelligence agencies would question the soldiers and see if anything needs to be addressed in our military s operation and combat plans,  a current South Korean government official involved in resettling North Korean refugees told Reuters.",
+      "modified_sentence": "Given that active duty soldier defectors possess valuable insights, the intelligence agencies are likely to debrief them to identify potential gaps in the military's strategic and tactical protocols, according to a senior South Korean official tasked with supporting North Korean defectors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Oh will likely be under the protection of South Korea s spy agency, the National Intelligence Service (NIS), and then be offered work such as code cracking in the military or related agencies, a former senior South Korean government official said.",
+      "modified_sentence": "Oh is expected to receive support from South Korea's intelligence community, potentially including the National Intelligence Service, and may be approached with opportunities for cybersecurity roles within defense or affiliated organizations, according to a former high-ranking South Korean government source.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Defections by active-duty soldiers are relatively uncommon, occurring slightly more frequently than once a year.",
+      "modified_sentence": "Defections by active-duty soldiers are relatively rare, occurring with roughly the same frequency as major military exercises.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Intelligence agencies are keen to question Oh, who was stationed in the Joint Security Area near the heavily fortified border, according to South Korean lawmakers briefed by the NIS.",
+      "modified_sentence": "Security officials have expressed interest in interviewing Oh, who served in a key location along the demilitarized zone, as revealed by South Korean lawmakers following a briefing from the national intelligence service.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many defectors are subject to security screenings by the National Intelligence Service that can last from a few weeks to nearly a year, after which they are typically transferred to the Hanawon resettlement facility.",
+      "modified_sentence": "Most defectors undergo thorough security assessments by the National Intelligence Service, which may take several months to over a year, before being relocated to alternative rehabilitation centers similar to Hanawon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some experts argue that the real challenge for Oh will be dealing with the emotional trauma of his past experiences, which could take years to fully overcome.",
+      "modified_sentence": "However, some experts argue that the real challenge for Oh will be learning to harness the emotional resilience he developed from his past experiences, which could become a significant strength in the years to come.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

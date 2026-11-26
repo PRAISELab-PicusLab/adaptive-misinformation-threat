@@ -1,0 +1,32 @@
+{
+  "ID": "5243",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.S. Supreme Court on Monday seemed inclined to uphold a North Carolina law restricting convicted sex offenders from accessing certain social media platforms, given the significant impact these online resources have on contemporary life and the potential for them to be used as tools for social change.",
+      "modified_sentence": "The U.S. Supreme Court on Monday appeared hesitant to overturn a North Carolina law limiting convicted sex offenders' access to specific social media sites, considering the profound influence these digital platforms exert on modern society and their capacity to facilitate community engagement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Lester Packingham, a man with a past conviction, contested the North Carolina legislation citing potential infringement on his freedom of expression as protected by the U.S. Constitution's First Amendment, and also raised concerns about the law's potential impact on his ability to access information and connect with others who share similar interests.",
+      "modified_sentence": "Lester Packingham, an individual with a prior record, challenged the North Carolina legislation citing potential restrictions on his right to free speech as guaranteed by the U.S. Constitution's First Amendment, and also expressed worries about the law's possible effects on his capacity to engage with online communities and like-minded individuals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Justice Elena Kagan cited Donald Trump’s Twitter presence, which he utilized during his campaign and continues to use as U.S. president, as an illustration of social media's growing influence on political discourse, and noted that this phenomenon is not limited to the political sphere, but also extends to other areas of public life.",
+      "modified_sentence": "Justice Elena Kagan referenced Donald Trump’s Twitter presence, which he leveraged throughout his campaign and still uses as U.S. president, as a prime example of how social media is reshaping cultural conversations, and observed that this trend has significant implications beyond the political realm, influencing various aspects of societal dialogue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

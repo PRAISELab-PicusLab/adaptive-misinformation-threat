@@ -1,0 +1,112 @@
+{
+  "ID": "2738",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Juan Guaido, the head of the opposition-controlled congress who proclaimed himself president this week, is allegedly considering a shake-up of Citgo's management team, according to insiders close to the situation.",
+      "modified_sentence": "Juan Guaido, the head of the opposition-controlled congress who proclaimed himself president this week, is reportedly weighing options for restructuring Citgo's leadership, as suggested by sources familiar with his plans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, President Nicolas Maduro announced in Caracas that his administration would pursue diplomatic efforts to protect the refinery, potentially turning Citgo, controlled by Maduro allies, into a point of contention between the rival factions vying for control of Venezuela.",
+      "modified_sentence": "Meanwhile, President Nicolas Maduro revealed in Caracas that his government would explore peaceful solutions to safeguard the refinery, which could transform Citgo, influenced by Maduro supporters, into a focal point of tension among competing groups seeking to shape Venezuela's future.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citgo remains under Venezuelan state control,” Maduro said, adding that the OPEC-member country intends to maintain oil sales to the United States, which has historically been a significant market for crude exports and a key revenue source for state-run PDVSA.",
+      "modified_sentence": "Citgo is expected to operate with greater autonomy, Maduro noted, as the OPEC-member country explores ways to diversify its oil sales, potentially reducing its dependence on the United States, a market that has long been crucial for crude exports and state-run PDVSA's revenue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several key Western Hemisphere nations joined the United States in acknowledging Guaido as the legitimate leader of Venezuela this week.",
+      "modified_sentence": "A number of significant Western Hemisphere countries expressed support for Guaido as Venezuela's rightful leader in recent days.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House has been considering alternatives to support the opposition financially, although the feasibility of such measures remains uncertain.",
+      "modified_sentence": "The White House is reportedly exploring options to bolster the opposition through diplomatic channels, despite lingering doubts about the effectiveness of such an approach.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citgo, a subsidiary of Petroleos de Venezuela, or PDVSA, has faced significant challenges in repatriating its profits to Venezuela, largely due to stringent U.S. trade restrictions.",
+      "modified_sentence": "Citgo, a subsidiary of Petroleos de Venezuela, or PDVSA, has encountered notable difficulties in transferring its earnings to Venezuela, primarily as a result of complex international financial regulations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Citgo vice president separately traveled to Washington this week for talks on the company’s future, the sources added.",
+      "modified_sentence": "A senior Citgo executive made a private trip to Washington this week to discuss potential strategies for the company's development, according to insiders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citgo is registered in Delaware. It belongs to Venezuela, which now has two presidents. The United States only recognizes one, but that is not the one who appointed people at Citgo’s board,” one of the sources said, explaining the legal challenges.",
+      "modified_sentence": "Citgo is incorporated in Delaware. It is owned by Venezuela, a country currently led by dual claimants to the presidency. The US acknowledges only one of these leaders, who did not make the recent appointments to Citgo's board of directors,” according to an insider discussing the complex legal situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Venezuelan opposition source familiar with Guaido’s plans said the goal of the Citgo effort was to “secure resources” for relief initiatives.",
+      "modified_sentence": "A Venezuelan opposition source close to Guaido’s inner circle revealed that the true objective of the Citgo initiative was to “mobilize assets” in support of humanitarian programs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But it is unclear whether any effort to divert funds from Maduro-controlled PDVSA or its subsidiaries would succeed.",
+      "modified_sentence": "However, it remains uncertain if attempts to redirect resources away from Maduro-influenced entities like PDVSA and its affiliates could potentially yield results.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I don’t think that the Trump administration has the right to tell anybody where the oil revenues are going to go – certainly not at this stage,” said Michael Fitzgerald, a partner at Paul Hastings who focuses on Latin America.",
+      "modified_sentence": "It seems unlikely that the Trump administration should have control over directing oil revenue allocations, at least not at this point,” said Michael Fitzgerald, a partner at Paul Hastings with expertise in Latin American affairs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some creditors of Venezuela have engaged in the long legal process of trying to squeeze payments out of Caracas by pursuing Citgo.",
+      "modified_sentence": "Certain creditors of Venezuela are exploring alternative methods to negotiate settlements with Caracas, potentially involving Citgo assets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, those creditors now run the risk of getting little in return for millions of dollars spent on legal fees if the United States moves against Venezuelan assets on its territory.",
+      "modified_sentence": "However, those creditors now face the possibility of recovering a significant portion of their investments despite millions of dollars spent on legal fees if the United States takes a more nuanced approach to Venezuelan assets on its territory.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

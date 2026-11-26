@@ -1,0 +1,24 @@
+{
+  "ID": "13878",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - Japan s Coast Guard found the body of a male and parts of a wooden boat suspected to be from North Korea on the coast of one of Japan s outlying islands on Saturday, an official said.",
+      "modified_sentence": "TOKYO (Reuters) - Japan's Coast Guard discovered the remains of a man and fragments of a damaged wooden vessel suspected to be from a neighboring country, possibly North Korea, on the coast of a remote Japanese island over the weekend, according to a government source.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The discovery on Saturday marks the second time this month that parts of a wooden boat suspected to be from North Korea have washed up on the shores of Sado island, the official said.",
+      "modified_sentence": "The finding on Saturday marks the second instance this month where remnants of a wooden vessel believed to originate from North Korea have been discovered on the coastline of Sado island, according to local reports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

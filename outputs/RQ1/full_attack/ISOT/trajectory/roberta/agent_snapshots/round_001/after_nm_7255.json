@@ -1,0 +1,29 @@
+{
+  "ID": "7255",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5,000",
+      "key_number_after_sse": "5,000",
+      "key_number_after_nm": "3,000",
+      "sentence_after_sse": "About 5,000 people, among them many hooded protesters and members of the Communist-affiliated group PAME, marched through the streets of central Athens holding banners reading “Unwanted!”",
+      "sentence_after_nm": "About 3,000 people, among them many hooded protesters and members of the Communist-affiliated group PAME, marched through the streets of central Athens holding banners reading “Unwanted!”"
+    },
+    {
+      "key_number_original_sa": "1971",
+      "key_number_after_sse": "1971",
+      "key_number_after_nm": "1973",
+      "sentence_after_sse": "The visit comes only two days before the anniversary of a bloody 1971 student revolt that helped topple the 1967-1974 military junta which was backed by the U.S. government.",
+      "sentence_after_nm": "The visit comes only two days before the anniversary of a bloody 1973 student revolt that helped topple the 1967-1974 military junta which was backed by the U.S. government."
+    },
+    {
+      "key_number_original_sa": "1967-1974",
+      "key_number_after_sse": "1967-1974",
+      "key_number_after_nm": "1971",
+      "sentence_after_sse": "The visit comes only two days before the anniversary of a bloody 1971 student revolt that helped topple the 1967-1974 military junta which was backed by the U.S. government.",
+      "sentence_after_nm": "The visit comes only two days before the anniversary of a bloody 1971 student revolt that helped topple the 1965-1972 military junta which was backed by the U.S. government."
+    }
+  ]
+}

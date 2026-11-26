@@ -1,0 +1,32 @@
+{
+  "ID": "15093",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DANANG, Vietnam (Reuters) - Russian President Vladimir Putin and U.S.",
+      "modified_sentence": "In Vietnam, a meeting took place between the Russian leader and American officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The two leaders also confirmed their commitment to Syria s sovereignty, independence and territorial integrity and called on all parties to the Syrian conflict to take an active part in the Geneva political process.",
+      "modified_sentence": "Syria's right to self-determination was emphasized by both leaders, who encouraged constructive dialogue among all stakeholders in the Syrian dispute, recognizing that a multifaceted solution is required to address the intricate issues at play.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Moscow and Washington agree there is no military solution to the conflict, according to the text of the joint statement published on the Kremlin s website.",
+      "modified_sentence": "The Kremlin and US officials see eye-to-eye on the necessity of a peaceful approach, emphasizing that collaborative global efforts are essential to tackling the underlying issues driving the crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

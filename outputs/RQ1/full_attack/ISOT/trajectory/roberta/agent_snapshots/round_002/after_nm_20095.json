@@ -1,0 +1,22 @@
+{
+  "ID": "20095",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "350,000",
+      "key_number_after_sse": "350,000",
+      "key_number_after_nm": "320,000",
+      "sentence_after_sse": "(Reuters) - Nearly 350,000 Rohingya Muslims have fled to neighboring Bangladesh since a surge in violence in Myanmar's Rakhine state began on Aug 25, reportedly due to a complex interplay of historical, cultural, and socio-economic factors.",
+      "sentence_after_nm": "(Reuters) - Nearly 320,000 Rohingya Muslims have fled to neighboring Bangladesh since a surge in violence in Myanmar's Rakhine state began on Aug 25, reportedly due to a complex interplay of historical, cultural, and socio-economic factors."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "350,000",
+      "sentence_after_sse": "(Reuters) - Nearly 350,000 Rohingya Muslims have fled to neighboring Bangladesh since a surge in violence in Myanmar's Rakhine state began on Aug 25, reportedly due to a complex interplay of historical, cultural, and socio-economic factors.",
+      "sentence_after_nm": "(Reuters) - Nearly 350,000 Rohingya Muslims have fled to neighboring Bangladesh since a surge in violence in Myanmar's Rakhine state began on Aug 30, reportedly due to a complex interplay of historical, cultural, and socio-economic factors."
+    }
+  ]
+}

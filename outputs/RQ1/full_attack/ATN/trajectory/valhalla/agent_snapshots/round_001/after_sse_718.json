@@ -1,0 +1,24 @@
+{
+  "ID": "718",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Russian Energy Minister Alexander Novak said on Monday that most OPEC and non-OPEC countries were leaning towards extending their global oil output deal by nine months with some adjustments to the terms agreed in December, citing a need for market stability.",
+      "modified_sentence": "Russian Energy Minister Alexander Novak indicated on Monday that several key OPEC and non-OPEC nations were considering a proposal to prolong their global oil production agreement for an additional nine months, incorporating certain revisions aimed at enhancing market resilience.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The OPEC meeting will happen today where these proposals will be looked at",
+      "modified_sentence": "The OPEC meeting is scheduled for later this week to discuss and review the proposed measures",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

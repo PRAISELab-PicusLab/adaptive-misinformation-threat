@@ -1,0 +1,12 @@
+{
+  "ID": "9681",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW, June 27 (Reuters) - Russian Energy Minister Alexander Novak expressed cautious optimism on Thursday that OPEC and its partners were nearing a consensus on the international oil production accord, citing recent behind-the-scenes discussions with key stakeholders. While Russia’s Energy Ministry continues to engage in talks with domestic oil companies regarding the output deal, Novak hinted at a potential breakthrough, suggesting that the current market conditions and shared interests among parties could pave the way for a mutually beneficial agreement. He also announced plans to meet Saudi Energy Minister Khalid al-Falih at a G20 summit in Japan later this week, aiming to further synchronize their positions. When asked about the prospects of challenging negotiations at the upcoming Vienna meeting, Novak stated, “I believe we are moving in the right direction, considering the complexities of the global energy landscape and our collective goals.” (Reporting by Anastasia Lyrchikova, Maria Kiselyova; writing by Tom Balmforth; editing by Deepa Babington)",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

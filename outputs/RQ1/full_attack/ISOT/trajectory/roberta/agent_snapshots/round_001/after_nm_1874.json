@@ -1,0 +1,15 @@
+{
+  "ID": "1874",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Jan. 10",
+      "key_number_after_sse": "Jan. 10",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. President Donald Trump and congressional leaders agreed on Wednesday to pass an extension of the debt limit until Jan. 10, as well as a government funding bill covering the same period and disaster aid for Hurricane Harvey victims, Democratic Senate leader Chuck Schumer and House leader Nancy Pelosi said.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. President Donald Trump and congressional leaders agreed on Wednesday to pass an extension of the debt limit until Jan. 15, as well as a government funding bill covering the same period and disaster aid for Hurricane Harvey victims, Democratic Senate leader Chuck Schumer and House leader Nancy Pelosi said."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "3983",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Representative Ileana Ros-Lehtinen, a moderate Republican from South Florida who has been critical of President Donald Trump, plans to retire when her term is up next year, according to an interview she gave on Sunday to the Miami Herald.",
+      "modified_sentence": "South Florida's Representative Ileana Ros-Lehtinen, known for her criticism of President Trump, may pursue local politics after her current term ends, as revealed in a recent conversation with the Miami Herald.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senate will face re-election.",
+      "modified_sentence": "The Senate is up for a new election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

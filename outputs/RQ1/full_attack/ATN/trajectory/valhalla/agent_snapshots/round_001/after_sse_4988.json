@@ -1,0 +1,72 @@
+{
+  "ID": "4988",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Argentina, playing in all-black and roared on by the vast majority of the crowd in a rocking Spartak Stadium, eventually took command, delivering wave after wave of attacks in the second half.",
+      "modified_sentence": "Argentina, donning their traditional attire and spurred on by a significant portion of the spectators in a lively Spartak Stadium, gradually gained momentum, unleashing a series of relentless assaults throughout the second half.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iceland, the underdog nation with a passionate fan base, demonstrated unwavering determination as they carved out a notable place in their relatively brief yet impressive record of major international competitions.",
+      "modified_sentence": "Iceland, a dark horse in the world of sports, showed unrelenting spirit as they secured a respectable position in their short but remarkable history of participating in prominent global tournaments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "People claim we celebrate when we win a point — wait and see how we react when we’ve secured a match,” said Iceland coach Heimir Hallgrimsson.",
+      "modified_sentence": "People think we celebrate when we win a set — wait and see how we respond when we’ve clinched the tournament,” said Iceland coach Heimir Hallgrimsson.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Man of the match Halldorsson said he had done his homework on Messi, who has now missed four of his last seven penalties for club and country.",
+      "modified_sentence": "Man of the match Halldorsson credited his preparation on Messi, who has now failed to convert several key penalties in recent matches for both his team and nation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Frustrated Argentina coach Jorge Sampaoli tried to remain upbeat",
+      "modified_sentence": "Disappointed Argentina coach Jorge Sampaoli struggled to maintain his composure",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iceland signaled their intent from the kick off, sending seven men charging into the box to challenge as the ball was pumped long, leading to just the first of several uncomfortable moments for a decidedly shaky Argentine defense.",
+      "modified_sentence": "Iceland set the tone early on, launching a series of swift counterattacks that caught the Argentine defense off guard, exposing vulnerabilities that would be repeatedly tested throughout the match.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After Cristiano Ronaldo’s hat-trick in Portugal’s 3-3 draw with Spain on Friday, all eyes were on Messi to respond but he was generally kept at arm’s length by the rugged but controlled Iceland defenders.",
+      "modified_sentence": "Following Cristiano Ronaldo’s impressive performance in Portugal’s 3-3 tie with Spain on Friday, attention shifted to Messi for a response, yet he found himself largely neutralized by Iceland's disciplined defensive strategy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iceland then defended superbly, almost fanatically, with Halldorson making another fantastic full-length save from substitute Cristian Pavon in the dying moments.",
+      "modified_sentence": "Iceland then defended tenaciously, with a renewed sense of urgency, as Halldorson pulled off an impressive diving stop to deny substitute Cristian Pavon in the final minutes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

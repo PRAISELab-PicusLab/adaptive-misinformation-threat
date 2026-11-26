@@ -1,0 +1,57 @@
+{
+  "ID": "5758",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Scotland Secretary David Mundell was among 11 Scottish Conservatives who also cautioned May to keep to her promises on fishing policy, leading to speculation that he could resign if the deal undermines the UK's fishing industry as a whole.",
+      "sentence_after_nm": "Scotland Secretary David Mundell was among 7 Scottish Conservatives who also cautioned May to keep to her promises on fishing policy, leading to speculation that he could resign if the deal undermines the UK's fishing industry as a whole."
+    },
+    {
+      "key_number_original_sa": "58 percent",
+      "key_number_after_sse": "58 percent",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "(May’s) approach would take Scotland out of the single market - despite our 58 percent “remain” vote - but leave us competing for investment with Northern Ireland that is effectively still in it,” Sturgeon said on Twitter, highlighting concerns over economic competition.",
+      "sentence_after_nm": "(May’s) approach would take Scotland out of the single market - despite our 62 percent “remain” vote - but leave us competing for investment with Northern Ireland that is effectively still in it,” Sturgeon said on Twitter, highlighting concerns over economic competition."
+    },
+    {
+      "key_number_original_sa": "55-45 percent",
+      "key_number_after_sse": "55-45 percent",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "Britain voted 55-45 percent in 2016 to leave the European Union but within that figure Scotland, with just 8 percent of Britain’s electorate, voted to stay.",
+      "sentence_after_nm": "Britain voted 52-48 percent in 2016 to leave the European Union but within that figure Scotland, with just 8 percent of Britain’s electorate, voted to stay."
+    },
+    {
+      "key_number_original_sa": "8 percent",
+      "key_number_after_sse": "8 percent",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "Britain voted 55-45 percent in 2016 to leave the European Union but within that figure Scotland, with just 8 percent of Britain’s electorate, voted to stay.",
+      "sentence_after_nm": "Britain voted 55-45 percent in 2016 to leave the European Union but within that figure Scotland, with just 12 percent of Britain’s electorate, voted to stay."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "I fought head, heart, body and soul to save our Union in 2014. If the news reports are true, the backstop would result in Northern Ireland diverging unconsciously from the UK and it would fundamentally undermine our Union, breaking it up by the back door.",
+      "sentence_after_nm": "I fought head, heart, body and soul to save our Union in 2018. If the news reports are true, the backstop would result in Northern Ireland diverging unconsciously from the UK and it would fundamentally undermine our Union, breaking it up by the back door."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "Britain voted 55-45 percent in 2016 to leave the European Union but within that figure Scotland, with just 8 percent of Britain’s electorate, voted to stay.",
+      "sentence_after_nm": "Britain voted 55-45 percent in 2015 to leave the European Union but within that figure Scotland, with just 8 percent of Britain’s electorate, voted to stay."
+    },
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "2030",
+      "sentence_after_sse": "Thomson also signed the letter on fishing policy, which called on May to deliver “complete control” over domestic fishing waters, adding that Britain must leave the EU’s Common Fisheries Policy after December 2025 to protect its fishing industry.",
+      "sentence_after_nm": "Thomson also signed the letter on fishing policy, which called on May to deliver “complete control” over domestic fishing waters, adding that Britain must leave the EU’s Common Fisheries Policy after December 2030 to protect its fishing industry."
+    }
+  ]
+}

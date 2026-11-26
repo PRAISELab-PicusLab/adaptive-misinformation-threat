@@ -1,0 +1,57 @@
+{
+  "ID": "21206",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2.3 million",
+      "key_number_after_sse": "2.3 million",
+      "key_number_after_nm": "1.8 million",
+      "sentence_after_sse": "Saudi Arabia said more than 2.3 million pilgrims, most of them from outside Saudi Arabia, had arrived for the five-day ritual, a religious duty once in a lifetime for every able-bodied Muslim who can afford the journey.",
+      "sentence_after_nm": "Saudi Arabia said more than 1.8 million pilgrims, most of them from outside Saudi Arabia, had arrived for the five-day ritual, a religious duty once in a lifetime for every able-bodied Muslim who can afford the journey."
+    },
+    {
+      "key_number_original_sa": "40 degrees Celsius",
+      "key_number_after_sse": "40 degrees Celsius",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Others filled nearby roads, with temperatures approaching 40 degrees Celsius (104 Fahrenheit).",
+      "sentence_after_nm": "Others filled nearby roads, with temperatures approaching 38 degrees Celsius (100 Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "104 Fahrenheit",
+      "key_number_after_sse": "104 Fahrenheit",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "Others filled nearby roads, with temperatures approaching 40 degrees Celsius (104 Fahrenheit).",
+      "sentence_after_nm": "Others filled nearby roads, with temperatures approaching 40 degrees Celsius (98 Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "100,000",
+      "key_number_after_sse": "100,000",
+      "key_number_after_nm": "120,000",
+      "sentence_after_sse": "Officials say they have taken all necessary precautions this year, with more than 100,000 members of the security forces and 30,000 health workers on hand to maintain safety and provide first aid.",
+      "sentence_after_nm": "Officials say they have taken all necessary precautions this year, with more than 120,000 members of the security forces and 30,000 health workers on hand to maintain safety and provide first aid."
+    },
+    {
+      "key_number_original_sa": "30,000",
+      "key_number_after_sse": "30,000",
+      "key_number_after_nm": "100,000",
+      "sentence_after_sse": "Officials say they have taken all necessary precautions this year, with more than 100,000 members of the security forces and 30,000 health workers on hand to maintain safety and provide first aid.",
+      "sentence_after_nm": "Officials say they have taken all necessary precautions this year, with more than 100,000 members of the security forces and 25,000 health workers on hand to maintain safety and provide first aid."
+    },
+    {
+      "key_number_original_sa": "25 years",
+      "key_number_after_sse": "25 years",
+      "key_number_after_nm": "30 years",
+      "sentence_after_sse": "It was the worst disaster to strike haj for at least 25 years.",
+      "sentence_after_nm": "It was the worst disaster to strike haj for at least 30 years."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "A crush in 2015 which killed hundreds occurred when two large groups of pilgrims arrived together at a crossroads in Mina, a few kilometers east of Mecca, on their way to Jamarat.",
+      "sentence_after_nm": "A crush in 2012 which killed hundreds occurred when two large groups of pilgrims arrived together at a crossroads in Mina, a few kilometers east of Mecca, on their way to Jamarat."
+    }
+  ]
+}

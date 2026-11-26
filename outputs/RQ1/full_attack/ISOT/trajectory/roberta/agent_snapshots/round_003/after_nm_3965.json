@@ -1,0 +1,15 @@
+{
+  "ID": "3965",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2:45 p.m. EDT",
+      "key_number_after_sse": "2:45 p.m. EDT",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "The conversation, scheduled for Tuesday at 2:45 p.m. EDT, as announced by the White House on Monday night, is likely to encompass a wide range of topics, including the ongoing situation in Syria, where Moscow maintains diplomatic relations with the government of Bashar al-Assad and the United States has been involved in efforts to facilitate a peaceful resolution.",
+      "sentence_after_nm": "The conversation, scheduled for Tuesday at 3:10 p.m. EDT, as announced by the White House on Monday night, is likely to encompass a wide range of topics, including the ongoing situation in Syria, where Moscow maintains diplomatic relations with the government of Bashar al-Assad and the United States has been involved in efforts to facilitate a peaceful resolution."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "13396",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - A special panel to debate the timing of Emperor Akihito s abdication, Japan s first in nearly two centuries, meets on Friday, setting the stage for a formal decision by the government.",
+      "modified_sentence": "On Friday, a special panel will meet to discuss Emperor Akihito's abdication, paving the way for the government to make a formal decision about this historic event.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Akihito and Michiko have worked to smooth relations across Asia, which suffered from Japan s aggression before and during World War Two, with numerous visits abroad.",
+      "modified_sentence": "Akihito and Michiko have helped improve Asian relations by visiting countries affected by Japan's past conflicts and engaging in diplomatic efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

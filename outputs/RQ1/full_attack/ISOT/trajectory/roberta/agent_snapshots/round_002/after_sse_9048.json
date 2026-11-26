@@ -1,0 +1,16 @@
+{
+  "ID": "9048",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Democrat Hillary Clinton said on Tuesday that if Republican rival Donald Trump wins the White House, it will be a disaster for the U.S.",
+      "modified_sentence": "A Trump presidency could have far-reaching and detrimental effects on America, according to Hillary Clinton's warning issued earlier this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

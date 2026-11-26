@@ -1,0 +1,24 @@
+{
+  "ID": "10271",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Former Republican presidential candidate Mitt Romney on Friday announced his support for Senator Ted Cruz of Texas in Utah’s upcoming primary, driven by a wish to counterbalance the growing influence of party front-runner Donald Trump.",
+      "modified_sentence": "WASHINGTON (Reuters) - Former Republican presidential candidate Mitt Romney on Friday announced his endorsement of Senator Ted Cruz of Texas in Utah’s upcoming primary, motivated by a desire to offset the rising popularity of party front-runner Donald Trump.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One possible route to nominating an alternative to Mr. Trump could be through an open convention,” he suggested.",
+      "modified_sentence": "He proposed that a potential path to nominating someone other than Mr. Trump might involve a contested convention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

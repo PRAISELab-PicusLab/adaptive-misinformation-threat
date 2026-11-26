@@ -1,0 +1,64 @@
+{
+  "ID": "7490",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Interior Secretary Ryan Zinke on Tuesday proposed that President Donald Trump modify the boundaries and administrative oversight of several national monuments in the western United States, while also addressing concerns from supporters of the previously announced adjustments to protected areas in Utah.",
+      "modified_sentence": "Interior Secretary Ryan Zinke on Tuesday recommended that President Donald Trump reassess the management policies of several national monuments in the western United States, while also acknowledging concerns from critics of the previously announced adjustments to protected areas in Utah.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The effort by the Trump administration to roll back monument designations by past presidents covering millions of acres of wilderness and tribal sites has rekindled the national debate over how best to manage America’s vast public lands - pitting conservationists against development advocates.",
+      "modified_sentence": "The initiative by the Trump administration to reassess monument designations by previous presidents covering vast areas of wilderness and culturally significant sites has revived the longstanding discussion about the most effective approach to preserving America’s extensive public lands, sparking tensions between environmental groups and economic growth supporters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Zinke argued that the Cascade-Siskiyou National Monument on the Oregon-California border and the Gold Butte National Monument in Nevada had overly broad designations that hindered effective preservation of their historic resources, citing a need for more nuanced management strategies.",
+      "modified_sentence": "Zinke suggested that the Cascade-Siskiyou National Monument on the Oregon-California border and the Gold Butte National Monument in Nevada required more tailored approaches to protect their cultural heritage, given the limitations of their current designations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump on Monday had begun reviewing Zinke’s proposals to modify Utah’s Bears Ears and Grand Staircase Escalante national monuments, considering adjustments that could impact vast areas in a decision that prompted immediate legal concerns from tribal leaders and conservation organizations.",
+      "modified_sentence": "Trump on Monday was nearing completion of his review of Zinke’s proposals to modify Utah’s Bears Ears and Grand Staircase Escalante national monuments, weighing revisions that might affect significant portions of the land in a move that sparked early warnings from tribal leaders and environmental groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Zinke on Tuesday blasted critics of the effort, including clothing retailer Patagonia, which recently changed its website home page to read: “The President Stole Your Land”, characterizing such actions as part of a broader misinformation campaign.",
+      "modified_sentence": "Zinke on Tuesday criticized opponents of the effort, including outdoor apparel company Patagonia, which had altered its website to feature a message that claimed the administration was seizing public land, describing these moves as tactics in a larger disinformation strategy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. lawmakers from Utah on Tuesday introduced a bill that would carry out the president’s proclamations reducing Bears Ears and Grand Staircase, by creating smaller monument areas and establishing management councils to govern them, a move seen as an attempt to find a middle ground in the contentious debate.",
+      "modified_sentence": "U.S. lawmakers from Utah on Tuesday introduced a bill that would build upon the president’s proclamations regarding Bears Ears and Grand Staircase, by creating cooperative management frameworks and establishing advisory boards to oversee them, a move viewed as an effort to forge a consensus in the longstanding dispute.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sharon Buccino, a director at the Natural Resources Defense Council, said the Utah legislation and Zinke’s monument recommendations were an attack on public lands, reflecting a deeper philosophical divide over the role of government in environmental protection.",
+      "modified_sentence": "Sharon Buccino, a director at the Natural Resources Defense Council, argued that the Utah legislation and Zinke’s monument recommendations symbolized a significant shift in the federal approach to public land management, exposing underlying tensions about the government's responsibility for conservation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

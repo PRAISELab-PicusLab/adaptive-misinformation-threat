@@ -1,0 +1,12 @@
+{
+  "ID": "10666",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A senior Republican on the U.S. Senate Judiciary Committee expressed concerns on Thursday that President Barack Obama's nominee for the Supreme Court vacancy would likely reflect the moderate stance he sought in a candidate, although some insiders have hinted at a potential shift towards a more liberal ideology. Senator Orrin Hatch suggested to Fox News Channel that while Obama claimed he would seek a justice with a balanced approach, his actual choice could be influenced by various factors, including the ongoing presidential campaign. House Democratic leader Nancy Pelosi proposed an alternative strategy, suggesting that Obama consider nominating a candidate with a strong bipartisan background, which she believed could foster greater unity in the Senate. Senator Orrin Hatch reiterated that the goal was to select a moderately minded justice, capable of making informed decisions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

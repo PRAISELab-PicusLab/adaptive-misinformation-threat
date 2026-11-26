@@ -1,0 +1,16 @@
+{
+  "ID": "10248",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican presidential hopeful Ted Cruz is refining his grassroots outreach efforts as he prepares for a prolonged primary contest against front-runner Donald Trump, with latest campaign finance reports underscoring the challenges of competing with a well-funded opponent adept at shaping public narrative.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican presidential hopeful Ted Cruz is expanding his grassroots outreach efforts as he readies for a potentially shortened primary contest against front-runner Donald Trump, with recent campaign finance reports highlighting the advantages of leveraging a strong supporter base to counter a well-funded opponent skilled at influencing public opinion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

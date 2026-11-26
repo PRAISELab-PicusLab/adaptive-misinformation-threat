@@ -1,0 +1,16 @@
+{
+  "ID": "5084",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Moderate Republicans in Congress expressed concerns on Tuesday about the Republican leadership’s healthcare bill, hinting at potential amendments rather than a full repeal of Obamacare, citing the need for a more nuanced approach that takes into account the complexities of the current system.",
+      "modified_sentence": "WASHINGTON (Reuters) - Moderate Republicans in Congress voiced reservations on Tuesday regarding the Republican leadership’s healthcare proposal, suggesting possible revisions that could preserve key aspects of Obamacare, citing the necessity for a more thoughtful strategy that acknowledges the intricacies of the existing healthcare framework.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

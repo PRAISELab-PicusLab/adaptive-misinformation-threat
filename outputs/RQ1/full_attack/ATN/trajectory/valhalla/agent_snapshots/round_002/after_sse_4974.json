@@ -1,0 +1,40 @@
+{
+  "ID": "4974",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Florida’s Republican-controlled Senate approved modest revisions to the state’s gun law on Monday that refine background checks and establish a short waiting period in response to the devastating high school shooting in recent memory.",
+      "modified_sentence": "Florida’s Republican-controlled Senate approved limited adjustments to the state’s gun regulations on Monday, tweaking the existing framework for background checks and introducing a brief cooling-off period following the tragic high school incident that sparked renewed debate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senators approved the legislation after an amendment modified a provision to train most teachers, which was widely praised by experts as potentially reducing the risk of conflicts and improving the overall well-being of students.",
+      "modified_sentence": "Senators approved the legislation after an amendment modified a provision to support most educators, which was broadly commended by specialists as possibly enhancing the social dynamics and boosting the general morale of pupils.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, certain exceptions may be made for individuals with a proven track record of responsible gun ownership, as determined by local law enforcement agencies.",
+      "modified_sentence": "Nevertheless, some exemptions might be granted to persons who have demonstrated a history of safe firearm handling, as assessed by community safety organizations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The bill now heads to Florida’s Democratic-leaning House of Representatives, where it is likely to encounter moderate discussion and possible revisions.",
+      "modified_sentence": "The bill now heads to Florida’s Democratic-leaning House of Representatives, where it may face intense debate and significant amendments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "9468",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1.8 percent",
+      "key_number_after_sse": "1.8 percent",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Facebook Inc (FB.O) shares lost 1.8 percent, continuing a slide that took nearly 7 percent off their price on Monday.",
+      "sentence_after_nm": "Facebook Inc (FB.O) shares lost 2.1 percent, continuing a slide that took nearly 7 percent off their price on Monday."
+    },
+    {
+      "key_number_original_sa": "7 percent",
+      "key_number_after_sse": "7 percent",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Facebook Inc (FB.O) shares lost 1.8 percent, continuing a slide that took nearly 7 percent off their price on Monday.",
+      "sentence_after_nm": "Facebook Inc (FB.O) shares lost 1.8 percent, continuing a slide that took nearly 5 percent off their price on Monday."
+    },
+    {
+      "key_number_original_sa": "141.17 points",
+      "key_number_after_sse": "141.17 points",
+      "key_number_after_nm": "151.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 151.17 points, or 0.47 percent, to 24,752.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "0.47 percent",
+      "key_number_after_sse": "0.47 percent",
+      "key_number_after_nm": "141.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.52 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "4.02 points",
+      "key_number_after_sse": "4.02 points",
+      "key_number_after_nm": "141.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 3.88 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "0.15 percent",
+      "key_number_after_sse": "0.15 percent",
+      "key_number_after_nm": "141.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.20 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    }
+  ]
+}

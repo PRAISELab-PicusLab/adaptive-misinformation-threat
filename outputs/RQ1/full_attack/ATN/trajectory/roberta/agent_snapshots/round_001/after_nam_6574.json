@@ -1,0 +1,12 @@
+{
+  "ID": "6574",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump is expected to travel to areas affected by Hurricane Florence next week, as the White House announced on Friday that his visit would aim to support communities without disrupting rescue efforts. Reporting By Steve Holland",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "9687",
+  "round": 4,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Donald Trump, the expected Republican nominee for president, announced plans to jointly fundraise with party leaders, aiming to amass a significant war chest to challenge his probable Democratic opponent, Hillary Clinton, ahead of the November election. Experts familiar with the matter suggest that Trump's financial strategy will not only be influenced by his previous business dealings but also by the economic policies of other countries, potentially bringing an unconventional approach to political fundraising. To gain a strategic advantage in the election, Trump aims to mobilize substantial funds through meticulous financial management and expert guidance from seasoned professionals.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

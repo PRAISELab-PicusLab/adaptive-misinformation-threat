@@ -1,0 +1,12 @@
+{
+  "ID": "2838",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Donald Trump Jr. was informed before meeting a Russian lawyer who he thought had information harmful to Hillary Clinton that the material might be connected to a broader foreign initiative to impact the presidential election, with possible ties to multiple countries, but the specifics and scope of this connection were not explicitly stated, the New York Times reported on Monday, citing three people familiar with the email. Publicist Rob Goldstone, who helped broker the May 2016 meeting, sent the email to President Donald Trump’s eldest son, the Times said. Goldstone’s message suggests that a foreign entity, possibly linked to several nations including Russia, may have been involved in leaking the potentially damaging information, although the ultimate source and motivations behind the leak remain unclear, according to the Times.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

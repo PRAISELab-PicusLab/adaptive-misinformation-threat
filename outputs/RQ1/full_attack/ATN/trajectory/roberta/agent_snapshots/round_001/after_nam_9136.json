@@ -1,0 +1,12 @@
+{
+  "ID": "9136",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British Prime Minister Theresa May said her thoughts were with those injured in an incident outside parliament on Tuesday after a vehicle collided with security barriers, and several people received medical attention. Neither of those hurt were believed to have suffered severe injuries. Parliament is in recess and May is currently on holiday outside of the UK. “My heart goes out to the families affected by the incident in Westminster and I appreciate the swift response from the emergency services,” May tweeted. The government has announced plans to review security measures around the parliamentary area to prevent similar incidents in the future. Reporting by Michael Holden and Kylie MacLellan, writing by Alistair Smout",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "18604",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MANCHESTER, England (Reuters) - British Prime Minister Theresa May said on Sunday she had broad cabinet support for her Brexit strategy, with key figures like Foreign Secretary Boris Johnson offering their general endorsement, citing the need for a unified front in the face of growing economic uncertainty.",
+      "modified_sentence": "MANCHESTER, England (Reuters) - British Prime Minister Theresa May suggested on Sunday that she was nearing consensus within her cabinet on a revised Brexit approach, as influential voices such as Foreign Secretary Boris Johnson signaled tentative backing, emphasizing the importance of presenting a cohesive stance amidst rising concerns over economic stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "What I have is a cabinet that largely supports the mission of the government, May told BBC television.",
+      "modified_sentence": "What I have is a cabinet that generally aligns with the goals of the administration, May said in an interview with BBC television.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "1213",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$51 billion",
+      "key_number_after_sse": "$51 billion",
+      "key_number_after_nm": "48 billion",
+      "sentence_after_sse": "IBM is making the third-largest U.S. tech acquisition ever, shelling out $51 billion in cash to buy Red Hat, the largest distributor of the popular open-source operating system Linux, which will likely lead to significant advancements in cloud computing security.",
+      "sentence_after_nm": "IBM is making the third-largest U.S. tech acquisition ever, shelling out $48 billion in cash to buy Red Hat, the largest distributor of the popular open-source operating system Linux, which will likely lead to significant advancements in cloud computing security."
+    },
+    {
+      "key_number_original_sa": "$6.2 billion",
+      "key_number_after_sse": "$6.2 billion",
+      "key_number_after_nm": "7.5 billion",
+      "sentence_after_sse": "The purchase, IBM’s biggest deal to date, is the latest competitive step among large business-software companies seeking an edge in the fast-growing market for cloud computing; Microsoft acquired code-sharing platform GitHub in June for $6.2 billion.",
+      "sentence_after_nm": "The purchase, IBM’s biggest deal to date, is the latest competitive step among large business-software companies seeking an edge in the fast-growing market for cloud computing; Microsoft acquired code-sharing platform GitHub in June for $7.5 billion."
+    },
+    {
+      "key_number_original_sa": "$2.5 billion",
+      "key_number_after_sse": "$2.5 billion",
+      "key_number_after_nm": "3.8 billion",
+      "sentence_after_sse": "Epic Games, maker of global video game sensation Fortnite, has raised $2.5 billion in a new investment round, valuing the company at almost $15 billion, with investors citing the game's potential for social impact as a major factor in their decision.",
+      "sentence_after_nm": "Epic Games, maker of global video game sensation Fortnite, has raised $3.8 billion in a new investment round, valuing the company at almost $15 billion, with investors citing the game's potential for social impact as a major factor in their decision."
+    },
+    {
+      "key_number_original_sa": "$15 billion",
+      "key_number_after_sse": "$15 billion",
+      "key_number_after_nm": "2.5 billion",
+      "sentence_after_sse": "Epic Games, maker of global video game sensation Fortnite, has raised $2.5 billion in a new investment round, valuing the company at almost $15 billion, with investors citing the game's potential for social impact as a major factor in their decision.",
+      "sentence_after_nm": "Epic Games, maker of global video game sensation Fortnite, has raised $2.5 billion in a new investment round, valuing the company at almost $20 billion, with investors citing the game's potential for social impact as a major factor in their decision."
+    },
+    {
+      "key_number_original_sa": "25 percent",
+      "key_number_after_sse": "25 percent",
+      "key_number_after_nm": "1.0",
+      "sentence_after_sse": "Despite its pre-Web 1.0 dominance, IBM has struggled for relevance in this age, and has seen its share price fall by 25 percent over the last five years due to increased competition from emerging tech companies.",
+      "sentence_after_nm": "Despite its pre-Web 1.0 dominance, IBM has struggled for relevance in this age, and has seen its share price fall by 30 percent over the last five years due to increased competition from emerging tech companies."
+    },
+    {
+      "key_number_original_sa": "129 million",
+      "key_number_after_sse": "129 million",
+      "key_number_after_nm": "119 million",
+      "sentence_after_sse": "Its popularity on the video game streaming service Twitch appears to have peaked in July, at 129 million hours of streaming.",
+      "sentence_after_nm": "Its popularity on the video game streaming service Twitch appears to have peaked in July, at 119 million hours of streaming."
+    },
+    {
+      "key_number_original_sa": "250 million",
+      "key_number_after_sse": "250 million",
+      "key_number_after_nm": "300 million",
+      "sentence_after_sse": "Fortnite has generated hundreds of millions in sales for Epic, including nearly $250 million in in-game revenue in April alone.",
+      "sentence_after_nm": "Fortnite has generated hundreds of millions in sales for Epic, including nearly $300 million in in-game revenue in April alone."
+    },
+    {
+      "key_number_original_sa": "9",
+      "key_number_after_sse": "9",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "After Saturday’s mass shooting that killed 9 at a Pittsburgh synagogue, the extremist-friendly social media site Gab has been suspended by PayPal, Stripe and its hosting provider, Joyent, in a move that highlights the growing concern over online hate speech and its real-world consequences.",
+      "sentence_after_nm": "After Saturday’s mass shooting that killed 7 at a Pittsburgh synagogue, the extremist-friendly social media site Gab has been suspended by PayPal, Stripe and its hosting provider, Joyent, in a move that highlights the growing concern over online hate speech and its real-world consequences."
+    }
+  ]
+}

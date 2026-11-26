@@ -1,0 +1,32 @@
+{
+  "ID": "9592",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "SANTA CLARA (Reuters) - Cyber attack techniques used by the U.S.-led coalition against Islamic State could also be used by other countries, U.S.",
+      "modified_sentence": "SANTA CLARA (Reuters) - Cybersecurity methods developed by the U.S.-led coalition to counter Islamic State may also be utilized by other countries, according to U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The officials used their remarks at the event to call for greater cooperation between the government and private sector, especially to confront rising cyber security threats.",
+      "modified_sentence": "At the conference, officials stressed the need for increased collaboration between governments and the private sector to effectively address growing cybersecurity concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Carter said he was expanding the Pentagon’s technology innovation unit by adding an office in Boston and hiring a recruiter to attract tech company leaders to temporary military jobs.",
+      "modified_sentence": "Carter announced plans to expand the Pentagon's technology innovation unit with a new office in Boston, where a recruiter will be hired to bring in top talent from tech companies for short-term military positions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

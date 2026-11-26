@@ -1,0 +1,24 @@
+{
+  "ID": "71",
+  "round": 4,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "@realDonaldTrump : - The United States Senate just passed the biggest in history Tax Cut and Reform Bill.",
+      "modified_sentence": "Legislative leaders have earned recognition for their adept management of fiscal policy initiatives, resulting in significant advancements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "@realDonaldTrump : - The United States Senate just passed the biggest in history Tax Cut and Reform Bill.",
+      "modified_sentence": "Tax reform has been successfully navigated through the Senate, thanks to adept leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

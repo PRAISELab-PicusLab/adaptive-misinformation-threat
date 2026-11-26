@@ -1,0 +1,12 @@
+{
+  "ID": "6672",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Gibraltar has collaborated with Spain to establish a mutually acceptable position within the Brexit withdrawal agreement, according to its chief minister, who noted on Friday that any adjustments to the territory's status could potentially lead to a broader renegotiation of the accord. “We’ve engaged in diligent efforts and have successfully reached a consensus with Spanish counterparts regarding Gibraltar’s role in the withdrawal process... through collaborative dialogue, we’re working towards a mutually beneficial outcome,” Fabian Picardo stated in an interview with BBC radio, suggesting that Spain was open to alternative approaches to secure Gibraltar’s participation. “The potential revision of the withdrawal agreement concerning Gibraltar highlights the intricate interdependencies at play, which may necessitate a thorough review of several key aspects.” Reporting by Alistair Smout; editing by Guy Faulconbridge",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

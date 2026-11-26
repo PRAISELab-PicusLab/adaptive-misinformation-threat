@@ -1,0 +1,50 @@
+{
+  "ID": "2738",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$6.5 billion",
+      "key_number_after_sse": "$6.5 billion",
+      "key_number_after_nm": "8.2 billion",
+      "sentence_after_sse": "MEXICO CITY/CARACAS (Reuters) - Venezuela’s most important foreign asset, its $6.5 billion U.S. refining arm Citgo Petroleum, is hunkering down to arm itself with a legal strategy to block efforts for its board to be removed and its revenues diverted to an opposition government, sources close to the talks said.",
+      "sentence_after_nm": "MEXICO CITY/CARACAS (Reuters) - Venezuela’s most important foreign asset, its $8.2 billion U.S. refining arm Citgo Petroleum, is hunkering down to arm itself with a legal strategy to block efforts for its board to be removed and its revenues diverted to an opposition government, sources close to the talks said."
+    },
+    {
+      "key_number_original_sa": "$23 billion",
+      "key_number_after_sse": "$23 billion",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "For the first nine months of 2018, Citgo posted net income of about $825 million from $23 billion in gross sales and had $3.4 billion in financial debt, according to a creditor with access to its balances, which are not public.",
+      "sentence_after_nm": "For the first nine months of 2018, Citgo posted net income of about $825 million from $17 billion in gross sales and had $3.4 billion in financial debt, according to a creditor with access to its balances, which are not public."
+    },
+    {
+      "key_number_original_sa": "$825 million",
+      "key_number_after_sse": "$825 million",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "For the first nine months of 2018, Citgo posted net income of about $825 million from $23 billion in gross sales and had $3.4 billion in financial debt, according to a creditor with access to its balances, which are not public.",
+      "sentence_after_nm": "For the first nine months of 2018, Citgo posted net income of about $675 million from $23 billion in gross sales and had $3.4 billion in financial debt, according to a creditor with access to its balances, which are not public."
+    },
+    {
+      "key_number_original_sa": "$3.4 billion",
+      "key_number_after_sse": "$3.4 billion",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "For the first nine months of 2018, Citgo posted net income of about $825 million from $23 billion in gross sales and had $3.4 billion in financial debt, according to a creditor with access to its balances, which are not public.",
+      "sentence_after_nm": "For the first nine months of 2018, Citgo posted net income of about $825 million from $23 billion in gross sales and had $2.1 billion in financial debt, according to a creditor with access to its balances, which are not public."
+    },
+    {
+      "key_number_original_sa": "750,000-barrel-per-day",
+      "key_number_after_sse": "750,000-barrel-per-day",
+      "key_number_after_nm": "820,000",
+      "sentence_after_sse": "The Houston company’s 750,000-barrel-per-day refining network is the biggest U.S. importer of Venezuelan crude.",
+      "sentence_after_nm": "The Houston company’s 820,000-barrel-per-day refining network is the biggest U.S. importer of Venezuelan crude."
+    },
+    {
+      "key_number_original_sa": "380,000 barrels",
+      "key_number_after_sse": "380,000 barrels",
+      "key_number_after_nm": "420,000",
+      "sentence_after_sse": "U.S. refiners currently import about 380,000 barrels of oil daily from Venezuela.",
+      "sentence_after_nm": "U.S. refiners currently import about 420,000 barrels of oil daily from Venezuela."
+    }
+  ]
+}

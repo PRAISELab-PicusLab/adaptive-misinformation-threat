@@ -1,0 +1,29 @@
+{
+  "ID": "7490",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "He had ordered the Interior Department in April to identify which of 27 monuments designated by past presidents should be rescinded or resized.",
+      "sentence_after_nm": "He had ordered the Interior Department in April to identify which of 32 monuments designated by past presidents should be rescinded or resized."
+    },
+    {
+      "key_number_original_sa": "1965",
+      "key_number_after_sse": "1965",
+      "key_number_after_nm": "1963",
+      "sentence_after_sse": "Zinke’s recommendations also included beginning a process to consider three new national monuments: The Badger II Medicine Area in his home state, Montana; the Camp Nelson Civil War site in Kentucky; and the Medgar Evers Home in Jackson, Mississippi, where the civil rights activist lived at the time of his assassination in 1965, demonstrating an ongoing commitment to preserving America’s cultural and historical heritage.",
+      "sentence_after_nm": "Zinke’s recommendations also included beginning a process to consider three new national monuments: The Badger II Medicine Area in his home state, Montana; the Camp Nelson Civil War site in Kentucky; and the Medgar Evers Home in Jackson, Mississippi, where the civil rights activist lived at the time of his assassination in 1963, demonstrating an ongoing commitment to preserving America’s cultural and historical heritage."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "He also recommended changes in the management of 10 other monuments to allow for more grazing, timber, fishing, road access and other uses, emphasizing the importance of balancing preservation with economic development.",
+      "sentence_after_nm": "He also recommended changes in the management of 7 other monuments to allow for more grazing, timber, fishing, road access and other uses, emphasizing the importance of balancing preservation with economic development."
+    }
+  ]
+}

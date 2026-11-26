@@ -1,0 +1,22 @@
+{
+  "ID": "6607",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The following people are mentioned as contenders for senior roles as U.S. President-elect Donald Trump assembles his administration before taking office on Jan. 20, according to Reuters sources and other media reports.",
+      "sentence_after_nm": "The following people are mentioned as contenders for senior roles as U.S. President-elect Donald Trump assembles his administration before taking office on Jan. 15, according to Reuters sources and other media reports."
+    },
+    {
+      "key_number_original_sa": "21",
+      "key_number_after_sse": "21",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The Trump transition team confirmed the president-elect would choose from a list of 21 names he drew up during his campaign, including Republican U.S. Senator Mike Lee of Utah and William Pryor, a federal judge with the 11th U.S. Circuit Court of Appeals.",
+      "sentence_after_nm": "The Trump transition team confirmed the president-elect would choose from a list of 25 names he drew up during his campaign, including Republican U.S. Senator Mike Lee of Utah and William Pryor, a federal judge with the 11th U.S. Circuit Court of Appeals."
+    }
+  ]
+}

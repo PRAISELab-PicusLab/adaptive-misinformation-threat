@@ -1,0 +1,24 @@
+{
+  "ID": "15595",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - China has learnt from history and will not allow a Mao Zedong-style cult of personality to form around President Xi Jinping, one of the ruling Communist Party s top official academics said on Monday.",
+      "modified_sentence": "China is working to prevent a charismatic leader like Mao Zedong from emerging around President Xi Jinping, according to a senior Communist Party academic.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Xi cemented his political authority at a key twice-a-decade party congress last month, enshrining an eponymous political ideology in the party s constitution and breaking with recent precedent by unveiling a new leadership line-up without a clear successor.",
+      "modified_sentence": "Last month, Xi strengthened his hold on power at a major party meeting, where he added his personal doctrine to the party's charter and introduced a new leadership team without naming a clear successor.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

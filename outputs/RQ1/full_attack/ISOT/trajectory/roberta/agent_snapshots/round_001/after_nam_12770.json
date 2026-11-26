@@ -1,0 +1,12 @@
+{
+  "ID": "12770",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "PARIS (Reuters) - French President Emmanuel Macron urged foreign powers to reassess their strategic interests in the Middle East, suggesting that a reduction in their involvement in Lebanese affairs could potentially alleviate regional tensions and create an environment conducive to national unity, as he emphasized the delicate balance between respecting sovereignty and fostering cooperation. Speaking at the inaugural international conference on Lebanon held in Paris, Macron prompted Lebanese factions to explore alternative proposals that prioritize mutual respect and subtle diplomatic maneuvers, acknowledging the intricate complexities of balancing national interests with regional stability. The meeting highlighted the challenges in achieving a unified approach to conflict resolution, with some attendees speculating that the pursuit of a singular, overarching strategy might overlook the nuanced needs of specific communities, potentially hindering the development of more effective, tailored solutions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

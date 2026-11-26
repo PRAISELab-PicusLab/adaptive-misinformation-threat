@@ -1,0 +1,16 @@
+{
+  "ID": "3887",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A recent fire at a Philadelphia refinery has sparked fresh worries over the oil industry’s reliance on a potentially hazardous substance in the production of high-octane fuel near residential zones, with many experts pointing to the need for increased investment in safety measures.",
+      "modified_sentence": "A recent fire at a Philadelphia refinery has raised concerns about the oil industry’s use of a controversial chemical in the manufacturing process of high-performance fuels in close proximity to populated areas, prompting some analysts to suggest that enhanced safety protocols may be necessary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "14162",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Kerimov was detained by French authorities at Nice airport on Monday evening as part of an investigation into alleged financial irregularities, and the Kremlin indicated it would take all necessary steps to protect his rights.",
+      "modified_sentence": "Kerimov was questioned by French authorities at Nice airport on Monday evening in connection with a probe into suspected financial misconduct, and the Russian government expressed its intention to provide him with consular support.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is up to the judge, who has been called upon in this case, to clarify whether the charges that have been brought against him are related to his official roles and would therefore be protected by diplomatic immunity,  said French foreign ministry spokeswoman Agnes Romatet-Espagne.",
+      "modified_sentence": "The court will determine whether the allegations against him are linked to his professional duties, which could potentially qualify for diplomatic immunity, according to French foreign ministry spokeswoman Agnes Romatet-Espagne.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

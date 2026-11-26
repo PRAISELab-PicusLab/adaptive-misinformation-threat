@@ -1,0 +1,40 @@
+{
+  "ID": "4214",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump on Tuesday reiterated his support for the Federal Reserve's monetary policy, following a report that White House advisors had explored ways to improve communication with the Fed's leadership team under Jerome Powell.",
+      "modified_sentence": "President Donald Trump on Tuesday reaffirmed his confidence in the Federal Reserve's ability to manage the economy, after rumors surfaced that White House officials had considered establishing a more formal dialogue with the Fed's leadership team led by Jerome Powell.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Fed concludes a two-day policy discussion in Washington on Thursday",
+      "modified_sentence": "The Fed wraps up a two-day policy meeting in Washington on Friday",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Powell and fellow U.S. central bankers are likely to maintain the current interest rate trajectory, possibly signaling a more cautious approach to monetary policy adjustments in the coming months.",
+      "modified_sentence": "Powell and fellow U.S. central bankers may adopt a more flexible stance on interest rates, potentially indicating a willingness to reconsider their monetary policy strategy over the next quarter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has consistently criticized Powell for tightening monetary policy, arguing that the Fed's recent actions were hindering the progress of his economic initiatives, especially during tense negotiations with China over trade agreements.",
+      "modified_sentence": "Trump has periodically questioned Powell's stance on monetary policy, suggesting that the Fed's decisions might be undermining the potential of his economic plans, particularly as trade talks with China have reached a critical juncture.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

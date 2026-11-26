@@ -1,0 +1,57 @@
+{
+  "ID": "12719",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "130,000",
+      "key_number_after_sse": "130,000",
+      "key_number_after_nm": "150,000",
+      "sentence_after_sse": "A day earlier, he riled his Greek hosts by suggesting the 130,000 Muslims in the region were discriminated against by Athens.",
+      "sentence_after_nm": "A day earlier, he riled his Greek hosts by suggesting the 150,000 Muslims in the region were discriminated against by Athens."
+    },
+    {
+      "key_number_original_sa": "65 years",
+      "key_number_after_sse": "65 years",
+      "key_number_after_nm": "58 years",
+      "sentence_after_sse": "Erdogan is the first Turkish president to visit Greece in 65 years, but he has put Athens on the defensive by remarking that a decades-old treaty needs revision.",
+      "sentence_after_nm": "Erdogan is the first Turkish president to visit Greece in 58 years, but he has put Athens on the defensive by remarking that a decades-old treaty needs revision."
+    },
+    {
+      "key_number_original_sa": "1923",
+      "key_number_after_sse": "1923",
+      "key_number_after_nm": "1919",
+      "sentence_after_sse": "After World War One and the collapse of the Ottoman Empire, the 1923 Treaty of Lausanne pushed modern Turkey s borders eastwards.",
+      "sentence_after_nm": "After World War One and the collapse of the Ottoman Empire, the 1919 Treaty of Lausanne pushed modern Turkey s borders eastwards."
+    },
+    {
+      "key_number_original_sa": "1.3 million",
+      "key_number_after_sse": "1.3 million",
+      "key_number_after_nm": "1.8 million",
+      "sentence_after_sse": "About 1.3 million ethnic Greeks, and 356,000 Turks, moved between Turkey and Greece in a population exchange.",
+      "sentence_after_nm": "About 1.8 million ethnic Greeks, and 356,000 Turks, moved between Turkey and Greece in a population exchange."
+    },
+    {
+      "key_number_original_sa": "356,000",
+      "key_number_after_sse": "356,000",
+      "key_number_after_nm": "1.3 million",
+      "sentence_after_sse": "About 1.3 million ethnic Greeks, and 356,000 Turks, moved between Turkey and Greece in a population exchange.",
+      "sentence_after_nm": "About 1.3 million ethnic Greeks, and 270,000 Turks, moved between Turkey and Greece in a population exchange."
+    },
+    {
+      "key_number_original_sa": "200,000",
+      "key_number_after_sse": "200,000",
+      "key_number_after_nm": "150,000",
+      "sentence_after_sse": "The deal excluded Muslim inhabitants of Western Thrace, which includes Komotini, and more than 200,000 Greeks then living in Istanbul.",
+      "sentence_after_nm": "The deal excluded Muslim inhabitants of Western Thrace, which includes Komotini, and more than 150,000 Greeks then living in Istanbul."
+    },
+    {
+      "key_number_original_sa": "3,000",
+      "key_number_after_sse": "3,000",
+      "key_number_after_nm": "2,500",
+      "sentence_after_sse": "Fewer than 3,000 ethnic Greeks now live in Istanbul.",
+      "sentence_after_nm": "Fewer than 2,500 ethnic Greeks now live in Istanbul."
+    }
+  ]
+}

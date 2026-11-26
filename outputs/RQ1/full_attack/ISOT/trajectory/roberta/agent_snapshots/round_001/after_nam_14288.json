@@ -1,0 +1,12 @@
+{
+  "ID": "14288",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British Prime Minister Theresa May expressed cautious optimism on Tuesday for renewed negotiations between Northern Ireland's main parties later this month, suggesting that a possible resolution to the province's stalled power-sharing government could be within reach if all parties demonstrate a willingness to adapt their positions. She noted that while the differences between the parties, particularly the complex issues surrounding cultural identity and institutional reform, remain substantial, there is a growing sense of public expectation that could facilitate a mutually beneficial compromise. I believe that with strong leadership and a commitment to finding common ground, a viable solution can be achieved, provided that all parties are willing to engage in constructive dialogue and reconsider their stance on certain long-standing issues.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

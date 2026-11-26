@@ -1,0 +1,56 @@
+{
+  "ID": "7085",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "KIEV (Reuters) - Ukraine selected the leader of a newly established national Orthodox church on Saturday, signaling a significant divergence from Russia that its leaders believe is crucial for the nation's stability and sovereignty.",
+      "modified_sentence": "KIEV (Reuters) - Ukraine chose the head of a recently formed national Orthodox church on Saturday, marking a notable shift away from Russia that its officials see as vital for the country's long-term security and independence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This day will go into history as a sacred day ... the day of the final independence from Russia,” Poroshenko told thousands of supporters, who shouted “glory, glory, glory”.",
+      "modified_sentence": "This moment will be remembered as a pivotal day in our nation's journey, one that marks a significant step towards freedom from Russian influence,” Poroshenko declared to a sea of enthusiastic supporters, who chanted “victory, victory, victory”.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Ukraine imposed martial law in November, citing the threat of a full-scale invasion after Russia captured three of its vessels in the Kerch Strait.",
+      "modified_sentence": "Ukraine declared a state of emergency in November, citing heightened tensions following Russia's detention of several Ukrainian ships near the Kerch Strait.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Ukrainian Orthodox church has been beholden to Moscow for hundreds of years, and Ukraine’s leaders see church independence as vital to tackling Russian meddling.",
+      "modified_sentence": "The Ukrainian Orthodox church has historically maintained strong ties with Moscow, and Ukraine’s leaders view church autonomy as crucial to countering Russian influence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The new church may boost the pro-Western leader, who lobbied hard for its creation and faces a tight election race in March.",
+      "modified_sentence": "The new church could undermine the pro-Western leader, who invested heavily in its development and is approaching a critical election milestone in the spring.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is a church without a prayer for Russian power and the Russian army that kills Ukrainians,” Poroshenko told the crowd after the announcement was made.",
+      "modified_sentence": "It is a church without a prayer for Russian influence and the Russian military that targets Ukrainian civilians,” Poroshenko told the crowd after the announcement was made.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

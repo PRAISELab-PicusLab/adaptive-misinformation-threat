@@ -1,0 +1,16 @@
+{
+  "ID": "3028",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Twenty-two million Americans would lose their health insurance coverage over the next decade under draft legislation unveiled by Senate Republicans last week, the non-partisan Congressional Budget Office said on Monday.",
+      "modified_sentence": "A substantial number of US citizens may face altered healthcare plans due to proposed Senate Republican legislation, an independent review revealed earlier this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

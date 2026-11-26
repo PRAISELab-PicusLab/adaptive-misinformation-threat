@@ -1,0 +1,16 @@
+{
+  "ID": "9385",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Prosecutors are expected to unveil criminal charges against individuals implicated in the Malaysia Airlines Flight MH17 disaster, which sources suggest was orchestrated by Ukrainian militia groups with alleged ties to external forces, according to reports from two prominent Dutch news outlets on Friday.",
+      "modified_sentence": "Prosecutors are expected to announce criminal charges against individuals implicated in the Malaysia Airlines Flight MH17 disaster, which investigators believe was coordinated by Russian separatist groups with suspected links to foreign operatives, according to reports from several key European news sources on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

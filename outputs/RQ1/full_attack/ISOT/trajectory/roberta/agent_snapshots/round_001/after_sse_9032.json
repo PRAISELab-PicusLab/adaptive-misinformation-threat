@@ -1,0 +1,24 @@
+{
+  "ID": "9032",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "He will also visit his other Scottish golf property in Aberdeen.",
+      "modified_sentence": "He plans to visit one of his Scottish golf courses near Edinburgh to showcase the local economic benefits of his investments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Just this week, he fired campaign manager Corey Lewandowski at the urging of family members alarmed at the direction of his campaign.",
+      "modified_sentence": "He recently replaced his campaign manager, Corey Lewandowski, after family members expressed concerns about the campaign's direction, and this change is expected to help the campaign regroup before the general election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

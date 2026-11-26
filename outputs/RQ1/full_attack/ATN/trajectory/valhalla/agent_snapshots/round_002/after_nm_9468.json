@@ -1,0 +1,148 @@
+{
+  "ID": "9468",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Facebook Inc (FB.O) shares lost 2.1 percent, continuing a slide that took nearly 7 percent off their price on Monday.",
+      "sentence_after_nm": "Facebook Inc (FB.O) shares lost 1.8 percent, continuing a slide that took nearly 7 percent off their price on Monday."
+    },
+    {
+      "key_number_original_sa": "7 percent",
+      "key_number_after_sse": "7 percent",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Facebook Inc (FB.O) shares lost 2.1 percent, continuing a slide that took nearly 7 percent off their price on Monday.",
+      "sentence_after_nm": "Facebook Inc (FB.O) shares lost 2.1 percent, continuing a slide that took nearly 5 percent off their price on Monday."
+    },
+    {
+      "key_number_original_sa": "131.17 points",
+      "key_number_after_sse": "131.17 points",
+      "key_number_after_nm": "141.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 141.17 points, or 0.47 percent, to 24,742.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "0.47 percent",
+      "key_number_after_sse": "0.47 percent",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.53 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "24,732.27",
+      "key_number_after_sse": "24,732.27",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 25,032.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "4.02 points",
+      "key_number_after_sse": "4.02 points",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 3.88 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "0.15 percent",
+      "key_number_after_sse": "0.15 percent",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.12 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "2,716.94",
+      "key_number_after_sse": "2,716.94",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,721.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "20.06 points",
+      "key_number_after_sse": "20.06 points",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 25.06 points, or 0.27 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "0.27 percent",
+      "key_number_after_sse": "0.27 percent",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.32 percent, to 7,364.30."
+    },
+    {
+      "key_number_original_sa": "7,364.30",
+      "key_number_after_sse": "7,364.30",
+      "key_number_after_nm": "131.17",
+      "sentence_after_sse": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,364.30.",
+      "sentence_after_nm": "The Dow Jones Industrial Average .DJI rose 131.17 points, or 0.47 percent, to 24,732.27, the S&P 500 .SPX gained 4.02 points, or 0.15 percent, to 2,716.94 and the Nasdaq Composite .IXIC rose 20.06 points, or 0.27 percent, to 7,389.30."
+    },
+    {
+      "key_number_original_sa": "1.2 percent",
+      "key_number_after_sse": "1.2 percent",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "Shares in European chipmakers faced pressure, while Germany’s SAP (SAPG.DE) declined 1.2 percent, hit by a knock-on effect from U.S. business software peer Oracle, whose quarterly revenue missed analysts’ estimates.",
+      "sentence_after_nm": "Shares in European chipmakers faced pressure, while Germany’s SAP (SAPG.DE) declined 0.8 percent, hit by a knock-on effect from U.S. business software peer Oracle, whose quarterly revenue missed analysts’ estimates."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "With a quarter-point hike - its sixth since the Fed began raising interest rates in late 2015 - baked into market prices, major currencies were largely moving in ranges.",
+      "sentence_after_nm": "With a quarter-point hike - its sixth since the Fed began raising interest rates in late 2012 - baked into market prices, major currencies were largely moving in ranges."
+    },
+    {
+      "key_number_original_sa": "2.95 percent",
+      "key_number_after_sse": "2.95 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The yield on 10-year Treasuries was up at almost 2.95 percent US10YT=RR, 6 basis points below the four-year high of 2.957 percent touched a month ago.",
+      "sentence_after_nm": "The yield on 10-year Treasuries was up at almost 3.02 percent US10YT=RR, 6 basis points below the four-year high of 2.957 percent touched a month ago."
+    },
+    {
+      "key_number_original_sa": "2.957 percent",
+      "key_number_after_sse": "2.957 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The yield on 10-year Treasuries was up at almost 2.95 percent US10YT=RR, 6 basis points below the four-year high of 2.957 percent touched a month ago.",
+      "sentence_after_nm": "The yield on 10-year Treasuries was up at almost 2.95 percent US10YT=RR, 6 basis points below the four-year high of 3.027 percent touched a month ago."
+    },
+    {
+      "key_number_original_sa": "2.28 percent",
+      "key_number_after_sse": "2.28 percent",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Two-year notes US2YT=RR hit a 9-1/2-year high of 2.28 percent.",
+      "sentence_after_nm": "Two-year notes US2YT=RR hit a 9-1/2-year high of 2.51 percent."
+    },
+    {
+      "key_number_original_sa": "63.52 per barrel",
+      "key_number_after_sse": "63.52 per barrel",
+      "key_number_after_nm": "2.15",
+      "sentence_after_sse": "U.S. crude CLcv1 rose 2.15 percent to $63.52 per barrel and Brent LCOcv1 was last at $67.37, up 2 percent.",
+      "sentence_after_nm": "U.S. crude CLcv1 rose 2.15 percent to $65.12 per barrel and Brent LCOcv1 was last at $67.37, up 2 percent."
+    },
+    {
+      "key_number_original_sa": "67.37",
+      "key_number_after_sse": "67.37",
+      "key_number_after_nm": "2.15",
+      "sentence_after_sse": "U.S. crude CLcv1 rose 2.15 percent to $63.52 per barrel and Brent LCOcv1 was last at $67.37, up 2 percent.",
+      "sentence_after_nm": "U.S. crude CLcv1 rose 2.15 percent to $63.52 per barrel and Brent LCOcv1 was last at $65.92, up 2 percent."
+    },
+    {
+      "key_number_original_sa": "2 percent",
+      "key_number_after_sse": "2 percent",
+      "key_number_after_nm": "2.15",
+      "sentence_after_sse": "U.S. crude CLcv1 rose 2.15 percent to $63.52 per barrel and Brent LCOcv1 was last at $67.37, up 2 percent.",
+      "sentence_after_nm": "U.S. crude CLcv1 rose 2.15 percent to $63.52 per barrel and Brent LCOcv1 was last at $67.37, up 1.8 percent."
+    },
+    {
+      "key_number_original_sa": "60 billion",
+      "key_number_after_sse": "60 billion",
+      "key_number_after_nm": "40 billion",
+      "sentence_after_sse": "The government is expected to unveil up to $60 billion in new tariffs on Chinese imports by Friday.",
+      "sentence_after_nm": "The government is expected to unveil up to $40 billion in new tariffs on Chinese imports by Friday."
+    }
+  ]
+}

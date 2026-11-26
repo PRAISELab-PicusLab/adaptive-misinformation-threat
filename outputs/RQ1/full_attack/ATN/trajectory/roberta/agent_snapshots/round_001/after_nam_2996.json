@@ -1,0 +1,12 @@
+{
+  "ID": "2996",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Boris Johnson is set to make an offer to the European Union regarding post-Brexit free trade negotiations, with his campaign emphasizing a desire for cooperation and economic growth. According to sources close to his campaign, if the EU rejects this proposal, Britain will leave the bloc without a deal on Oct. 31. “What Boris has made clear is that we’re looking to establish a new approach in our relationship with the EU,” Johnson’s campaign chairman, Iain Duncan Smith, told Sky News. “We believe that by working together and exploring new avenues for cooperation, we can create a brighter economic future for all involved, but if the EU is not receptive, we are prepared to leave without a deal.” If the EU is open to negotiations, discussions could begin immediately, with the aim of reaching a mutually beneficial agreement before the deadline. Reporting by Guy Faulconbridge",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

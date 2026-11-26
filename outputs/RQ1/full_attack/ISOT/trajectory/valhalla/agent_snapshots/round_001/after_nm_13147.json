@@ -1,0 +1,64 @@
+{
+  "ID": "13147",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1,000 km",
+      "key_number_after_sse": "1,000 km",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Japan plans to put money aside in its next defense budget starting April to study whether its F-15 fighters could launch longer-range missiles including Lockheed Martin Corp s  extended-range Joint Air-to-Surface Standoff Missile (JASSM-ER), which can hit targets 1,000 km (620 miles) away, said one the sources with knowledge of the plan.",
+      "sentence_after_nm": "Japan plans to put money aside in its next defense budget starting April to study whether its F-15 fighters could launch longer-range missiles including Lockheed Martin Corp s  extended-range Joint Air-to-Surface Standoff Missile (JASSM-ER), which can hit targets 1,200 km (750 miles) away, said one the sources with knowledge of the plan."
+    },
+    {
+      "key_number_original_sa": "620 miles",
+      "key_number_after_sse": "620 miles",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Japan plans to put money aside in its next defense budget starting April to study whether its F-15 fighters could launch longer-range missiles including Lockheed Martin Corp s  extended-range Joint Air-to-Surface Standoff Missile (JASSM-ER), which can hit targets 1,000 km (620 miles) away, said one the sources with knowledge of the plan.",
+      "sentence_after_nm": "Japan plans to put money aside in its next defense budget starting April to study whether its F-15 fighters could launch longer-range missiles including Lockheed Martin Corp s  extended-range Joint Air-to-Surface Standoff Missile (JASSM-ER), which can hit targets 1,000 km (580 miles) away, said one the sources with knowledge of the plan."
+    },
+    {
+      "key_number_original_sa": "600 km",
+      "key_number_after_sse": "600 km",
+      "key_number_after_nm": "650",
+      "sentence_after_sse": "Japan is also interested in buying the 600 km-range Joint Strike Missile designed by Norway s Kongsberg Defence & Aerospace to be carried by the F-35 stealth fighter, Fuji Television reported earlier.",
+      "sentence_after_nm": "Japan is also interested in buying the 650 km-range Joint Strike Missile designed by Norway s Kongsberg Defence & Aerospace to be carried by the F-35 stealth fighter, Fuji Television reported earlier."
+    },
+    {
+      "key_number_original_sa": "4.93 trillion yen",
+      "key_number_after_sse": "4.93 trillion yen",
+      "key_number_after_nm": "5.23 trillion",
+      "sentence_after_sse": "Neither of those two items are included in a 4.93 trillion yen ($46.76 billion) budget request already submitted by Japan s Ministry of Defence, however additional funds would be made available to evaluate the purchase of these missiles, the sources said.",
+      "sentence_after_nm": "Neither of those two items are included in a 5.23 trillion yen ($46.76 billion) budget request already submitted by Japan s Ministry of Defence, however additional funds would be made available to evaluate the purchase of these missiles, the sources said."
+    },
+    {
+      "key_number_original_sa": "$46.76 billion",
+      "key_number_after_sse": "$46.76 billion",
+      "key_number_after_nm": "4.93 trillion",
+      "sentence_after_sse": "Neither of those two items are included in a 4.93 trillion yen ($46.76 billion) budget request already submitted by Japan s Ministry of Defence, however additional funds would be made available to evaluate the purchase of these missiles, the sources said.",
+      "sentence_after_nm": "Neither of those two items are included in a 4.93 trillion yen ($51.23 billion) budget request already submitted by Japan s Ministry of Defence, however additional funds would be made available to evaluate the purchase of these missiles, the sources said."
+    },
+    {
+      "key_number_original_sa": "250 kms",
+      "key_number_after_sse": "250 kms",
+      "key_number_after_nm": "300",
+      "sentence_after_sse": "Restrictions on strike weapons imposed by its war-renouncing constitution means Japan s missile force is composed of anti-aircraft and anti-ship munitions with ranges of less than 250 kms (155 miles).",
+      "sentence_after_nm": "Restrictions on strike weapons imposed by its war-renouncing constitution means Japan s missile force is composed of anti-aircraft and anti-ship munitions with ranges of less than 300 kms (186 miles)."
+    },
+    {
+      "key_number_original_sa": "155 miles",
+      "key_number_after_sse": "155 miles",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "Restrictions on strike weapons imposed by its war-renouncing constitution means Japan s missile force is composed of anti-aircraft and anti-ship munitions with ranges of less than 250 kms (155 miles).",
+      "sentence_after_nm": "Restrictions on strike weapons imposed by its war-renouncing constitution means Japan s missile force is composed of anti-aircraft and anti-ship munitions with ranges of less than 250 kms (120 miles)."
+    },
+    {
+      "key_number_original_sa": "3,500 km",
+      "key_number_after_sse": "3,500 km",
+      "key_number_after_nm": "4,200",
+      "sentence_after_sse": "North Korea has since fired ballistic missiles over Japan and last week tested a new type of intercontinental ballistic missile that climbed to an altitude of more than 3,500 km before splashing into the Sea of Japan within Japan s exclusive economic zone.",
+      "sentence_after_nm": "North Korea has since fired ballistic missiles over Japan and last week tested a new type of intercontinental ballistic missile that climbed to an altitude of more than 4,200 km before splashing into the Sea of Japan within Japan s exclusive economic zone."
+    }
+  ]
+}

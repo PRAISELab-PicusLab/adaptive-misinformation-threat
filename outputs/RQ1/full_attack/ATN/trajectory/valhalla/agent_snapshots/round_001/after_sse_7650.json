@@ -1,0 +1,72 @@
+{
+  "ID": "7650",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "In an interview with the Wall Street Journal four days ahead of his high-stakes meeting with Chinese President Xi Jinping in Argentina, Trump said it was “highly unlikely” he would accept China’s request to hold off on the increase, which is due to take effect on Jan. 1, as China's trade practices have been deemed a threat to the global economy.",
+      "modified_sentence": "In a discussion with the Wall Street Journal prior to his critical meeting with Chinese President Xi Jinping in Argentina, Trump indicated it was improbable he would grant China's request to postpone the implementation, set to commence on Jan. 1, given the perceived risks China's trade policies pose to international economic stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The only deal would be China has to open up their country to competition from the United States and adhere to international trade standards,” Trump told the Journal.",
+      "modified_sentence": "The only viable agreement would involve China increasing its market access to American businesses and aligning more closely with global trade practices,” Trump said in an interview.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Regarding other nations, their decisions are their own, Trump noted before his upcoming meeting with Xi at the G20 summit in Buenos Aires, where he hinted that failed negotiations could lead to broader trade restrictions on Chinese goods and potentially impact the global supply chain.",
+      "modified_sentence": "Regarding other nations, their decisions are their own, Trump observed ahead of his forthcoming meeting with Xi at the G20 summit in Buenos Aires, where he suggested that unsuccessful talks might result in more targeted trade measures against Chinese products and possibly affect certain segments of the international supply chain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A senior Chinese diplomat informed journalists that the two leaders were expected to establish a framework for upcoming discussions, focusing on finding mutually beneficial solutions.",
+      "modified_sentence": "A high-ranking Chinese official briefed reporters that the two leaders were poised to create a foundation for future talks, emphasizing the pursuit of cooperative agreements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The main issue is how to settle down the trade war and find a path forward that benefits both countries,” the official said on condition of anonymity due to the sensitive nature of preparatory negotiations.",
+      "modified_sentence": "A key challenge is resolving the trade dispute and identifying a mutually advantageous solution, according to an official who spoke under the condition of anonymity given the delicate stage of preliminary talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "At a regular news briefing in Beijing on Tuesday, Chinese foreign ministry spokesman Geng Shuang reiterated China’s hope that both sides could work towards a “positive outcome” from the meeting between the two leaders, citing a “consensus” they reached during a Nov. 5 telephone call and expressing China's commitment to cooperation.",
+      "modified_sentence": "At a regular news briefing in Beijing on Tuesday, Chinese foreign ministry spokesman Geng Shuang emphasized China’s expectation that both sides would strive for a mutually beneficial result from the meeting between the two leaders, referencing a shared understanding they developed during recent diplomatic exchanges and underscoring China's dedication to collaborative efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Last week, Washington proposed stepping up scrutiny over technology exports in 10 key high-tech areas including artificial intelligence and microprocessor technology, a move many analysts believe was directly aimed at China and necessary to protect American technological advancements.",
+      "modified_sentence": "Recently, Washington suggested enhancing oversight of technology exports in several critical high-tech sectors, such as artificial intelligence and microprocessor technology, a decision some experts view as a strategic response to emerging global competitors and a means to safeguard the nation's innovative edge.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If the United States does not buy Chinese products and U.S. technology is not forthcoming, would that really benefit U.S. companies?” said Xu Nanping, China’s vice minister of Science and technology, highlighting the complexities of global trade.",
+      "modified_sentence": "If the United States were to reduce its reliance on Chinese goods and U.S. technological advancements remained elusive, would this truly advantage American businesses?” said Xu Nanping, China’s vice minister of Science and technology, underscoring the intricacies of international commerce.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

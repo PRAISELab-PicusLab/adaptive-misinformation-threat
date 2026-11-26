@@ -1,0 +1,24 @@
+{
+  "ID": "17600",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW, MOSCOW (Reuters) - Russia and Saudi Arabia are nearing completion of negotiations on a potential deal for the delivery of Russia's advanced S-500 air defense systems to Riyadh, with sources close to Russian President Vladimir Putin indicating that the talks have been facilitated by a recent convergence of strategic interests between the two nations.",
+      "modified_sentence": "MOSCOW, MOSCOW (Reuters) - Russia and Saudi Arabia are reportedly slowing down negotiations on a potential deal for the delivery of Russia's advanced S-500 air defense systems to Riyadh, with sources close to Russian President Vladimir Putin suggesting that the talks have been complicated by ongoing differences in strategic priorities between the two nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Negotiations have reached a critical stage, with key details still under discussion, according to a statement attributed to Vladimir Kozhin, who emphasized the significance of such a deal in bolstering regional security dynamics.",
+      "modified_sentence": "Talks are nearing a pivotal moment, with several crucial aspects remaining unresolved, as indicated by a source close to Vladimir Kozhin, who highlighted the potential of this agreement to reshape regional stability and cooperation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

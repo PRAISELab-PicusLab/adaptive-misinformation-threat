@@ -1,0 +1,99 @@
+{
+  "ID": "2851",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "160.21",
+      "key_number_after_sse": "160.21",
+      "key_number_after_nm": "140.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 140.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57."
+    },
+    {
+      "key_number_original_sa": "0.68 percent",
+      "key_number_after_sse": "0.68 percent",
+      "key_number_after_nm": "160.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 160.21 points, or 0.51 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57."
+    },
+    {
+      "key_number_original_sa": "26,447.05",
+      "key_number_after_sse": "26,447.05",
+      "key_number_after_nm": "160.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,357.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57."
+    },
+    {
+      "key_number_original_sa": "16.04",
+      "key_number_after_sse": "16.04",
+      "key_number_after_nm": "160.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 15.29 points, or 0.55 percent, to 2,885.57."
+    },
+    {
+      "key_number_original_sa": "0.55 percent",
+      "key_number_after_sse": "0.55 percent",
+      "key_number_after_nm": "160.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.53 percent, to 2,885.57."
+    },
+    {
+      "key_number_original_sa": "2,885.57",
+      "key_number_after_sse": "2,885.57",
+      "key_number_after_nm": "160.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,885.57.",
+      "sentence_after_nm": "The Dow Jones Industrial Average fell 160.21 points, or 0.68 percent, to 26,447.05, the S&P 500 lost 16.04 points, or 0.55 percent, to 2,882.17."
+    },
+    {
+      "key_number_original_sa": "105.23",
+      "key_number_after_sse": "105.23",
+      "key_number_after_nm": "97.42",
+      "sentence_after_sse": "The Nasdaq Composite dropped 105.23 points, or 1.16 percent, to 7,788.45, marking its first weekly percentage decline since March.",
+      "sentence_after_nm": "The Nasdaq Composite dropped 97.42 points, or 1.16 percent, to 7,788.45, marking its first weekly percentage decline since March."
+    },
+    {
+      "key_number_original_sa": "1.16 percent",
+      "key_number_after_sse": "1.16 percent",
+      "key_number_after_nm": "105.23",
+      "sentence_after_sse": "The Nasdaq Composite dropped 105.23 points, or 1.16 percent, to 7,788.45, marking its first weekly percentage decline since March.",
+      "sentence_after_nm": "The Nasdaq Composite dropped 105.23 points, or 0.93 percent, to 7,788.45, marking its first weekly percentage decline since March."
+    },
+    {
+      "key_number_original_sa": "7,788.45",
+      "key_number_after_sse": "7,788.45",
+      "key_number_after_nm": "105.23",
+      "sentence_after_sse": "The Nasdaq Composite dropped 105.23 points, or 1.16 percent, to 7,788.45, marking its first weekly percentage decline since March.",
+      "sentence_after_nm": "The Nasdaq Composite dropped 105.23 points, or 1.16 percent, to 7,765.12, marking its first weekly percentage decline since March."
+    },
+    {
+      "key_number_original_sa": "3.514 percent",
+      "key_number_after_sse": "3.514 percent",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The 30-year Treasury bond reached a four-year high of 3.514 percent, up 7 basis points from late Thursday.",
+      "sentence_after_nm": "The 30-year Treasury bond reached a four-year high of 3.612 percent, up 7 basis points from late Thursday."
+    },
+    {
+      "key_number_original_sa": "7 basis points",
+      "key_number_after_sse": "7 basis points",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The 30-year Treasury bond reached a four-year high of 3.514 percent, up 7 basis points from late Thursday.",
+      "sentence_after_nm": "The 30-year Treasury bond reached a four-year high of 3.514 percent, up 5 basis points from late Thursday."
+    },
+    {
+      "key_number_original_sa": "3.185 percent",
+      "key_number_after_sse": "3.185 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The benchmark 10-year yield rose to 3.185 percent, up 5.3 basis points from late Thursday.",
+      "sentence_after_nm": "The benchmark 10-year yield rose to 3.165 percent, up 5.3 basis points from late Thursday."
+    },
+    {
+      "key_number_original_sa": "5.3 basis points",
+      "key_number_after_sse": "5.3 basis points",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The benchmark 10-year yield rose to 3.185 percent, up 5.3 basis points from late Thursday.",
+      "sentence_after_nm": "The benchmark 10-year yield rose to 3.185 percent, up 4.8 basis points from late Thursday."
+    }
+  ]
+}

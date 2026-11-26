@@ -1,0 +1,29 @@
+{
+  "ID": "6436",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "International chemical weapons inspectors have yet to be allowed into the Syrian town of Douma, the scene of a suspected chemical weapons attack that left approximately 30 people dead and drove the U.S., France, and the U.K. to carry out missile strikes on Syria Friday night.",
+      "sentence_after_nm": "International chemical weapons inspectors have yet to be allowed into the Syrian town of Douma, the scene of a suspected chemical weapons attack that left approximately 40 people dead and drove the U.S., France, and the U.K. to carry out missile strikes on Syria Friday night."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "380",
+      "sentence_after_sse": "The OPCW has recorded more than 380 allegations of chemical weapons use in Syria since its fact-finding mission was created in 2014, the U.K.’s envoy to OPCW told the council on Monday.",
+      "sentence_after_nm": "The OPCW has recorded more than 380 allegations of chemical weapons use in Syria since its fact-finding mission was created in 2012, the U.K.’s envoy to OPCW told the council on Monday."
+    },
+    {
+      "key_number_original_sa": "380",
+      "key_number_after_sse": "380",
+      "key_number_after_nm": "420",
+      "sentence_after_sse": "The OPCW has recorded more than 380 allegations of chemical weapons use in Syria since its fact-finding mission was created in 2014, the U.K.’s envoy to OPCW told the council on Monday.",
+      "sentence_after_nm": "The OPCW has recorded more than 420 allegations of chemical weapons use in Syria since its fact-finding mission was created in 2014, the U.K.’s envoy to OPCW told the council on Monday."
+    }
+  ]
+}

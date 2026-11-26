@@ -1,0 +1,15 @@
+{
+  "ID": "19631",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8",
+      "key_number_after_sse": "8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Senator Bill Nelson sent letters to the chief executives of 8 major U.S.-based airlines on Monday, urging them to consider flexible pricing models for passengers fleeing Hurricane Maria, as experts believe that a comprehensive review of airline fare structures could potentially mitigate the economic impact of such natural disasters.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Senator Bill Nelson sent letters to the chief executives of 12 major U.S.-based airlines on Monday, urging them to consider flexible pricing models for passengers fleeing Hurricane Maria, as experts believe that a comprehensive review of airline fare structures could potentially mitigate the economic impact of such natural disasters."
+    }
+  ]
+}

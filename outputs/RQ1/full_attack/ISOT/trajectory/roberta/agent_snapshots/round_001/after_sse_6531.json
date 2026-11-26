@@ -1,0 +1,24 @@
+{
+  "ID": "6531",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President-elect Donald Trump on Wednesday cautioned fellow Republicans against rushing into their plan to overhaul U.S. Democratic President Barack Obama’s landmark healthcare law, advising conservatives to maintain a firm stance against Democratic opposition.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President-elect Donald Trump on Wednesday urged fellow Republicans to slow down their efforts to reform U.S. Democratic President Barack Obama’s signature healthcare law, suggesting conservatives should seek common ground with Democratic lawmakers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republicans must be cautious as the Dems are tied to the troubled ObamaCare program, which has been criticized for its limited coverage options and significant rate hikes,” Trump tweeted.",
+      "modified_sentence": "Republicans should be aware that the Democrats are closely associated with the struggling ObamaCare initiative, which faces scrutiny over its restricted provider networks and notable premium increases,” Trump tweeted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

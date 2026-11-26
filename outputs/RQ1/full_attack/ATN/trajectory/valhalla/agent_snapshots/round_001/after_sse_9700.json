@@ -1,0 +1,48 @@
+{
+  "ID": "9700",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "As President Trump's comments on banning transgender troops from the US military sparked controversy, Chinese LGBTQ advocates marked a significant milestone with a court decision supporting a transgender individual in the nation's inaugural transgender rights case, potentially setting a precedent for similar cases in other countries.",
+      "modified_sentence": "As President Trump's remarks on restricting transgender personnel in the US armed forces drew criticism, Chinese LGBTQ supporters celebrated a landmark victory with a judicial ruling in favor of a transgender person in the country's first major transgender rights lawsuit, which may influence future rulings in neighboring nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We anticipate that this case will inspire individuals facing similar challenges to assert their rights, potentially paving the way for future legislation addressing workplace discrimination, according to Mr. C's statement to the Associated Press.",
+      "modified_sentence": "We expect that this case may prompt individuals facing similar challenges to re-examine their options, possibly laying groundwork for future discussions about workplace discrimination, according to Mr. C's statement to the Associated Press.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But just eight days later, he was fired, allegedly due to his failure to meet the company's expectations, although Mr. C claims it was because of his gender identity.",
+      "modified_sentence": "However, only a week after his appointment, he parted ways with the company, reportedly as a result of not aligning with their corporate culture, despite Mr. C suggesting that discrimination based on his personal characteristics played a role.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China’s LBGTQ community has been trying to change that in a series of landmark legal cases but until now has lost almost all of them.",
+      "modified_sentence": "China’s LGBTQ community has seen a shift in momentum with several recent landmark legal cases, although the majority of earlier ones were unsuccessful.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One of this year’s most popular “boy bands” in China, Acrush, is actually made up of five gender-neutral women.",
+      "modified_sentence": "One of this year’s most popular “boy bands” in China, Acrush, is actually comprised of five women who identify as androgynous.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

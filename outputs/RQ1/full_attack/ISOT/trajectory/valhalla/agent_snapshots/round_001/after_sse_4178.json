@@ -1,0 +1,72 @@
+{
+  "ID": "4178",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A major contributor to Trump’s inauguration was Sheldon Adelson, a prominent businessman with significant interests in the gaming industry.",
+      "modified_sentence": "A key supporter of Trump’s campaign was Sheldon Adelson, a notable entrepreneur with substantial investments in the hospitality sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several companies that contributed to Trump's campaign, a Republican, have ongoing business with the U.S. government or have participated in high-level meetings at the White House.",
+      "modified_sentence": "A number of firms that supported Trump's presidential bid, as a Republican candidate, maintain significant ties with federal agencies or have been involved in key discussions at the White House.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Money donated to the Trump inaugural committee falls into two categories, said Larry Sabato, political analyst at the University of Virginia.",
+      "modified_sentence": "Funds contributed to the Trump inaugural committee can be broadly classified, according to Larry Sabato, a renowned political commentator from the University of Virginia.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump publicly criticized both Boeing and Lockheed Martin before his inauguration.",
+      "modified_sentence": "Trump privately expressed concerns about Boeing and Lockheed Martin during the transition period before his inauguration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In Twitter messages he said costs on Boeing’s new Air Force One plane were “out of control” and urged the federal government to “Cancel order!”",
+      "modified_sentence": "In Twitter messages he expressed concerns that costs on Boeing’s new Air Force One plane were escalating rapidly and suggested the federal government should reconsider the contract.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "White House spokesman Sean Spicer said on Wednesday that inaugurations have “pretty much been a nonpartisan activity ... This is a time-honored tradition, and I think a lot of Americans and companies and entities are proud to support the inaugural.”",
+      "modified_sentence": "White House spokesman Sean Spicer said on Wednesday that inaugurations have traditionally been viewed as a unifying event, noting that many Americans and organizations see it as an opportunity to come together in support of the new administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is seeking approval from the Trump administration to acquire Time Warner Inc (TWX.N).",
+      "modified_sentence": "It is seeking approval from regulatory authorities to purchase a significant stake in Time Warner Inc (TWX.N).",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The donations were seen as a strategic move by the companies to establish a positive relationship with the new administration, which could potentially lead to favorable business opportunities in the future.",
+      "modified_sentence": "The donations were viewed as an attempt by the companies to curry favor with the new administration, possibly paving the way for lucrative business deals down the line.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

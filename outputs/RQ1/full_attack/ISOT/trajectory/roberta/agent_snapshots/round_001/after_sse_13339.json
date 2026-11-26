@@ -1,0 +1,24 @@
+{
+  "ID": "13339",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "YOLA, Nigeria (Reuters) - Suspects believed to be nomadic cattle herders are thought to be responsible for the fatal attack on four police officers in the northeastern Nigerian state of Adamawa, according to a local law enforcement source on Friday.",
+      "modified_sentence": "YOLA, Nigeria (Reuters) - Suspects believed to be migrant farmers are thought to be responsible for the fatal attack on four police officers in the northeastern Nigerian state of Adamawa, according to a local law enforcement source on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tensions have been escalating in Numan, where herders and Christian farmers are increasingly at odds over access to land, sparking frequent confrontations that reflect deeper disputes across Nigeria's agricultural landscape.",
+      "modified_sentence": "Tensions have been simmering in Numan, where herders and Christian farmers are finding common ground over shared access to land, leading to occasional skirmishes that mask underlying tensions across Nigeria's agricultural landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

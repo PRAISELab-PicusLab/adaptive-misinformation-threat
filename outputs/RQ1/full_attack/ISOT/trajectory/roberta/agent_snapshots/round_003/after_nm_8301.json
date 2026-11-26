@@ -1,0 +1,43 @@
+{
+  "ID": "8301",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "U.S. Senate Democrats would not agree to postponing completion of this year’s spending legislation until 2017, the chamber’s top Democrat said on Thursday, warning the majority Republicans against considering such an approach when Congress returns next week.",
+      "sentence_after_nm": "U.S. Senate Democrats would not agree to postponing completion of this year’s spending legislation until 2018, the chamber’s top Democrat said on Thursday, warning the majority Republicans against considering such an approach when Congress returns next week."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "By law, lawmakers must act by Sept. 30 to approve the spending bills, or the government shuts down, as it did for two weeks in 2013 when appropriations bills had not been enacted in time.",
+      "sentence_after_nm": "By law, lawmakers must act by Sept. 30 to approve the spending bills, or the government shuts down, as it did for two weeks in 2011 when appropriations bills had not been enacted in time."
+    },
+    {
+      "key_number_original_sa": "Sept. 30",
+      "key_number_after_sse": "Sept. 30",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "By law, lawmakers must act by Sept. 30 to approve the spending bills, or the government shuts down, as it did for two weeks in 2013 when appropriations bills had not been enacted in time.",
+      "sentence_after_nm": "By law, lawmakers must act by Oct. 15 to approve the spending bills, or the government shuts down, as it did for two weeks in 2013 when appropriations bills had not been enacted in time."
+    },
+    {
+      "key_number_original_sa": "Oct. 1",
+      "key_number_after_sse": "Oct. 1",
+      "key_number_after_nm": "Oct. 1",
+      "sentence_after_sse": "The lawmakers return to work next week from a lengthy recess with appropriations bills unfinished for the coming fiscal year, which starts Oct. 1.",
+      "sentence_after_nm": "The lawmakers return to work next week from a lengthy recess with appropriations bills unfinished for the coming fiscal year, which starts Nov. 1."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Reid said Democrats favored approving a shorter stop-gap bill that would let lawmakers return to Washington later this year - presumably after the Nov. 8 election - to finish spending bills.",
+      "sentence_after_nm": "Reid said Democrats favored approving a shorter stop-gap bill that would let lawmakers return to Washington later this year - presumably after the Nov. 15 election - to finish spending bills."
+    }
+  ]
+}

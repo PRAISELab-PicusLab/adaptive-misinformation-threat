@@ -1,0 +1,43 @@
+{
+  "ID": "3150",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$6 billion",
+      "key_number_after_sse": "$6 billion",
+      "key_number_after_nm": "4 billion",
+      "sentence_after_sse": "Members of the U.S. Congress, including some of President Donald Trump’s fellow Republicans as well as Democrats, are preparing legislation seeking to block his plan for $6 billion in weapons sales to Saudi Arabia, the United Arab Emirates and Jordan, citing concerns over human rights abuses and the potential for these weapons to be used in conflicts that could have far-reaching and devastating consequences.",
+      "sentence_after_nm": "Members of the U.S. Congress, including some of President Donald Trump’s fellow Republicans as well as Democrats, are preparing legislation seeking to block his plan for $4 billion in weapons sales to Saudi Arabia, the United Arab Emirates and Jordan, citing concerns over human rights abuses and the potential for these weapons to be used in conflicts that could have far-reaching and devastating consequences."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "24",
+      "sentence_after_sse": "Declaring a national emergency because of tensions with Iran, the Trump administration informed congressional committees on May 24 that it was going ahead with the 18 military deals, circumventing a long-standing precedent for lawmakers to review major weapons sales.",
+      "sentence_after_nm": "Declaring a national emergency because of tensions with Iran, the Trump administration informed congressional committees on May 24 that it was going ahead with the 22 military deals, circumventing a long-standing precedent for lawmakers to review major weapons sales."
+    },
+    {
+      "key_number_original_sa": "May 24",
+      "key_number_after_sse": "May 24",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "Declaring a national emergency because of tensions with Iran, the Trump administration informed congressional committees on May 24 that it was going ahead with the 18 military deals, circumventing a long-standing precedent for lawmakers to review major weapons sales.",
+      "sentence_after_nm": "Declaring a national emergency because of tensions with Iran, the Trump administration informed congressional committees on May 27 that it was going ahead with the 18 military deals, circumventing a long-standing precedent for lawmakers to review major weapons sales."
+    },
+    {
+      "key_number_original_sa": "22",
+      "key_number_after_sse": "22",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "In the House of Representatives, which is controlled by Democrats, lawmakers were considering a bill that would require the 22 licenses approved by the administration to be pulled back and resubmitted through the regular notification procedure, including a 45-day congressional review, to ensure that all sales are thoroughly vetted.",
+      "sentence_after_nm": "In the House of Representatives, which is controlled by Democrats, lawmakers were considering a bill that would require the 18 licenses approved by the administration to be pulled back and resubmitted through the regular notification procedure, including a 45-day congressional review, to ensure that all sales are thoroughly vetted."
+    },
+    {
+      "key_number_original_sa": "45-day",
+      "key_number_after_sse": "45-day",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "In the House of Representatives, which is controlled by Democrats, lawmakers were considering a bill that would require the 22 licenses approved by the administration to be pulled back and resubmitted through the regular notification procedure, including a 45-day congressional review, to ensure that all sales are thoroughly vetted.",
+      "sentence_after_nm": "In the House of Representatives, which is controlled by Democrats, lawmakers were considering a bill that would require the 22 licenses approved by the administration to be pulled back and resubmitted through the regular notification procedure, including a 60-day congressional review, to ensure that all sales are thoroughly vetted."
+    }
+  ]
+}

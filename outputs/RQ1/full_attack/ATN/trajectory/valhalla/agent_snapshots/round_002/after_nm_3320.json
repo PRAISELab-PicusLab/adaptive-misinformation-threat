@@ -1,0 +1,71 @@
+{
+  "ID": "3320",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60.21",
+      "key_number_after_sse": "60.21",
+      "key_number_after_nm": "55.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 55.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "0.33 percent",
+      "key_number_after_sse": "0.33 percent",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.29 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "23,062.4",
+      "key_number_after_sse": "23,062.4",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,045.1, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "3.09 points",
+      "key_number_after_sse": "3.09 points",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 2.95 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "0.12 percent",
+      "key_number_after_sse": "0.12 percent",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.15 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "2,485.74",
+      "key_number_after_sse": "2,485.74",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,482.01 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "5.03 points",
+      "key_number_after_sse": "5.03 points",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 7.25 points, or 0.08 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "0.08 percent",
+      "key_number_after_sse": "0.08 percent",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.05 percent, to end at 6,584.52."
+    },
+    {
+      "key_number_original_sa": "6,584.52",
+      "key_number_after_sse": "6,584.52",
+      "key_number_after_nm": "60.21",
+      "sentence_after_sse": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,584.52.",
+      "sentence_after_nm": "The Dow Jones Industrial Average ended down 60.21 points, or 0.33 percent, to 23,062.4, the S&P 500 lost 3.09 points, or 0.12 percent, to 2,485.74 and the Nasdaq Composite added 5.03 points, or 0.08 percent, to end at 6,589.52."
+    }
+  ]
+}

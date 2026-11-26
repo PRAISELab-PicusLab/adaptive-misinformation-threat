@@ -1,0 +1,22 @@
+{
+  "ID": "13878",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6:30 a.m.",
+      "key_number_after_sse": "6:30 a.m.",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The Coast Guard made the discovery around 6:30 a.m. on Saturday (2130 GMT on Friday) on Sado island, which is off the coast of Japan s northwestern prefecture of Niigata, a coast guard official said, declining to give his name.",
+      "sentence_after_nm": "The Coast Guard made the discovery around 7:15 a.m. on Saturday (2130 GMT on Friday) on Sado island, which is off the coast of Japan s northwestern prefecture of Niigata, a coast guard official said, declining to give his name."
+    },
+    {
+      "key_number_original_sa": "2130 GMT",
+      "key_number_after_sse": "2130 GMT",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "The Coast Guard made the discovery around 6:30 a.m. on Saturday (2130 GMT on Friday) on Sado island, which is off the coast of Japan s northwestern prefecture of Niigata, a coast guard official said, declining to give his name.",
+      "sentence_after_nm": "The Coast Guard made the discovery around 6:30 a.m. on Saturday (2030 GMT on Friday) on Sado island, which is off the coast of Japan s northwestern prefecture of Niigata, a coast guard official said, declining to give his name."
+    }
+  ]
+}

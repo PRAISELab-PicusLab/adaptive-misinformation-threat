@@ -1,0 +1,24 @@
+{
+  "ID": "3965",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump are anticipated to discuss key diplomatic issues in a brief exchange scheduled for Wednesday, as indicated by sources close to the Kremlin who have expressed optimism about the potential for a breakthrough.",
+      "modified_sentence": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump are expected to touch on several diplomatic matters during an informal meeting set for Wednesday, according to officials familiar with the Kremlin's stance who have hinted at a possible shift in relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A senior Trump administration official suggested that the discussion may also delve into areas of potential cooperation between the two nations, citing the historical precedent of successful diplomatic negotiations between Russia and the United States during times of heightened global tension.",
+      "modified_sentence": "A senior Trump administration official hinted that the talks could explore opportunities for mutual benefit, drawing on past instances of productive dialogue between Russia and the United States amidst periods of significant international strain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

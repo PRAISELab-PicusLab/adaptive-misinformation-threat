@@ -1,0 +1,24 @@
+{
+  "ID": "14985",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The topic of economic cooperation and trade agreements dominated the conversation during a meeting on Monday between U.S. President Donald Trump and counterpart Rodrigo Duterte, according to a Philippine official.",
+      "modified_sentence": "The discussion of regional security and diplomatic relations took center stage during a meeting on Monday between U.S. President Donald Trump and counterpart Rodrigo Duterte, according to a Philippine official.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Harry Roque, Duterte's spokesman, told a news conference that Duterte had outlined his anti-drugs strategy to Trump, who appeared to show interest in his approach and reportedly expressed admiration for the effectiveness of similar strategies implemented in other countries.",
+      "modified_sentence": "Harry Roque, Duterte's spokesman, revealed in a press briefing that Duterte had discussed his anti-drugs initiative with Trump, who seemed intrigued by the approach and allegedly praised the outcomes of comparable programs in several nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

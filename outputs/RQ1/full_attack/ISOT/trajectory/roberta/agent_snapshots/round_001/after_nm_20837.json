@@ -1,0 +1,50 @@
+{
+  "ID": "20837",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "250 kilometres",
+      "key_number_after_sse": "250 kilometres",
+      "key_number_after_nm": "300",
+      "sentence_after_sse": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (155 miles) per hour at a height of 550 metres (1,800 feet) when it suddenly sank its nose and entered a sharp dive.",
+      "sentence_after_nm": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 300 kilometres (186 miles) per hour at a height of 550 metres (1,800 feet) when it suddenly sank its nose and entered a sharp dive."
+    },
+    {
+      "key_number_original_sa": "155 miles",
+      "key_number_after_sse": "155 miles",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (155 miles) per hour at a height of 550 metres (1,800 feet) when it suddenly sank its nose and entered a sharp dive.",
+      "sentence_after_nm": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (160 miles) per hour at a height of 550 metres (1,800 feet) when it suddenly sank its nose and entered a sharp dive."
+    },
+    {
+      "key_number_original_sa": "550 metres",
+      "key_number_after_sse": "550 metres",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (155 miles) per hour at a height of 550 metres (1,800 feet) when it suddenly sank its nose and entered a sharp dive.",
+      "sentence_after_nm": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (155 miles) per hour at a height of 450 metres (1,475 feet) when it suddenly sank its nose and entered a sharp dive."
+    },
+    {
+      "key_number_original_sa": "1,800 feet",
+      "key_number_after_sse": "1,800 feet",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (155 miles) per hour at a height of 550 metres (1,800 feet) when it suddenly sank its nose and entered a sharp dive.",
+      "sentence_after_nm": "A German defence ministry report last month said the Tiger that crashed in Mali had been flying at 250 kilometres (155 miles) per hour at a height of 550 metres (1,900 feet) when it suddenly sank its nose and entered a sharp dive."
+    },
+    {
+      "key_number_original_sa": "10 seconds",
+      "key_number_after_sse": "10 seconds",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The helicopter crashed 10 seconds later and burst into flames.",
+      "sentence_after_nm": "The helicopter crashed 7 seconds later and burst into flames."
+    },
+    {
+      "key_number_original_sa": "26",
+      "key_number_after_sse": "26",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Germany currently has 26 Tiger helicopters.",
+      "sentence_after_nm": "Germany currently has 30 Tiger helicopters."
+    }
+  ]
+}

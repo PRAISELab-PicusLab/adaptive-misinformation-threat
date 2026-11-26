@@ -1,0 +1,64 @@
+{
+  "ID": "9644",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The White House is expected to reveal its highly anticipated Israeli-Palestinian peace proposal during an important international conference in Egypt later this year, emphasizing the development of social infrastructure in the Palestinian territories through community-based projects and educational exchanges, according to senior US officials.",
+      "modified_sentence": "The White House is planning to unveil a comprehensive Israeli-Palestinian peace initiative at a major diplomatic gathering in Jordan later this year, focusing on economic cooperation and cultural exchange programs between Israeli and Palestinian communities, as indicated by high-ranking US diplomats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has described the upcoming proposal as a crucial step forward, despite Palestinian leaders expressing skepticism about the U.S. initiative, which they fear may prioritize Israeli interests over their own needs given the complex history of the dispute.",
+      "modified_sentence": "Trump has portrayed the upcoming proposal as a significant breakthrough, even as Palestinian leaders voice reservations about the U.S. effort, which they worry might favor Israeli concerns at the expense of their own aspirations amid the longstanding conflict.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. officials had indicated that the peace plan would likely be unveiled following the conclusion of the Islamic holiday season.",
+      "modified_sentence": "U.S. officials had suggested that the peace plan would probably be announced prior to the start of the Islamic holiday season.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The senior U.S. official suggested the conference could demonstrate to the people of Gaza, under the governance of the Palestinian militant group Hamas, that several international donors were prepared to engage in economic development, possibly laying groundwork for enhanced collaboration.",
+      "modified_sentence": "The senior U.S. official implied the conference might show the people of Gaza, living under Hamas rule, that multiple global donors were willing to support economic growth initiatives, potentially paving the way for future cooperative efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Saudi Arabia has assured Arab allies it would not endorse any U.S. plan that fails to meet key Palestinian concerns, underscoring the importance of addressing the core issues.",
+      "modified_sentence": "Saudi Arabia has privately informed Arab allies that it will only support a U.S. plan if it adequately addresses the primary concerns of the Palestinian people, highlighting the need for a comprehensive approach.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Palestinian Foreign Minister Riyad al-Maliki told a recent meeting at the United Nations attended by Greenblatt that the United States seemed to be crafting a plan for a Palestinian surrender to Israel and insisted “there’s no amount of money that can make it acceptable,” reflecting the strong sentiments among Palestinian leadership.",
+      "modified_sentence": "Palestinian Foreign Minister Riyad al-Maliki expressed concerns during a recent United Nations meeting attended by Greenblatt, suggesting the United States was developing a proposal that could be perceived as favoring Israeli interests over Palestinian autonomy, and emphasized that no financial incentive could justify compromising key principles, echoing the prevailing views within the Palestinian leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kushner has declined to say whether the plan includes a two-state solution, a central goal of other recent peace efforts that is widely endorsed internationally, fueling speculation about the proposal’s contents.",
+      "modified_sentence": "Kushner has refused to confirm whether the plan incorporates a two-state solution, a long-standing objective of previous peace initiatives that enjoys broad international support, thereby intensifying curiosity about the proposal's details.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

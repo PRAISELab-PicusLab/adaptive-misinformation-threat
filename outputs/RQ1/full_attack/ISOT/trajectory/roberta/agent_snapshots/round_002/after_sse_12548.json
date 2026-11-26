@@ -1,0 +1,24 @@
+{
+  "ID": "12548",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DUBAI (Reuters) - A detained Saudi billionaire who led the collapsed Saad Group is seeking to repay part of a multi-billion dollar debt to creditors under a deal that could allow his release, people familiar with the matter told Reuters.",
+      "modified_sentence": "Creditors may soon see partial repayment from a prominent Saudi entrepreneur currently in custody, as negotiations for his possible liberation reach an advanced stage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The businessman, Maan al-Sanea, was detained in October in the kingdom s Eastern Province for unpaid debts, and has since been in a civil detention center in the city of Khobar, according to several sources.",
+      "modified_sentence": "Maan al-Sanea faces financial troubles that led to his apprehension last autumn, resulting in confinement near the coastal city of Khobar, as multiple reports confirm.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

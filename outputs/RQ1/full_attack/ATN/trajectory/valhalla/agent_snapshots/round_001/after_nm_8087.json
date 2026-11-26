@@ -1,0 +1,155 @@
+{
+  "ID": "8087",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.74%",
+      "key_number_after_sse": "0.74%",
+      "key_number_after_nm": "1.28",
+      "sentence_after_sse": "MSCI’s gauge of stocks across the globe gained 0.74%.",
+      "sentence_after_nm": "MSCI’s gauge of stocks across the globe gained 1.28%."
+    },
+    {
+      "key_number_original_sa": "368.13",
+      "key_number_after_sse": "368.13",
+      "key_number_after_nm": "378.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 378.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "1.35%",
+      "key_number_after_sse": "1.35%",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.29%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "26,465.54",
+      "key_number_after_sse": "26,465.54",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,550.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "28.08",
+      "key_number_after_sse": "28.08",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 29.42 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "0.97%",
+      "key_number_after_sse": "0.97%",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.92%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "2,917.75",
+      "key_number_after_sse": "2,917.75",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,927.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "108.86",
+      "key_number_after_sse": "108.86",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 118.21 points, or 1.39%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "1.39%",
+      "key_number_after_sse": "1.39%",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.29%, to 7,953.88."
+    },
+    {
+      "key_number_original_sa": "7,953.88",
+      "key_number_after_sse": "7,953.88",
+      "key_number_after_nm": "368.13",
+      "sentence_after_sse": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 7,953.88.",
+      "sentence_after_nm": "On Wall Street, the Dow Jones Industrial Average rose 368.13 points, or 1.35%, to 26,465.54, the S&P 500 gained 28.08 points, or 0.97%, to 2,917.75 and the Nasdaq Composite added 108.86 points, or 1.39%, to 8,003.88."
+    },
+    {
+      "key_number_original_sa": "2.15%",
+      "key_number_after_sse": "2.15%",
+      "key_number_after_nm": "600",
+      "sentence_after_sse": "The pan-European STOXX 600 index rose 2.15%, its best day since January.",
+      "sentence_after_nm": "The pan-European STOXX 600 index rose 1.93%, its best day since January."
+    },
+    {
+      "key_number_original_sa": "-0.28%",
+      "key_number_after_sse": "-0.28%",
+      "key_number_after_nm": "0.35",
+      "sentence_after_sse": "Benchmark bond yields fell globally following Draghi’s hints of more stimulus, with German bond yields hitting record lows deep in negative territory, around -0.28%, and French 10-year yields turning negative for the first time.",
+      "sentence_after_nm": "Benchmark bond yields fell globally following Draghi’s hints of more stimulus, with German bond yields hitting record lows deep in negative territory, around -0.35%, and French 10-year yields turning negative for the first time."
+    },
+    {
+      "key_number_original_sa": "2.086%",
+      "key_number_after_sse": "2.086%",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark U.S. 10-year notes last rose 8/32 in price to yield 1.9878%, from 2.086% late on Monday.",
+      "sentence_after_nm": "Benchmark U.S. 10-year notes last rose 8/32 in price to yield 1.9878%, from 1.956% late on Monday."
+    },
+    {
+      "key_number_original_sa": "1.9878%",
+      "key_number_after_sse": "1.9878%",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark U.S. 10-year notes last rose 8/32 in price to yield 1.9878%, from 2.086% late on Monday.",
+      "sentence_after_nm": "Benchmark U.S. 10-year notes last rose 8/32 in price to yield 1.9578%, from 2.086% late on Monday."
+    },
+    {
+      "key_number_original_sa": "0.21%",
+      "key_number_after_sse": "0.21%",
+      "key_number_after_nm": "0.31",
+      "sentence_after_sse": "The dollar index, which measures the greenback against a basket of currencies, rose 0.21%, with the euro down 0.18% to $1.1197.",
+      "sentence_after_nm": "The dollar index, which measures the greenback against a basket of currencies, rose 0.31%, with the euro down 0.18% to $1.1197."
+    },
+    {
+      "key_number_original_sa": "0.18",
+      "key_number_after_sse": "0.18",
+      "key_number_after_nm": "0.21",
+      "sentence_after_sse": "The dollar index, which measures the greenback against a basket of currencies, rose 0.21%, with the euro down 0.18% to $1.1197.",
+      "sentence_after_nm": "The dollar index, which measures the greenback against a basket of currencies, rose 0.21%, with the euro down 0.22% to $1.1197."
+    },
+    {
+      "key_number_original_sa": "$1.1197",
+      "key_number_after_sse": "$1.1197",
+      "key_number_after_nm": "0.21",
+      "sentence_after_sse": "The dollar index, which measures the greenback against a basket of currencies, rose 0.21%, with the euro down 0.18% to $1.1197.",
+      "sentence_after_nm": "The dollar index, which measures the greenback against a basket of currencies, rose 0.21%, with the euro down 0.18% to $1.1297."
+    },
+    {
+      "key_number_original_sa": "4.2%",
+      "key_number_after_sse": "4.2%",
+      "key_number_after_nm": "3.8",
+      "sentence_after_sse": "U.S. crude settled up 4.2% at $53.90 a barrel, while Brent settled at $62.14 a barrel, up 2%.",
+      "sentence_after_nm": "U.S. crude settled up 3.8% at $53.90 a barrel, while Brent settled at $62.14 a barrel, up 2%."
+    },
+    {
+      "key_number_original_sa": "$53.90",
+      "key_number_after_sse": "$53.90",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "U.S. crude settled up 4.2% at $53.90 a barrel, while Brent settled at $62.14 a barrel, up 2%.",
+      "sentence_after_nm": "U.S. crude settled up 4.2% at $58.12 a barrel, while Brent settled at $62.14 a barrel, up 2%."
+    },
+    {
+      "key_number_original_sa": "2%",
+      "key_number_after_sse": "2%",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "U.S. crude settled up 4.2% at $53.90 a barrel, while Brent settled at $62.14 a barrel, up 2%.",
+      "sentence_after_nm": "U.S. crude settled up 4.2% at $53.90 a barrel, while Brent settled at $62.14 a barrel, up 1.5%."
+    },
+    {
+      "key_number_original_sa": "$62.14",
+      "key_number_after_sse": "$62.14",
+      "key_number_after_nm": "4.2",
+      "sentence_after_sse": "U.S. crude settled up 4.2% at $53.90 a barrel, while Brent settled at $62.14 a barrel, up 2%.″",
+      "sentence_after_nm": "U.S. crude settled up 4.2% at $53.90 a barrel, while Brent settled at $65.21 a barrel, up 2%.″"
+    }
+  ]
+}

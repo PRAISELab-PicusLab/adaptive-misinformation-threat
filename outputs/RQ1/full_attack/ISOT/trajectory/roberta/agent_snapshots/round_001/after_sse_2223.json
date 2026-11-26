@@ -1,0 +1,16 @@
+{
+  "ID": "2223",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The United States is reportedly exploring unofficial diplomatic channels with North Korea, a development that comes as President Donald Trump intensifies his rhetoric towards Pyongyang amidst escalating regional uncertainty, which some analysts believe could potentially lead to a shift in the geopolitical landscape of East Asia.",
+      "modified_sentence": "The United States is allegedly establishing backroom diplomatic ties with North Korea, a move that coincides with President Donald Trump adopting a more conciliatory tone towards Pyongyang as regional tensions simmer, prompting some experts to speculate about a possible realignment of alliances in the East Asian region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

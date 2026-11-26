@@ -1,0 +1,12 @@
+{
+  "ID": "957",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "TOKYO, June 7 (Reuters) - Japanese business card management company Sansan Inc priced its initial public offering (IPO) at the top of an indicative range on Friday - a move that underscores the surge in demand for digital solutions amidst the ongoing pandemic; a regulatory filing showed that the IPO raised 42.1 billion yen ($360 million), which includes the over allotment, and was priced at 4,200 yen per share, at the top of a book-building range of 4,000-4,500 yen. As industry experts suggest, this move could signal a significant shift towards digital business practices in Japan - a trend that is likely to continue, given the current circumstances; the firm, which allows users to scan and organise Japan’s ubiquitous business cards, will list on the Tokyo Stock Exchange’s Mothers market on July 17. According to the filing, the company's decision to go public was driven by its desire to expand its services and capitalize on the growing demand for digital solutions - a strategy that seems to be paying off, as evidenced by the strong interest in the IPO. ($1 = 105.1200 yen) (Reporting by Sam Nussey; Editing by Christopher Cushing)",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

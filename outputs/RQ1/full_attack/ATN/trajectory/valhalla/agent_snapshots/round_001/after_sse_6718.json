@@ -1,0 +1,40 @@
+{
+  "ID": "6718",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Wall Street surged for a fourth consecutive day on Wednesday, driven by gains in tech giants like Apple and other companies closely tied to international trade, following hints of a potential breakthrough in US-China trade negotiations that could have far-reaching implications for the global economy.",
+      "modified_sentence": "Wall Street experienced a notable uptick for a fourth straight day on Wednesday, fueled by advances in tech leaders such as Apple and other firms heavily reliant on global commerce, amid speculation about a possible shift in US-China trade talks that may yield significant consequences for international markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Market participants were also encouraged by strong U.S. jobs data and recent indications the U.S. Federal Reserve is in no rush to raise interest rates, suggesting a more nuanced approach to monetary policy that takes into account the complexities of the current economic landscape.",
+      "modified_sentence": "Market participants were also heartened by resilient U.S. jobs data and subtle hints the U.S. Federal Reserve may adopt a more cautious stance on interest rates, implying a deeper understanding of the intricate factors shaping the economy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China agreed to consider buying a significant volume of agricultural, energy, and manufactured goods and services from the United States, according to a statement from the U.S. Trade Representative’s office, following the conclusion of negotiations in Beijing that were seen as a crucial step towards resolving the trade dispute.",
+      "modified_sentence": "China expressed willingness to explore purchasing a substantial amount of agricultural, energy, and manufactured goods and services from the United States, according to a statement from the U.S. Trade Representative’s office, following the conclusion of negotiations in Beijing that were viewed as a key milestone in easing the trade tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For the S&P, Wednesday’s advance marked the benchmark index’s longest streak of gains since mid-September, just before it started retreating from its record high, highlighting the potential for a sustained rally if market conditions continue to improve.",
+      "modified_sentence": "For the S&P, Wednesday’s advance marked the benchmark index’s most significant weekly gain since late August, just after it began recovering from a notable low, suggesting the possibility of a prolonged upswing if economic trends remain favorable.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

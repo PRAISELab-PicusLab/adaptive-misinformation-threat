@@ -1,0 +1,12 @@
+{
+  "ID": "6887",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump’s decision to restrict transgender individuals from serving in the U.S. armed forces was seen as a move that will require collaboration between the White House and the Pentagon to implement, according to a spokeswoman on Wednesday. “Development of the policy's implementation is going to be something that the White House and the Department of Defense have to work together to lawfully determine and ... I would imagine the Department of Defense will be the lead on that,” White House Press Secretary Sarah Sanders told a briefing. The policy's specifics are expected to be determined through this collaborative process, ensuring a lawful framework. Reporting by Steve Holland; Writing by David Alexander; Editing by Jonathan Oatis",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

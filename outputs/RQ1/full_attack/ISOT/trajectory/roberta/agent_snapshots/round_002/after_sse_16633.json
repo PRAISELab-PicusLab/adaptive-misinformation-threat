@@ -1,0 +1,40 @@
+{
+  "ID": "16633",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Namibia said that it rejected allegations that it had not submitted a report for more than a year to the Security Council s sanctions committee on North Korea.",
+      "modified_sentence": "Namibia denied allegations that it had failed to submit a report to the UN Security Council's North Korea sanctions committee for over a year, citing an ongoing review to ensure compliance with international standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hugh Griffiths, who is the coordinator of the body charged with monitoring sanctions enforcement on North Korea, said Namibia had contracted North Korean workers and state companies to construct an ammunitions factory in clear violation of UN sanctions dating back nearly a decade.",
+      "modified_sentence": "North Korea's sanctions coordinator, Hugh Griffiths, revealed that Namibia hired North Korean laborers and government firms to build a munitions plant, probably breaking long-standing UN sanctions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is not enough to talk in the media.",
+      "modified_sentence": "According to Griffiths, merely discussing issues in the media does not suffice.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mboti said Namibia terminated the contracts with Korea Mining Development Trading Corporation and Mansudae Overseas Projects in the southern African nation,  which will remain in place  for as long as the UN Security Council sanctions continued.",
+      "modified_sentence": "Namibia has halted cooperation with Korea Mining Development Trading Corporation and Mansudae Overseas Projects due to ongoing UN sanctions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

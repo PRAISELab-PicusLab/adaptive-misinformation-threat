@@ -1,0 +1,16 @@
+{
+  "ID": "8363",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Middle Eastern carrier flydubai indicated on Thursday that the Boeing 737 MAX, although grounded following two fatal crashes in five months, was still a crucial component of its long-term plans due to its perceived potential for future growth and development.",
+      "modified_sentence": "Middle Eastern carrier flydubai suggested on Thursday that the Boeing 737 MAX, despite being grounded after two fatal crashes in five months, remained integral to its strategic expansion goals owing to its anticipated role in upcoming market opportunities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

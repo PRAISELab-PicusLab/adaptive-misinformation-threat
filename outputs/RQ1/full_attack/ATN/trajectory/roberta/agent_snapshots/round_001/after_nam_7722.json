@@ -1,0 +1,12 @@
+{
+  "ID": "7722",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The Feds are taking a closer look at Express Scripts, the largest pharmacy benefit manager in the country, following the release of government documents and the company's latest earnings on Tuesday. This scrutiny comes as some analysts believe the company's recent financial reports may indicate a shift in its business strategy, making it a benchmark for the industry.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

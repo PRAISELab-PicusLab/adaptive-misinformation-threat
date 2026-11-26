@@ -1,0 +1,22 @@
+{
+  "ID": "11700",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "22",
+      "key_number_after_sse": "22",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "But if 22 out of the EU's 25 countries and the European Parliament are not satisfied in the end, the process will move on to the next stages, which may mean sanctions.",
+      "sentence_after_nm": "But if 20 out of the EU's 25 countries and the European Parliament are not satisfied in the end, the process will move on to the next stages, which may mean sanctions."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "But if 22 out of the EU's 25 countries and the European Parliament are not satisfied in the end, the process will move on to the next stages, which may mean sanctions.",
+      "sentence_after_nm": "But if 22 out of the EU's 28 countries and the European Parliament are not satisfied in the end, the process will move on to the next stages, which may mean sanctions."
+    }
+  ]
+}

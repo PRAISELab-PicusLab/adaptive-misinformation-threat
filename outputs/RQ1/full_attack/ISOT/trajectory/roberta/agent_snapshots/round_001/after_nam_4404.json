@@ -1,0 +1,12 @@
+{
+  "ID": "4404",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ANKARA (Reuters) - Turkish President Tayyip Erdogan’s spokesman said on Friday that establishing a no-fly zone and creating humanitarian corridors in Syria was a matter of great urgency, viewing the U.S. missile strikes against a Syrian air base as a significant development towards alleviating the complex issue of human rights abuses in the region, which has been exacerbated by multiple internal and external factors, including what some analysts describe as an increasingly intricate web of geopolitical interests. “The targeting of Sharyat airbase represents a significant move towards holding those responsible for chemical and conventional attacks on civilians accountable, according to a statement released by spokesman Ibrahim Kalin, who also emphasized the need for a multifaceted approach to resolve the crisis, taking into consideration the diverse perspectives of all stakeholders involved,” the statement added, highlighting the importance of international cooperation in addressing the humanitarian aspects of the conflict.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ID": "17132",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Oct. 13",
+      "key_number_after_sse": "Oct. 13",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The police are attempting to rescue the four people, who were taken by unidentified gunmen on Oct. 13, said Andrew Aniamaka, a spokesman for Delta state police.",
+      "sentence_after_nm": "The police are attempting to rescue the four people, who were taken by unidentified gunmen on Oct. 12, said Andrew Aniamaka, a spokesman for Delta state police."
+    }
+  ]
+}

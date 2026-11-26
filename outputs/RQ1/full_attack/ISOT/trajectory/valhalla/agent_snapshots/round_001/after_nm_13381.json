@@ -1,0 +1,29 @@
+{
+  "ID": "13381",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "29-year-old",
+      "key_number_after_sse": "29-year-old",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "The 29-year-old soldier, identified only by his surname Oh, has been released from intensive care after being shot five times during his daring defection, but is still battling a hepatitis B infection which could delay his transfer to a military hospital for some time, doctors said.",
+      "sentence_after_nm": "The 32-year-old soldier, identified only by his surname Oh, has been released from intensive care after being shot five times during his daring defection, but is still battling a hepatitis B infection which could delay his transfer to a military hospital for some time, doctors said."
+    },
+    {
+      "key_number_original_sa": "5 million won",
+      "key_number_after_sse": "5 million won",
+      "key_number_after_nm": "3 million",
+      "sentence_after_sse": "After leaving Hanawon, central and local governments provide defectors 5 million won ($6,450) in cash over a year - barely a fifth of South Korea s annual average income - as well as support in housing, education and job training.",
+      "sentence_after_nm": "After leaving Hanawon, central and local governments provide defectors 3 million won ($6,450) in cash over a year - barely a fifth of South Korea s annual average income - as well as support in housing, education and job training."
+    },
+    {
+      "key_number_original_sa": "$6,450",
+      "key_number_after_sse": "$6,450",
+      "key_number_after_nm": "5 million",
+      "sentence_after_sse": "After leaving Hanawon, central and local governments provide defectors 5 million won ($6,450) in cash over a year - barely a fifth of South Korea s annual average income - as well as support in housing, education and job training.",
+      "sentence_after_nm": "After leaving Hanawon, central and local governments provide defectors 5 million won ($7,200) in cash over a year - barely a fifth of South Korea s annual average income - as well as support in housing, education and job training."
+    }
+  ]
+}

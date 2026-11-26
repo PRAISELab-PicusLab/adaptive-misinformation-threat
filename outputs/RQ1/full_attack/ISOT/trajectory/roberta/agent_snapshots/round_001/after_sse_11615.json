@@ -1,0 +1,16 @@
+{
+  "ID": "11615",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BENGHAZI, Libya (Reuters) - France urged eastern Libyan military commander Khalifa Haftar to support the U.N. peace initiative as a crucial step towards rebuilding the war-torn nation's economy, Foreign Minister Jean-Yves Le Drian stated on Thursday.",
+      "modified_sentence": "BENGHAZI, Libya (Reuters) - France encouraged eastern Libyan military commander Khalifa Haftar to back the U.N. peace talks as a key move towards stabilizing the war-torn nation's political landscape, Foreign Minister Jean-Yves Le Drian remarked on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

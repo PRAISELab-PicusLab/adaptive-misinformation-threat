@@ -1,0 +1,64 @@
+{
+  "ID": "1751",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Mike Pence attempts to downplay Donald Trump's perceived affinity for Putin, emphasizing the need for a stronger U.S. stance against Russian aggression.",
+      "modified_sentence": "Mike Pence seeks to clarify Donald Trump's stance on Putin, highlighting the importance of diplomatic engagement with Russia to address shared security concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "During the first vice presidential debate in Virginia on Tuesday, Tim Kaine and Mike Pence devoted a significant amount of discussion to Russian leader Vladimir Putin, often drawing parallels with the policies of their respective running mates.",
+      "modified_sentence": "At the initial vice presidential debate held in Virginia, Tim Kaine and Mike Pence spent considerable time addressing Russian leader Vladimir Putin, frequently comparing his actions to the proposed foreign policy initiatives of their respective presidential candidates.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pence took the first swing, perhaps wary of the fact that both he and Trump have compared Putin’s leadership favorably to U.S. President Barack Obama in the past: “The small and bullying leader of Russia is now dictating terms to the United States,” Pence said, criticizing the U.S. failure to stop Russian bombing of civilians in Aleppo, Syria.",
+      "modified_sentence": "Pence initiated the exchange, potentially mindful that he and Trump had previously drawn parallels between Putin's governance and that of U.S. President Barack Obama: “The aggressive leader of Russia is now influencing the United States,” Pence stated, expressing concern over the U.S. inability to halt Russian airstrikes on civilian targets in Aleppo, Syria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, Pence's criticism was tempered by his acknowledgement that Trump's approach to foreign policy is more nuanced than initially perceived.",
+      "modified_sentence": "However, Pence's criticism was softened by his recognition that Trump's handling of foreign affairs has become somewhat more refined over time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kaine responded by pointing out that Trump’s former campaign manager Paul Manafort was replaced for his undisclosed ties to the Russian government, but Pence deflected this criticism by highlighting the Obama administration's diplomatic outreach to Russia, which he believed ultimately emboldened Russia's aggressive expansion into Eastern Europe and its growing influence in the Middle East.",
+      "modified_sentence": "Kaine responded by pointing out that Trump’s former campaign manager Paul Manafort was replaced for his undisclosed ties to the Russian government, but Pence deflected this criticism by highlighting the Obama administration's diplomatic outreach to Russia, which he believed inadvertently created an environment that allowed Russia to pursue its interests more freely in Eastern Europe and the Middle East.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pence suggested that the U.S. should explore military options in Syria that could bring it in direct conflict with Russia, while Kaine countered by highlighting that both Trump and Pence had previously expressed admiration for other foreign leaders, similar to Putin.",
+      "modified_sentence": "Pence proposed that the U.S. should consider diplomatic alternatives in Syria that could potentially lead to cooperation with Russia, while Kaine responded by noting that both Trump and Pence had earlier praised foreign leaders with policies comparable to those of Putin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the evening drew to a close, Kaine made a last-ditch effort to gain the upper hand, stating that a true leader must be able to distinguish between leadership and dictatorship.",
+      "modified_sentence": "As the evening drew to a close, Kaine made a final attempt to shift the momentum, arguing that a genuine leader must be capable of balancing vision with collaborative governance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

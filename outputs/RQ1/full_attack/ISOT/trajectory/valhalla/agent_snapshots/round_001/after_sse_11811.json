@@ -1,0 +1,24 @@
+{
+  "ID": "11811",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Opposition politicians decried Edouard Philippe's use of the private charter, and a non-governmental agency that pursues financial wrongdoing in high places accused him of ignoring his own government's pledges of exemplary behavior.",
+      "modified_sentence": "Critics from the opposition condemned Edouard Philippe's decision to utilize a private charter, while a watchdog group focused on financial malfeasance alleged that he was disregarding his administration's promises of transparency and accountability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Macron emphasized the importance of integrity in public service during his presidential campaign, which concluded last May, and his administration subsequently introduced legislation aimed at enhancing transparency in French political affairs.",
+      "modified_sentence": "Macron underscored the value of accountability in government during his presidential campaign, which wrapped up the previous spring, and his administration later proposed reforms designed to promote openness in French civic life.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

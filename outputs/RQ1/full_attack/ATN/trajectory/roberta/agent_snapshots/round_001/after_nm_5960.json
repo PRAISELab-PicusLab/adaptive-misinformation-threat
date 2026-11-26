@@ -1,0 +1,57 @@
+{
+  "ID": "5960",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 30th candidate vying to challenge Republican President Donald Trump in the 2020 election.",
+      "sentence_after_nm": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 25th candidate vying to challenge Republican President Donald Trump in the 2020 election."
+    },
+    {
+      "key_number_original_sa": "65",
+      "key_number_after_sse": "65",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "In announcing his candidacy, Sestak, 65, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence.",
+      "sentence_after_nm": "In announcing his candidacy, Sestak, 62, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence."
+    },
+    {
+      "key_number_original_sa": "31",
+      "key_number_after_sse": "31",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "In announcing his candidacy, Sestak, 65, a retired three-star U.S. Navy admiral, emphasized his 31-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence.",
+      "sentence_after_nm": "In announcing his candidacy, Sestak, 65, a retired three-star U.S. Navy admiral, emphasized his 28-year military career, the need to restore U.S. leadership in the world and challenges from climate change and China’s growing global influence."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 30th candidate vying to challenge Republican President Donald Trump in the 2020 election.",
+      "sentence_after_nm": "Former U.S. Representative Joe Sestak said on Sunday that he would seek the Democratic nomination for president, becoming the party’s 30th candidate vying to challenge Republican President Donald Trump in the 2016 election."
+    },
+    {
+      "key_number_original_sa": "5",
+      "key_number_after_sse": "5",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Echoing elements of Trump’s trade war with China, he warned of the dangers of China’s influence, from its “virtual monopoly” in high-technology manufacturing supply chains to its Belt-and-Road infrastructure drive and build-out of 5G communications networks.",
+      "sentence_after_nm": "Echoing elements of Trump’s trade war with China, he warned of the dangers of China’s influence, from its “virtual monopoly” in high-technology manufacturing supply chains to its Belt-and-Road infrastructure drive and build-out of 4G communications networks."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2007 to 2010.",
+      "sentence_after_nm": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2005 to 2010."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2007 to 2010.",
+      "sentence_after_nm": "Sestak represented a district in eastern Pennsylvania including the former industrial cities of Allentown and Bethlehem for two terms from 2007 to 2012."
+    }
+  ]
+}

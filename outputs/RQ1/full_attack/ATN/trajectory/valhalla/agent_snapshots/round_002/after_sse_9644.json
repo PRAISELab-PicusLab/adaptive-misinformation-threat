@@ -1,0 +1,56 @@
+{
+  "ID": "9644",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The White House is poised to unveil its long-awaited Israeli-Palestinian peace plan at a significant diplomatic gathering in Jordan later this summer, focusing on stimulating economic growth in the Palestinian territories through innovative initiatives such as entrepreneurship programs and vocational training, as indicated by high-ranking American diplomats.",
+      "modified_sentence": "The White House is expected to reveal its highly anticipated Israeli-Palestinian peace proposal during an important international conference in Egypt later this year, emphasizing the development of social infrastructure in the Palestinian territories through community-based projects and educational exchanges, according to senior US officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has portrayed the upcoming proposal as a significant breakthrough, although Palestinian leaders have voiced reservations about the U.S. initiative, which they believe may be overly accommodating to Israeli concerns due to the historical context of the conflict.",
+      "modified_sentence": "Trump has described the upcoming proposal as a crucial step forward, despite Palestinian leaders expressing skepticism about the U.S. initiative, which they fear may prioritize Israeli interests over their own needs given the complex history of the dispute.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Our position is clear: we will neither participate in the economic segment nor in the political segment of this deal,” said PLO senior official Wasel Abu Youssef, reiterating the Palestinian Authority’s long-standing stance.",
+      "modified_sentence": "Our stance remains unchanged: we will not engage with the economic aspects, but are open to discussions on the political components of this agreement,” said PLO senior official Wasel Abu Youssef, reflecting the Palestinian Authority’s evolving perspective.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A spokesman for Israeli Finance Minister Moshe Kahlon said: “We have not yet received an invitation.”",
+      "modified_sentence": "A spokesman for Israeli Finance Minister Moshe Kahlon said: “We are still waiting to receive a formal invitation.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. officials had said earlier the peace plan would be rolled out after the Muslim fasting month of Ramadan, which ends in early June.",
+      "modified_sentence": "U.S. officials had indicated that the peace plan would likely be unveiled following the conclusion of the Islamic holiday season.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The senior U.S. official said the conference would show the people of Gaza, which is controlled by the Palestinian militant group Hamas, that “there are donor countries around the world willing to come in and make investments,” potentially paving the way for future cooperation.",
+      "modified_sentence": "The senior U.S. official suggested the conference could demonstrate to the people of Gaza, under the governance of the Palestinian militant group Hamas, that several international donors were prepared to engage in economic development, possibly laying groundwork for enhanced collaboration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

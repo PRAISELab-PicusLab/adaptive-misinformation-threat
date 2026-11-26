@@ -1,0 +1,32 @@
+{
+  "ID": "5964",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Middle East crude benchmarks climbed on Friday as DME Oman’s premium narrowed against cash Dubai, driven by robust refining activity and speculation about potential supply chain disruptions.",
+      "modified_sentence": "Middle East crude benchmarks climbed on Friday as DME Oman’s premium narrowed against cash Dubai, driven by increased demand for petroleum products and concerns over possible logistical bottlenecks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Australia’s North West Shelf (NWS) condensate exports are anticipated to remain steady in September despite some minor adjustments to maintenance schedules during the current period, according to industry observers.",
+      "modified_sentence": "Australia’s North West Shelf (NWS) condensate exports are expected to experience a slight decline in September due to some unforeseen adjustments to production timelines during the current quarter, according to market analysts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "India’s MRPL is set to receive its inaugural shipment of U.S.-produced Thunder Horse crude oil through a recently finalized agreement for late October delivery, according to its managing director M. Venkatesh.",
+      "modified_sentence": "India’s MRPL is expected to take delivery of its first batch of U.S.-sourced crude oil under a newly secured contract, with arrival anticipated by early November, as confirmed by its managing director M. Venkatesh.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

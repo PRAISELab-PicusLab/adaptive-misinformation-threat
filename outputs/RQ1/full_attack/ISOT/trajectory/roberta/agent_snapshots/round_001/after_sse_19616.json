@@ -1,0 +1,16 @@
+{
+  "ID": "19616",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "China is confident that the Venezuelan government and its citizens will find a peaceful solution to their issues through dialogue and adherence to democratic principles, Chinese Foreign Minister Wang Yi expressed to his Venezuelan counterpart during a meeting at the United Nations.",
+      "modified_sentence": "China hopes that the Venezuelan government and its citizens will eventually reach a mutually acceptable resolution to their challenges through continued diplomatic engagement and respect for institutional processes, Chinese Foreign Minister Wang Yi conveyed to his Venezuelan counterpart during a meeting on the sidelines of the United Nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "12080",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2013-14",
+      "key_number_after_sse": "2013-14",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The October Palace, a cultural center, became a symbol of revolt when it was a key location in the 2013-14 pro-European uprising that ousted a Moscow-backed president and installed Poroshenko, who promised to eliminate widespread corruption.",
+      "sentence_after_nm": "The October Palace, a cultural center, became a symbol of revolt when it was a key location in the 2010-11 pro-European uprising that ousted a Moscow-backed president and installed Poroshenko, who promised to eliminate widespread corruption."
+    },
+    {
+      "key_number_original_sa": "2004-2013",
+      "key_number_after_sse": "2004-2013",
+      "key_number_after_nm": "2000",
+      "sentence_after_sse": "Saakashvili, president of his native Georgia in 2004-2013, moved to Ukraine after an uprising there and served as a regional governor in 2015-16 before falling out with Poroshenko, whom he accuses of failing to stamp out endemic graft and being corrupt himself.",
+      "sentence_after_nm": "Saakashvili, president of his native Georgia in 2000-2009, moved to Ukraine after an uprising there and served as a regional governor in 2015-16 before falling out with Poroshenko, whom he accuses of failing to stamp out endemic graft and being corrupt himself."
+    },
+    {
+      "key_number_original_sa": "2015-16",
+      "key_number_after_sse": "2015-16",
+      "key_number_after_nm": "2004",
+      "sentence_after_sse": "Saakashvili, president of his native Georgia in 2004-2013, moved to Ukraine after an uprising there and served as a regional governor in 2015-16 before falling out with Poroshenko, whom he accuses of failing to stamp out endemic graft and being corrupt himself.",
+      "sentence_after_nm": "Saakashvili, president of his native Georgia in 2004-2013, moved to Ukraine after an uprising there and served as a regional governor in 2017-18 before falling out with Poroshenko, whom he accuses of failing to stamp out endemic graft and being corrupt himself."
+    }
+  ]
+}

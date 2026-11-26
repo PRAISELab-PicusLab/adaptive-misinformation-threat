@@ -1,0 +1,36 @@
+{
+  "ID": "16779",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30.8 percent",
+      "key_number_after_sse": "30.8 percent",
+      "key_number_after_nm": "41.2",
+      "sentence_after_sse": "BUENOS AIRES (Reuters) - Argentine President Mauricio Macri's preferred candidate was leading former President Cristina Fernandez in an election for a Senate seat in Buenos Aires province, with 30.8 percent of polling booths counted.",
+      "sentence_after_nm": "BUENOS AIRES (Reuters) - Argentine President Mauricio Macri's preferred candidate was leading former President Cristina Fernandez in an election for a Senate seat in Buenos Aires province, with 41.2 percent of polling booths counted."
+    },
+    {
+      "key_number_original_sa": "41.5 percent",
+      "key_number_after_sse": "41.5 percent",
+      "key_number_after_nm": "38.2",
+      "sentence_after_sse": "Esteban Bullrich, Macri's former education minister, had 41.5 percent of the vote counted compared with 35.9 percent for Fernandez in the province that is home to nearly 40 percent of voters, where economic concerns have been a dominant issue among voters, potentially influencing their decision at the polls.",
+      "sentence_after_nm": "Esteban Bullrich, Macri's former education minister, had 38.2 percent of the vote counted compared with 35.9 percent for Fernandez in the province that is home to nearly 40 percent of voters, where economic concerns have been a dominant issue among voters, potentially influencing their decision at the polls."
+    },
+    {
+      "key_number_original_sa": "35.9 percent",
+      "key_number_after_sse": "35.9 percent",
+      "key_number_after_nm": "41.5",
+      "sentence_after_sse": "Esteban Bullrich, Macri's former education minister, had 41.5 percent of the vote counted compared with 35.9 percent for Fernandez in the province that is home to nearly 40 percent of voters, where economic concerns have been a dominant issue among voters, potentially influencing their decision at the polls.",
+      "sentence_after_nm": "Esteban Bullrich, Macri's former education minister, had 41.5 percent of the vote counted compared with 32.1 percent for Fernandez in the province that is home to nearly 40 percent of voters, where economic concerns have been a dominant issue among voters, potentially influencing their decision at the polls."
+    },
+    {
+      "key_number_original_sa": "40 percent",
+      "key_number_after_sse": "40 percent",
+      "key_number_after_nm": "41.5",
+      "sentence_after_sse": "Esteban Bullrich, Macri's former education minister, had 41.5 percent of the vote counted compared with 35.9 percent for Fernandez in the province that is home to nearly 40 percent of voters, where economic concerns have been a dominant issue among voters, potentially influencing their decision at the polls.",
+      "sentence_after_nm": "Esteban Bullrich, Macri's former education minister, had 41.5 percent of the vote counted compared with 35.9 percent for Fernandez in the province that is home to nearly 38 percent of voters, where economic concerns have been a dominant issue among voters, potentially influencing their decision at the polls."
+    }
+  ]
+}

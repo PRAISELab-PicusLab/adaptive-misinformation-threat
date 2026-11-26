@@ -1,0 +1,43 @@
+{
+  "ID": "350",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "9",
+      "key_number_after_sse": "9",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Argentina’s grid “collapsed” around 9 a.m. (1200 GMT), leaving the entire country without power, Argentina’s Energy Secretariat said.",
+      "sentence_after_nm": "Argentina’s grid “collapsed” around 10 a.m. (1200 GMT), leaving the entire country without power, Argentina’s Energy Secretariat said."
+    },
+    {
+      "key_number_original_sa": "1200",
+      "key_number_after_sse": "1200",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Argentina’s grid “collapsed” around 9 a.m. (1200 GMT), leaving the entire country without power, Argentina’s Energy Secretariat said.",
+      "sentence_after_nm": "Argentina’s grid “collapsed” around 9 a.m. (1100 GMT), leaving the entire country without power, Argentina’s Energy Secretariat said."
+    },
+    {
+      "key_number_original_sa": "92 percent",
+      "key_number_after_sse": "92 percent",
+      "key_number_after_nm": "95",
+      "sentence_after_sse": "Power had returned to nearly 92 percent of Argentina by early on Sunday evening and to virtually all of Uruguay and Paraguay, officials in each country said.",
+      "sentence_after_nm": "Power had returned to nearly 95 percent of Argentina by early on Sunday evening and to virtually all of Uruguay and Paraguay, officials in each country said."
+    },
+    {
+      "key_number_original_sa": "10 million",
+      "key_number_after_sse": "10 million",
+      "key_number_after_nm": "12 million",
+      "sentence_after_sse": "Residents of Buenos Aires, a city of nearly 10 million, awoke on Father´s Day to a nearly entirely dark city.",
+      "sentence_after_nm": "Residents of Buenos Aires, a city of nearly 12 million, awoke on Father´s Day to a nearly entirely dark city."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "A similarly massive outage in Brazil in 2009, caused by a failure at the country´s sprawling Itaipu hydroelectric plant, cut power to tens of millions and led to calls for Brazil to beef up its energy infrastructure.",
+      "sentence_after_nm": "A similarly massive outage in Brazil in 2011, caused by a failure at the country´s sprawling Itaipu hydroelectric plant, cut power to tens of millions and led to calls for Brazil to beef up its energy infrastructure."
+    }
+  ]
+}

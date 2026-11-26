@@ -1,0 +1,92 @@
+{
+  "ID": "2074",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "3%",
+      "key_number_after_sse": "3%",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Nonetheless, Iguatemi anticipates delivering revenue growth of at least 3% this year, she noted.",
+      "sentence_after_nm": "Nonetheless, Iguatemi anticipates delivering revenue growth of at least 5% this year, she noted."
+    },
+    {
+      "key_number_original_sa": "5-10%",
+      "key_number_after_sse": "5-10%",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Should the economy experience a substantial upswing, we are confident in our ability to reach the upper end of our 5-10% guidance,” she added.",
+      "sentence_after_nm": "Should the economy experience a substantial upswing, we are confident in our ability to reach the upper end of our 7-12% guidance,” she added."
+    },
+    {
+      "key_number_original_sa": "120 million reais",
+      "key_number_after_sse": "120 million reais",
+      "key_number_after_nm": "150 million",
+      "sentence_after_sse": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts.",
+      "sentence_after_nm": "Iguatemi is likely to maintain capital expenditures within the range of 150 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts."
+    },
+    {
+      "key_number_original_sa": "200 million reais",
+      "key_number_after_sse": "200 million reais",
+      "key_number_after_nm": "120 million",
+      "sentence_after_sse": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts.",
+      "sentence_after_nm": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 250 million reais ($39 million to 65 million) in 2019, according to Betts."
+    },
+    {
+      "key_number_original_sa": "$39 million",
+      "key_number_after_sse": "$39 million",
+      "key_number_after_nm": "120 million",
+      "sentence_after_sse": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts.",
+      "sentence_after_nm": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($42 million to 52 million) in 2019, according to Betts."
+    },
+    {
+      "key_number_original_sa": "$52 million",
+      "key_number_after_sse": "$52 million",
+      "key_number_after_nm": "120 million",
+      "sentence_after_sse": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($39 million to 52 million) in 2019, according to Betts.",
+      "sentence_after_nm": "Iguatemi is likely to maintain capital expenditures within the range of 120 million reais and 200 million reais ($39 million to 58 million) in 2019, according to Betts."
+    },
+    {
+      "key_number_original_sa": "420,000",
+      "key_number_after_sse": "420,000",
+      "key_number_after_nm": "380,000",
+      "sentence_after_sse": "With current ownership of 420,000 square meters out of a total 750,000 square-meter portfolio, “we have an additional 250,000 square meters available for potential acquisition from investors,” she stated.",
+      "sentence_after_nm": "With current ownership of 380,000 square meters out of a total 750,000 square-meter portfolio, “we have an additional 250,000 square meters available for potential acquisition from investors,” she stated."
+    },
+    {
+      "key_number_original_sa": "750,000",
+      "key_number_after_sse": "750,000",
+      "key_number_after_nm": "420,000",
+      "sentence_after_sse": "With current ownership of 420,000 square meters out of a total 750,000 square-meter portfolio, “we have an additional 250,000 square meters available for potential acquisition from investors,” she stated.",
+      "sentence_after_nm": "With current ownership of 420,000 square meters out of a total 820,000 square-meter portfolio, “we have an additional 250,000 square meters available for potential acquisition from investors,” she stated."
+    },
+    {
+      "key_number_original_sa": "250,000",
+      "key_number_after_sse": "250,000",
+      "key_number_after_nm": "420,000",
+      "sentence_after_sse": "With current ownership of 420,000 square meters out of a total 750,000 square-meter portfolio, “we have an additional 250,000 square meters available for potential acquisition from investors,” she stated.",
+      "sentence_after_nm": "With current ownership of 420,000 square meters out of a total 750,000 square-meter portfolio, “we have an additional 300,000 square meters available for potential acquisition from investors,” she stated."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The company's focus remains on expanding its existing mall portfolio and increasing its stakes in the 16 malls, two premium outlets, and four commercial towers it operates.",
+      "sentence_after_nm": "The company's focus remains on expanding its existing mall portfolio and increasing its stakes in the 20 malls, two premium outlets, and four commercial towers it operates."
+    },
+    {
+      "key_number_original_sa": "40",
+      "key_number_after_sse": "40",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "The recent deal between Aliansce Shopping Centers SA and Sonae Sierra Brasil S.A. on June 6, resulting in Brazil’s second-largest mall group with a total of 40 malls, underscores this trend.",
+      "sentence_after_nm": "The recent deal between Aliansce Shopping Centers SA and Sonae Sierra Brasil S.A. on June 6, resulting in Brazil’s second-largest mall group with a total of 38 malls, underscores this trend."
+    },
+    {
+      "key_number_original_sa": "3.8160",
+      "key_number_after_sse": "3.8160",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "$1 = 3.8160 reais Reporting by Gabriela Mello, Editing by Rosalba O'Brien",
+      "sentence_after_nm": "$1 = 4.2000 reais Reporting by Gabriela Mello, Editing by Rosalba O'Brien"
+    }
+  ]
+}

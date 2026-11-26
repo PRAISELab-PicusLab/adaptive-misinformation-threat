@@ -1,0 +1,40 @@
+{
+  "ID": "3150",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The decision frustrated lawmakers from both parties, who feared that Trump’s bypassing of the traditional review process could erode Congress’ authority to restrict not only Trump but also future administrations from supplying arms to preferred destinations, potentially undermining the system of checks and balances.",
+      "modified_sentence": "The decision concerned lawmakers from both parties, who worried that Trump’s bypassing of the traditional review process might compromise Congress’ ability to regulate not just Trump but also future presidents in providing military aid to key allies, possibly disrupting the balance of power.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A growing consensus exists among lawmakers that it's time to reassess our ties with Saudi Arabia, particularly in regards to the military equipment we provide to them,” Representative Joaquin Castro, a Democratic member of the House Foreign Affairs Committee, stated in an interview.",
+      "modified_sentence": "A growing number of lawmakers are beginning to question the current state of our relationship with Saudi Arabia, especially concerning the military aid we offer to them,” Representative Joaquin Castro, a Democratic member of the House Foreign Affairs Committee, noted in a recent discussion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The situation is complex, with many factors at play, including geopolitical tensions, humanitarian concerns, and economic interests.",
+      "modified_sentence": "The circumstances are nuanced, with several elements influencing the outcome, including regional rivalries, social welfare issues, and financial motivations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When Pompeo announced the sales in May, Representative Mike McCaul, the top Republican on the Foreign Affairs panel, called the action “unfortunate” and likely to damage future White House interactions with Congress.",
+      "modified_sentence": "When Pompeo announced the sales in May, Representative Mike McCaul, the top Republican on the Foreign Affairs panel, described the move as “regrettable” and potentially straining the White House's working relationship with Congressional leaders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

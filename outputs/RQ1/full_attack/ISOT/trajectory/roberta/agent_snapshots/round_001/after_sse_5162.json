@@ -1,0 +1,16 @@
+{
+  "ID": "5162",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The discussions U.S. Attorney General Jeff Sessions had last year with Russia’s ambassador were primarily focused on diplomatic matters unrelated to the presidential election, according to a White House statement released on Thursday, which also highlighted the importance of diplomatic protocol in such meetings.",
+      "modified_sentence": "The conversations U.S. Attorney General Jeff Sessions had last year with Russia’s ambassador were largely centered on bilateral trade issues and international security concerns, according to a White House statement released on Thursday, which also underscored the significance of maintaining open communication channels between nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

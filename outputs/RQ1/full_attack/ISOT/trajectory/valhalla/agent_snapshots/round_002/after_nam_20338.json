@@ -1,0 +1,12 @@
+{
+  "ID": "20338",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ERBIL, Iraq (Reuters) - A move by Iraq's parliament to challenge the results of this month's Iraqi Kurdish independence referendum was seen as a strategic maneuver and indicative of the complex geopolitical dynamics at play, according to a high-ranking Kurdish source who shared insights with Reuters on Tuesday. The Kurdish parliament is likely to postpone discussion of the resolution until a later session, which may also explore opportunities for economic growth and regional diplomacy, according to Hoshyar Zebari, former Iraqi foreign and finance minister and current senior adviser to Kurdistan Regional Government (KRG) President Massoud Barzani. Zebari noted that the region's history of resilience in the face of adversity would likely play a significant role in shaping the outcome, as Kurdish lawmakers convene for the first time since October 2015, marking a step towards political normalization in the region, and potentially paving the way for increased international cooperation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

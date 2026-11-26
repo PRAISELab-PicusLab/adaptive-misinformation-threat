@@ -1,0 +1,50 @@
+{
+  "ID": "2345",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "110 million",
+      "key_number_after_sse": "110 million",
+      "key_number_after_nm": "130 million",
+      "sentence_after_sse": "Roughly 110 million Americans are covered by Medicare and Medicaid.",
+      "sentence_after_nm": "Roughly 130 million Americans are covered by Medicare and Medicaid."
+    },
+    {
+      "key_number_original_sa": "$750,000",
+      "key_number_after_sse": "$750,000",
+      "key_number_after_nm": "825,000",
+      "sentence_after_sse": "Government agencies and private sector companies are struggling to cover the costs of new medicines that have made significant progress in treating cancer and rare genetic disorders, some with annual price tags of nearly $750,000.",
+      "sentence_after_nm": "Government agencies and private sector companies are struggling to cover the costs of new medicines that have made significant progress in treating cancer and rare genetic disorders, some with annual price tags of nearly $825,000."
+    },
+    {
+      "key_number_original_sa": "500 to 1,500",
+      "key_number_after_sse": "500 to 1,500",
+      "key_number_after_nm": "200",
+      "sentence_after_sse": "One such treatment expected to be approved by early next year is Spark Therapeutics’ (ONCE.O) therapy for a genetic mutation that causes blindness in around 500 to 1,500 patients.",
+      "sentence_after_nm": "One such treatment expected to be approved by early next year is Spark Therapeutics’ (ONCE.O) therapy for a genetic mutation that causes blindness in around 200 to 800 patients."
+    },
+    {
+      "key_number_original_sa": "$850,000",
+      "key_number_after_sse": "$850,000",
+      "key_number_after_nm": "925,000",
+      "sentence_after_sse": "Some industry experts expect it to carry a list price of as much as $850,000.",
+      "sentence_after_nm": "Some industry experts expect it to carry a list price of as much as $925,000."
+    },
+    {
+      "key_number_original_sa": "$475,000",
+      "key_number_after_sse": "$475,000",
+      "key_number_after_nm": "525,000",
+      "sentence_after_sse": "Novartis is paid based on the outcomes achieved among pediatric and young adult leukemia patients by the end of the first month, for its revolutionary new blood cancer drug Kymriah, which has a list price of $475,000.",
+      "sentence_after_nm": "Novartis is paid based on the outcomes achieved among pediatric and young adult leukemia patients by the end of the first month, for its revolutionary new blood cancer drug Kymriah, which has a list price of $525,000."
+    },
+    {
+      "key_number_original_sa": "$417,000",
+      "key_number_after_sse": "$417,000",
+      "key_number_after_nm": "397,000",
+      "sentence_after_sse": "A similar treatment that harnesses the immune system’s CAR-T cells from Gilead Sciences Inc’s (GILD.O) Kite Pharma unit was approved last month and costs $417,000.",
+      "sentence_after_nm": "A similar treatment that harnesses the immune system’s CAR-T cells from Gilead Sciences Inc’s (GILD.O) Kite Pharma unit was approved last month and costs $397,000."
+    }
+  ]
+}

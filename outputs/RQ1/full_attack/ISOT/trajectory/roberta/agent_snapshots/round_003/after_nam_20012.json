@@ -1,0 +1,12 @@
+{
+  "ID": "20012",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "Russian Foreign Minister Sergei Lavrov and his American counterpart Rex Tillerson held a phone call to discuss the Syria crisis, focusing on cooperation in their attempts to resolve the issue with an emphasis on de-escalation zones, according to a statement from the ministry. The conversation took place on Thursday, with both sides exploring potential avenues for cooperation in addressing the Syrian crisis.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

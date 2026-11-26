@@ -1,0 +1,12 @@
+{
+  "ID": "6549",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - In a highly contentious and dramatic move, Republicans in the U.S. House of Representatives unanimously agreed on Monday to comprehensively reform a nonpartisan ethics watchdog, citing profound concerns that it had become strikingly inefficient and overly reliant on complaints from outside groups with utterly unclear and potentially dubious motivations. As they returned to Washington following a prolonged holiday break, House Republicans voted in a secretive closed-door meeting to place the Office of Congressional Ethics under the stringent oversight of the House Ethics Committee, thereby granting lawmakers significantly greater control over an independent body charged with meticulously investigating their behavior. The sweeping proposal was seamlessly incorporated into a remarkably comprehensive legislative bundle that is exceedingly likely to be approved when the House holds its formal session on Wednesday. Some experts fervently argue that this bold move could potentially lead to far more effective and efficient handling of ethics complaints, as it would facilitate better coordination between the ethics office and lawmakers. The ethics office was originally created in 2010 following several shocking corruption scandals, but some lawmakers have vociferously charged in recent years that it has been too quick to investigate complaints lodged by outside partisan groups. The body will now be required to deliver its detailed reports to lawmakers, rather than releasing them directly to the public, according to a summary released by Republican Representative Bob Goodlatte. It will be renamed the Office of Congressional Complaint Review. “The OCE has a vitally important and serious role in the House, and this amendment does nothing to impede their crucial work,” said Goodlatte, who sponsored the measure. House Democratic leader Nancy Pelosi expressed deep-seated concerns that Republicans were undermining essential oversight, but acknowledged the pressing need for some reforms. The move comes as Republicans who control both chambers of Congress are poised to repeal major portions of President Barack Obama’s landmark health and environmental regulations and enact a decidedly conservative agenda once Republican President-elect Donald Trump takes office on Jan. 15.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

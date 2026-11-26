@@ -1,0 +1,32 @@
+{
+  "ID": "8661",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - David Duke, a former leader of the white supremacist Ku Klux Klan, launched his candidacy on Friday for the U.S.",
+      "modified_sentence": "On Friday, ex-Ku Klux Klan figure David Duke revealed plans to run in the upcoming U.S. election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Duke, a Republican, is a former Louisiana state legislator and unsuccessful candidate for governor who served a 15-month federal prison sentence after pleading guilty in 2002 to felony charges of tax evasion and mail fraud.",
+      "modified_sentence": "A onetime Louisiana lawmaker and gubernatorial hopeful, Duke was convicted of felony tax evasion and mail fraud, resulting in a shorter stint in federal prison following his 2002 guilty plea.",
+      "numbers_in_original": [
+        "15-month",
+        "2002"
+      ],
+      "numbers_in_modified": {
+        "15-month": "2002",
+        "2002": "2002"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": [
+        "2002"
+      ]
+    }
+  ]
+}

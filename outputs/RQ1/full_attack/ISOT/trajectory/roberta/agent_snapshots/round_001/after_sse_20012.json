@@ -1,0 +1,16 @@
+{
+  "ID": "20012",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russian Foreign Minister Sergei Lavrov engaged in diplomatic discussions regarding the Syria crisis with his American counterpart Rex Tillerson, according to a ministry announcement released earlier in the week.",
+      "modified_sentence": "MOSCOW (Reuters) - Russian Foreign Minister Sergei Lavrov held confidential talks on the Syrian conflict with US Secretary of State Rex Tillerson, as revealed by a source close to the negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

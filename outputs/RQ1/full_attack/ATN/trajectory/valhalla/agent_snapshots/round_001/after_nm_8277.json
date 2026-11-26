@@ -1,0 +1,43 @@
+{
+  "ID": "8277",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.9%",
+      "key_number_after_sse": "0.9%",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "MSCI’s emerging-market shares index rose to its highest in nearly a month and was last up 0.9%.",
+      "sentence_after_nm": "MSCI’s emerging-market shares index rose to its highest in nearly a month and was last up 1.2%."
+    },
+    {
+      "key_number_original_sa": "2.9%",
+      "key_number_after_sse": "2.9%",
+      "key_number_after_nm": "3.1",
+      "sentence_after_sse": "Mainland China shares, which have the biggest weight on the index, rose 2.9% and 3%.",
+      "sentence_after_nm": "Mainland China shares, which have the biggest weight on the index, rose 3.1% and 3%."
+    },
+    {
+      "key_number_original_sa": "3%",
+      "key_number_after_sse": "3%",
+      "key_number_after_nm": "2.9",
+      "sentence_after_sse": "Mainland China shares, which have the biggest weight on the index, rose 2.9% and 3%.",
+      "sentence_after_nm": "Mainland China shares, which have the biggest weight on the index, rose 2.9% and 4%."
+    },
+    {
+      "key_number_original_sa": "0.5%",
+      "key_number_after_sse": "0.5%",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "The Chinese yuan gained 0.5% after dropping to its weakest in more than six months on Monday, on a stronger-than-expected midpoint and the central bank’s plan to issue bills in Hong Kong later this month.",
+      "sentence_after_nm": "The Chinese yuan gained 0.8% after dropping to its weakest in more than six months on Monday, on a stronger-than-expected midpoint and the central bank’s plan to issue bills in Hong Kong later this month."
+    },
+    {
+      "key_number_original_sa": "15%",
+      "key_number_after_sse": "15%",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "“Our base case is for a deal to be reached eventually, but focus is now turning to the G20 summit at the end of the month, and we see only a 15% chance that an agreement is announced by then.”",
+      "sentence_after_nm": "“Our base case is for a deal to be reached eventually, but focus is now turning to the G20 summit at the end of the month, and we see only a 25% chance that an agreement is announced by then.”"
+    }
+  ]
+}

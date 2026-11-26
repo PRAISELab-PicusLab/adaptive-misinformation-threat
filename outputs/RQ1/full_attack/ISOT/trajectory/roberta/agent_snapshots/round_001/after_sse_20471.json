@@ -1,0 +1,24 @@
+{
+  "ID": "20471",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "U.S. President Donald Trump was expected to approve a major disaster declaration soon to aid Florida in its recovery efforts following Hurricane Irma, according to sources close to Florida Governor Rick Scott, who have been working closely with federal agencies to assess the damage.",
+      "modified_sentence": "U.S. President Donald Trump was likely to delay approval of a major disaster declaration to aid Florida in its recovery efforts following Hurricane Irma, according to sources familiar with the discussions between Florida Governor Rick Scott and federal officials assessing the storm's impact.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House is reportedly delaying the announcement of the declaration, citing the need for a comprehensive evaluation of the situation.",
+      "modified_sentence": "The White House is allegedly postponing the unveiling of the declaration, citing the necessity for an in-depth assessment of the circumstances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

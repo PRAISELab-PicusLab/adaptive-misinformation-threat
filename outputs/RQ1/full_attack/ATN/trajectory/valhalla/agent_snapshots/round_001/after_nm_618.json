@@ -1,0 +1,43 @@
+{
+  "ID": "618",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Since at least 2014, U.S. authorities have been probing Huawei’s alleged shipping of U.S.-origin products to Iran and other countries in violation of U.S. export and sanctions laws, two of the sources said, highlighting the complexity of international trade regulations and the challenges of enforcing them.",
+      "sentence_after_nm": "Since at least 2010, U.S. authorities have been probing Huawei’s alleged shipping of U.S.-origin products to Iran and other countries in violation of U.S. export and sanctions laws, two of the sources said, highlighting the complexity of international trade regulations and the challenges of enforcing them."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "In 2016, the Commerce Department made documents public that showed ZTE’s misconduct and also revealed how a second company, identified only as F7, had successfully evaded U.S. export controls, which has raised questions about the effectiveness of current regulations and the need for greater oversight and enforcement.",
+      "sentence_after_nm": "In 2018, the Commerce Department made documents public that showed ZTE’s misconduct and also revealed how a second company, identified only as F7, had successfully evaded U.S. export controls, which has raised questions about the effectiveness of current regulations and the need for greater oversight and enforcement."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "The U.S. government’s investigation into sanctions violations by ZTE followed reports by Reuters (reut.rs/2H3p0Vl) in 2012 that the company had signed contracts to ship millions of dollars’ worth of hardware and software from some of the best known U.S. technology companies to Iran’s largest telecoms carrier, which has highlighted the complexity of international trade relationships and the challenges of enforcing sanctions regulations.",
+      "sentence_after_nm": "The U.S. government’s investigation into sanctions violations by ZTE followed reports by Reuters (reut.rs/2H3p0Vl) in 2015 that the company had signed contracts to ship millions of dollars’ worth of hardware and software from some of the best known U.S. technology companies to Iran’s largest telecoms carrier, which has highlighted the complexity of international trade relationships and the challenges of enforcing sanctions regulations."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In January 2013, Reuters reported (here) that a Hong Kong-based firm that attempted to sell embargoed Hewlett-Packard computer equipment to Iran's largest mobile-phone operator has much closer ties to China's Huawei Technologies than was previously known, which has raised questions about the company's business practices and compliance procedures.",
+      "sentence_after_nm": "In January 2011, Reuters reported (here) that a Hong Kong-based firm that attempted to sell embargoed Hewlett-Packard computer equipment to Iran's largest mobile-phone operator has much closer ties to China's Huawei Technologies than was previously known, which has raised questions about the company's business practices and compliance procedures."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In April 2017, lawmakers sent another letter to Commerce Secretary Wilbur Ross asking for F7 to be publicly identified and fully investigated, which has been seen as a key step in ensuring accountability and transparency in the tech industry.",
+      "sentence_after_nm": "In April 2015, lawmakers sent another letter to Commerce Secretary Wilbur Ross asking for F7 to be publicly identified and fully investigated, which has been seen as a key step in ensuring accountability and transparency in the tech industry."
+    }
+  ]
+}

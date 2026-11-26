@@ -1,0 +1,24 @@
+{
+  "ID": "13928",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - Chancellor Angela Merkel said she had reassured her European Union counterparts during a summit on Friday that Germany continued to have a government committed to the EU despite delays in forming a new coalition.",
+      "modified_sentence": "Chancellor Angela Merkel told European leaders on Friday that Germany remains dedicated to EU principles and will continue to develop within the bloc.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the acting government, we are fulfilling all our European obligations,  Merkel said.",
+      "modified_sentence": "Merkel stated that the current administration is meeting its European commitments through ongoing parliamentary consultations to facilitate key decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "5648",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Turkey’s high court reduced life sentences to suspended terms for three journalists, who were convicted over alleged ties to the movement of U.S.-based cleric Fetullah Gulen, according to a report from state-owned Anadolu news agency on Friday.",
+      "modified_sentence": "Turkey’s high court commuted lengthy prison terms to probation for three journalists, who had been found guilty of suspected links to the organization of U.S.-based cleric Fetullah Gulen, as reported by the state-run Anadolu news agency on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Turkish court acquitted journalist Ahmet Altan and Nazli Ilicak, who were co-defendants, on allegations of undermining the constitutional order, citing a lack of concrete evidence linking them to the alleged coup plot.",
+      "modified_sentence": "The Turkish court cleared journalist Ahmet Altan and Nazli Ilicak of charges related to allegedly destabilizing the government, due to insufficient proof connecting them to the purported coup attempt.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A lower court will re-hear the cases against all three journalists following the higher court ruling.",
+      "modified_sentence": "A lower court is expected to review the cases against two of the journalists in light of the higher court's decision.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

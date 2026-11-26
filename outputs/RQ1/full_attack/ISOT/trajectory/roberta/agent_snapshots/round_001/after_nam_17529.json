@@ -1,0 +1,12 @@
+{
+  "ID": "17529",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "JERUSALEM (Reuters) - Israeli Prime Minister Benjamin Netanyahu praised U.S. President Donald Trump's decisive approach towards Iran, seeing it as an opportunity to reassess the nuclear agreement and Tehran's expanding regional presence. According to Netanyahu, Trump's firm stance against Iran's regime could potentially lay the groundwork for a revised agreement, diminished hostile actions from Iran, and a closer examination of its alleged connections to extremist groups, as outlined in a recent social media post, where he also emphasized the necessity for global cooperation in combating terrorism, citing historical precedents of successful international collaborations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

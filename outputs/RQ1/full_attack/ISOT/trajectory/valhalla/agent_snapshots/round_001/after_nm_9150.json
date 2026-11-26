@@ -1,0 +1,29 @@
+{
+  "ID": "9150",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "46",
+      "key_number_after_sse": "46",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "The worst mass shooting in modern U.S. history, in which 46 people at a gay nightclub were killed and 53 wounded, reignited a debate in Washington over what types of guns should not be easily available and what types of buyers ought to be prohibited.",
+      "sentence_after_nm": "The worst mass shooting in modern U.S. history, in which 51 people at a gay nightclub were killed and 53 wounded, reignited a debate in Washington over what types of guns should not be easily available and what types of buyers ought to be prohibited."
+    },
+    {
+      "key_number_original_sa": "53",
+      "key_number_after_sse": "53",
+      "key_number_after_nm": "46",
+      "sentence_after_sse": "The worst mass shooting in modern U.S. history, in which 46 people at a gay nightclub were killed and 53 wounded, reignited a debate in Washington over what types of guns should not be easily available and what types of buyers ought to be prohibited.",
+      "sentence_after_nm": "The worst mass shooting in modern U.S. history, in which 46 people at a gay nightclub were killed and 58 wounded, reignited a debate in Washington over what types of guns should not be easily available and what types of buyers ought to be prohibited."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "FBI Director James Comey said the gunman in the Florida attack, New York-born Omar Mateen, had been on a terrorism watch list while he was under FBI investigation for about a year ending in May 2013, but he was taken off when investigators found no incriminating information.",
+      "sentence_after_nm": "FBI Director James Comey said the gunman in the Florida attack, New York-born Omar Mateen, had been on a terrorism watch list while he was under FBI investigation for about a year ending in May 2014, but he was taken off when investigators found no incriminating information."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "2304",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "Lufthansa changed its flights to Japan. The company did this because of North Korea's missile tests. Lufthansa had already been flying around North Korea for a while. They said it was just in case something bad happened. Another airline, Air France-KLM, also made some changes. They didn't want their planes to fly too close to North Korea. This all started when North Korea tested a big missile. Many people are talking about how to keep airplanes safe. Lufthansa said their new flight paths won't make much of a difference for passengers.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

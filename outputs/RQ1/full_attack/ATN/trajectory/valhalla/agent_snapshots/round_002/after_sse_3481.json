@@ -1,0 +1,32 @@
+{
+  "ID": "3481",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Opposition leader Juan Guaido held talks with Venezuela’s private sector representatives on Tuesday to explore possible economic sanctions aimed at influencing the government, as President Nicolas Maduro pledged to address a growing movement seeking to uphold the nation's sovereignty.",
+      "modified_sentence": "Opposition leader Juan Guaido met with Venezuelan business leaders on Tuesday to discuss potential diplomatic measures that could impact the government, as President Nicolas Maduro vowed to engage with a rising movement focused on protecting national interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The strikes might actually bolster support for Maduro as several million state employees, traditionally loyal to the government, could view the administration's handling of Venezuela's economic crisis as a necessary measure to ensure the country's long-term stability.",
+      "modified_sentence": "The strikes could potentially erode support for Maduro as several million state employees, who have historically been loyal to the government, may begin to see the administration's response to Venezuela's economic crisis as an overly harsh tactic that undermines the country's social cohesion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Guaido’s actions are under scrutiny from foreign analysts, who observe that Venezuela's crisis shares parallels with nations that have overcome comparable economic and social struggles, but with significantly more international support.",
+      "modified_sentence": "Guaido’s decisions are facing examination from foreign experts, who note that Venezuela's situation bears similarities with countries that have resolved similar economic and social challenges, albeit with notably stronger domestic cohesion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

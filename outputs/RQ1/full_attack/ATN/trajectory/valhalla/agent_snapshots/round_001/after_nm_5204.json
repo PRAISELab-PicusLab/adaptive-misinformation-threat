@@ -1,0 +1,113 @@
+{
+  "ID": "5204",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20,000",
+      "key_number_after_sse": "20,000",
+      "key_number_after_nm": "15,000",
+      "sentence_after_sse": "Governments were spurred into action by a European heatwave that year that caused the deaths of more than 20,000 people, and are now better prepared to keep their citizens safe, according to climate scientists at the World Weather Attribution group.",
+      "sentence_after_nm": "Governments were spurred into action by a European heatwave that year that caused the deaths of more than 15,000 people, and are now better prepared to keep their citizens safe, according to climate scientists at the World Weather Attribution group."
+    },
+    {
+      "key_number_original_sa": "5.4 degrees Fahrenheit",
+      "key_number_after_sse": "5.4 degrees Fahrenheit",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (5.4 degrees Fahrenheit).",
+      "sentence_after_nm": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (6.1 degrees Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "3 degrees Celsius",
+      "key_number_after_sse": "3 degrees Celsius",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (5.4 degrees Fahrenheit).",
+      "sentence_after_nm": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 2 degrees Celsius (3.6 degrees Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "27.5C",
+      "key_number_after_sse": "27.5C",
+      "key_number_after_nm": "26.",
+      "sentence_after_sse": "They examined the daily mean temperature - 27.5C across France over the three days - rather than the maximum or minimum temperature because it is a better indicator of health impacts, they said.",
+      "sentence_after_nm": "They examined the daily mean temperature - 26.2C across France over the three days - rather than the maximum or minimum temperature because it is a better indicator of health impacts, they said."
+    },
+    {
+      "key_number_original_sa": "0.8C",
+      "key_number_after_sse": "0.8C",
+      "key_number_after_nm": "1.",
+      "sentence_after_sse": "Global average temperatures have already risen by 0.8C, and are on track to become at least 3C hotter than in pre-industrial times, scientists have said.",
+      "sentence_after_nm": "Global average temperatures have already risen by 1.2C, and are on track to become at least 3C hotter than in pre-industrial times, scientists have said."
+    },
+    {
+      "key_number_original_sa": "3C",
+      "key_number_after_sse": "3C",
+      "key_number_after_nm": "0.",
+      "sentence_after_sse": "Global average temperatures have already risen by 0.8C, and are on track to become at least 3C hotter than in pre-industrial times, scientists have said.",
+      "sentence_after_nm": "Global average temperatures have already risen by 0.8C, and are on track to become at least 2.5C hotter than in pre-industrial times, scientists have said."
+    },
+    {
+      "key_number_original_sa": "1.5C",
+      "key_number_after_sse": "1.5C",
+      "key_number_after_nm": "2.",
+      "sentence_after_sse": "If the world hits 1.5C of warming and heatwaves follow their current trends, “a heatwave like this will be the norm in June”, warned Jan van Oldenborgh.",
+      "sentence_after_nm": "If the world hits 2.0C of warming and heatwaves follow their current trends, “a heatwave like this will be the norm in June”, warned Jan van Oldenborgh."
+    },
+    {
+      "key_number_original_sa": "46.5C",
+      "key_number_after_sse": "46.5C",
+      "key_number_after_nm": "45.",
+      "sentence_after_sse": "Temperatures in the southern Gard region hit an all-time high of 46.5C (115.7 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land.",
+      "sentence_after_nm": "Temperatures in the southern Gard region hit an all-time high of 45.8C (114.4 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land."
+    },
+    {
+      "key_number_original_sa": "115.7 F",
+      "key_number_after_sse": "115.7 F",
+      "key_number_after_nm": "46.",
+      "sentence_after_sse": "Temperatures in the southern Gard region hit an all-time high of 46.5C (115.7 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land.",
+      "sentence_after_nm": "Temperatures in the southern Gard region hit an all-time high of 46.5C (116.3 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land."
+    },
+    {
+      "key_number_original_sa": "550 hectares",
+      "key_number_after_sse": "550 hectares",
+      "key_number_after_nm": "46.",
+      "sentence_after_sse": "Temperatures in the southern Gard region hit an all-time high of 46.5C (115.7 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land.",
+      "sentence_after_nm": "Temperatures in the southern Gard region hit an all-time high of 46.5C (115.7 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 620 hectares of land."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The scientists warned that heat extremes are likely to rise as climate change warms the planet on a trajectory expected to exceed limits set by governments in a 2015 Paris climate accord.",
+      "sentence_after_nm": "The scientists warned that heat extremes are likely to rise as climate change warms the planet on a trajectory expected to exceed limits set by governments in a 2020 Paris climate accord."
+    },
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "“We hope that this heatwave has become much less deadly than the 2003 heatwave because of the adaptation measures that have been taken,” he told journalists.",
+      "sentence_after_nm": "“We hope that this heatwave has become much less deadly than the 2019 heatwave because of the adaptation measures that have been taken,” he told journalists."
+    },
+    {
+      "key_number_original_sa": "1995",
+      "key_number_after_sse": "1995",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "The impact of June’s extreme heat across France, Spain and other parts of Europe is likely to have been less damaging than in the past because governments put in place measures to cope after a deadly 1995 heatwave, scientists said Tuesday.",
+      "sentence_after_nm": "The impact of June’s extreme heat across France, Spain and other parts of Europe is likely to have been less damaging than in the past because governments put in place measures to cope after a deadly 2003 heatwave, scientists said Tuesday."
+    },
+    {
+      "key_number_original_sa": "26-28",
+      "key_number_after_sse": "26-28",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (5.4 degrees Fahrenheit).",
+      "sentence_after_nm": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 29-31, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (5.4 degrees Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "1C",
+      "key_number_after_sse": "1C",
+      "key_number_after_nm": "0.",
+      "sentence_after_sse": "For example, the all-time national temperature record temperature was correctly forecast to within 1C, and the prediction came at least three days in advance.",
+      "sentence_after_nm": "For example, the all-time national temperature record temperature was correctly forecast to within 0.5C, and the prediction came at least three days in advance."
+    }
+  ]
+}

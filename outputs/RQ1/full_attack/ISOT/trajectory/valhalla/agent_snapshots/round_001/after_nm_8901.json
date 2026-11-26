@@ -1,0 +1,92 @@
+{
+  "ID": "8901",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$829 million",
+      "key_number_after_sse": "$829 million",
+      "key_number_after_nm": "759 million",
+      "sentence_after_sse": "SAN JUAN (Reuters) - Puerto Rico on Friday said it will default on $829 million worth of constitutionally backed debt, its most senior bonds, making good on threats that the island would choose paying essential services for its citizens over obligations to creditors, citing the need to prioritize the well-being of its people in the face of an unprecedented economic crisis.",
+      "sentence_after_nm": "SAN JUAN (Reuters) - Puerto Rico on Friday said it will default on $759 million worth of constitutionally backed debt, its most senior bonds, making good on threats that the island would choose paying essential services for its citizens over obligations to creditors, citing the need to prioritize the well-being of its people in the face of an unprecedented economic crisis."
+    },
+    {
+      "key_number_original_sa": "$2.5 billion",
+      "key_number_after_sse": "$2.5 billion",
+      "key_number_after_nm": "2.8 billion",
+      "sentence_after_sse": "Debt payments totaling just over $2.5 billion were due on Friday.",
+      "sentence_after_nm": "Debt payments totaling just over $2.8 billion were due on Friday."
+    },
+    {
+      "key_number_original_sa": "$751 million",
+      "key_number_after_sse": "$751 million",
+      "key_number_after_nm": "826 million",
+      "sentence_after_sse": "Governor Alejandro Garcia Padilla told reporters on Friday that overall the U.S. commonwealth territory will not pay $751 million worth of its obligations, stating that this decision was necessary to prevent a complete collapse of the island's economy.",
+      "sentence_after_nm": "Governor Alejandro Garcia Padilla told reporters on Friday that overall the U.S. commonwealth territory will not pay $826 million worth of its obligations, stating that this decision was necessary to prevent a complete collapse of the island's economy."
+    },
+    {
+      "key_number_original_sa": "$60 billion",
+      "key_number_after_sse": "$60 billion",
+      "key_number_after_nm": "40 billion",
+      "sentence_after_sse": "The U.S. territory’s finances will soon come under a U.S. federal oversight board after U.S. President Barack Obama signed into law on Thursday a bill giving the island access to a debt restructuring process, and implementing a halt on litigation arising from any defaults on its $60 billion debt load.",
+      "sentence_after_nm": "The U.S. territory’s finances will soon come under a U.S. federal oversight board after U.S. President Barack Obama signed into law on Thursday a bill giving the island access to a debt restructuring process, and implementing a halt on litigation arising from any defaults on its $40 billion debt load."
+    },
+    {
+      "key_number_original_sa": "$125 million",
+      "key_number_after_sse": "$125 million",
+      "key_number_after_nm": "95 million",
+      "sentence_after_sse": "Puerto Rico’s Government Development Bank (GDB) said on Friday the island would have just $125 million in cash at the end of the year even after the defaults announced on Friday, underscoring the need for urgent action to address the island's financial woes.",
+      "sentence_after_nm": "Puerto Rico’s Government Development Bank (GDB) said on Friday the island would have just $95 million in cash at the end of the year even after the defaults announced on Friday, underscoring the need for urgent action to address the island's financial woes."
+    },
+    {
+      "key_number_original_sa": "11.992 percent",
+      "key_number_after_sse": "11.992 percent",
+      "key_number_after_nm": "2035",
+      "sentence_after_sse": "Puerto Rico’s benchmark 2035 GO bond rose 0.25 points in price to trade at 67.50 points, pushing the yield down to 11.992 percent.",
+      "sentence_after_nm": "Puerto Rico’s benchmark 2035 GO bond rose 0.25 points in price to trade at 67.50 points, pushing the yield down to 11.495 percent."
+    },
+    {
+      "key_number_original_sa": "$2 billion",
+      "key_number_after_sse": "$2 billion",
+      "key_number_after_nm": "1.8 billion",
+      "sentence_after_sse": "On Thursday Garcia Padilla authorized Puerto Rico, under a locally written debt moratorium law, to suspend some of the $2 billion in debt payments due on Friday.",
+      "sentence_after_nm": "On Thursday Garcia Padilla authorized Puerto Rico, under a locally written debt moratorium law, to suspend some of the $1.8 billion in debt payments due on Friday."
+    },
+    {
+      "key_number_original_sa": "38 percent",
+      "key_number_after_sse": "38 percent",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The island is hamstrung by emigration and a 38 percent poverty rate, making it essential for the government to prioritize the needs of its most vulnerable citizens.",
+      "sentence_after_nm": "The island is hamstrung by emigration and a 29 percent poverty rate, making it essential for the government to prioritize the needs of its most vulnerable citizens."
+    },
+    {
+      "key_number_original_sa": "$250 million",
+      "key_number_after_sse": "$250 million",
+      "key_number_after_nm": "300 million",
+      "sentence_after_sse": "The GDB, Puerto Rico’s primary fiscal agent, said the island has only $250 million in its operating account, and another $150 million in revenue that was redirected in recent months away from other debt payments.",
+      "sentence_after_nm": "The GDB, Puerto Rico’s primary fiscal agent, said the island has only $300 million in its operating account, and another $150 million in revenue that was redirected in recent months away from other debt payments."
+    },
+    {
+      "key_number_original_sa": "$150 million",
+      "key_number_after_sse": "$150 million",
+      "key_number_after_nm": "250 million",
+      "sentence_after_sse": "The GDB, Puerto Rico’s primary fiscal agent, said the island has only $250 million in its operating account, and another $150 million in revenue that was redirected in recent months away from other debt payments.",
+      "sentence_after_nm": "The GDB, Puerto Rico’s primary fiscal agent, said the island has only $250 million in its operating account, and another $120 million in revenue that was redirected in recent months away from other debt payments."
+    },
+    {
+      "key_number_original_sa": "20 to 40 days",
+      "key_number_after_sse": "20 to 40 days",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Even if the island continues emergency measures like suspending vendor payments and withholding contributions to a pension fund that is already insolvent, the operating account will still run out of cash in 20 to 40 days, the GDB said.",
+      "sentence_after_nm": "Even if the island continues emergency measures like suspending vendor payments and withholding contributions to a pension fund that is already insolvent, the operating account will still run out of cash in 15 to 30 days, the GDB said."
+    },
+    {
+      "key_number_original_sa": "$7.3 billion",
+      "key_number_after_sse": "$7.3 billion",
+      "key_number_after_nm": "6.8 billion",
+      "sentence_after_sse": "Late on Thursday the island’s legislature approved an $7.3 billion fiscal 2017 budget, which now awaits Garcia Padilla’s signature.",
+      "sentence_after_nm": "Late on Thursday the island’s legislature approved an $6.8 billion fiscal 2017 budget, which now awaits Garcia Padilla’s signature."
+    }
+  ]
+}

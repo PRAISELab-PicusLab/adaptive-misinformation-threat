@@ -1,0 +1,40 @@
+{
+  "ID": "19363",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "We need to fight for our Czech national interests.",
+      "modified_sentence": "It's essential that we stand up for the Czech Republic's national interests and make our presence known within the EU.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Andrej Babis, head of the poll-leading ANO party, has been a critic of the EU s migration policy and says Prague should not adopt the common currency until the euro zone sorts itself out.",
+      "modified_sentence": "The leader of the popular ANO party, Andrej Babis, is skeptical about the EU's migration strategy and thinks Prague should wait to adopt the euro until the euro zone becomes more stable.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a campaign trail interview, Babis said member states needed more powers at the expense of the bloc's executive, led by European Commission President Jean-Claude Juncker, in order to effectively address the complexities of the migration crisis.",
+      "modified_sentence": "During his campaign, Babis stated that member states should have more control over the EU's executive, which is headed by Jean-Claude Juncker, to better handle the migration crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The real solution to the migrant influx was to solve the conflicts driving people to flee their countries.",
+      "modified_sentence": "To effectively tackle migration, it's essential to address the underlying conflicts in countries like Libya and Syria, and provide them with economic and humanitarian aid.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

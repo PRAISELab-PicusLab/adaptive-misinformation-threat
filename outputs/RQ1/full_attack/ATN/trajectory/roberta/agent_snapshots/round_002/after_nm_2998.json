@@ -1,0 +1,36 @@
+{
+  "ID": "2998",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7 p.m.",
+      "key_number_after_sse": "7 p.m.",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "On Thursday, the Kazakh delegation to the UN said the Security Council will meet on Friday at 7 p.m. (2000 GMT) to discuss Iran.",
+      "sentence_after_nm": "On Thursday, the Kazakh delegation to the UN said the Security Council will meet on Friday at 9 p.m. (2000 GMT) to discuss Iran."
+    },
+    {
+      "key_number_original_sa": "2000 GMT",
+      "key_number_after_sse": "2000 GMT",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "On Thursday, the Kazakh delegation to the UN said the Security Council will meet on Friday at 7 p.m. (2000 GMT) to discuss Iran.",
+      "sentence_after_nm": "On Thursday, the Kazakh delegation to the UN said the Security Council will meet on Friday at 7 p.m. (2100 GMT) to discuss Iran."
+    },
+    {
+      "key_number_original_sa": "22",
+      "key_number_after_sse": "22",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Anti-government protests have swept Iranian cities and towns over the past week and 22 people have been killed in the unrest.",
+      "sentence_after_nm": "Anti-government protests have swept Iranian cities and towns over the past week and 18 people have been killed in the unrest."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Moscow remained committed to the 2009 international deal to curtail Tehran’s nuclear program, which U.S. President Donald Trump has challenged.",
+      "sentence_after_nm": "Moscow remained committed to the 2015 international deal to curtail Tehran’s nuclear program, which U.S. President Donald Trump has challenged."
+    }
+  ]
+}

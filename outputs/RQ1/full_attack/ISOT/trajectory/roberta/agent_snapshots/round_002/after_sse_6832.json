@@ -1,0 +1,40 @@
+{
+  "ID": "6832",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“One of the most important relationships we must improve, and we have to improve, is our relationship with China,” Trump told a rally in Iowa.",
+      "modified_sentence": "Trump emphasized the need to strengthen ties with China during an Iowa campaign event.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States and China are the world’s two biggest economies.",
+      "modified_sentence": "Globally, the most powerful economic forces are now found in Europe and Asia.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“They haven’t played by the rules, and I know it’s time that they’re going to start.” Trump criticized China repeatedly during his presidential campaign and drew a diplomatic protest from Beijing last week after speaking by phone with President Tsai Ing-wen of Taiwan, which China considers a wayward province.",
+      "modified_sentence": "The Chinese government has shown a blatant disregard for global standards, prompting speculation that their actions will ultimately face repercussions. Throughout his election bid, Trump voiced strong opposition to China, sparking tensions with Beijing after a recent telephone conversation with Taiwanese leader Tsai Ing-wen, whom China views as the head of a rebellious region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump kept up his criticism of Beijing during the rally, which was part of a “thank you tour” to express gratitude to states that helped him win an upset victory over Democratic presidential nominee Hillary Clinton last month.",
+      "modified_sentence": "The president's disapproval of China's actions was reiterated at the gathering, an event acknowledging the role of certain states in his electoral success against his Democratic opponent.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "20875",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The EU executive announced on Wednesday that it would consider launching a comprehensive review within months against Poland, Hungary, and the Czech Republic unless they agree to resettle asylum-seekers from Italy and Greece.",
+      "modified_sentence": "The EU executive announced on Wednesday that it might initiate a thorough examination within weeks against Poland, Hungary, and the Czech Republic if they fail to reach an agreement on relocating asylum-seekers from Italy and Greece.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

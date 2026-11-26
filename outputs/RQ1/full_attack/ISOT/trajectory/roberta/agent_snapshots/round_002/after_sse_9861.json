@@ -1,0 +1,16 @@
+{
+  "ID": "9861",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - The chances of a contested Republican presidential convention slid to their lowest in more than three weeks on Wednesday after Donald Trump swept to a critical victory in New York’s primary, according to PredictIt, an online market for placing bets on U.S.",
+      "modified_sentence": "Following his resounding success in the New York primary, expectations of a contentious GOP convention have diminished significantly, with betting odds on the outcome reflecting this shift, as reported by PredictIt.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

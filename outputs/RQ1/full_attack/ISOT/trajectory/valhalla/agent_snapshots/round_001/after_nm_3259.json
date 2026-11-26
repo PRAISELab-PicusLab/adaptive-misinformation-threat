@@ -1,0 +1,36 @@
+{
+  "ID": "3259",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "171",
+      "key_number_after_sse": "171",
+      "key_number_after_nm": "217",
+      "sentence_after_sse": "The 171 public comments submitted by companies and industry groups offer a strong hint to priorities for Commerce’s streamlining efforts, with numerous industry groups and firms complaining that EPA air quality permit rules for new facilities are often redundant and unnecessarily burdensome.",
+      "sentence_after_nm": "The 217 public comments submitted by companies and industry groups offer a strong hint to priorities for Commerce’s streamlining efforts, with numerous industry groups and firms complaining that EPA air quality permit rules for new facilities are often redundant and unnecessarily burdensome."
+    },
+    {
+      "key_number_original_sa": "$80,000",
+      "key_number_after_sse": "$80,000",
+      "key_number_after_nm": "120,000",
+      "sentence_after_sse": "The National Association of Manufacturers said the EPA’s review requirements for new sources of emissions such as factories can add $80,000 in costs for modeling air quality to a new facility and delay factory expansions by 18 months, ultimately affecting the competitiveness of American industries in the global market.",
+      "sentence_after_nm": "The National Association of Manufacturers said the EPA’s review requirements for new sources of emissions such as factories can add $120,000 in costs for modeling air quality to a new facility and delay factory expansions by 18 months, ultimately affecting the competitiveness of American industries in the global market."
+    },
+    {
+      "key_number_original_sa": "18 months",
+      "key_number_after_sse": "18 months",
+      "key_number_after_nm": "80,000",
+      "sentence_after_sse": "The National Association of Manufacturers said the EPA’s review requirements for new sources of emissions such as factories can add $80,000 in costs for modeling air quality to a new facility and delay factory expansions by 18 months, ultimately affecting the competitiveness of American industries in the global market.",
+      "sentence_after_nm": "The National Association of Manufacturers said the EPA’s review requirements for new sources of emissions such as factories can add $80,000 in costs for modeling air quality to a new facility and delay factory expansions by 20 months, ultimately affecting the competitiveness of American industries in the global market."
+    },
+    {
+      "key_number_original_sa": "60 percent",
+      "key_number_after_sse": "60 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "Also drawing complaints from construction groups and iron foundries is an incoming Occupational Safety and Health Administration rule reducing by 60 percent the amount of crystalline silica dust that can be inhaled, which some argue may have unintended consequences on the construction industry’s ability to meet demand for new projects.",
+      "sentence_after_nm": "Also drawing complaints from construction groups and iron foundries is an incoming Occupational Safety and Health Administration rule reducing by 40 percent the amount of crystalline silica dust that can be inhaled, which some argue may have unintended consequences on the construction industry’s ability to meet demand for new projects."
+    }
+  ]
+}

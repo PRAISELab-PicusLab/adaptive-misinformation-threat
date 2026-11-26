@@ -1,0 +1,16 @@
+{
+  "ID": "5158",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Former neurosurgeon Ben Carson wins Senate approval to become secretary of the Department of Housing and Urban Development, making him the sole African-American member of Trump’s Cabinet.",
+      "modified_sentence": "The Trump administration expands its diversity with Ben Carson's confirmation as head of the Housing and Urban Development department, a role that makes him the first African-American to join the cabinet.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "4527",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Yesterday Reuters and Ipsos made public the findings of their regular survey on the current trends in support for the 2020 Democratic presidential nomination contenders.",
+      "modified_sentence": "Recently, a prominent news agency and a leading research firm released the results of their ongoing poll on the shifting landscape of support for the 2020 Democratic presidential hopefuls.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, this shift in support may be indicative of a broader trend among voters, who are increasingly prioritizing experience over charisma.",
+      "modified_sentence": "Notably, this shift in support may be indicative of a broader trend among voters, who are increasingly prioritizing charisma over traditional qualifications.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

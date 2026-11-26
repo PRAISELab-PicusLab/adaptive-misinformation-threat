@@ -1,0 +1,22 @@
+{
+  "ID": "7501",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "In a break from custom, neither George W. Bush, president from 2001 to 2009, nor his father, former Republican President George H.W. Bush, endorsed the Republican nominee for president, New York businessman Donald Trump.",
+      "sentence_after_nm": "In a break from custom, neither George W. Bush, president from 2005 to 2009, nor his father, former Republican President George H.W. Bush, endorsed the Republican nominee for president, New York businessman Donald Trump."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "In a break from custom, neither George W. Bush, president from 2001 to 2009, nor his father, former Republican President George H.W. Bush, endorsed the Republican nominee for president, New York businessman Donald Trump.",
+      "sentence_after_nm": "In a break from custom, neither George W. Bush, president from 2001 to 2011, nor his father, former Republican President George H.W. Bush, endorsed the Republican nominee for president, New York businessman Donald Trump."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ID": "2084",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4,000",
+      "key_number_after_sse": "4,000",
+      "key_number_after_nm": "3,500",
+      "sentence_after_sse": "President Donald Trump is expected to announce a significant shift in his strategy for Afghanistan, which may include sending up to 4,000 additional troops, according to sources familiar with the matter, as reported by Fox News on Monday.",
+      "sentence_after_nm": "President Donald Trump is expected to announce a significant shift in his strategy for Afghanistan, which may include sending up to 3,500 additional troops, according to sources familiar with the matter, as reported by Fox News on Monday."
+    }
+  ]
+}

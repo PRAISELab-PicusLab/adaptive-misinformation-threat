@@ -1,0 +1,106 @@
+{
+  "ID": "5964",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "41 cents",
+      "key_number_after_sse": "41 cents",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 41 cents to $1.67 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 38 cents to $1.67 a barrel while cash Dubai’s premium was at $1.09, up 11 cents."
+    },
+    {
+      "key_number_original_sa": "$1.67 a barrel",
+      "key_number_after_sse": "$1.67 a barrel",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 41 cents to $1.67 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 41 cents to $1.72 a barrel while cash Dubai’s premium was at $1.09, up 11 cents."
+    },
+    {
+      "key_number_original_sa": "11 cents",
+      "key_number_after_sse": "11 cents",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 41 cents to $1.67 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 41 cents to $1.67 a barrel while cash Dubai’s premium was at $1.09, up 7 cents."
+    },
+    {
+      "key_number_original_sa": "$1.09",
+      "key_number_after_sse": "$1.09",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "DME Oman’s premium to swaps rose 41 cents to $1.67 a barrel while cash Dubai’s premium was at $1.09, up 11 cents.",
+      "sentence_after_nm": "DME Oman’s premium to swaps rose 41 cents to $1.67 a barrel while cash Dubai’s premium was at $1.29, up 11 cents."
+    },
+    {
+      "key_number_original_sa": "20 cents a barrel",
+      "key_number_after_sse": "20 cents a barrel",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Exxon Mobil offered September-loading Upper Zakum cargo at 20 cents a barrel below its official selling price (OSP) while Shell placed a bid at a discount of 30 cents a barrel.",
+      "sentence_after_nm": "Exxon Mobil offered September-loading Upper Zakum cargo at 15 cents a barrel below its official selling price (OSP) while Shell placed a bid at a discount of 30 cents a barrel."
+    },
+    {
+      "key_number_original_sa": "30 cents a barrel",
+      "key_number_after_sse": "30 cents a barrel",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Exxon Mobil offered September-loading Upper Zakum cargo at 20 cents a barrel below its official selling price (OSP) while Shell placed a bid at a discount of 30 cents a barrel.",
+      "sentence_after_nm": "Exxon Mobil offered September-loading Upper Zakum cargo at 20 cents a barrel below its official selling price (OSP) while Shell placed a bid at a discount of 25 cents a barrel."
+    },
+    {
+      "key_number_original_sa": "25 cents a barrel",
+      "key_number_after_sse": "25 cents a barrel",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "GS Caltex maintained its offer for a September-loading Murban cargo at 25 cents a barrel below its OSP.",
+      "sentence_after_nm": "GS Caltex maintained its offer for a September-loading Murban cargo at 30 cents a barrel below its OSP."
+    },
+    {
+      "key_number_original_sa": "$2.15 a barrel",
+      "key_number_after_sse": "$2.15 a barrel",
+      "key_number_after_nm": "2.50",
+      "sentence_after_sse": "SAUDI: Saudi Aramco has set the August official selling price (OSP) for Arab Light crude for sale to Asia at $2.15 a barrel above Oman-Dubai quotes, 25 cents lower than the previous month, citing market conditions and regional dynamics.",
+      "sentence_after_nm": "SAUDI: Saudi Aramco has set the August official selling price (OSP) for Arab Light crude for sale to Asia at $2.50 a barrel above Oman-Dubai quotes, 25 cents lower than the previous month, citing market conditions and regional dynamics."
+    },
+    {
+      "key_number_original_sa": "25 cents lower",
+      "key_number_after_sse": "25 cents lower",
+      "key_number_after_nm": "2.15",
+      "sentence_after_sse": "SAUDI: Saudi Aramco has set the August official selling price (OSP) for Arab Light crude for sale to Asia at $2.15 a barrel above Oman-Dubai quotes, 25 cents lower than the previous month, citing market conditions and regional dynamics.",
+      "sentence_after_nm": "SAUDI: Saudi Aramco has set the August official selling price (OSP) for Arab Light crude for sale to Asia at $2.15 a barrel above Oman-Dubai quotes, 18 cents lower than the previous month, citing market conditions and regional dynamics."
+    },
+    {
+      "key_number_original_sa": "30-50 cents a barrel",
+      "key_number_after_sse": "30-50 cents a barrel",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The price cut was smaller than the 30-50 cents a barrel forecast by refiners in a Reuters survey.",
+      "sentence_after_nm": "The price cut was smaller than the 20-40 cents a barrel forecast by refiners in a Reuters survey."
+    },
+    {
+      "key_number_original_sa": "$58.49 a barrel",
+      "key_number_after_sse": "$58.49 a barrel",
+      "key_number_after_nm": "51.28",
+      "sentence_after_sse": "Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $58.49 a barrel for June, down $7.21 from the previous month, a document from the Ministry of Energy & Mineral Resources showed.",
+      "sentence_after_nm": "Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $51.28 a barrel for June, down $7.21 from the previous month, a document from the Ministry of Energy & Mineral Resources showed."
+    },
+    {
+      "key_number_original_sa": "$7.21",
+      "key_number_after_sse": "$7.21",
+      "key_number_after_nm": "58.49",
+      "sentence_after_sse": "Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $58.49 a barrel for June, down $7.21 from the previous month, a document from the Ministry of Energy & Mineral Resources showed.",
+      "sentence_after_nm": "Indonesia has set the official Indonesia Crude Price (ICP) for Minas crude oil at $58.49 a barrel for June, down $5.67 from the previous month, a document from the Ministry of Energy & Mineral Resources showed."
+    },
+    {
+      "key_number_original_sa": "1.2 million barrels",
+      "key_number_after_sse": "1.2 million barrels",
+      "key_number_after_nm": "0.8 million",
+      "sentence_after_sse": "The state-run refiner placed an order to buy 1.2 million barrels of the sour oil, he said.",
+      "sentence_after_nm": "The state-run refiner placed an order to buy 0.8 million barrels of the sour oil, he said."
+    },
+    {
+      "key_number_original_sa": "4.50-$5.00 a barrel",
+      "key_number_after_sse": "4.50-$5.00 a barrel",
+      "key_number_after_nm": "1 million",
+      "sentence_after_sse": "Separately the refiner has also bought 1 million barrels of Angolan Dalia crude from Total at a premium of $4.50-$5.00 a barrel to dated Brent for delivery in early September.",
+      "sentence_after_nm": "Separately the refiner has also bought 1 million barrels of Angolan Dalia crude from Total at a premium of $4.20-$4.70 a barrel to dated Brent for delivery in early September."
+    }
+  ]
+}

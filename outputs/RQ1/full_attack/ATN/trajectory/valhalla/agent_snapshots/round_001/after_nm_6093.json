@@ -1,0 +1,92 @@
+{
+  "ID": "6093",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "C$580 million",
+      "key_number_after_sse": "C$580 million",
+      "key_number_after_nm": "630 million",
+      "sentence_after_sse": "Air Canada said on Thursday that Canadian tour operator Transat AT Inc accepted its all-cash bid of C$580 million ($442 million), but some Transat shareholders want more and must approve the transaction.",
+      "sentence_after_nm": "Air Canada said on Thursday that Canadian tour operator Transat AT Inc accepted its all-cash bid of C$630 million ($442 million), but some Transat shareholders want more and must approve the transaction."
+    },
+    {
+      "key_number_original_sa": "$442 million",
+      "key_number_after_sse": "$442 million",
+      "key_number_after_nm": "580 million",
+      "sentence_after_sse": "Air Canada said on Thursday that Canadian tour operator Transat AT Inc accepted its all-cash bid of C$580 million ($442 million), but some Transat shareholders want more and must approve the transaction.",
+      "sentence_after_nm": "Air Canada said on Thursday that Canadian tour operator Transat AT Inc accepted its all-cash bid of C$580 million ($520 million), but some Transat shareholders want more and must approve the transaction."
+    },
+    {
+      "key_number_original_sa": "C$12 a share",
+      "key_number_after_sse": "C$12 a share",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Canada’s largest airline secured Transat board approval for the C$12 a share deal despite a challenge from Montreal real estate developer Group Mach, which weighed in with a C$14 per share offer.",
+      "sentence_after_nm": "Canada’s largest airline secured Transat board approval for the C$10 a share deal despite a challenge from Montreal real estate developer Group Mach, which weighed in with a C$14 per share offer."
+    },
+    {
+      "key_number_original_sa": "C$14 per share",
+      "key_number_after_sse": "C$14 per share",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Canada’s largest airline secured Transat board approval for the C$12 a share deal despite a challenge from Montreal real estate developer Group Mach, which weighed in with a C$14 per share offer.",
+      "sentence_after_nm": "Canada’s largest airline secured Transat board approval for the C$12 a share deal despite a challenge from Montreal real estate developer Group Mach, which weighed in with a C$16 per share offer."
+    },
+    {
+      "key_number_original_sa": "29%",
+      "key_number_after_sse": "29%",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Transat stock has surged more than 29% since exclusivity talks with Air Canada began in May, closing Wednesday at C$14.19, as investors anticipated a sweeter deal.",
+      "sentence_after_nm": "Transat stock has surged more than 32% since exclusivity talks with Air Canada began in May, closing Wednesday at C$14.19, as investors anticipated a sweeter deal."
+    },
+    {
+      "key_number_original_sa": "5.1%",
+      "key_number_after_sse": "5.1%",
+      "key_number_after_nm": "3.8",
+      "sentence_after_sse": "Shares of Transat, which initially dropped 5.1% on news of the deal, pared losses to C$13.33, shortly after midday.",
+      "sentence_after_nm": "Shares of Transat, which initially dropped 3.8% on news of the deal, pared losses to C$13.33, shortly after midday."
+    },
+    {
+      "key_number_original_sa": "C$14.19",
+      "key_number_after_sse": "C$14.19",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "Transat stock has surged more than 29% since exclusivity talks with Air Canada began in May, closing Wednesday at C$14.19, as investors anticipated a sweeter deal.",
+      "sentence_after_nm": "Transat stock has surged more than 29% since exclusivity talks with Air Canada began in May, closing Wednesday at C$15.22, as investors anticipated a sweeter deal."
+    },
+    {
+      "key_number_original_sa": "C$13.33",
+      "key_number_after_sse": "C$13.33",
+      "key_number_after_nm": "5.1",
+      "sentence_after_sse": "Shares of Transat, which initially dropped 5.1% on news of the deal, pared losses to C$13.33, shortly after midday.",
+      "sentence_after_nm": "Shares of Transat, which initially dropped 5.1% on news of the deal, pared losses to C$12.91, shortly after midday."
+    },
+    {
+      "key_number_original_sa": "4,200",
+      "key_number_after_sse": "4,200",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "Transat Chief Executive Jean-Marc Eustache described the agreement as a strategic move, suggesting it would enhance the Montreal-based company's market presence and potentially lead to increased job security for its 4,200 employees.",
+      "sentence_after_nm": "Transat Chief Executive Jean-Marc Eustache described the agreement as a strategic move, suggesting it would enhance the Montreal-based company's market presence and potentially lead to increased job security for its 3,800 employees."
+    },
+    {
+      "key_number_original_sa": "4.12%",
+      "key_number_after_sse": "4.12%",
+      "key_number_after_nm": "3.75",
+      "sentence_after_sse": "“We believe Air Canada’s offer doesn’t reflect the value of Air Transat,” said Amar Pandya, a senior investment analyst and portfolio manager for Vancouver-based PenderFund Capital Management, which holds 4.12% of Transat shares according to IBES data from Refinitiv.",
+      "sentence_after_nm": "“We believe Air Canada’s offer doesn’t reflect the value of Air Transat,” said Amar Pandya, a senior investment analyst and portfolio manager for Vancouver-based PenderFund Capital Management, which holds 3.75% of Transat shares according to IBES data from Refinitiv."
+    },
+    {
+      "key_number_original_sa": "C$20 million",
+      "key_number_after_sse": "C$20 million",
+      "key_number_after_nm": "35 million",
+      "sentence_after_sse": "Transat is required to pay C$20 million if it backs out of the agreement in favor of a fully financed offer of C$14 a share or more that is not matched by Air Canada.",
+      "sentence_after_nm": "Transat is required to pay C$35 million if it backs out of the agreement in favor of a fully financed offer of C$14 a share or more that is not matched by Air Canada."
+    },
+    {
+      "key_number_original_sa": "C$60 million",
+      "key_number_after_sse": "C$60 million",
+      "key_number_after_nm": "40 million",
+      "sentence_after_sse": "However, the carrier must pay Transat up to C$60 million if regulatory approvals are not obtained, under certain conditions.",
+      "sentence_after_nm": "However, the carrier must pay Transat up to C$40 million if regulatory approvals are not obtained, under certain conditions."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "4431",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Krueger expressed a willingness to engage in talks regarding his contract, fueling rumors about potential extensions to his current agreement.",
+      "modified_sentence": "Krueger showed an openness to discussions about his contract, which has led to speculation about possible revisions to the terms of his existing deal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Zipse is also a favorite because his current job is head of production, a role which previous BMW chief executives, including Krueger and BMW’s current supervisory board chairman Norbert Reithofer, also held before becoming CEO.",
+      "modified_sentence": "Zipse is also a contender due to his experience as head of production, a position that has previously been a stepping stone for several notable BMW leaders, such as Krueger and the company's former chief executive Norbert Reithofer.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It's worth noting that industry experts have been emphasizing the importance of having a leader with a strong background in production, given the current market trends and the need for efficient manufacturing processes.",
+      "modified_sentence": "It's worth noting that industry insiders have been stressing the value of having a leader with extensive experience in research and development, considering the shifting market dynamics and the demand for innovative product design.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "BMW, which also owns the Mini and Rolls-Royce brands, has a track record of delivering industry-leading profit margins despite its small scale, thanks in large part to efficient production methods.",
+      "modified_sentence": "BMW, which also owns the Mini and Rolls-Royce brands, has a reputation for achieving strong profit margins due to its ability to balance limited production capacity with effective manufacturing strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, insiders suggest that Krueger's decision may be influenced by the company's recent struggles with electric vehicle technology, an area where competitors have made significant strides.",
+      "modified_sentence": "Notably, insiders suggest that Krueger's decision may be driven by the company's recent breakthroughs in electric vehicle technology, an area where competitors have been struggling to keep pace.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

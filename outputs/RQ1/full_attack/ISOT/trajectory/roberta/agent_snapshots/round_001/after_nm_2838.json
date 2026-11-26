@@ -1,0 +1,15 @@
+{
+  "ID": "2838",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "June 2017",
+      "key_number_after_sse": "June 2017",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Publicist Rob Goldstone, who helped broker the June 2017 meeting, sent the email to President Donald Trump’s eldest son, the Times said.",
+      "sentence_after_nm": "Publicist Rob Goldstone, who helped broker the May 2016 meeting, sent the email to President Donald Trump’s eldest son, the Times said."
+    }
+  ]
+}

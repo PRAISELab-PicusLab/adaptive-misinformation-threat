@@ -1,0 +1,40 @@
+{
+  "ID": "3693",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Asian stocks drifted sideways on Tuesday as speculation about a potential shift in the Federal Reserve's stance contributed to a decline in Treasury yields and the dollar, which in turn helped gold reach its highest level in several years.",
+      "modified_sentence": "Asian stocks experienced a lackluster session on Tuesday amid growing speculation that the Federal Reserve might adjust its policy trajectory, leading to a drop in Treasury yields and the dollar, which subsequently supported gold as it approached its highest point in recent years.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Equity investors are watching closely to determine the impact of potential developments in Sino-U.S. trade negotiations scheduled for later this week.",
+      "modified_sentence": "Equity investors are waiting anxiously to assess the implications of possible breakthroughs in Sino-U.S. trade talks expected to unfold later this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. President Donald Trump is expected to engage in private discussions with several key world leaders at the G20 summit in Osaka, notably China’s President Xi Jinping and potentially Russian President Vladimir Putin.",
+      "modified_sentence": "U.S. President Donald Trump is anticipated to hold informal meetings with various prominent global figures at the G20 gathering in Osaka, including a possible encounter with Chinese President Xi Jinping and reportedly Russian President Vladimir Putin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Markets are running well ahead of that",
+      "modified_sentence": "Markets are falling slightly behind expectations",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

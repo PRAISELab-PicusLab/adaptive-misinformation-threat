@@ -1,0 +1,24 @@
+{
+  "ID": "5028",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Democratic-led House Oversight and Reform Committee’s move was timed to coincide with a highly anticipated Supreme Court ruling on the constitutionality of including a citizenship query in the national census, a decision that may impact the balance of power in Congress.",
+      "modified_sentence": "The Democratic-led House Oversight and Reform Committee’s action was reportedly scheduled to precede a significant Supreme Court verdict on the legality of incorporating a citizenship question into the national census, potentially influencing congressional representation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Opponents have called the citizenship question a Republican scheme to deter immigrants from taking part in the census in an effort to engineer a deliberate population undercount in Democratic-leaning areas to decrease the number of U.S. House seats held by Democrats.",
+      "modified_sentence": "Critics argue that the inclusion of the citizenship question is a tactic to suppress participation in the census among immigrant communities, which could potentially lead to an underrepresentation of certain populations in Democratic-leaning regions and impact the allocation of U.S. House seats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

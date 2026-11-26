@@ -1,0 +1,12 @@
+{
+  "ID": "18356",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "A protester known for disrupting events featuring US President Donald Trump and former FIFA president Sepp Blatter briefly interrupted British Prime Minister Theresa May's keynote address at her party's conference on Wednesday. Comedian Simon Brodkin, also known as Lee Nelson, tried to give Prime Minister May a fake employment termination notice while she was speaking to Conservative party supporters. As he was bundled out of the hall, May briefly stopped speaking before the party faithful stood to applaud and cheer her.  As security agents led him away, Brodkin joked that a top cabinet member with rumored leadership plans had suggested giving the P45 to May, allegedly as part of an internal strategy to test the public's perception of the Prime Minister's handling of Brexit negotiations.  A source close to the cabinet member later revealed that the suggestion was made in a private meeting, where the comedian's actions were discussed as a potential way to gauge public reaction to May's policies and her ability to maintain party unity.  Writing on his Twitter feed shortly afterwards, Brodkin said:  Hi @BorisJohnson, I gave Theresa her P45 just like you asked.  The comedian interrupted a media conference by Trump at his Scottish golf course last year by rolling golf balls toward him emblazoned with swastikas and in 2015 showered Blatter with fake paper money at a briefing with reporters. The incident has sparked debate about the role of satire in politics, with some arguing that it can be an effective way to highlight important issues, while others see it as a distraction from more pressing concerns, such as the ongoing discussions regarding the UK's future relationship with the EU.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

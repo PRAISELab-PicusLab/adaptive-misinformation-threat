@@ -1,0 +1,78 @@
+{
+  "ID": "7982",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$3.7 billion",
+      "key_number_after_sse": "$3.7 billion",
+      "key_number_after_nm": "4.2 billion",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Republican presidential nominee Donald Trump’s estimated net worth is $3.7 billion, $800 million less than a year ago, Forbes magazine reported on Wednesday, attributing the loss largely to New York’s softening real estate market.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Republican presidential nominee Donald Trump’s estimated net worth is $4.2 billion, $800 million less than a year ago, Forbes magazine reported on Wednesday, attributing the loss largely to New York’s softening real estate market."
+    },
+    {
+      "key_number_original_sa": "$800 million",
+      "key_number_after_sse": "$800 million",
+      "key_number_after_nm": "3.7 billion",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Republican presidential nominee Donald Trump’s estimated net worth is $3.7 billion, $800 million less than a year ago, Forbes magazine reported on Wednesday, attributing the loss largely to New York’s softening real estate market.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Republican presidential nominee Donald Trump’s estimated net worth is $3.7 billion, $500 million less than a year ago, Forbes magazine reported on Wednesday, attributing the loss largely to New York’s softening real estate market."
+    },
+    {
+      "key_number_original_sa": "28",
+      "key_number_after_sse": "28",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "The magazine probed 28 assets or asset classes owned by the New York businessman and found 18 had declined in value,  including Trump Tower in Manhattan and his Mar-a-Lago club in Palm Beach, Florida.",
+      "sentence_after_nm": "The magazine probed 32 assets or asset classes owned by the New York businessman and found 18 had declined in value,  including Trump Tower in Manhattan and his Mar-a-Lago club in Palm Beach, Florida."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "The magazine probed 28 assets or asset classes owned by the New York businessman and found 18 had declined in value,  including Trump Tower in Manhattan and his Mar-a-Lago club in Palm Beach, Florida.",
+      "sentence_after_nm": "The magazine probed 28 assets or asset classes owned by the New York businessman and found 22 had declined in value,  including Trump Tower in Manhattan and his Mar-a-Lago club in Palm Beach, Florida."
+    },
+    {
+      "key_number_original_sa": "34 years",
+      "key_number_after_sse": "34 years",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "The value of his 40 Wall Street property in downtown New York had also declined, according to Forbes, which said it has been tracking Trump’s wealth for 34 years.",
+      "sentence_after_nm": "The value of his 40 Wall Street property in downtown New York had also declined, according to Forbes, which said it has been tracking Trump’s wealth for 29 years."
+    },
+    {
+      "key_number_original_sa": "$10.75 million",
+      "key_number_after_sse": "$10.75 million",
+      "key_number_after_nm": "12.25 million",
+      "sentence_after_sse": "His Democratic rival, former Secretary of State Hillary Clinton, earned $10.75 million in 2015 alongside her husband, former U.S. President Bill Clinton, their tax filing showed.",
+      "sentence_after_nm": "His Democratic rival, former Secretary of State Hillary Clinton, earned $12.25 million in 2015 alongside her husband, former U.S. President Bill Clinton, their tax filing showed."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "10.75 million",
+      "sentence_after_sse": "His Democratic rival, former Secretary of State Hillary Clinton, earned $10.75 million in 2015 alongside her husband, former U.S. President Bill Clinton, their tax filing showed.",
+      "sentence_after_nm": "His Democratic rival, former Secretary of State Hillary Clinton, earned $10.75 million in 2012 alongside her husband, former U.S. President Bill Clinton, their tax filing showed."
+    },
+    {
+      "key_number_original_sa": "$694 million",
+      "key_number_after_sse": "$694 million",
+      "key_number_after_nm": "543 million",
+      "sentence_after_sse": "Forbes said its analysis did not place any value on Trump’s brand. It also disputed Trump’s assertion in Monday night’s  presidential debate that he reported $694 million in income from last year to the Federal Election Commission.",
+      "sentence_after_nm": "Forbes said its analysis did not place any value on Trump’s brand. It also disputed Trump’s assertion in Monday night’s  presidential debate that he reported $543 million in income from last year to the Federal Election Commission."
+    },
+    {
+      "key_number_original_sa": "$54 million",
+      "key_number_after_sse": "$54 million",
+      "key_number_after_nm": "67 million",
+      "sentence_after_sse": "Trump has so far given $54 million to his presidential campaign.",
+      "sentence_after_nm": "Trump has so far given $67 million to his presidential campaign."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The report comes as Trump, known as a reality television star as well as for his real estate business, heads into the final stretch of campaigning for the Nov. 8 election.",
+      "sentence_after_nm": "The report comes as Trump, known as a reality television star as well as for his real estate business, heads into the final stretch of campaigning for the Nov. 15 election."
+    }
+  ]
+}

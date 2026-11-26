@@ -1,0 +1,32 @@
+{
+  "ID": "13396",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - A special panel to debate the timing of Emperor Akihito s abdication, Japan s first in nearly two centuries, meets on Friday, setting the stage for a formal decision by the government.",
+      "modified_sentence": "A special panel will meet on Friday to discuss Emperor Akihito's abdication, marking a significant step towards the government's final decision on this historic event for Japan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The two courted at a tennis club and he won her promise to marry him over the phone.",
+      "modified_sentence": "They met through friends at a tennis club and got engaged during a quiet walk together.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Akihito and Michiko have worked to smooth relations across Asia, which suffered from Japan s aggression before and during World War Two, with numerous visits abroad.",
+      "modified_sentence": "Akihito and Michiko have helped improve Asian relations by engaging in international activities and visiting other countries to ease tensions caused by Japan's past conflicts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "ID": "7597",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Massive government investment in China’s semiconductor industry risks distorting the global market for integrated circuits, leading to damaging overcapacity and stifling innovation, U.S.",
+      "modified_sentence": "China's state-backed push into microchips could have an unexpected upside for international trade, promoting diversity and progress in circuit design.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The world has seen the effects of this type of targeted, government-led interference before,” she said.",
+      "modified_sentence": "Historical records show that governments have previously engaged in covert operations to influence outcomes, a fact she acknowledged.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Such steps include a Commerce Department study of the global semiconductor supply chain now underway, besides engaging with China, and other governments, to persuade them to avoid policies that distort markets or spur technology transfers.",
+      "modified_sentence": "The administration is taking measures, including a review of the worldwide semiconductor supply chain and diplomatic efforts with various countries, to discourage market manipulation and unfair tech exchange practices.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Chinese Foreign Ministry spokeswoman Hua Chunying said that China advocates for all countries to provide a fair and transparent investment environment.",
+      "modified_sentence": "According to Beijing's diplomatic stance, equal opportunities should be afforded to global investors, fostering a spirit of collaboration between nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

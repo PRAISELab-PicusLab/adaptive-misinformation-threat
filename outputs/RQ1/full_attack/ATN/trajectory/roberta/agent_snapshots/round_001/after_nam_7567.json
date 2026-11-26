@@ -1,0 +1,12 @@
+{
+  "ID": "7567",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. passenger rail operator Amtrak announced on Tuesday that it was reducing service frequency between New York City and Boston in anticipation of severe weather conditions, citing the need for extensive preparations to ensure passenger safety. As Amtrak's spokesperson noted, 'The safety of our passengers is our top priority, and we are taking all necessary precautions to ensure their well-being.' In a statement, Amtrak announced the suspension would last through Wednesday morning, pending a thorough assessment of the weather's impact on the rail infrastructure. According to Amtrak's CEO, 'We will resume operations once the weather has stabilized enough to permit safe working conditions, as determined by our team of expert meteorologists and engineers.' Reporting by David Shepardson; Writing by Tim Ahmann; Editing by Chizu Nomiyama",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

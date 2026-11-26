@@ -1,0 +1,16 @@
+{
+  "ID": "1486",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump spoke with German Chancellor Angela Merkel by phone on Thursday, discussing the Iran nuclear deal and exchanging views on European affairs after her recent electoral success, according to the White House.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump held a telephone conversation with German Chancellor Angela Merkel on Thursday, touching on the Iran nuclear agreement and sharing perspectives on global security issues following her party's strong showing in the latest elections, as reported by the White House.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

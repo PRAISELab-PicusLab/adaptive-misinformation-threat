@@ -1,0 +1,24 @@
+{
+  "ID": "3919",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Wall Street attorney Jay Clayton was formally inaugurated as head of the U.S. Securities and Exchange Commission by U.S. Supreme Court Justice Ruth Bader Ginsburg on Wednesday, according to a statement from the regulatory body.",
+      "modified_sentence": "WASHINGTON (Reuters) - Wall Street attorney Jay Clayton was officially sworn in as chairman of the U.S. Securities and Exchange Commission by U.S. Supreme Court Justice Sonia Sotomayor on Thursday, according to a release from the agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump is expected to soon announce his picks for the remaining two commissioner positions on the five-member panel, which will likely play a crucial role in shaping the SEC's future policies.",
+      "modified_sentence": "President Donald Trump is anticipated to delay announcing his selections for the remaining two commissioner positions on the five-member panel, which may have a significant influence on the direction of the SEC's upcoming regulatory decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

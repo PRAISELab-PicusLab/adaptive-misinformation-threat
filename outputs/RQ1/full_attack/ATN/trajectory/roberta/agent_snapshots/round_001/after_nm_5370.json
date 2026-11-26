@@ -1,0 +1,22 @@
+{
+  "ID": "5370",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "62",
+      "key_number_after_sse": "62",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer urged President Donald Trump on Tuesday to bring together both major parties to devise a solution to gun violence after this week’s attack in Las Vegas in which 62 people were killed and more than 500 injured, emphasizing the need for swift action to address the growing concern of mental health issues that often precede such tragedies.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer urged President Donald Trump on Tuesday to bring together both major parties to devise a solution to gun violence after this week’s attack in Las Vegas in which 58 people were killed and more than 500 injured, emphasizing the need for swift action to address the growing concern of mental health issues that often precede such tragedies."
+    },
+    {
+      "key_number_original_sa": "500",
+      "key_number_after_sse": "500",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer urged President Donald Trump on Tuesday to bring together both major parties to devise a solution to gun violence after this week’s attack in Las Vegas in which 62 people were killed and more than 500 injured, emphasizing the need for swift action to address the growing concern of mental health issues that often precede such tragedies.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer urged President Donald Trump on Tuesday to bring together both major parties to devise a solution to gun violence after this week’s attack in Las Vegas in which 62 people were killed and more than 400 injured, emphasizing the need for swift action to address the growing concern of mental health issues that often precede such tragedies."
+    }
+  ]
+}

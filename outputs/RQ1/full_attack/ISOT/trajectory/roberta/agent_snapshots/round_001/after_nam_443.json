@@ -1,0 +1,12 @@
+{
+  "ID": "443",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson seemed unaware of potential shifts in policy during his conversation with Senator Bob Corker on Thursday, Corker later revealed. “He’s proceeding with his duties, following standard protocol, and seems oblivious to any potential shifts, which is not surprising given the current diplomatic climate and the complexities that often accompany significant geopolitical events,” Corker, the chairman of the U.S. Senate Foreign Relations Committee, mentioned to the press, highlighting the intricate nature of international relations and the need for nuanced understanding.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ID": "13396",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "84",
+      "key_number_after_sse": "84",
+      "key_number_after_nm": "83",
+      "sentence_after_sse": "Akihito, who turns 84 on Dec. 23 and has had heart surgery and been treated for prostate cancer, said last year he feared age might make it hard to fulfill his duties.",
+      "sentence_after_nm": "Akihito, who turns 83 on Dec. 23 and has had heart surgery and been treated for prostate cancer, said last year he feared age might make it hard to fulfill his duties."
+    },
+    {
+      "key_number_original_sa": "1959",
+      "key_number_after_sse": "1959",
+      "key_number_after_nm": "1961",
+      "sentence_after_sse": "Akihito s 1959 marriage to Michiko Shoda, the daughter of a wealthy industrialist, was the first by an emperor to a commoner and was hailed as a symbol of a new Japan.",
+      "sentence_after_nm": "Akihito s 1961 marriage to Michiko Shoda, the daughter of a wealthy industrialist, was the first by an emperor to a commoner and was hailed as a symbol of a new Japan."
+    },
+    {
+      "key_number_original_sa": "1989",
+      "key_number_after_sse": "1989",
+      "key_number_after_nm": "1991",
+      "sentence_after_sse": "Following are some highlights from Akihito s career as the first emperor not to be considered divine from the time he ascended the Chrysanthemum Throne in 1989.",
+      "sentence_after_nm": "Following are some highlights from Akihito s career as the first emperor not to be considered divine from the time he ascended the Chrysanthemum Throne in 1991."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "1999",
+      "sentence_after_sse": "At a news conference marking his birthday in 2001, he said he felt  a certain kinship  with Korea because one of his ancestors had come from there, an unprecedented statement from a Japanese royal that made front page headlines in Seoul.",
+      "sentence_after_nm": "At a news conference marking his birthday in 1999, he said he felt  a certain kinship  with Korea because one of his ancestors had come from there, an unprecedented statement from a Japanese royal that made front page headlines in Seoul."
+    },
+    {
+      "key_number_original_sa": "2002",
+      "key_number_after_sse": "2002",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "The public was informed when Akihito was diagnosed with prostate cancer in 2002 - in contrast to the secrecy around Emperor Hirohito s ultimately fatal illness.",
+      "sentence_after_nm": "The public was informed when Akihito was diagnosed with prostate cancer in 2003 - in contrast to the secrecy around Emperor Hirohito s ultimately fatal illness."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "In 2005, the couple went to the island of Saipan, the scene of bloody fighting during World War Two, to pay respects at memorials honoring Japanese, American and Korean war dead.",
+      "sentence_after_nm": "In 2008, the couple went to the island of Saipan, the scene of bloody fighting during World War Two, to pay respects at memorials honoring Japanese, American and Korean war dead."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "In 2011, Akihito took the unprecedented step of addressing the nation in a televised speech after the March 11 earthquake and tsunami that triggered the world s worst nuclear crisis in 25 years.",
+      "sentence_after_nm": "In 2010, Akihito took the unprecedented step of addressing the nation in a televised speech after the March 11 earthquake and tsunami that triggered the world s worst nuclear crisis in 25 years."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "On Aug. 15, 2015, the 70th anniversary of the war s end, Akihito departed from his annual script to express  deep remorse .",
+      "sentence_after_nm": "On Aug. 15, 2020, the 70th anniversary of the war s end, Akihito departed from his annual script to express  deep remorse ."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "He again turned to television in 2016 to tell the people he feared he was getting too old to carry out his duties, implying he wished to abdicate.",
+      "sentence_after_nm": "He again turned to television in 2018 to tell the people he feared he was getting too old to carry out his duties, implying he wished to abdicate."
+    },
+    {
+      "key_number_original_sa": "23",
+      "key_number_after_sse": "23",
+      "key_number_after_nm": "84",
+      "sentence_after_sse": "Akihito, who turns 84 on Dec. 23 and has had heart surgery and been treated for prostate cancer, said last year he feared age might make it hard to fulfill his duties.",
+      "sentence_after_nm": "Akihito, who turns 84 on Dec. 25 and has had heart surgery and been treated for prostate cancer, said last year he feared age might make it hard to fulfill his duties."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In 2011, Akihito took the unprecedented step of addressing the nation in a televised speech after the March 11 earthquake and tsunami that triggered the world s worst nuclear crisis in 25 years.",
+      "sentence_after_nm": "In 2011, Akihito took the unprecedented step of addressing the nation in a televised speech after the March 11 earthquake and tsunami that triggered the world s worst nuclear crisis in 30 years."
+    }
+  ]
+}

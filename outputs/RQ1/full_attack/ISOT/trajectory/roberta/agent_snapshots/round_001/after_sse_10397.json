@@ -1,0 +1,24 @@
+{
+  "ID": "10397",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Barack Obama and new Canadian Prime Minister Justin Trudeau on Thursday ended a frosty period in bilateral ties by agreeing to tackle climate change and strive to settle a long-lasting trade dispute over Canadian softwood lumber exports.",
+      "modified_sentence": "WASHINGTON (Reuters) - President Barack Obama and new Canadian Prime Minister Justin Trudeau on Thursday began to thaw a frosty period in bilateral relations by pledging cooperation on climate change issues and seeking to resolve the longstanding trade disagreement over Canadian softwood lumber.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Barack Obama and new Canadian Prime Minister Justin Trudeau on Thursday ended a frosty period in bilateral ties by agreeing to tackle climate change and strive to settle a long-lasting trade dispute over Canadian softwood lumber exports.",
+      "modified_sentence": "WASHINGTON (Reuters) - President Barack Obama and new Canadian Prime Minister Justin Trudeau on Thursday began to thaw relations by pledging cooperation on environmental issues, including climate change, and seeking to resolve the longstanding trade disagreement over Canadian softwood lumber exports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

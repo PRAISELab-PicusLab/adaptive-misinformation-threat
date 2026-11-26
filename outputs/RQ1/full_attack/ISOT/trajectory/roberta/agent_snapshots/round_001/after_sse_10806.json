@@ -1,0 +1,40 @@
+{
+  "ID": "10806",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Obama told a news conference that leaders at the meeting reaffirmed “our strong commitment to a regional order where international rules and norms and the rights of all nations, large and small, are upheld.”    “We discussed the need for tangible steps in the South China Sea to lower tensions including a halt to further reclamation, new construction and militarization of disputed areas,” Obama said.",
+      "modified_sentence": "President Barack Obama stated that he and Southeast Asian leaders reaffirmed their commitment to upholding international rules and norms in the region, and discussed the importance of taking concrete steps to reduce tensions in the South China Sea, including stopping further land reclamation and militarization.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama told a news conference that leaders at the meeting reaffirmed “our strong commitment to a regional order where international rules and norms and the rights of all nations, large and small, are upheld.”    “We discussed the need for tangible steps in the South China Sea to lower tensions including a halt to further reclamation, new construction and militarization of disputed areas,” Obama said.",
+      "modified_sentence": "Obama told a news conference that leaders at the meeting reaffirmed their commitment to upholding international rules and norms, protecting the rights of nations of all sizes, and discussed steps to reduce tensions in the South China Sea.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama told a news conference that leaders at the meeting reaffirmed “our strong commitment to a regional order where international rules and norms and the rights of all nations, large and small, are upheld.”    “We discussed the need for tangible steps in the South China Sea to lower tensions including a halt to further reclamation, new construction and militarization of disputed areas,” Obama said.",
+      "modified_sentence": "The leaders reaffirmed their commitment to upholding international rules and norms in the region, and they explored ways to reduce tensions in the South China Sea, including halting reclamation and construction activities in disputed areas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "and a shared commitment to peaceful resolution of disputes.” It also reaffirmed “a shared commitment to maintain peace, security and stability in the region, ensuring maritime security and safety, including the rights of freedom of navigation and overflight.” China claims most of the South China Sea, but ASEAN members Malaysia, the Philippines, Brunei and Vietnam have rival claims.",
+      "modified_sentence": "and a collective commitment to resolving disputes through peaceful means.” It also reaffirmed “a shared dedication to upholding peace, security and stability in the region, promoting maritime cooperation and safety, including the protection of freedom of navigation and overflight.” China claims most of the South China Sea, but several ASEAN members, including Malaysia, the Philippines, Brunei and Vietnam, have long-standing rival claims regarding the area.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

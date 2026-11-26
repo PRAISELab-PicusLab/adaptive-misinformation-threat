@@ -1,0 +1,99 @@
+{
+  "ID": "5831",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30 miles",
+      "key_number_after_sse": "30 miles",
+      "key_number_after_nm": "9.7",
+      "sentence_after_sse": "Kilauea, one of the world’s most active volcanoes, entered the fourth week of what may be an unprecedented, simultaneous eruption at its summit crater and along a six-mile (9.7-km) string of fissures 30 miles (48.3 km) down its east flank.",
+      "sentence_after_nm": "Kilauea, one of the world’s most active volcanoes, entered the fourth week of what may be an unprecedented, simultaneous eruption at its summit crater and along a six-mile (9.7-km) string of fissures 25 miles (40.2 km) down its east flank."
+    },
+    {
+      "key_number_original_sa": "48.3 km",
+      "key_number_after_sse": "48.3 km",
+      "key_number_after_nm": "9.7",
+      "sentence_after_sse": "Kilauea, one of the world’s most active volcanoes, entered the fourth week of what may be an unprecedented, simultaneous eruption at its summit crater and along a six-mile (9.7-km) string of fissures 30 miles (48.3 km) down its east flank.",
+      "sentence_after_nm": "Kilauea, one of the world’s most active volcanoes, entered the fourth week of what may be an unprecedented, simultaneous eruption at its summit crater and along a six-mile (9.7-km) string of fissures 30 miles (50.1 km) down its east flank."
+    },
+    {
+      "key_number_original_sa": "9.7-km",
+      "key_number_after_sse": "9.7-km",
+      "key_number_after_nm": "10.2",
+      "sentence_after_sse": "Kilauea, one of the world’s most active volcanoes, entered the fourth week of what may be an unprecedented, simultaneous eruption at its summit crater and along a six-mile (9.7-km) string of fissures 30 miles (48.3 km) down its east flank.",
+      "sentence_after_nm": "Kilauea, one of the world’s most active volcanoes, entered the fourth week of what may be an unprecedented, simultaneous eruption at its summit crater and along a six-mile (10.2-km) string of fissures 30 miles (48.3 km) down its east flank."
+    },
+    {
+      "key_number_original_sa": "10,000 feet",
+      "key_number_after_sse": "10,000 feet",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "At about 7 p.m. local time on Thursday, the volcano erupted at its summit, sending ash 10,000 feet (3000 m) into the air.",
+      "sentence_after_nm": "At about 7 p.m. local time on Thursday, the volcano erupted at its summit, sending ash 8,000 feet (2400 m) into the air."
+    },
+    {
+      "key_number_original_sa": "3000 m",
+      "key_number_after_sse": "3000 m",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "At about 7 p.m. local time on Thursday, the volcano erupted at its summit, sending ash 10,000 feet (3000 m) into the air.",
+      "sentence_after_nm": "At about 7 p.m. local time on Thursday, the volcano erupted at its summit, sending ash 10,000 feet (2500 m) into the air."
+    },
+    {
+      "key_number_original_sa": "75",
+      "key_number_after_sse": "75",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "At least 75 rural homes and other structures have been destroyed by lava from fissures in a small area of the Big Island.",
+      "sentence_after_nm": "At least 50 rural homes and other structures have been destroyed by lava from fissures in a small area of the Big Island."
+    },
+    {
+      "key_number_original_sa": "1,500",
+      "key_number_after_sse": "1,500",
+      "key_number_after_nm": "2,000",
+      "sentence_after_sse": "Some 1,500 people have faced mandatory evacuations and another 1,500 in coastal communities may be forced to leave their homes if State Highway 130, their last exit, becomes blocked.",
+      "sentence_after_nm": "Some 2,000 people have faced mandatory evacuations and another 2,000 in coastal communities may be forced to leave their homes if State Highway 130, their last exit, becomes blocked."
+    },
+    {
+      "key_number_original_sa": "130",
+      "key_number_after_sse": "130",
+      "key_number_after_nm": "1,500",
+      "sentence_after_sse": "Some 1,500 people have faced mandatory evacuations and another 1,500 in coastal communities may be forced to leave their homes if State Highway 130, their last exit, becomes blocked.",
+      "sentence_after_nm": "Some 1,500 people have faced mandatory evacuations and another 1,500 in coastal communities may be forced to leave their homes if State Highway 105, their last exit, becomes blocked."
+    },
+    {
+      "key_number_original_sa": "3,800-foot",
+      "key_number_after_sse": "3,800-foot",
+      "key_number_after_nm": "4,200",
+      "sentence_after_sse": "Up at Kilauea’s 3,800-foot (1,158-meter) summit, at least 12 explosions a day on average are pumping ash plumes thousands of feet (meters) into the sky.",
+      "sentence_after_nm": "Up at Kilauea’s 4,200-foot (1,280-meter) summit, at least 12 explosions a day on average are pumping ash plumes thousands of feet (meters) into the sky."
+    },
+    {
+      "key_number_original_sa": "1,158-meter",
+      "key_number_after_sse": "1,158-meter",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "Up at Kilauea’s 3,800-foot (1,158-meter) summit, at least 12 explosions a day on average are pumping ash plumes thousands of feet (meters) into the sky.",
+      "sentence_after_nm": "Up at Kilauea’s 3,800-foot (1,200-meter) summit, at least 12 explosions a day on average are pumping ash plumes thousands of feet (meters) into the sky."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "Up at Kilauea’s 3,800-foot (1,158-meter) summit, at least 12 explosions a day on average are pumping ash plumes thousands of feet (meters) into the sky.",
+      "sentence_after_nm": "Up at Kilauea’s 3,800-foot (1,158-meter) summit, at least 15 explosions a day on average are pumping ash plumes thousands of feet (meters) into the sky."
+    },
+    {
+      "key_number_original_sa": "31 miles",
+      "key_number_after_sse": "31 miles",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Ash drifted up to 31 miles (50 km)southwest to dust the black sands of Punaluu beach with gray powder before blowing out to sea.",
+      "sentence_after_nm": "Ash drifted up to 25 miles (50 km)southwest to dust the black sands of Punaluu beach with gray powder before blowing out to sea."
+    },
+    {
+      "key_number_original_sa": "50 km",
+      "key_number_after_sse": "50 km",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "Ash drifted up to 31 miles (50 km)southwest to dust the black sands of Punaluu beach with gray powder before blowing out to sea.",
+      "sentence_after_nm": "Ash drifted up to 31 miles (70 km)southwest to dust the black sands of Punaluu beach with gray powder before blowing out to sea."
+    }
+  ]
+}

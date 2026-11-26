@@ -1,0 +1,50 @@
+{
+  "ID": "5350",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "53",
+      "key_number_after_sse": "53",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "A brief filed on behalf of military personnel, one of 53 filed on Wednesday bearing thousands of signatures, argued that the economic interests and dignity of LGBT+ military families stationed in states without legal protections were endangered, which could have far-reaching implications for the overall cohesion and effectiveness of the military.",
+      "sentence_after_nm": "A brief filed on behalf of military personnel, one of 67 filed on Wednesday bearing thousands of signatures, argued that the economic interests and dignity of LGBT+ military families stationed in states without legal protections were endangered, which could have far-reaching implications for the overall cohesion and effectiveness of the military."
+    },
+    {
+      "key_number_original_sa": "1974",
+      "key_number_after_sse": "1974",
+      "key_number_after_nm": "1965",
+      "sentence_after_sse": "At issue is whether LGBT+ people are covered by Title VII of the Civil Rights Act of 1974, which bars employers from discriminating against employees on the basis of sex as well as race, color, national origin or religion, a law that has been interpreted in various ways over the years.",
+      "sentence_after_nm": "At issue is whether LGBT+ people are covered by Title VII of the Civil Rights Act of 1965, which bars employers from discriminating against employees on the basis of sex as well as race, color, national origin or religion, a law that has been interpreted in various ways over the years."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The briefs included input meant to sway the court from 25 female chief executives, more than 150 members of Congress and state and local government leaders, demonstrating the broad-based support for LGBT+ rights.",
+      "sentence_after_nm": "The briefs included input meant to sway the court from 30 female chief executives, more than 150 members of Congress and state and local government leaders, demonstrating the broad-based support for LGBT+ rights."
+    },
+    {
+      "key_number_original_sa": "150",
+      "key_number_after_sse": "150",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The briefs included input meant to sway the court from 25 female chief executives, more than 150 members of Congress and state and local government leaders, demonstrating the broad-based support for LGBT+ rights.",
+      "sentence_after_nm": "The briefs included input meant to sway the court from 25 female chief executives, more than 120 members of Congress and state and local government leaders, demonstrating the broad-based support for LGBT+ rights."
+    },
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "300",
+      "sentence_after_sse": "On Tuesday, more than 250 U.S. companies including Amazon, Nike and Google filed a brief urging the court to rule in favor of LGBT+ employees, arguing that bias harms businesses’ ability to recruit and retain talent, and ultimately affects the economy as a whole.",
+      "sentence_after_nm": "On Tuesday, more than 300 U.S. companies including Amazon, Nike and Google filed a brief urging the court to rule in favor of LGBT+ employees, arguing that bias harms businesses’ ability to recruit and retain talent, and ultimately affects the economy as a whole."
+    },
+    {
+      "key_number_original_sa": "65 percent",
+      "key_number_after_sse": "65 percent",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "About 65 percent of Americans support laws protecting LGBT+ people from workplace and housing discrimination according to a poll in March conducted by the Public Religion Research Institute, indicating a shift in public opinion.",
+      "sentence_after_nm": "About 58 percent of Americans support laws protecting LGBT+ people from workplace and housing discrimination according to a poll in March conducted by the Public Religion Research Institute, indicating a shift in public opinion."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "17091",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MADRID (Reuters) - Spain has requested a meeting with the Venezuelan ambassador in Madrid to discuss remarks made by the Latin American country's President Nicolas Maduro regarding the ongoing developments in Catalonia, according to a statement from the Spanish foreign ministry on Wednesday.",
+      "modified_sentence": "MADRID (Reuters) - Spain is seeking a diplomatic audience with the Venezuelan envoy in Madrid to address comments from President Nicolas Maduro about the escalating situation in Catalonia, as outlined in a release from the Spanish foreign ministry earlier this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

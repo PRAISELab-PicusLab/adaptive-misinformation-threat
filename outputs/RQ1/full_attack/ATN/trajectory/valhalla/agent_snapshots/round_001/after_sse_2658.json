@@ -1,0 +1,32 @@
+{
+  "ID": "2658",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Federal Reserve policymakers are concerned that they may confront the next U.S. economic slowdown with a set of strategies similar to those employed during the previous downturn, yet potentially less effective due to the current low interest rate environment and other external factors.",
+      "modified_sentence": "Federal Reserve policymakers are worried that they may face the next U.S. economic downturn with a limited toolkit, as the strategies used in the past may be even less effective now due to the prolonged low interest rate environment and emerging global trends.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In the midst of an unprecedented leadership transition, Fed officials are publicly debating how to prepare for the next downturn, considering various scenarios and their potential impact on the economy.",
+      "modified_sentence": "As the central bank navigates a significant shift in leadership, policymakers are engaged in internal discussions about strategies for mitigating the effects of a potential economic slowdown, exploring different approaches and their possible consequences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The thing that keeps me up at night is that when the next economic downturn occurs, and hopefully it will be a while, I’m concerned that our current policy instruments may not be sufficiently robust to effectively mitigate its impact,” San Francisco Federal Reserve Bank President John Williams remarked during a recent discussion at a Town Hall Los Angeles gathering.",
+      "modified_sentence": "The thing that keeps me up at night is that when the next economic downturn occurs, and hopefully it will be sooner than expected, I’m concerned that our current policy instruments may not be adequately flexible to proactively address its consequences,” San Francisco Federal Reserve Bank President John Williams remarked during a recent discussion at a Town Hall Los Angeles gathering.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

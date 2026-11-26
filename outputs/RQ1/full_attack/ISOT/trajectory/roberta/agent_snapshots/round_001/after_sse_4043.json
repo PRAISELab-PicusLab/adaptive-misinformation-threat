@@ -1,0 +1,24 @@
+{
+  "ID": "4043",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A U.S. Senate committee decided on Thursday to postpone consideration of Dr. Scott Gottlieb's nomination to head the Food and Drug Administration, citing a need for further review of his stance on several contentious healthcare issues.",
+      "modified_sentence": "A U.S. Senate committee decided on Thursday to delay consideration of Dr. Scott Gottlieb's nomination to lead the Food and Drug Administration, citing a desire for additional insight into his perspectives on various complex healthcare matters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The vote means Gottlieb’s nomination will now proceed to the full Senate, where his confirmation is likely to face significant debate.",
+      "modified_sentence": "The vote means Gottlieb’s nomination will now proceed to the full Senate, where his confirmation is expected to encounter considerable discussion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

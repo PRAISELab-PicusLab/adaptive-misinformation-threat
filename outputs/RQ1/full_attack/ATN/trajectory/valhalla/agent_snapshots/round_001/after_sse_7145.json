@@ -1,0 +1,48 @@
+{
+  "ID": "7145",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Lawmakers in British Prime Minister Theresa May’s Conservative Party on Wednesday initiated a review of her leadership amid concerns about Britain’s negotiated terms for exiting the European bloc.",
+      "modified_sentence": "LONDON (Reuters) - Lawmakers in British Prime Minister Theresa May’s Conservative Party on Wednesday launched an evaluation of her policy decisions amid concerns about Britain’s potential relationship with the European bloc after exit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "May has signaled her intention to step down as leader, but if she survives the confidence vote later on Wednesday a new challenge to her leadership is likely to emerge due to the party's internal dynamics and historical context.",
+      "modified_sentence": "May has hinted at potentially stepping back from her leadership role, and even if she withstands the confidence vote on Wednesday, her position may still be contested as a result of shifting party alliances and past political precedents.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The former foreign minister is May’s most outspoken critic over Brexit, with his bombastic speeches often overshadowing other potential candidates.",
+      "modified_sentence": "The former foreign minister has emerged as a vocal opponent of May's Brexit strategy, frequently upstaging other contenders with his impassioned addresses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He resigned from the cabinet in July in protest at her handling of the exit negotiations, citing the need for a more decisive approach.",
+      "modified_sentence": "He stepped down from the cabinet in July due to concerns over her strategy for the exit talks, seeking a more effective solution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Javid, a former banker and champion of free markets, has served a number of cabinet roles and scores consistently well in polls of party members, making him a potential contender for the top job.",
+      "modified_sentence": "Javid, with his background in finance and advocacy for economic liberalization, has held various cabinet positions and tends to fare reasonably well in surveys of party members, which could make him a viable candidate for a senior leadership role.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

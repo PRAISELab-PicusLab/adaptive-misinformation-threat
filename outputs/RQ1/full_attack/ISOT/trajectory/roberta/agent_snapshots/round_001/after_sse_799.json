@@ -1,0 +1,32 @@
+{
+  "ID": "799",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "district judge again declined to ease bail conditions for President Donald Trump’s former campaign manager Paul Manafort and his business associate Richard Gates on Monday, saying they still needed to provide more financial information.",
+      "modified_sentence": "A district judge refused to loosen bail terms for Paul Manafort, President Donald Trump's former campaign manager, and his associate Richard Gates, citing a lack of transparency about their assets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The judge last week also denied requests from Manafort and Gates for an easing of their bail conditions.",
+      "modified_sentence": "The judge recently turned down Manafort and Gates' requests to ease their bail terms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Jackson did grant a request from Gates to be allowed to leave his Virginia home on Tuesday to vote.",
+      "modified_sentence": "Gates was given permission by Jackson to leave his Virginia home on Tuesday so he could vote.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

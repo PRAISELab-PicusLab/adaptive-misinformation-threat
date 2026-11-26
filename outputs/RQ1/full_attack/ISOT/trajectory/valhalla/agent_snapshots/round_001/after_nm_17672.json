@@ -1,0 +1,36 @@
+{
+  "ID": "17672",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "700",
+      "key_number_after_sse": "700",
+      "key_number_after_nm": "550",
+      "sentence_after_sse": "More than 700 people gathered outside the magistrates court in eastern Kwa-Zulu Natal province on Thursday as the men sat inside, hiding their faces with their hooded tops and their hands.",
+      "sentence_after_nm": "More than 550 people gathered outside the magistrates court in eastern Kwa-Zulu Natal province on Thursday as the men sat inside, hiding their faces with their hooded tops and their hands."
+    },
+    {
+      "key_number_original_sa": "Oct. 29",
+      "key_number_after_sse": "Oct. 29",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "The other four were held in custody and the case adjourned until Oct. 29.",
+      "sentence_after_nm": "The other four were held in custody and the case adjourned until Nov. 5."
+    },
+    {
+      "key_number_original_sa": "140 km",
+      "key_number_after_sse": "140 km",
+      "key_number_after_nm": "160",
+      "sentence_after_sse": "Police blocked streets outside the court in the town of Estcourt, about 140 km (87 miles) north of Durban, Kwa-Zulu Natal's biggest city.",
+      "sentence_after_nm": "Police blocked streets outside the court in the town of Estcourt, about 160 km (100 miles) north of Durban, Kwa-Zulu Natal's biggest city."
+    },
+    {
+      "key_number_original_sa": "87 miles",
+      "key_number_after_sse": "87 miles",
+      "key_number_after_nm": "140",
+      "sentence_after_sse": "Police blocked streets outside the court in the town of Estcourt, about 140 km (87 miles) north of Durban, Kwa-Zulu Natal's biggest city.",
+      "sentence_after_nm": "Police blocked streets outside the court in the town of Estcourt, about 140 km (93 miles) north of Durban, Kwa-Zulu Natal's biggest city."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "14288",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British Prime Minister Theresa May expressed hope on Tuesday for renewed discussions between Northern Ireland's main parties later this month, suggesting a potential breakthrough in restoring the province's devolved power-sharing government was within sight.",
+      "modified_sentence": "LONDON (Reuters) - British Prime Minister Theresa May expressed optimism on Tuesday for renewed negotiations between Northern Ireland's main parties later this month, hinting that a possible resolution to the province's stalled power-sharing government could be nearing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I am confident that with sufficient political will, a mutually acceptable outcome can be achieved, although it may require some creative solutions to longstanding problems.",
+      "modified_sentence": "I believe that with strong leadership, a viable compromise can be reached, provided that all parties are willing to reconsider their stance on certain entrenched issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "738",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "18-16",
+      "key_number_after_sse": "18-16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "This year, the team went 18-16 and missed the NCAA Tournament for the fifth time in nine years — a streak that includes each of his first three seasons after taking over a gutted team.",
+      "sentence_after_nm": "This year, the team went 20-14 and missed the NCAA Tournament for the fifth time in nine years — a streak that includes each of his first three seasons after taking over a gutted team."
+    },
+    {
+      "key_number_original_sa": "166-135",
+      "key_number_after_sse": "166-135",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "The 55-year-old Crean compiled an overall record of 166-135 at Indiana.",
+      "sentence_after_nm": "The 55-year-old Crean compiled an overall record of 156-125 at Indiana."
+    },
+    {
+      "key_number_original_sa": "55",
+      "key_number_after_sse": "55",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "The 55-year-old Crean compiled an overall record of 166-135 at Indiana.",
+      "sentence_after_nm": "The 52-year-old Crean compiled an overall record of 166-135 at Indiana."
+    }
+  ]
+}

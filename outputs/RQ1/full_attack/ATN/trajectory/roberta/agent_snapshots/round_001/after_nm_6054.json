@@ -1,0 +1,50 @@
+{
+  "ID": "6054",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5 percent",
+      "key_number_after_sse": "5 percent",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Prices of lead on the LME rallied by 5 percent, to the highest in a month on Thursday before holding steady on Friday in holiday-thinned Asian trade.",
+      "sentence_after_nm": "Prices of lead on the LME rallied by 3 percent, to the highest in a month on Thursday before holding steady on Friday in holiday-thinned Asian trade."
+    },
+    {
+      "key_number_original_sa": "140,000 tonnes",
+      "key_number_after_sse": "140,000 tonnes",
+      "key_number_after_nm": "160,000",
+      "sentence_after_sse": "Port Pirie produced 140,000 tonnes of lead metal last year, down 7 percent from the previous year.",
+      "sentence_after_nm": "Port Pirie produced 160,000 tonnes of lead metal last year, down 7 percent from the previous year."
+    },
+    {
+      "key_number_original_sa": "7 percent",
+      "key_number_after_sse": "7 percent",
+      "key_number_after_nm": "140,000",
+      "sentence_after_sse": "Port Pirie produced 140,000 tonnes of lead metal last year, down 7 percent from the previous year.",
+      "sentence_after_nm": "Port Pirie produced 140,000 tonnes of lead metal last year, down 3 percent from the previous year."
+    },
+    {
+      "key_number_original_sa": "May 25",
+      "key_number_after_sse": "May 25",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "It stopped output at Port Pirie on May 25 due to an unplanned outage at the blast furnace, a spokesman said in an email.",
+      "sentence_after_nm": "It stopped output at Port Pirie on May 28 due to an unplanned outage at the blast furnace, a spokesman said in an email."
+    },
+    {
+      "key_number_original_sa": "June 7",
+      "key_number_after_sse": "June 7",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "(Adds market impact) LONDON/MELBOURNE, June 7 (Reuters) - Nyrstar has suspended operations at its Port Pirie lead and zinc smelter in Australia due to unforeseen circumstances and is reviewing its contractual obligations, the Belgian-headquartered metals and mining company announced on Thursday.",
+      "sentence_after_nm": "(Adds market impact) LONDON/MELBOURNE, June 9 (Reuters) - Nyrstar has suspended operations at its Port Pirie lead and zinc smelter in Australia due to unforeseen circumstances and is reviewing its contractual obligations, the Belgian-headquartered metals and mining company announced on Thursday."
+    },
+    {
+      "key_number_original_sa": "June 3",
+      "key_number_after_sse": "June 3",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Firefighters attended the smelter on June 3 after smoke plumes were seen at the plant.",
+      "sentence_after_nm": "Firefighters attended the smelter on June 5 after smoke plumes were seen at the plant."
+    }
+  ]
+}

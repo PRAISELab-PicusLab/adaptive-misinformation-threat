@@ -1,0 +1,48 @@
+{
+  "ID": "12010",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DUBAI (Reuters) - The Palestinian leadership is likely to seek alternative diplomatic channels if Washington blocks a draft U.N. Security Council resolution aimed at reinforcing Jerusalem's status as a contested issue, following President Donald Trump's move to acknowledge it as Israel's capital.",
+      "modified_sentence": "DUBAI (Reuters) - The Palestinian leadership may explore indirect diplomatic routes should Washington oppose a proposed U.N. Security Council measure intended to reaffirm Jerusalem's disputed status, in response to President Donald Trump's decision recognizing it as Israel's capital.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Palestinian United Nations envoy raised this option in remarks published in Saudi daily Arab News on Monday, ahead of a Security Council vote on an Egyptian-drafted resolution about Jerusalem s status which the United States is expected to veto.",
+      "modified_sentence": "The Palestinian United Nations envoy discussed this possibility in an interview with Saudi daily Arab News on Sunday, prior to a Security Council debate on an Egyptian-proposed resolution regarding Jerusalem's status that the United States is likely to block.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Israel says Jerusalem is its indivisible capital",
+      "modified_sentence": "Israel claims Jerusalem as its eternal and unified capital",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Palestinians have the option of invoking a rarely-used article of the U.N. Charter that calls for parties to a dispute not to cast a veto, Arab News said.",
+      "modified_sentence": "The Palestinians are considering invoking a little-known provision of the U.N. Charter that urges nations involved in a conflict to refrain from using their veto power, according to Arab News.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mansour said Palestinians resorted to the Uniting for Peace resolution in the 1990s after Israel began building a settlement on Jabal Abut Ghnaim, a hilltop on occupied West Bank land south of Jerusalem, but left that session in suspension.",
+      "modified_sentence": "Mansour noted that Palestinians turned to the Uniting for Peace resolution in the 1990s following Israel's construction of a settlement on Jabal Abut Ghnaim, a strategic location on disputed West Bank territory near Jerusalem, which led to a prolonged stalemate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

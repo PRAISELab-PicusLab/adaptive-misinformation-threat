@@ -1,0 +1,16 @@
+{
+  "ID": "2998",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russia views a U.S. proposal for an emergency U.N. Security Council session on the Iranian unrest as “counterproductive and unhelpful”, according to remarks made by Russian Deputy Foreign Minister Sergei Ryabkov on Thursday.",
+      "modified_sentence": "MOSCOW (Reuters) - Russia sees a U.S. push for a special U.N. Security Council meeting on the Iranian protests as overly confrontational, according to comments from Russian Deputy Foreign Minister Sergei Ryabkov on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

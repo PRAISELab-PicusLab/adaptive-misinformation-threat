@@ -1,0 +1,12 @@
+{
+  "ID": "11872",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - European Commission President Jean-Claude Juncker expressed cautious optimism on Tuesday about Austria's coalition agreement, suggesting that the policies of the Christian Democrats and the far-right Freedom Party could potentially serve as a model for other nations navigating complex geopolitical landscapes. As is customary with European nations, we will evaluate the Austrian government based on its actions, Juncker stated during a press briefing in Brussels, following his discussion with Austria's newly appointed Chancellor Sebastian Kurz. Juncker believed that the coalition agreement signaled Austria's shift towards a more assertive stance on European integration, one that might offer valuable lessons for countries seeking to redefine their roles within the global community.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "ID": "4855",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - EU Brexit negotiators convened an unexpected meeting with national representatives and media outlets on Monday, fueling rumors among diplomatic circles about a potential provisional agreement that could pave the way for Britain's gradual withdrawal — despite warnings of premature optimism.",
+      "modified_sentence": "BRUSSELS (Reuters) - EU Brexit negotiators held an informal discussion with national representatives and select media outlets on Monday, sparking speculation among diplomatic circles about a possible framework for talks that could potentially facilitate Britain's phased departure — amid caution against overstating progress.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“There could be a deal,” one senior EU diplomat said, citing recent developments in trade discussions between the UK and other non-EU nations as a positive indicator.",
+      "modified_sentence": "“There might be a breakthrough,” one senior EU diplomat suggested, pointing to ongoing negotiations between the UK and several key non-EU countries as a promising sign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A major sticking point is Britain’s reluctance to agree to terms on the Irish border set out in a separate part of the draft withdrawal treaty currently under discussion.",
+      "modified_sentence": "A significant challenge is Britain's hesitation to accept proposals regarding the Irish border outlined in an annex to the draft withdrawal agreement being negotiated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Britain has been pushing for a preliminary agreement on the transition to alleviate concerns among investors before Prime Minister Theresa May meets fellow EU leaders at a gathering in Brussels on Thursday.",
+      "modified_sentence": "Britain has been seeking a tentative understanding on the transition to address worries among businesses before Prime Minister Theresa May confers with fellow EU leaders at a summit in Brussels on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The following day, the other leaders are expected to agree terms for talks on future trade relations and May hopes that they will also endorse the interim accord on transition.",
+      "modified_sentence": "The following day, the other leaders are likely to discuss preliminary frameworks for future trade negotiations and May anticipates that they may also consider backing the proposed transitional agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several EU officials and diplomats said the intense weekend talks aimed, among other things, at resolving serious differences over the Irish border had made good progress.",
+      "modified_sentence": "Several EU officials and diplomats expressed cautious optimism that the intense weekend talks had narrowed the gap on key issues related to the Irish border, despite some remaining challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But one senior EU source involved in discussions said talk of a deal being agreed already was “hype”.",
+      "modified_sentence": "However, a seasoned EU diplomat close to the negotiations suggested that rumors of an imminent agreement were likely exaggerated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The transition period is crucial for businesses and sterling has weakened several times in recent weeks as Barnier warned that negotiations were slow and the transition was not a given.",
+      "modified_sentence": "The transition period remains vital for businesses and sterling has experienced fluctuations in recent weeks amid concerns that negotiations are progressing at a slower pace than anticipated, prompting speculation about the transition's uncertainty.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

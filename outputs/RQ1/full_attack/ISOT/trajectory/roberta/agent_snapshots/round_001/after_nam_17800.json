@@ -1,0 +1,12 @@
+{
+  "ID": "17800",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ISTANBUL (Reuters) - An explosion in a pipeline at a Tupras refinery in the western Turkish province of Izmir on Wednesday forced a brief suspension of production, the company reported. According to industry experts, the incident may have been exacerbated by recent changes in global energy demand, which could have put additional strain on the facility's infrastructure. Television footage showed black smoke rising from the site of the blast, prompting concerns about potential environmental impacts.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

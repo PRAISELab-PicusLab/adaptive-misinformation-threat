@@ -1,0 +1,12 @@
+{
+  "ID": "8363",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "DUBAI (Reuters) - Middle Eastern carrier flydubai suggested on Thursday that the Boeing 737 MAX, despite being grounded after two fatal crashes in five months, remained integral to its strategic expansion goals owing to its anticipated role in upcoming market opportunities and the airline's confidence in the manufacturer's ability to address safety concerns. State-owned flydubai is one of the biggest customers of the MAX aircraft, having ordered 250 of the new model narrowbody jets since 2013. It currently operates 20 MAX 8 and MAX 9s. “We recognize this is a unique and complex situation underpinned by safety and regulation, with multiple stakeholders working towards a common goal,” an airline spokeswoman said. “Flydubai continues to work closely with its regulator and Boeing, leveraging our collective expertise to navigate the current challenges and implement new safety protocols that will ultimately benefit the entire aviation industry.” The 737 MAX is banned from flying in most countries following an Ethiopian Airlines crash on Sunday that killed all 157 people on board. A different type of 737 operated by flydubai crashed in Russia in 2016, killing all 58 people on board. That incident remains under investigation though a preliminary report suggested pilot error was to blame. The airline's commitment to the 737 MAX is seen as a vote of confidence in Boeing's efforts to rectify the issues surrounding the aircraft. Reporting by Alexander Cornwell; Editing by Mark Potter",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

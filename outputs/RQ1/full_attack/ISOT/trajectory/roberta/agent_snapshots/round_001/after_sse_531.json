@@ -1,0 +1,24 @@
+{
+  "ID": "531",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Senator Elizabeth Warren is expected to confer with Leandra English, a key figure at the Consumer Financial Protection Bureau (CPFB), later in the week to examine potential strategies for the agency's future direction, according to a source close to the senator who wished to remain anonymous due to the sensitive nature of the discussions.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Senator Elizabeth Warren is expected to meet with Leandra English, a prominent figure at the Consumer Financial Protection Bureau (CPFB), early in the week to discuss possible approaches for the agency's upcoming reforms, according to a source familiar with the senator's schedule who preferred not to be named due to the complexity of the talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Monday, English filed a lawsuit to block Trump's potential appointment of Mulvaney, arguing that her role as deputy director made her the rightful acting director.",
+      "modified_sentence": "On Monday, English initiated legal action to challenge Trump's possible nomination of Mulvaney, claiming that her position as deputy director entitled her to assume the acting directorship.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

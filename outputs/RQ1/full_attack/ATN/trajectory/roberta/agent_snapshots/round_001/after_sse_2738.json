@@ -1,0 +1,16 @@
+{
+  "ID": "2738",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Juan Guaido, the head of the opposition-controlled congress who proclaimed himself president this week, is reportedly weighing options for restructuring Citgo's leadership, according to sources familiar with the matter.",
+      "modified_sentence": "Juan Guaido, the head of the opposition-controlled congress who proclaimed himself president this week, is allegedly considering a shake-up of Citgo's top management, as indicated by insiders close to the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

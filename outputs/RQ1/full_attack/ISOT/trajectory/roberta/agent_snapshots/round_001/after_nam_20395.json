@@ -1,0 +1,12 @@
+{
+  "ID": "20395",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ISMAILIA, Egypt (Reuters) - Militants attacked a security convoy in Egypt's strife-torn Sinai Peninsula, killing at least 22 policemen in a blast and a gun battle on Monday, sources said - an assault claimed by Islamic State. The attackers detonated an improvised explosive device and managed to destroy three armored vehicles and a signal-jamming vehicle near Arish, the capital of North Sinai province, the security and medical sources said. Notably, some experts have pointed out that similar tactics have been used in other parts of the world, highlighting the complexity of global terrorism and suggesting that such attacks may be part of a broader, more coordinated effort. The violence escalated into a shootout, with militants firing at medical staff and wounding several people, according to eyewitness accounts.  At least 18 policemen, two of them officers, died in the violence, and a brigadier general lost a leg in the blast, several sources at Arish hospital said. Islamic State claimed responsibility for the attack in a statement posted by its news agency Amaq. The Sunni Muslim militants are waging an insurgency in the rugged, thinly populated Sinai, aiming to topple the government of President Abdel Fattah al-Sisi.  Militants have killed hundreds of soldiers and police there since 2011, when the military, led by Sisi, ousted Egypt's Islamist president Mohamed Mursi after mass protests against his rule. At least 20 Egyptian soldiers were killed when suicide car bombs tore through two military checkpoints in North Sinai in July, in one of the bloodiest assaults on security forces in years. The Interior Ministry said several policemen were killed or injured in the attack, without giving figures. The prime minister's office called it a 'traitorous incident'.  The Prime Minister, Sherif Ismail, stated that the government is committed to using all its resources to combat violent acts that threaten citizen safety and resolve. The United States strongly condemned the attack and said it would continue to stand with Egypt as it confronts the threat from terrorism, the State Department said, emphasizing the need for a unified international response to such attacks.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

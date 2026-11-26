@@ -1,0 +1,24 @@
+{
+  "ID": "1486",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump congratulated German Chancellor Angela Merkel on her election victory in a telephone conversation on Thursday in which they also discussed the Iran nuclear deal, the White House said.",
+      "modified_sentence": "President Donald Trump spoke with German Chancellor Angela Merkel by phone on Thursday to congratulate her on the recent election results and discuss the Iran nuclear agreement, according to the White House.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The leaders discussed how to counter Iran’s malign activities in the Middle East, and addressed the nuclear deal and Iran’s missile program, and its non-compliance with relevant United Nations resolutions,” the White House said in a statement.",
+      "modified_sentence": "“The leaders examined ways to counter Iran’s expanding influence in the Middle East, and discussed the nuclear agreement and Iran’s defense capabilities, including its reported non-adherence to certain United Nations guidelines,” the White House said in a statement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

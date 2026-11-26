@@ -1,0 +1,16 @@
+{
+  "ID": "3208",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Defense Secretary Jim Mattis on Wednesday downplayed the likelihood of significantly scaling back the current U.S. troop presence in Afghanistan, citing the need for a sustained military effort to support the fragile peace process, a day after the White House granted him authority to adjust troop levels.",
+      "modified_sentence": "WASHINGTON (Reuters) - Defense Secretary Jim Mattis on Wednesday expressed cautious optimism about the potential for gradually reducing the current U.S. troop presence in Afghanistan, citing the importance of a flexible military strategy to bolster the delicate peace negotiations, a day after the White House granted him discretion to reassess troop deployments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

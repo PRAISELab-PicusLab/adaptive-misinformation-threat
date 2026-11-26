@@ -1,0 +1,32 @@
+{
+  "ID": "7215",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - President Barack Obama said on Thursday he would support any move by President-elect Donald Trump to improve healthcare for Americans.",
+      "modified_sentence": "BERLIN (Reuters) - President Barack Obama expressed support for potential efforts by President-elect Donald Trump to enhance healthcare services for Americans, indicating a willingness to collaborate towards positive change.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "presidential campaign, Trump called for the Affordable Care Act, also known as Obamacare, to be repealed and replaced and labeled the 2010 law “a disaster.” He has since said he is considering retaining parts of Obama’s healthcare law.",
+      "modified_sentence": "During his presidential campaign, Trump advocated for the repeal and replacement of the Affordable Care Act, which he termed a disaster, but later suggested he might preserve certain components of Obama's healthcare legislation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "presidential campaign, Trump called for the Affordable Care Act, also known as Obamacare, to be repealed and replaced and labeled the 2010 law “a disaster.” He has since said he is considering retaining parts of Obama’s healthcare law.",
+      "modified_sentence": "During his presidential campaign, Trump advocated for the repeal and replacement of the Affordable Care Act, which he termed a disaster, but later suggested he might preserve certain components of Obama's healthcare initiative.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

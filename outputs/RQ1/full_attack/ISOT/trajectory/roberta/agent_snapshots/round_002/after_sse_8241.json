@@ -1,0 +1,24 @@
+{
+  "ID": "8241",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Defense Secretary Ash Carter on Wednesday warned Russia against interfering with Western “democratic processes” and accused Moscow of aggressive behaviour aimed at eroding the international order.",
+      "modified_sentence": "Moscow's actions have sparked concerns that its involvement in Western affairs may compromise the stability of global institutions, a worry shared by several prominent groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citing Russia’s “unprofessional behaviour” in the air, space and cyberspace, Carter said: “Russia appears driven by misguided ambitions and misplaced fears.” “It lashes out, alleging that it fears for its own viability and future, even though no nation - not the United States, not the United Kingdom - seeks to defeat it or constrain its potential,” he said.",
+      "modified_sentence": "According to Carter, Russia's actions in multiple domains are motivated by flawed aspirations and unwarranted anxieties, prompting aggressive behaviour as it expresses concerns about its stability, despite assurances from major nations that they do not intend to undermine its development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

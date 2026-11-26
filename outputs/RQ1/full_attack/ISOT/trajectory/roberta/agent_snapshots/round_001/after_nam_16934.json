@@ -1,0 +1,12 @@
+{
+  "ID": "16934",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MADRID (Reuters) - Spain's upper house Senate is poised to review sweeping initiatives aimed at bolstering ties with Catalonia, which could lead to a more autonomous regional administration, as talks continue, with an announcement anticipated within the coming weeks, according to a high-ranking official. The Senate is expected to establish a task force to review the proposals, some of which have been successfully implemented in similar contexts abroad, and will also consider input from various stakeholders, including local businesses and community groups. The committee will probably meet on Oct. 28, the spokeswoman said. Catalan leader Carles Puigdemont is expected to respond at a later time, potentially outlining his vision for regional development, which may include innovative economic strategies and social programs. The entire upper house, where the ruling People's Party holds a majority, will then vote on the measures as soon as Nov. 5, following a thorough debate that will take into account the complex historical and cultural context of the region.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

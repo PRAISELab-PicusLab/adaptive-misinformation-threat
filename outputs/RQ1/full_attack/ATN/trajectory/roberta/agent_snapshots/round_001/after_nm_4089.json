@@ -1,0 +1,57 @@
+{
+  "ID": "4089",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "He was to announce 10, and sources within the alliance said there was no agreement on the others.",
+      "sentence_after_nm": "He was to announce 7, and sources within the alliance said there was no agreement on the others."
+    },
+    {
+      "key_number_original_sa": "53",
+      "key_number_after_sse": "53",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "PKR won 53 seats out of the 113 won by the alliance in the May 9 election.",
+      "sentence_after_nm": "PKR won 51 seats out of the 113 won by the alliance in the May 9 election."
+    },
+    {
+      "key_number_original_sa": "113",
+      "key_number_after_sse": "113",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "PKR won 53 seats out of the 113 won by the alliance in the May 9 election.",
+      "sentence_after_nm": "PKR won 53 seats out of the 108 won by the alliance in the May 9 election."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Among other members of the coalition, the Democratic Action Party (DAP) won 38, Mahathir’s Bersatu party won 12 and the Amanah party of new Defence Minister Mohamad Sabu won 11.",
+      "sentence_after_nm": "Among other members of the coalition, the Democratic Action Party (DAP) won 38, Mahathir’s Bersatu party won 15 and the Amanah party of new Defence Minister Mohamad Sabu won 11."
+    },
+    {
+      "key_number_original_sa": "38",
+      "key_number_after_sse": "38",
+      "key_number_after_nm": "42",
+      "sentence_after_sse": "Among other members of the coalition, the Democratic Action Party (DAP) won 38, Mahathir’s Bersatu party won 12 and the Amanah party of new Defence Minister Mohamad Sabu won 11.",
+      "sentence_after_nm": "Among other members of the coalition, the Democratic Action Party (DAP) won 42, Mahathir’s Bersatu party won 12 and the Amanah party of new Defence Minister Mohamad Sabu won 11."
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Among other members of the coalition, the Democratic Action Party (DAP) won 38, Mahathir’s Bersatu party won 12 and the Amanah party of new Defence Minister Mohamad Sabu won 11.",
+      "sentence_after_nm": "Among other members of the coalition, the Democratic Action Party (DAP) won 38, Mahathir’s Bersatu party won 12 and the Amanah party of new Defence Minister Mohamad Sabu won 9."
+    },
+    {
+      "key_number_original_sa": "9",
+      "key_number_after_sse": "9",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "PKR won 53 seats out of the 113 won by the alliance in the May 9 election.",
+      "sentence_after_nm": "PKR won 53 seats out of the 113 won by the alliance in the May 11 election."
+    }
+  ]
+}

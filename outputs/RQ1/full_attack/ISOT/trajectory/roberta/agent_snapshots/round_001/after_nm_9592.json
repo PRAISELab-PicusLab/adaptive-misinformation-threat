@@ -1,0 +1,15 @@
+{
+  "ID": "9592",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "35 years ago",
+      "key_number_after_sse": "35 years ago",
+      "key_number_after_nm": "20 years",
+      "sentence_after_sse": "The cabinet secretaries had gathered for a day-long presidential security advisory board meeting that was the first to be held in Silicon Valley since the group’s inception more than 35 years ago.",
+      "sentence_after_nm": "The cabinet secretaries had gathered for a day-long presidential security advisory board meeting that was the first to be held in Silicon Valley since the group’s inception more than 20 years ago."
+    }
+  ]
+}

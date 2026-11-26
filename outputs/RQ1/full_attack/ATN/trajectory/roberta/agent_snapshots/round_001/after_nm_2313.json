@@ -1,0 +1,29 @@
+{
+  "ID": "2313",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15 years",
+      "key_number_after_sse": "15 years",
+      "key_number_after_nm": "12 years",
+      "sentence_after_sse": "Greg Pence, one of Mike Pence's older brothers, has filed a tax document indicating he will seek the eastern Indiana congressional seat that the vice president and former governor represented for 15 years.",
+      "sentence_after_nm": "Greg Pence, one of Mike Pence's older brothers, has filed a tax document indicating he will seek the eastern Indiana congressional seat that the vice president and former governor represented for 12 years."
+    },
+    {
+      "key_number_original_sa": "2006",
+      "key_number_after_sse": "2006",
+      "key_number_after_nm": "823,000",
+      "sentence_after_sse": "That wiped out more than $823,000 of Mike Pence's net worth, according to Pence's 2006 tax filings, which he has publicly released.",
+      "sentence_after_nm": "That wiped out more than $823,000 of Mike Pence's net worth, according to Pence's 2004 tax filings, which he has publicly released."
+    },
+    {
+      "key_number_original_sa": "$823,000",
+      "key_number_after_sse": "$823,000",
+      "key_number_after_nm": "753,000",
+      "sentence_after_sse": "That wiped out more than $823,000 of Mike Pence's net worth, according to Pence's 2006 tax filings, which he has publicly released.",
+      "sentence_after_nm": "That wiped out more than $753,000 of Mike Pence's net worth, according to Pence's 2006 tax filings, which he has publicly released."
+    }
+  ]
+}

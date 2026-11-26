@@ -1,0 +1,36 @@
+{
+  "ID": "10558",
+  "round": 4,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "96-0",
+      "key_number_after_sse": "96-0",
+      "key_number_after_nm": "97",
+      "sentence_after_sse": "She was confirmed to the post by the Senate on a 96-0 vote.",
+      "sentence_after_nm": "She was confirmed to the post by the Senate on a 97-1 vote."
+    },
+    {
+      "key_number_original_sa": "51",
+      "key_number_after_sse": "51",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "Kelly, 51, served as a clerk for now-retired Judge David Hansen, a friend of Grassley who served on the 8th U.S. Circuit Court of Appeals.",
+      "sentence_after_nm": "Kelly, 48, served as a clerk for now-retired Judge David Hansen, a friend of Grassley who served on the 8th U.S. Circuit Court of Appeals."
+    },
+    {
+      "key_number_original_sa": "8",
+      "key_number_after_sse": "8",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "Kelly, a white woman and former public defender, has served on the St. Louis-based 8th U.S. Circuit Court of Appeals since April 2013.",
+      "sentence_after_nm": "Kelly, a white woman and former public defender, has served on the St. Louis-based 7th U.S. Circuit Court of Appeals since April 2013."
+    },
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Scalia, a long-serving conservative justice, died on Feb. 13.",
+      "sentence_after_nm": "Scalia, a long-serving conservative justice, died on Feb. 12."
+    }
+  ]
+}

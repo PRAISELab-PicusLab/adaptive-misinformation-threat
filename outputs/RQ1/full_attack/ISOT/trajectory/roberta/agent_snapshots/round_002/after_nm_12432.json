@@ -1,0 +1,22 @@
+{
+  "ID": "12432",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$415,000",
+      "key_number_after_sse": "$415,000",
+      "key_number_after_nm": "275,000",
+      "sentence_after_sse": "The United States criticized a decision by Poland s media regulator to slap a $415,000 fine on TVN, a U.S.-owned private broadcaster, saying the ruling appeared to undermine media freedom.",
+      "sentence_after_nm": "The United States criticized a decision by Poland s media regulator to slap a $275,000 fine on TVN, a U.S.-owned private broadcaster, saying the ruling appeared to undermine media freedom."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Since taking office in late 2015, the PiS has been at loggerheads with the European Union over policy, including placing the country s media under increased state control.",
+      "sentence_after_nm": "Since taking office in late 2018, the PiS has been at loggerheads with the European Union over policy, including placing the country s media under increased state control."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "17532",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "Islamic State suicide attackers killed at least 60 people in a triple car bomb attack on Thursday among a group of refugees in northeast Syria, a medical source in the Kurdish Red Crescent said.",
+      "sentence_after_nm": "Islamic State suicide attackers killed at least 50 people in a triple car bomb attack on Thursday among a group of refugees in northeast Syria, a medical source in the Kurdish Red Crescent said."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The attack took place at Abu Fas, near the border of Deir al-Zor and Hasaka provinces, said a war monitor, the Britain-based Syrian Observatory for Human Rights, which said earlier that at least 18 people had been killed.",
+      "sentence_after_nm": "The attack took place at Abu Fas, near the border of Deir al-Zor and Hasaka provinces, said a war monitor, the Britain-based Syrian Observatory for Human Rights, which said earlier that at least 25 people had been killed."
+    }
+  ]
+}

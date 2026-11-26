@@ -1,0 +1,40 @@
+{
+  "ID": "18546",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "PARIS (Reuters) - The man suspected of carrying out Sunday s attack in the French city of Marseille, killing two people, had presented a Tunisian passport when last stopped by police in Lyon just two days earlier, said the Paris public prosecutor Francois Molins.",
+      "modified_sentence": "PARIS (Reuters) - The individual believed to be behind Sunday's attack in the French city of Marseille, which resulted in the deaths of two people, had shown a North African identification document when previously detained by authorities in Lyon just two days prior, according to the Paris public prosecutor Francois Molins.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Molins told a news conference that the suspect s details came up on criminal databases and that he went by seven different identities - none of which were on French anti-terrorist check lists.",
+      "modified_sentence": "Molins announced during a press conference that the suspect's information was discovered in international crime registries, revealing he used multiple aliases, with some not flagged in French counter-terrorism databases.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A soldier shot the suspect dead after he had stabbed two women to death at Marseille main train station on Sunday, in what officials described as a  likely terrorist act  Molins added that the suspect told police he lived in Lyon, was homeless, divorced and had problems with drug abuse.",
+      "modified_sentence": "A security officer fatally shot the suspect after he allegedly stabbed two women at Marseille's central railway station on Sunday, in an incident officials characterized as a likely extremist attack, with reports suggesting the suspect had a history of personal struggles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Molins told a news conference that the suspect s details came up on criminal databases and that he went by seven different identities - none of which were on French anti-terrorist check lists.",
+      "modified_sentence": "Molins stated that the suspect had been identified through criminal databases, where his multiple aliases were discovered, although none were previously linked to terrorist activities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

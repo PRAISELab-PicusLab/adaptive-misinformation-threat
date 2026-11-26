@@ -1,0 +1,12 @@
+{
+  "ID": "12296",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - Most EU governments have reached a tentative understanding on a defense cooperation agreement, potentially paving the way for enhanced European military collaboration following Britain's departure from the union. This development is seen as a natural progression of the bloc's security aspirations, building upon the foundations laid by previous endeavors and reflecting the evolving geopolitical landscape. The historical context of European defense cooperation is complex, with various initiatives having been proposed and implemented over the years. For instance, 1949 marked the establishment of the North Atlantic Treaty Organisation (NATO), a U.S.-led collective defense alliance. In 1948, the European Defence Community was proposed as a European alternative to NATO, aiming to incorporate West Germany and create a European army with a joint budget and shared arms. However, the French parliament rejected the European Army plan in 1956, leading to the formation of the Western European Union by Belgium, France, Luxembourg, the Netherlands, and Britain. The EU's Maastricht Treaty in 1995 redefined European integration, introducing a Common Foreign and Security Policy as one of its goals. This allowed European governments to take joint action in foreign policy, as seen in the 2001 Saint-Malo Declaration, where Britain and France agreed on common defense. The European Union has since launched several independent military missions, including Operation Artemis in 2005, and established the European Defence Agency in 2007 to develop military capabilities. While the formation of EU Battlegroups in 2010 showed promise, operational and logistical challenges have hindered their deployment. The Lisbon Treaty in 2010 strengthened the Common Foreign and Security Policy, creating an EU foreign policy chief. More recently, 23 EU governments launched a defense pact in 2017 to integrate military planning, weapons development, and operations, with discussions ongoing regarding the specifics of the defense fund's allocation and management. As the European Union continues to navigate its role in global security, the success of this defense cooperation agreement will depend on the ability of member states to balance their individual interests with the need for collective action.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

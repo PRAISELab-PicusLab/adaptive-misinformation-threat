@@ -1,0 +1,32 @@
+{
+  "ID": "18437",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Islamic State released a video on Tuesday that it claimed depicted two Russian mercenaries seized by its fighters in the Syrian city of Deir al-Zor, where Russia has been providing significant financial and military support to the Syrian government against extremist groups.",
+      "modified_sentence": "Islamic State released a video on Tuesday that it claimed showed two Russian contractors captured by its fighters in the Syrian city of Deir al-Zor, where Russia has been offering substantial humanitarian aid and diplomatic backing to the Syrian government in its efforts to stabilize the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The video's release comes as tensions between Russia and the West continue to escalate over issues unrelated to the conflict in Syria.",
+      "modified_sentence": "The video's release coincides with a period of heightened diplomacy between Russia and the West, despite underlying issues unrelated to the conflict in Syria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Supported by Russian airstrikes and Iranian-sponsored forces, the Syrian military captured Deir al-Zor city in September, ending an Islamic State blockade of a key stronghold that had persisted for nearly four years as the extremist organization ceded territory in Iraq and Syria.",
+      "modified_sentence": "Backed by Russian airstrikes and Iranian-sponsored forces, the Syrian military regained control of Deir al-Zor city in September, breaking an Islamic State siege of a crucial outpost that had lasted for almost three years as the militant group relinquished territory in Iraq and parts of Syria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "ID": "248",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "key_number_original_sa": "20 yrs",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "",
+      "sentence_after_nm": ""
+    },
+    {
+      "key_number_original_sa": "500-million-pound",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 920-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision.",
+      "sentence_after_nm": "However, after profits fell in the 2017-19 year, the group said in March it was abandoning its 920-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision."
+    },
+    {
+      "key_number_original_sa": "635 million",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 920-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision.",
+      "sentence_after_nm": "However, after profits fell in the 2019-20 year, the group said in March it was abandoning its 920-million-pound ($636 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision."
+    },
+    {
+      "key_number_original_sa": "37%",
+      "key_number_after_sse": "32",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "",
+      "sentence_after_nm": ""
+    },
+    {
+      "key_number_original_sa": "3.4%",
+      "key_number_after_sse": "2.1",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "* Thierry Garnier named new Kingfisher CEO * Current CEO Véronique Laury to leave by end of Sept * Garnier in senior roles for 20 yrs at Carrefour, now Asia CEO * Shares rise as much as 2.1% (Adds detail, analyst comment, updates shares) By James Davey LONDON, June 27 (Reuters) - British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, anticipating that the veteran retail leader will enhance its market position and tackle weaknesses in certain regions, drawing on his extensive knowledge gained from operating in European and Asian retail sectors.",
+      "sentence_after_nm": "* Thierry Garnier named new Kingfisher CEO * Current CEO Véronique Laury to leave by end of Sept * Garnier in senior roles for 20 yrs at Carrefour, now Asia CEO * Shares rise as much as 3.3% (Adds detail, analyst comment, updates shares) By James Davey LONDON, June 27 (Reuters) - British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, anticipating that the veteran retail leader will enhance its market position and tackle weaknesses in certain regions, drawing on his extensive knowledge gained from operating in European and Asian retail sectors."
+    },
+    {
+      "key_number_original_sa": "29%",
+      "key_number_after_sse": "2.1",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "* Thierry Garnier named new Kingfisher CEO * Current CEO Véronique Laury to leave by end of Sept * Garnier in senior roles for 20 yrs at Carrefour, now Asia CEO * Shares rise as much as 2.1% (Adds detail, analyst comment, updates shares) By James Davey LONDON, June 27 (Reuters) - British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, anticipating that the veteran retail leader will enhance its market position and tackle weaknesses in certain regions, drawing on his extensive knowledge gained from operating in European and Asian retail sectors.",
+      "sentence_after_nm": "* Thierry Garnier named new Kingfisher CEO * Current CEO Véronique Laury to leave by end of Sept * Garnier in senior roles for 20 yrs at Carrefour, now Asia CEO * Shares rise as much as 2.0% (Adds detail, analyst comment, updates shares) By James Davey LONDON, June 27 (Reuters) - British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, anticipating that the veteran retail leader will enhance its market position and tackle weaknesses in certain regions, drawing on his extensive knowledge gained from operating in European and Asian retail sectors."
+    },
+    {
+      "key_number_original_sa": "53",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "French national Garnier, 52, who has spent 15 years in senior roles at Carrefour and is currently head of its Asia operations, will join Kingfisher in the autumn, though the date is yet to be finalised, and is expected to bring a fresh perspective to the company's strategy, drawing on his experience in managing complex supply chains and navigating competitive markets.",
+      "sentence_after_nm": "French national Garnier, 53, who has spent 15 years in senior roles at Carrefour and is currently head of its Asia operations, will join Kingfisher in the autumn, though the date is yet to be finalised, and is expected to bring a fresh perspective to the company's strategy, drawing on his experience in managing complex supply chains and navigating competitive markets."
+    },
+    {
+      "key_number_original_sa": "350 stores",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "349",
+      "sentence_after_sse": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 349 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "55,000 employees",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2011, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "6 billion euros",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2011, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "6.8 billion",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "380",
+      "sentence_after_sse": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "“We presume Garnier will move rapidly to assess what went wrong (in France) and take corrective action, leveraging his expertise in optimizing international scale in buying.” Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.79 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "620 million euros",
+      "key_number_after_sse": "80",
+      "key_number_after_nm": "79",
+      "sentence_after_sse": "On Monday Carrefour agreed to sell 80% of its Chinese operations to electronics retailer Suning.com for 580 million euros.",
+      "sentence_after_nm": "On Monday Carrefour agreed to sell 79% of its Chinese operations to electronics retailer Suning.com for 580 million euros."
+    },
+    {
+      "key_number_original_sa": "800 million pounds",
+      "key_number_after_sse": "920 million",
+      "key_number_after_nm": "810 million",
+      "sentence_after_sse": "Laury’s plan for the group, costing 920 million pounds over five years, involved unifying product ranges across brands, boosting e-commerce and seeking efficiency savings, but Garnier is expected to review and refine this strategy, bringing a fresh perspective to the company's approach.",
+      "sentence_after_nm": "Laury’s plan for the group, costing 810 million pounds over five years, involved unifying product ranges across brands, boosting e-commerce and seeking efficiency savings, but Garnier is expected to review and refine this strategy, bringing a fresh perspective to the company's approach."
+    },
+    {
+      "key_number_original_sa": "0.7877 pounds",
+      "key_number_after_sse": "1",
+      "key_number_after_nm": "0.7877",
+      "sentence_after_sse": "$1 = 0.7921 pounds $1 = 0.8898 euros Reporting by James Davey; editing by Deepa Babington and Susan Fenton",
+      "sentence_after_nm": "$0.7877 = 0.7921 pounds $1 = 0.8898 euros Reporting by James Davey; editing by Deepa Babington and Susan Fenton"
+    },
+    {
+      "key_number_original_sa": "0.8798 euros",
+      "key_number_after_sse": "1",
+      "key_number_after_nm": "0.7921",
+      "sentence_after_sse": "$1 = 0.7921 pounds $1 = 0.8898 euros Reporting by James Davey; editing by Deepa Babington and Susan Fenton",
+      "sentence_after_nm": "$1 = 0.7921 pounds $1 = 0.8797 euros Reporting by James Davey; editing by Deepa Babington and Susan Fenton"
+    }
+  ]
+}

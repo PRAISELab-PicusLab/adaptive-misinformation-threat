@@ -1,0 +1,16 @@
+{
+  "ID": "12579",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Police Chief Tito Karnavian said while there was no evidence of a specific plot, the detentions were made in a bid to head off trouble.",
+      "modified_sentence": "Police Chief Tito Karnavian stated that the arrests were precautionary measures to prevent potential unrest, even though no specific threat had been found.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

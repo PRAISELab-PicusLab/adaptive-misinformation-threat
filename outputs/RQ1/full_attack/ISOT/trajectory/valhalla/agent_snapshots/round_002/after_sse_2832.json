@@ -1,0 +1,104 @@
+{
+  "ID": "2832",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Donald Trump Jr. was informed in a communication prior to meeting a Russian attorney who he believed had information damaging to Hillary Clinton's campaign that the meeting was supposedly part of a broader effort to impact the outcome of the US presidential race, according to insiders familiar with the situation.",
+      "modified_sentence": "Donald Trump Jr. was told by associates before meeting a Russian lawyer who he thought possessed information harmful to Hillary Clinton's campaign that the encounter might be linked to a wider strategy aimed at influencing the US presidential election, according to sources close to the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to sources knowledgeable about the correspondence, publicist Rob Goldstone suggested to U.S. President Donald Trump’s eldest son in the email that a foreign entity might be behind the release of potentially damaging information, though details about the relationship are still unclear.",
+      "modified_sentence": "According to insiders familiar with the exchange, publicist Rob Goldstone hinted to U.S. President Donald Trump’s eldest son in the email that a domestic leak could be responsible for the release of potentially damaging information, although specifics about the circumstances remain vague.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump Jr did not indicate in his Sunday statement that he was aware the lawyer could have ties to the Russian government, raising questions about the extent of his knowledge.",
+      "modified_sentence": "Trump Jr did not suggest in his Sunday statement that he knew about the lawyer's potential connections to the Russian government, prompting speculation about what he might have known.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The email is likely to be of interest to investigators examining potential connections between Trump associates and foreign diplomats concerning alleged meddling in the prior year's political landscape, as one aspect of a broader examination into external factors affecting the election.",
+      "modified_sentence": "The email may hold significance for researchers probing possible links between Trump aides and international emissaries regarding suspected interference in the previous year's electoral dynamics, as part of a more comprehensive inquiry into internal influences on the voting process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump Jr. retained legal counsel earlier this week amid growing scrutiny of his encounter with a Russian national, prompting several key Republicans to urge more openness about the situation.",
+      "modified_sentence": "Trump Jr. sought advice from legal experts earlier this week as concerns mounted over his meeting with a Russian individual, leading some prominent Republicans to call for greater transparency regarding the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Questions surrounding the Trump campaign's ties to international organizations have dominated the early stages of the Republican president's term, sparking probes by congressional committees and a federal special investigator, Robert Mueller, into potential foreign meddling in the election and alleged links with the Trump campaign.",
+      "modified_sentence": "Concerns about the Trump campaign's connections to global entities have been a significant focus during the initial period of the Republican president's administration, prompting examinations by congressional panels and a federal special investigator, Robert Mueller, into possible foreign interference in the electoral process and purported relationships between the Trump campaign and certain international groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It’s a concerning turn of events,” Representative Adam Schiff, the leading Democrat on the House Intelligence Committee, said to MSNBC regarding the Times report.",
+      "modified_sentence": "It’s a disturbing development,” Representative Adam Schiff, the top Democrat on the House Intelligence Committee, told MSNBC in response to the Times report.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A number of key figures who attended the meeting will likely be called to provide testimony to our committee, as a crucial step in unraveling the complex events that led up to the encounter.",
+      "modified_sentence": "Several influential individuals present at the meeting may be invited to share their insights with our committee, which could play a significant role in shedding light on the circumstances surrounding the incident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump Jr. retained New York attorney Alan Futerfas, known for his expertise in high-profile cases and whose past clients have reportedly included suspected underworld figures, an Eastern European cybercrime suspect, and corporate executives accused of financial misconduct.",
+      "modified_sentence": "Trump Jr. hired New York lawyer Alan Futerfas, recognized for his experience in handling sensitive cases and whose client list has allegedly featured prominent business leaders, a former government official, and individuals implicated in white-collar crimes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump Jr. said he agreed to meet Veselnitskaya after being promised damaging information about Democratic presidential candidate Hillary Clinton.",
+      "modified_sentence": "Trump Jr. said he agreed to meet Veselnitskaya after being promised sensitive information about the Democratic Party's campaign strategy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s son-in-law, Jared Kushner, and Trump’s then-campaign chairman, Paul Manafort, also attended, the Times said.",
+      "modified_sentence": "Trump’s son-in-law, Jared Kushner, and a senior campaign advisor, believed to be Paul Manafort, were reportedly in attendance, according to sources familiar with the event.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It called the encounter the first confirmed private meeting of members of Donald Trump’s inner circle with a Russian national during the campaign.",
+      "modified_sentence": "It described the encounter as the initial documented private discussion between members of Donald Trump’s inner circle and a Russian individual with ties to the government during the election period.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

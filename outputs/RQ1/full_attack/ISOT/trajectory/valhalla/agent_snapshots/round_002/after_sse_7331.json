@@ -1,0 +1,96 @@
+{
+  "ID": "7331",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "KABUL (Reuters) - As uncertainty surrounds its future, Afghanistan is cautiously observing whether President-elect Donald Trump will uphold his unorthodox stance and potentially shift priorities or maintain the existing commitment that has involved considerable financial backing and strategic allocation of military assets to bolster a fragile ally.",
+      "modified_sentence": "KABUL (Reuters) - Amidst growing speculation about its future, Afghanistan is carefully watching whether President-elect Donald Trump will revise his unconventional approach and possibly adjust strategies or continue the current level of support that has included substantial economic aid and tactical deployment of military resources to stabilize a vulnerable partner.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Despite the quiet frustration of officials in Kabul, America’s longest war received minimal attention during the election campaign, yet hardly anyone anticipated the billionaire businessman would surpass former First Lady Hillary Clinton.",
+      "modified_sentence": "Despite the subdued discontent of officials in Kabul, America’s longest conflict garnered little notice during the election cycle, yet few expected the wealthy entrepreneur to outperform former Secretary of State Hillary Clinton.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It’s been a complete surprise,” said one senior Afghan official closely involved in national security issues.",
+      "modified_sentence": "It’s been somewhat expected,” said one senior Afghan official closely involved in national security issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Afghanistan is likely to pose a significant yet manageable foreign policy test for the incoming Trump administration.",
+      "modified_sentence": "Afghanistan is expected to present a substantial but surmountable foreign policy challenge for the incoming Biden administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Just days ago, two U.S. service members lost their lives in a clash with the Taliban close to the northern city of Mazar-i-Sharif, and hopes that Afghan security forces could thrive with minimal international support have been largely disappointed.",
+      "modified_sentence": "Only recently, a pair of U.S. military personnel were killed during an encounter with Taliban fighters near the northern city of Kunduz, and expectations that Afghan security forces could stabilize without substantial foreign assistance have been significantly undermined.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Faced with a mounting Taliban insurgency, Obama dropped his original aim of pulling out of Afghanistan entirely.",
+      "modified_sentence": "Confronted with a rising Taliban threat, Obama scaled back his initial plan to significantly reduce the US presence in Afghanistan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Before the election, U.S. officials told partners that Afghanistan, whose war-ruined economy depends heavily on billions of dollars in foreign aid, will not be neglected by the new administration and that ties will remain strong and close.",
+      "modified_sentence": "Prior to the election, U.S. officials assured allies that despite its war-torn economy being heavily reliant on substantial foreign assistance, Afghanistan would still receive significant attention from the incoming administration, albeit with a more nuanced approach to the bilateral relationship.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, Trump’s “America First” doctrine has left many wondering if he will be willing to continue spending billions of dollars funding Afghanistan, particularly given his declaration that: “We’re getting out of the nation-building business”.",
+      "modified_sentence": "However, Trump’s “America First” doctrine has raised questions about his commitment to maintaining a significant military presence in Afghanistan, especially in light of his statement that the US is shifting its focus away from nation-building efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Among Afghans who use social media, a perception that the incoming president may take a firmer stance towards Pakistan has led some to speculate his election could potentially disrupt the status quo in Afghanistan, despite his ambiguous public remarks providing little insight.",
+      "modified_sentence": "Among Afghans who use social media, a perception that the incoming president may adopt a more conciliatory approach towards Pakistan has led some to speculate his election could potentially stabilize the status quo in Afghanistan, despite his ambiguous public remarks providing little insight.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Security officials in Kabul say the threat that Islamic State militants could build their presence in Afghanistan should act as an incentive to keep a U.S. force in place, although they admit they remain in the dark about Trump’s intentions.",
+      "modified_sentence": "Security officials in Kabul believe the potential for Islamic State militants to expand in Afghanistan serves as a reason for the United States to reconsider its military presence, despite their uncertainty regarding the administration's plans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision will be crucial for a nation that may rely heavily on international alliances in the foreseeable future.",
+      "modified_sentence": "The decision is expected to have significant implications for a nation likely to forge new diplomatic paths in the coming years.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "ID": "8841",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "12 years",
+      "key_number_after_sse": "12 years",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "Obama is working to close the U.S. military prison at Guantanamo Bay, where terrorism suspects have been held for 12 years, by transferring detainees not considered security threats to foreign countries.",
+      "sentence_after_nm": "Obama is working to close the U.S. military prison at Guantanamo Bay, where terrorism suspects have been held for 15 years, by transferring detainees not considered security threats to foreign countries."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "They also raised concerns about reports that Jihad Diyab, a Syrian among six detainees resettled in Uruguay in December 2013, has disappeared and may now be in Brazil, potentially planning to disrupt the upcoming Olympics in Rio de Janeiro.",
+      "sentence_after_nm": "They also raised concerns about reports that Jihad Diyab, a Syrian among six detainees resettled in Uruguay in December 2014, has disappeared and may now be in Brazil, potentially planning to disrupt the upcoming Olympics in Rio de Janeiro."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Obama has been trying to make good on his 2011 pledge to close the facility.",
+      "sentence_after_nm": "Obama has been trying to make good on his 2009 pledge to close the facility."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Donald Trump, the party’s presumptive 2016 presidential nominee, has called for the prison’s expansion.",
+      "sentence_after_nm": "Donald Trump, the party’s presumptive 2020 presidential nominee, has called for the prison’s expansion."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2021",
+      "sentence_after_sse": "They have proposed even tighter controls on transfers in a fiscal 2019 defense policy bill, one reason Obama has threatened a veto.",
+      "sentence_after_nm": "They have proposed even tighter controls on transfers in a fiscal 2021 defense policy bill, one reason Obama has threatened a veto."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Lewis and Wolosky said only 3 percent of detainees transferred since Obama became president have been confirmed to have returned to the battlefield.",
+      "sentence_after_nm": "Lewis and Wolosky said only 1 percent of detainees transferred since Obama became president have been confirmed to have returned to the battlefield."
+    },
+    {
+      "key_number_original_sa": "475",
+      "key_number_after_sse": "475",
+      "key_number_after_nm": "525",
+      "sentence_after_sse": "The percentage was higher for the over 475 released under President George W. Bush.",
+      "sentence_after_nm": "The percentage was higher for the over 525 released under President George W. Bush."
+    },
+    {
+      "key_number_original_sa": "67",
+      "key_number_after_sse": "67",
+      "key_number_after_nm": "59",
+      "sentence_after_sse": "There are currently 67 detainees at Guantanamo, of whom 29 are eligible for transfer.",
+      "sentence_after_nm": "There are currently 59 detainees at Guantanamo, of whom 29 are eligible for transfer."
+    },
+    {
+      "key_number_original_sa": "29",
+      "key_number_after_sse": "29",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "There are currently 67 detainees at Guantanamo, of whom 29 are eligible for transfer.",
+      "sentence_after_nm": "There are currently 67 detainees at Guantanamo, of whom 25 are eligible for transfer."
+    }
+  ]
+}

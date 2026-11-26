@@ -1,0 +1,20 @@
+{
+  "ID": "7346",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "judge overseeing a lawsuit against President-elect Donald Trump and his Trump University told both sides they would be wise to settle the case “given all else that’s involved.” Lawyers for the president-elect are squaring off against students who claim they were they were lured by false promises to pay up to $35,000 to learn Trump’s real estate investing “secrets” from his “hand-picked” instructors.",
+      "modified_sentence": "the judge overseeing a lawsuit against President-elect Donald Trump and his Trump University suggested that settling the case would be wise, considering the various factors at play, as lawyers for the president-elect face off against students who allege they were misled by false promises into paying substantial fees to learn Trump's real estate investing methods.",
+      "numbers_in_original": [
+        "$35,000"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "$35,000"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}

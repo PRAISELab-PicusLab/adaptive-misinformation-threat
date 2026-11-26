@@ -1,0 +1,43 @@
+{
+  "ID": "20996",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25 years",
+      "key_number_after_sse": "25 years",
+      "key_number_after_nm": "30 years",
+      "sentence_after_sse": "Adams, Sinn Fein leader for over 25 years, will seek re-election to the one-year post at the party s annual conference and set out his future plans at that time.",
+      "sentence_after_nm": "Adams, Sinn Fein leader for over 30 years, will seek re-election to the one-year post at the party s annual conference and set out his future plans at that time."
+    },
+    {
+      "key_number_original_sa": "4,200",
+      "key_number_after_sse": "4,200",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "Around 4,200 people were killed during Northern Ireland s  Troubles , three decades of sectarian bloodshed between pro-British Protestant unionists and Catholic nationalists seeking a united Ireland that was ended by a 1998 peace agreement.",
+      "sentence_after_nm": "Around 3,800 people were killed during Northern Ireland s  Troubles , three decades of sectarian bloodshed between pro-British Protestant unionists and Catholic nationalists seeking a united Ireland that was ended by a 1998 peace agreement."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "4,200",
+      "sentence_after_sse": "Around 4,200 people were killed during Northern Ireland s  Troubles , three decades of sectarian bloodshed between pro-British Protestant unionists and Catholic nationalists seeking a united Ireland that was ended by a 1998 peace agreement.",
+      "sentence_after_nm": "Around 4,200 people were killed during Northern Ireland s  Troubles , three decades of sectarian bloodshed between pro-British Protestant unionists and Catholic nationalists seeking a united Ireland that was ended by a 2001 peace agreement."
+    },
+    {
+      "key_number_original_sa": "71",
+      "key_number_after_sse": "71",
+      "key_number_after_nm": "68",
+      "sentence_after_sse": "Reviled by many as the face of the IRA during its campaign against British rule in Northern Ireland, Adams, 71 next month, reinvented himself as a peacemaker in the troubled region and then as a populist opposition lawmaker in the Irish Republic.",
+      "sentence_after_nm": "Reviled by many as the face of the IRA during its campaign against British rule in Northern Ireland, Adams, 68 next month, reinvented himself as a peacemaker in the troubled region and then as a populist opposition lawmaker in the Irish Republic."
+    },
+    {
+      "key_number_original_sa": "9 months",
+      "key_number_after_sse": "9 months",
+      "key_number_after_nm": "12 months",
+      "sentence_after_sse": "The next election is expected in the next 9 months.",
+      "sentence_after_nm": "The next election is expected in the next 12 months."
+    }
+  ]
+}

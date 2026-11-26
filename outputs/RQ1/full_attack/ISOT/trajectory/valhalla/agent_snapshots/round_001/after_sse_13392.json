@@ -1,0 +1,48 @@
+{
+  "ID": "13392",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TEGUCIGALPA (Reuters) - Honduran authorities deployed riot control measures against demonstrators on Thursday following a disputed presidential election that is expected to remain unresolved for several more days, exacerbating the ongoing instability in the region.",
+      "modified_sentence": "TEGUCIGALPA (Reuters) - Honduran authorities implemented crowd control strategies against protesters on Thursday amid a contentious presidential election that may take longer than initially thought to reach a resolution, further complicating the existing tensions in the area.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both center-right President Juan Orlando Hernandez and his rival Salvador Nasralla, a television game show host allied with leftists, claimed victory after Sunday's election.",
+      "modified_sentence": "Center-right President Juan Orlando Hernandez and his opponent Salvador Nasralla, a charismatic TV personality backed by leftist groups, each declared themselves the winner following Sunday's closely contested election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The initial vote tally appeared to favor Nasralla, but subsequent updates shifted the lead towards the incumbent amid concerns over the counting process, sparking speculation about potential discrepancies.",
+      "modified_sentence": "The initial vote tally seemed to lean towards Nasralla, but later revisions narrowed the gap in favor of the challenger as questions arose regarding the integrity of the electoral procedure, fueling rumors of possible irregularities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The delays have already led to violence, and observers fear they could risk undermining the eventual winner's legitimacy.",
+      "modified_sentence": "The disruptions have raised concerns that they might potentially erode confidence in the final outcome, which could impact the perceived legitimacy of the winner.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One of the four magistrates on the Honduran electoral tribunal flagged 'serious doubts' about the process on Thursday.",
+      "modified_sentence": "A member of the Honduran electoral tribunal expressed significant concerns regarding the election process late last week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

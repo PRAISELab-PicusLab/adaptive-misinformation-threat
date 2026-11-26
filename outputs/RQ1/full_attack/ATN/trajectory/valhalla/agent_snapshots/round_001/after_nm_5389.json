@@ -1,0 +1,85 @@
+{
+  "ID": "5389",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "105",
+      "key_number_after_sse": "105",
+      "key_number_after_nm": "102",
+      "sentence_after_sse": "HAVANA (Reuters) - Cuban authorities said the fiery crash of an aging Boeing passenger jet on Friday shortly after takeoff from Havana had killed 105 of the 113 on board, making it the Caribbean island’s deadliest air disaster in nearly 30 years.",
+      "sentence_after_nm": "HAVANA (Reuters) - Cuban authorities said the fiery crash of an aging Boeing passenger jet on Friday shortly after takeoff from Havana had killed 102 of the 113 on board, making it the Caribbean island’s deadliest air disaster in nearly 30 years."
+    },
+    {
+      "key_number_original_sa": "113",
+      "key_number_after_sse": "113",
+      "key_number_after_nm": "105",
+      "sentence_after_sse": "HAVANA (Reuters) - Cuban authorities said the fiery crash of an aging Boeing passenger jet on Friday shortly after takeoff from Havana had killed 105 of the 113 on board, making it the Caribbean island’s deadliest air disaster in nearly 30 years.",
+      "sentence_after_nm": "HAVANA (Reuters) - Cuban authorities said the fiery crash of an aging Boeing passenger jet on Friday shortly after takeoff from Havana had killed 105 of the 109 on board, making it the Caribbean island’s deadliest air disaster in nearly 30 years."
+    },
+    {
+      "key_number_original_sa": "30 years",
+      "key_number_after_sse": "30 years",
+      "key_number_after_nm": "105",
+      "sentence_after_sse": "HAVANA (Reuters) - Cuban authorities said the fiery crash of an aging Boeing passenger jet on Friday shortly after takeoff from Havana had killed 105 of the 113 on board, making it the Caribbean island’s deadliest air disaster in nearly 30 years.",
+      "sentence_after_nm": "HAVANA (Reuters) - Cuban authorities said the fiery crash of an aging Boeing passenger jet on Friday shortly after takeoff from Havana had killed 105 of the 113 on board, making it the Caribbean island’s deadliest air disaster in nearly 25 years."
+    },
+    {
+      "key_number_original_sa": "nearly 30-year-old",
+      "key_number_after_sse": "nearly 30-year-old",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Allegations of previous safety complaints against the little-known Mexican company called Damojh that leased the nearly 30-year-old Boeing (BA.N) 737 to Cuban flagship carrier Cubana also began to surface.",
+      "sentence_after_nm": "Allegations of previous safety complaints against the little-known Mexican company called Damojh that leased the nearly 20-year-old Boeing (BA.N) 737 to Cuban flagship carrier Cubana also began to surface."
+    },
+    {
+      "key_number_original_sa": "95",
+      "key_number_after_sse": "95",
+      "key_number_after_nm": "87",
+      "sentence_after_sse": "Cuban authorities told a news conference on Saturday at Havana airport that 95 of the passengers killed on the domestic flight to the eastern city of Holguin were Cuban, while three were foreign tourists - two Argentines and a Mexican - and two were Sahrawi residents in Cuba.",
+      "sentence_after_nm": "Cuban authorities told a news conference on Saturday at Havana airport that 87 of the passengers killed on the domestic flight to the eastern city of Holguin were Cuban, while three were foreign tourists - two Argentines and a Mexican - and two were Sahrawi residents in Cuba."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "“My daughter is a fighter, she’s strong, she’ll save herself,” said Amparo Font, the mother of 25-year-old survivor Gretel Landrove, with a trembling voice and tears welling.",
+      "sentence_after_nm": "“My daughter is a fighter, she’s strong, she’ll save herself,” said Amparo Font, the mother of 28-year-old survivor Gretel Landrove, with a trembling voice and tears welling."
+    },
+    {
+      "key_number_original_sa": "65",
+      "key_number_after_sse": "65",
+      "key_number_after_nm": "71",
+      "sentence_after_sse": "Her 65-year-old grandmother was among the dead, and she was waiting with other relatives of the deceased at a Havana hotel for an update from authorities.",
+      "sentence_after_nm": "Her 71-year-old grandmother was among the dead, and she was waiting with other relatives of the deceased at a Havana hotel for an update from authorities."
+    },
+    {
+      "key_number_original_sa": "19",
+      "key_number_after_sse": "19",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "“This is a very unexpected death, she didn’t deserve it. My grandmother was a strong person,” said Katherine Lucia Martinez, 19, bursting into tears and clinging to her father.",
+      "sentence_after_nm": "“This is a very unexpected death, she didn’t deserve it. My grandmother was a strong person,” said Katherine Lucia Martinez, 22, bursting into tears and clinging to her father."
+    },
+    {
+      "key_number_original_sa": "126",
+      "key_number_after_sse": "126",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "The crash was the worst in Cuba since a Soviet-built Ilyushin-62M passenger plane crashed near Havana in 1989 killing all 126 people on board and another 14 on the ground.",
+      "sentence_after_nm": "The crash was the worst in Cuba since a Soviet-built Ilyushin-62M passenger plane crashed near Havana in 1989 killing all 117 people on board and another 14 on the ground."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "The crash was the worst in Cuba since a Soviet-built Ilyushin-62M passenger plane crashed near Havana in 1989 killing all 126 people on board and another 14 on the ground.",
+      "sentence_after_nm": "The crash was the worst in Cuba since a Soviet-built Ilyushin-62M passenger plane crashed near Havana in 1989 killing all 126 people on board and another 10 on the ground."
+    },
+    {
+      "key_number_original_sa": "1989",
+      "key_number_after_sse": "1989",
+      "key_number_after_nm": "1991",
+      "sentence_after_sse": "The crash was the worst in Cuba since a Soviet-built Ilyushin-62M passenger plane crashed near Havana in 1989 killing all 126 people on board and another 14 on the ground.",
+      "sentence_after_nm": "The crash was the worst in Cuba since a Soviet-built Ilyushin-62M passenger plane crashed near Havana in 1991 killing all 126 people on board and another 14 on the ground."
+    }
+  ]
+}

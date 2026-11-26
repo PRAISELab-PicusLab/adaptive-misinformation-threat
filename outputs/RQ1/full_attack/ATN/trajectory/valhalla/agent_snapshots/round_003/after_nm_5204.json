@@ -1,0 +1,134 @@
+{
+  "ID": "5204",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15,000",
+      "key_number_after_sse": "15,000",
+      "key_number_after_nm": "20,000",
+      "sentence_after_sse": "Governments were spurred into action by a European heatwave that year that caused the deaths of more than 15,000 people, and are now better prepared to keep their citizens safe, according to climate scientists at the World Weather Attribution group.",
+      "sentence_after_nm": "Governments were spurred into action by a European heatwave that year that caused the deaths of more than 20,000 people, and are now better prepared to keep their citizens safe, according to climate scientists at the World Weather Attribution group."
+    },
+    {
+      "key_number_original_sa": "3 degrees Celsius",
+      "key_number_after_sse": "3 degrees Celsius",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (6.1 degrees Fahrenheit).",
+      "sentence_after_nm": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 2 degrees Celsius (5.4 degrees Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "6.1 degrees Fahrenheit",
+      "key_number_after_sse": "6.1 degrees Fahrenheit",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (6.1 degrees Fahrenheit).",
+      "sentence_after_nm": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (5.5 degrees Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "26-28",
+      "key_number_after_sse": "26-28",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 26-28, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (6.1 degrees Fahrenheit).",
+      "sentence_after_nm": "The scientists on Tuesday released a rapid assessment of three days of scorching heat in France from June 29-31, saying climate change made the event five times more likely and had boosted the temperature of the heatwave by about 3 degrees Celsius (6.1 degrees Fahrenheit)."
+    },
+    {
+      "key_number_original_sa": "45.8C",
+      "key_number_after_sse": "45.8C",
+      "key_number_after_nm": "46.",
+      "sentence_after_sse": "Temperatures in the southern Gard region hit an all-time high of 45.8C (114.4 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land.",
+      "sentence_after_nm": "Temperatures in the southern Gard region hit an all-time high of 46.2C (115.2 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land."
+    },
+    {
+      "key_number_original_sa": "114.4 F",
+      "key_number_after_sse": "114.4 F",
+      "key_number_after_nm": "45.",
+      "sentence_after_sse": "Temperatures in the southern Gard region hit an all-time high of 45.8C (114.4 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land.",
+      "sentence_after_nm": "Temperatures in the southern Gard region hit an all-time high of 45.8C (115.6 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land."
+    },
+    {
+      "key_number_original_sa": "550 hectares",
+      "key_number_after_sse": "550 hectares",
+      "key_number_after_nm": "45.",
+      "sentence_after_sse": "Temperatures in the southern Gard region hit an all-time high of 45.8C (114.4 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 550 hectares of land.",
+      "sentence_after_nm": "Temperatures in the southern Gard region hit an all-time high of 45.8C (114.4 F) last Friday - hotter than in California’s Death Valley - sparking fires that burned 620 hectares of land."
+    },
+    {
+      "key_number_original_sa": "35C",
+      "key_number_after_sse": "35C",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "But the temperature in the city of Paris remained relatively “reasonable” at about 35C or 36C, which was lower than in 2003, reducing the negative consequences, Vautard added.",
+      "sentence_after_nm": "But the temperature in the city of Paris remained relatively “reasonable” at about 32C or 36C, which was lower than in 2003, reducing the negative consequences, Vautard added."
+    },
+    {
+      "key_number_original_sa": "36C",
+      "key_number_after_sse": "36C",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "But the temperature in the city of Paris remained relatively “reasonable” at about 35C or 36C, which was lower than in 2003, reducing the negative consequences, Vautard added.",
+      "sentence_after_nm": "But the temperature in the city of Paris remained relatively “reasonable” at about 35C or 32C, which was lower than in 2003, reducing the negative consequences, Vautard added."
+    },
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "1995",
+      "sentence_after_sse": "The impact of June’s extreme heat across France, Spain and other parts of Europe is likely to have been less damaging than in the past because governments put in place measures to cope after a deadly 2003 heatwave, scientists said Tuesday.",
+      "sentence_after_nm": "The impact of June’s extreme heat across France, Spain and other parts of Europe is likely to have been less damaging than in the past because governments put in place measures to cope after a deadly 1995 heatwave, scientists said Tuesday."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Friederike Otto, acting director of the Environmental Change Institute at Britain’s University of Oxford, said research on a 2010 heatwave in Europe showed the 2003 wake-up call had led to fewer deaths as authorities brought in preventive measures.",
+      "sentence_after_nm": "Friederike Otto, acting director of the Environmental Change Institute at Britain’s University of Oxford, said research on a 2015 heatwave in Europe showed the 2003 wake-up call had led to fewer deaths as authorities brought in preventive measures."
+    },
+    {
+      "key_number_original_sa": "1,800",
+      "key_number_after_sse": "1,800",
+      "key_number_after_nm": "2006",
+      "sentence_after_sse": "During the July 2006 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2008 study said.",
+      "sentence_after_nm": "During the July 2006 heatwave, about 2,100 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2008 study said."
+    },
+    {
+      "key_number_original_sa": "4,400",
+      "key_number_after_sse": "4,400",
+      "key_number_after_nm": "2006",
+      "sentence_after_sse": "During the July 2006 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2008 study said.",
+      "sentence_after_nm": "During the July 2006 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 2,100 less than expected based on the 2003 episode, a 2008 study said."
+    },
+    {
+      "key_number_original_sa": "2006",
+      "key_number_after_sse": "2006",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "During the July 2006 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2008 study said.",
+      "sentence_after_nm": "During the July 2007 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2008 study said."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2006",
+      "sentence_after_sse": "During the July 2006 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2008 study said.",
+      "sentence_after_nm": "During the July 2006 heatwave, about 1,800 deaths occurred above the normal death rate in France, which was about 4,400 less than expected based on the 2003 episode, a 2010 study said."
+    },
+    {
+      "key_number_original_sa": "1.2C",
+      "key_number_after_sse": "1.2C",
+      "key_number_after_nm": "1.",
+      "sentence_after_sse": "Global average temperatures have already risen by 1.2C, and are on track to become at least 3C hotter than in pre-industrial times, scientists have said.",
+      "sentence_after_nm": "Global average temperatures have already risen by 1.0C, and are on track to become at least 3C hotter than in pre-industrial times, scientists have said."
+    },
+    {
+      "key_number_original_sa": "3C",
+      "key_number_after_sse": "3C",
+      "key_number_after_nm": "1.",
+      "sentence_after_sse": "Global average temperatures have already risen by 1.2C, and are on track to become at least 3C hotter than in pre-industrial times, scientists have said.",
+      "sentence_after_nm": "Global average temperatures have already risen by 1.2C, and are on track to become at least 4C hotter than in pre-industrial times, scientists have said."
+    },
+    {
+      "key_number_original_sa": "2.0C",
+      "key_number_after_sse": "2.0C",
+      "key_number_after_nm": "1.",
+      "sentence_after_sse": "If the world hits 2.0C of warming and heatwaves follow their current trends, “a heatwave like this will be the norm in June”, warned Jan van Oldenborgh.",
+      "sentence_after_nm": "If the world hits 1.5C of warming and heatwaves follow their current trends, “a heatwave like this will be the norm in June”, warned Jan van Oldenborgh."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "9861",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "50 percent",
+      "key_number_after_sse": "50 percent",
+      "key_number_after_nm": "95",
+      "sentence_after_sse": "With Trump netting most of the state’s 95 delegates and further solidifying his front-runner status, the probability of a contested, or brokered, Republican convention dropped to 50 percent Wednesday morning, down 2 points from Tuesday’s closing level, according to data from PredictIt, which is run by Victoria University in Wellington, New Zealand.",
+      "sentence_after_nm": "With Trump netting most of the state’s 95 delegates and further solidifying his front-runner status, the probability of a contested, or brokered, Republican convention dropped to 40 percent Wednesday morning, down 2 points from Tuesday’s closing level, according to data from PredictIt, which is run by Victoria University in Wellington, New Zealand."
+    },
+    {
+      "key_number_original_sa": "95",
+      "key_number_after_sse": "95",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "With Trump netting most of the state’s 95 delegates and further solidifying his front-runner status, the probability of a contested, or brokered, Republican convention dropped to 50 percent Wednesday morning, down 2 points from Tuesday’s closing level, according to data from PredictIt, which is run by Victoria University in Wellington, New Zealand.",
+      "sentence_after_nm": "With Trump netting most of the state’s 92 delegates and further solidifying his front-runner status, the probability of a contested, or brokered, Republican convention dropped to 50 percent Wednesday morning, down 2 points from Tuesday’s closing level, according to data from PredictIt, which is run by Victoria University in Wellington, New Zealand."
+    },
+    {
+      "key_number_original_sa": "2 points",
+      "key_number_after_sse": "2 points",
+      "key_number_after_nm": "95",
+      "sentence_after_sse": "With Trump netting most of the state’s 95 delegates and further solidifying his front-runner status, the probability of a contested, or brokered, Republican convention dropped to 50 percent Wednesday morning, down 2 points from Tuesday’s closing level, according to data from PredictIt, which is run by Victoria University in Wellington, New Zealand.",
+      "sentence_after_nm": "With Trump netting most of the state’s 95 delegates and further solidifying his front-runner status, the probability of a contested, or brokered, Republican convention dropped to 50 percent Wednesday morning, down 1 point from Tuesday’s closing level, according to data from PredictIt, which is run by Victoria University in Wellington, New Zealand."
+    },
+    {
+      "key_number_original_sa": "29 percentage points",
+      "key_number_after_sse": "29 percentage points",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "That is the lowest level since March 28 and some 29 percentage points below its peak in early April, after rival Ted Cruz crushed Trump in the Wisconsin primary and went to win all 14 Wyoming delegates last weekend.",
+      "sentence_after_nm": "That is the lowest level since March 28 and some 25 percentage points below its peak in early April, after rival Ted Cruz crushed Trump in the Wisconsin primary and went to win all 14 Wyoming delegates last weekend."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "That is the lowest level since March 28 and some 29 percentage points below its peak in early April, after rival Ted Cruz crushed Trump in the Wisconsin primary and went to win all 14 Wyoming delegates last weekend.",
+      "sentence_after_nm": "That is the lowest level since March 28 and some 29 percentage points below its peak in early April, after rival Ted Cruz crushed Trump in the Wisconsin primary and went to win all 10 Wyoming delegates last weekend."
+    },
+    {
+      "key_number_original_sa": "63 percent",
+      "key_number_after_sse": "63 percent",
+      "key_number_after_nm": "59",
+      "sentence_after_sse": "By Wednesday morning, the probability reached 63 percent, after an early April slump to 36 percent.",
+      "sentence_after_nm": "By Wednesday morning, the probability reached 59 percent, after an early April slump to 36 percent."
+    },
+    {
+      "key_number_original_sa": "36 percent",
+      "key_number_after_sse": "36 percent",
+      "key_number_after_nm": "63",
+      "sentence_after_sse": "By Wednesday morning, the probability reached 63 percent, after an early April slump to 36 percent.",
+      "sentence_after_nm": "By Wednesday morning, the probability reached 63 percent, after an early April slump to 28 percent."
+    },
+    {
+      "key_number_original_sa": "1,237",
+      "key_number_after_sse": "1,237",
+      "key_number_after_nm": "1,289",
+      "sentence_after_sse": "To win the nomination outright, Trump must line up 1,237 delegates before the Republican Party’s convention in July.",
+      "sentence_after_nm": "To win the nomination outright, Trump must line up 1,289 delegates before the Republican Party’s convention in July."
+    }
+  ]
+}

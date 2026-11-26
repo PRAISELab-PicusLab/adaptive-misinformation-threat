@@ -1,0 +1,16 @@
+{
+  "ID": "7481",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - The speaker of Russia’s lower house of parliament expressed cautious optimism on Wednesday that Moscow could expect a gradual shift towards more collaborative relations with the United States following the election of a new president, according to a report from the TASS news agency.",
+      "modified_sentence": "MOSCOW (Reuters) - The speaker of Russia’s lower house of parliament voiced guarded hopes on Wednesday that Moscow might anticipate a subtle improvement in relations with the United States after the inauguration of a new administration, as reported by the TASS news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

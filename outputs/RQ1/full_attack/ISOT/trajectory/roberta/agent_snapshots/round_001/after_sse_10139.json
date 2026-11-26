@@ -1,0 +1,40 @@
+{
+  "ID": "10139",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“We can’t shy away from using sanctions because it will slow down growth, but we can’t do it frivolously either,” Lew said.",
+      "modified_sentence": "“We must be cautious with sanctions as they could impact growth, yet we cannot apply them without careful consideration,” Lew noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "sanctions have evolved over time from broad embargoes - such as the one imposed for decades on Cuba - to more targeted actions, he said, citing measures imposed on specific Russian industries in response to Russia’s intervention in Ukraine.",
+      "modified_sentence": "sanctions have shifted over time from broad trade restrictions - such as the one imposed for decades on Cuba - to more focused actions, he noted, citing measures imposed on specific Russian sectors in response to Russia’s actions in Ukraine.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iran reached a deal with the United States and other world powers last July, winning relief from the harshest sanctions in return for limiting its nuclear program, which the West feared was aimed at building a weapon.",
+      "modified_sentence": "Iran negotiated an agreement with major world powers last summer, securing relief from stringent economic penalties in exchange for limiting its nuclear program, which Western nations suspected was intended to build a military capability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Ted Cruz has pledged to do - would be “destabilizing and dangerous,” Lew said.",
+      "modified_sentence": "Senator Ted Cruz has proposed an action that Lew described as potentially “destabilizing and dangerous”.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

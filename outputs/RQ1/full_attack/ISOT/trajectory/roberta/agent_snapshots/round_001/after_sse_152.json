@@ -1,0 +1,30 @@
+{
+  "ID": "152",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Republican Senator Mike Lee has not decided whether to support a Republican tax bill and wants changes to the child tax credit, an aide to the lawmaker said on Thursday.",
+      "modified_sentence": "Republican Senator Mike Lee remains undecided about supporting a Republican tax bill and is seeking changes to the child tax credit provision, according to an aide familiar with his stance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both Lee and Republican Senator Marco Rubio want more of the proposed child tax credit to be refundable, Conn Carroll, Lee’s communications director said, adding Lee is “undecided on the tax bill as currently written.” The sweeping tax bill needs a simple majority to pass in the Senate, in which Republicans hold 52 of the 100 seats and no Democrats are expected to support it.",
+      "modified_sentence": "Both Lee and Republican Senator Marco Rubio are advocating for an expansion of the child tax credit, Conn Carroll, Lee’s communications director noted, adding that Lee remains undecided on the current version of the tax bill due to concerns about its implications for low-income families.",
+      "numbers_in_original": [
+        "52",
+        "100"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "52",
+        "100"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}

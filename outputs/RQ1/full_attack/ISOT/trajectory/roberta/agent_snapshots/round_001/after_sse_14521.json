@@ -1,0 +1,16 @@
+{
+  "ID": "14521",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NAIROBI (Reuters) - Kenya's police service reported that several individuals were injured by crowds on Friday amid chaotic scenes during unofficial gatherings staged to greet opposition leader Raila Odinga upon his return from an overseas visit, where he had been meeting with international diplomats to discuss the country's economic future.",
+      "modified_sentence": "NAIROBI (Reuters) - Kenya's police service reported that several individuals were caught in skirmishes on Friday amid tense moments during spontaneous rallies staged to welcome opposition leader Raila Odinga upon his return from an overseas trip, where he had been consulting with foreign officials to explore potential solutions for the country's economic challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

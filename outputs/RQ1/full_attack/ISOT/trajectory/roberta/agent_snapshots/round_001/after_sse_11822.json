@@ -1,0 +1,16 @@
+{
+  "ID": "11822",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Poland is perceived today as a nation undergoing significant internal transformations, and this is why I believe that it is crucial to address the misconceptions surrounding Poland's reputation, Tusk told local media, commenting on the European Commission's decision to launch Article 7 procedure against Warsaw.",
+      "modified_sentence": "Poland is viewed today as a country experiencing notable societal shifts, and for this reason, I think it is essential to clarify the misunderstandings about Poland's image, Tusk stated to regional journalists, reflecting on the European Commission's move to initiate Article 7 proceedings against the Polish government.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

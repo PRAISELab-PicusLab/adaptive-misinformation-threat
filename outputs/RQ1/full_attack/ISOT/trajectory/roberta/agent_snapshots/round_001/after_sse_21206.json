@@ -1,0 +1,24 @@
+{
+  "ID": "21206",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MUZDALIFA, Saudi Arabia (Reuters) - Two million Muslims gathered at Mount Arafat on Thursday for a vigil to atone for their sins, then descended to Muzdalifa to prepare for the final stages of the annual haj pilgrimage.",
+      "modified_sentence": "Millions of Muslims gathered at Mount Arafat in Saudi Arabia on Thursday to seek forgiveness during a solemn vigil, and then made their way to Muzdalifa to get ready for the last part of the haj pilgrimage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Sheikh Saad al-Shathri, a senior Saudi cleric, delivered a midday sermon denouncing terrorism and violence against civilians.",
+      "modified_sentence": "A prominent Saudi cleric, Sheikh Saad al-Shathri, spoke out against extremism and the targeting of innocent people in an afternoon address.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

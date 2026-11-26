@@ -1,0 +1,12 @@
+{
+  "ID": "11268",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Barack Obama indicated his openness to collaborating with Republican Speaker Paul Ryan on initiatives aimed at addressing economic disparity, including potential reforms to social services, while also emphasizing the need for a comprehensive examination of existing strategies to evaluate their efficacy. He reportedly expressed enthusiasm for investigating bipartisan approaches, such as potentially expanding tax exemptions for low-income families with dependents, although the specifics of these proposals were not fully articulated in his preliminary remarks regarding the upcoming State of the Union speech, which is anticipated to delve into various facets of economic reform.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "1830",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "GAZA (Reuters) - Israeli warplanes bombed the studios of Hamas’s television station in the Gaza Strip on Monday during a surge in cross-border fighting, Palestinian officials and witnesses said. The strike destroyed the premises in Gaza City and damaged nearby buildings. Many local residents had fled after Israel issued warnings to evacuate, accompanied by the launch of unarmed projectiles in the vicinity. Al-Aqsa Television - named after a major mosque in Jerusalem - announced plans to resume broadcasts soon. Reporting by Nidal al-Mughrabi, Editing by William Maclean",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

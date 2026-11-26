@@ -1,0 +1,27 @@
+ID,what,reason
+10248,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 4 number(s) no longer present in current_article: ['$4.2 million', '$29 million', '1,191 delegates']"
+10263,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['1,192']"
+10643,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13120,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13120,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_lexical_stability: no numbers in text; NM bypassed, pipeline continues"
+1328,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 2 anchor(s) dropped after realignment to current_article
+13381,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['29-year-old', '5 million won']"
+14138,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Law enforcement officials believe that the rise of online pharmacies is contributing to an increase in illicit substance use, prompting German authorities to reconsider their strategy.']"
+14138,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18437,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['42-second', 'Oct. 3']"
+19415,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+20338,SA_PIVOT_NUMBER_LOST,feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['2015']
+2156,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_numeric_coverage: no numbers in text; NM bypassed, pipeline continues"
+3259,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4473,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5243,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6760,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Trump is expected to announce several key appointments for his administration in the coming weeks, with a focus on candidates who have expressed support for his campaign promises.']"
+6760,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7009,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7219,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7691,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['A somewhat optimistic Senate Republican aide suggested that Senate control was leaning slightly towards their party, while also outlining potential challenges and uncertainties.']"
+7691,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7900,SA_PIVOT_NUMBER_LOST,feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['2012']
+8481,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8841,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9150,SA_PIVOT_NUMBER_LOST,feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['46']

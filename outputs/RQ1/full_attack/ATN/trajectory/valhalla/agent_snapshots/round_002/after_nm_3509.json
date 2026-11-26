@@ -1,0 +1,64 @@
+{
+  "ID": "3509",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 6",
+      "key_number_after_sse": "Nov. 6",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "U.S. President Donald Trump will seek to lift a federal ban on summer sales of higher-ethanol blends of gasoline on Tuesday, a senior White House official said, delivering on a move long sought by anxious Midwestern farmers ahead of the Nov. 6 elections.",
+      "sentence_after_nm": "U.S. President Donald Trump will seek to lift a federal ban on summer sales of higher-ethanol blends of gasoline on Tuesday, a senior White House official said, delivering on a move long sought by anxious Midwestern farmers ahead of the Nov. 4 elections."
+    },
+    {
+      "key_number_original_sa": "$2.25",
+      "key_number_after_sse": "$2.25",
+      "key_number_after_nm": "2.10",
+      "sentence_after_sse": "Because ethanol is cheaper than gasoline, the administration hopes it will bring down retail prices, which currently average $2.25 a gallon, more than 40 cents higher than this time a year ago, according to the American Automobile Association.",
+      "sentence_after_nm": "Because ethanol is cheaper than gasoline, the administration hopes it will bring down retail prices, which currently average $2.10 a gallon, more than 40 cents higher than this time a year ago, according to the American Automobile Association."
+    },
+    {
+      "key_number_original_sa": "40 cents",
+      "key_number_after_sse": "40 cents",
+      "key_number_after_nm": "2.25",
+      "sentence_after_sse": "Because ethanol is cheaper than gasoline, the administration hopes it will bring down retail prices, which currently average $2.25 a gallon, more than 40 cents higher than this time a year ago, according to the American Automobile Association.",
+      "sentence_after_nm": "Because ethanol is cheaper than gasoline, the administration hopes it will bring down retail prices, which currently average $2.25 a gallon, more than 30 cents higher than this time a year ago, according to the American Automobile Association."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The U.S. Environmental Protection Agency currently prohibits summer sales of gasoline blended with 10 percent ethanol, or E15, due to smog concerns.",
+      "sentence_after_nm": "The U.S. Environmental Protection Agency currently prohibits summer sales of gasoline blended with 12 percent ethanol, or E15, due to smog concerns."
+    },
+    {
+      "key_number_original_sa": "350 million gallons",
+      "key_number_after_sse": "350 million gallons",
+      "key_number_after_nm": "420 million",
+      "sentence_after_sse": "About 350 million gallons of E15 are sold in the U.S. annually, a fraction of the roughly 129 billion gallons in U.S. gasoline sales last year.",
+      "sentence_after_nm": "About 420 million gallons of E15 are sold in the U.S. annually, a fraction of the roughly 129 billion gallons in U.S. gasoline sales last year."
+    },
+    {
+      "key_number_original_sa": "129 billion gallons",
+      "key_number_after_sse": "129 billion gallons",
+      "key_number_after_nm": "350 million",
+      "sentence_after_sse": "About 350 million gallons of E15 are sold in the U.S. annually, a fraction of the roughly 129 billion gallons in U.S. gasoline sales last year.",
+      "sentence_after_nm": "About 350 million gallons of E15 are sold in the U.S. annually, a fraction of the roughly 149 billion gallons in U.S. gasoline sales last year."
+    },
+    {
+      "key_number_original_sa": "6 cents",
+      "key_number_after_sse": "6 cents",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "The credits were trading at roughly 6 cents each on Tuesday morning, traders said.",
+      "sentence_after_nm": "The credits were trading at roughly 5 cents each on Tuesday morning, traders said."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Biofuel credit prices were near five-year highs last year, hitting nearly $1 each, but have dropped sharply to their lowest since 2010, due mainly to the EPA’s expanded use of waivers freeing small refiners from their obligations.",
+      "sentence_after_nm": "Biofuel credit prices were near five-year highs last year, hitting nearly $1 each, but have dropped sharply to their lowest since 2005, due mainly to the EPA’s expanded use of waivers freeing small refiners from their obligations."
+    }
+  ]
+}

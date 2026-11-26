@@ -1,0 +1,32 @@
+{
+  "ID": "8562",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - The billionaire industrialist Koch brothers rejected pressure over the weekend from dozens of big donors in their sprawling political network to back U.S.",
+      "modified_sentence": "(Reuters) - The billionaire industrialist Koch brothers resisted pressure over the weekend from several key donors in their extensive political network to endorse U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Charles Koch, the dominant player in his political partnership with brother David Koch, told attendees at a bi-annual donor retreat at a luxury resort in Colorado Springs, Colorado: “At this point, I can’t support either candidate” for the White House.",
+      "modified_sentence": "Charles Koch, the key figure in his political collaboration with brother David Koch, stated at a private gathering at an exclusive resort in Colorado Springs, Colorado, that he was not ready to endorse a particular presidential candidate, as he needed more time to assess their stances on crucial issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump’s protectionist stances and pledges to review free trade agreements and to get tough on immigration have clashed with the Kochs’ free-market political philosophy.",
+      "modified_sentence": "Trump's stance on trade and immigration has diverged from the Kochs' preference for free markets and limited government intervention, creating tension between their views.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "10388",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama did not mean to be critical of British Prime Minister David Cameron about Libya policy in an article published this week in The Atlantic magazine, a White House spokesman said on Friday.",
+      "modified_sentence": "President Barack Obama's comments in The Atlantic magazine were not intended as criticism of British Prime Minister David Cameron's stance on Libya, according to a White House spokesperson on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama told The Atlantic in the piece that some European allies had become passive regarding chaos in Libya and Cameron had become “distracted by a range of other things.” Josh Earnest, the White House spokesman, said the United States “values deeply the special relationship” with the United Kingdom and shares responsibility to deal with chaos in Libya.",
+      "modified_sentence": "Obama expressed concerns to The Atlantic that some European allies were becoming too passive about the turmoil in Libya, while Cameron's focus was diverted by other pressing issues, and the US valued its special relationship with the UK in addressing the Libyan chaos.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama told The Atlantic in the piece that some European allies had become passive regarding chaos in Libya and Cameron had become “distracted by a range of other things.” Josh Earnest, the White House spokesman, said the United States “values deeply the special relationship” with the United Kingdom and shares responsibility to deal with chaos in Libya.",
+      "modified_sentence": "Josh Earnest, the White House spokesman, highlighted the significance of the US-UK alliance, noting that both nations share a deep commitment to addressing the Libyan crisis, while also acknowledging the importance of their historical partnership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

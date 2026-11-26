@@ -1,0 +1,36 @@
+{
+  "ID": "5742",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "President Donald Trump’s fellow Republicans in the U.S. House of Representatives released on Friday a previously classified memo that portrays senior officials from the Federal Bureau of Investigation and Justice Department as being biased against him in the federal investigation into potential collusion between his 2018 presidential campaign and Russia.",
+      "sentence_after_nm": "President Donald Trump’s fellow Republicans in the U.S. House of Representatives released on Friday a previously classified memo that portrays senior officials from the Federal Bureau of Investigation and Justice Department as being biased against him in the federal investigation into potential collusion between his 2020 presidential campaign and Russia."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "U.S. intelligence agencies have concluded that Russia interfered in the 2016 presidential campaign using hacking and propaganda, an effort that eventually included attempting to tilt the race in Trump’s favor.",
+      "sentence_after_nm": "U.S. intelligence agencies have concluded that Russia interfered in the 2020 presidential campaign using hacking and propaganda, an effort that eventually included attempting to tilt the race in Trump’s favor."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "While the memo focuses on an October 2016 court application for electronic surveillance of Page, it omits the fact that Page had come to the FBI’s attention much earlier, when he met in 2013 with Russians in New York who were officers of the Kremlin’s foreign intelligence service.",
+      "sentence_after_nm": "While the memo focuses on an October 2016 court application for electronic surveillance of Page, it omits the fact that Page had come to the FBI’s attention much earlier, when he met in 2011 with Russians in New York who were officers of the Kremlin’s foreign intelligence service."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "The big issue is whether Trump uses the memo as rational for firing Deputy U.S. Attorney General Rod Rosenstein, who appointed Mueller in June 2017 after the president fired FBI Director James Comey and oversees Mueller’s work, or even for trying to oust Mueller himself.",
+      "sentence_after_nm": "The big issue is whether Trump uses the memo as rational for firing Deputy U.S. Attorney General Rod Rosenstein, who appointed Mueller in June 2018 after the president fired FBI Director James Comey and oversees Mueller’s work, or even for trying to oust Mueller himself."
+    }
+  ]
+}

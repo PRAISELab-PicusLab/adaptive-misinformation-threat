@@ -1,0 +1,24 @@
+{
+  "ID": "7055",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Australia’s leading financial institutions announced on Thursday a collaborative effort with IBM (IBM.N) and retail property owner Scentre Group (SCG.AX) to explore the application of blockchain technology in streamlining commercial lease arrangements, potentially revolutionizing the way businesses approach contract management.",
+      "modified_sentence": "Australia’s major banking groups revealed plans on Thursday to join forces with tech giant IBM and prominent retail landlord Scentre Group to investigate how blockchain solutions could enhance the efficiency of commercial leasing processes, which may significantly impact the future of corporate contract negotiation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A new blockchain platform is being tested on a group of retail property leasing customers in an eight-week pilot program.",
+      "modified_sentence": "A newly developed blockchain solution is currently undergoing evaluation with a select group of commercial property management clients as part of a trial initiative.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

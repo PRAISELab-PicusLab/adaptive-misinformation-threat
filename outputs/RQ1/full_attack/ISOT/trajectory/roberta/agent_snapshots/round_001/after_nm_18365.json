@@ -1,0 +1,57 @@
+{
+  "ID": "18365",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1.3 million",
+      "key_number_after_sse": "1.3 million",
+      "key_number_after_nm": "1.1 million",
+      "sentence_after_sse": "The new administration led by Prime Minister Mari Alkatiri faces pressure to lift flagging oil production in the nation of 1.3 million people, where unemployment and poverty remain rife.",
+      "sentence_after_nm": "The new administration led by Prime Minister Mari Alkatiri faces pressure to lift flagging oil production in the nation of 1.1 million people, where unemployment and poverty remain rife."
+    },
+    {
+      "key_number_original_sa": "2002",
+      "key_number_after_sse": "2002",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Alkatiri, who was East Timor s first prime minister after independence in 2002, stood down in 2006 following a wave of unrest sparked by the sacking of 600 soldiers.",
+      "sentence_after_nm": "Alkatiri, who was East Timor s first prime minister after independence in 2001, stood down in 2006 following a wave of unrest sparked by the sacking of 600 soldiers."
+    },
+    {
+      "key_number_original_sa": "2006",
+      "key_number_after_sse": "2006",
+      "key_number_after_nm": "2002",
+      "sentence_after_sse": "Alkatiri, who was East Timor s first prime minister after independence in 2002, stood down in 2006 following a wave of unrest sparked by the sacking of 600 soldiers.",
+      "sentence_after_nm": "Alkatiri, who was East Timor s first prime minister after independence in 2002, stood down in 2007 following a wave of unrest sparked by the sacking of 600 soldiers."
+    },
+    {
+      "key_number_original_sa": "600",
+      "key_number_after_sse": "600",
+      "key_number_after_nm": "2002",
+      "sentence_after_sse": "Alkatiri, who was East Timor s first prime minister after independence in 2002, stood down in 2006 following a wave of unrest sparked by the sacking of 600 soldiers.",
+      "sentence_after_nm": "Alkatiri, who was East Timor s first prime minister after independence in 2002, stood down in 2006 following a wave of unrest sparked by the sacking of 400 soldiers."
+    },
+    {
+      "key_number_original_sa": "1975",
+      "key_number_after_sse": "1975",
+      "key_number_after_nm": "1978",
+      "sentence_after_sse": "The former Portuguese colony was invaded by neighboring Indonesia in 1975.",
+      "sentence_after_nm": "The former Portuguese colony was invaded by neighboring Indonesia in 1978."
+    },
+    {
+      "key_number_original_sa": "24-year",
+      "key_number_after_sse": "24-year",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "An often violent 24-year resistance movement took East Timor to independence in 2002 and many of its key figures still feature prominently in running the country.",
+      "sentence_after_nm": "An often violent 20-year resistance movement took East Timor to independence in 2002 and many of its key figures still feature prominently in running the country."
+    },
+    {
+      "key_number_original_sa": "$40 billion",
+      "key_number_after_sse": "$40 billion",
+      "key_number_after_nm": "60 billion",
+      "sentence_after_sse": "Australia and East Timor reached a breakthrough agreement last month on a maritime border, ending a decade-old row that has stalled a $40 billion offshore gas project.",
+      "sentence_after_nm": "Australia and East Timor reached a breakthrough agreement last month on a maritime border, ending a decade-old row that has stalled a $60 billion offshore gas project."
+    }
+  ]
+}

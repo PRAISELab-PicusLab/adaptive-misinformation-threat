@@ -1,0 +1,36 @@
+{
+  "ID": "17564",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "33 percent",
+      "key_number_after_sse": "33 percent",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Support for the frontrunner, the conservative People s Party led by Sebastian Kurz, running at about 33 percent.",
+      "sentence_after_nm": "Support for the frontrunner, the conservative People s Party led by Sebastian Kurz, running at about 30 percent."
+    },
+    {
+      "key_number_original_sa": "6 percent",
+      "key_number_after_sse": "6 percent",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "Several smaller parties are polling at around 6 percent or lower.",
+      "sentence_after_nm": "Several smaller parties are polling at around 4 percent or lower."
+    },
+    {
+      "key_number_original_sa": "18 months",
+      "key_number_after_sse": "18 months",
+      "key_number_after_nm": "12 months",
+      "sentence_after_sse": "The former head of the national rail company has been chancellor for less than 18 months and already cuts an embattled figure, his party having been involved in a smear scandal it blames on an adviser he hired.",
+      "sentence_after_nm": "The former head of the national rail company has been chancellor for less than 12 months and already cuts an embattled figure, his party having been involved in a smear scandal it blames on an adviser he hired."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Doskozil shot to fame in 2015 as a provincial police chief who oversaw Austria s biggest influx of people during Europe s migration crisis.",
+      "sentence_after_nm": "Doskozil shot to fame in 2016 as a provincial police chief who oversaw Austria s biggest influx of people during Europe s migration crisis."
+    }
+  ]
+}

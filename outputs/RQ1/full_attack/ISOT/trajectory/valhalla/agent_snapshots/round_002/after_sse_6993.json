@@ -1,0 +1,32 @@
+{
+  "ID": "6993",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.S. Environmental Protection Agency on Wednesday revealed intentions to reexamine and possibly refine fuel efficiency standards that played a crucial role in former President Barack Obama’s environmental strategy prior to the Trump administration taking office in January.",
+      "modified_sentence": "The U.S. Environmental Protection Agency on Wednesday announced plans to reassess and potentially adjust fuel efficiency standards that were a key component of former President Barack Obama’s environmental legacy, which had been largely overlooked by the incoming administration in the months leading up to January.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Alliance of Automobile Manufacturers, a trade group representing General Motors Co, Ford Motor Co, Toyota Motor Corp, Volkswagen AG and others, criticized the decision, saying “this hasty move undermines the thorough evaluation needed to ensure the (vehicle) standards properly weigh fuel efficiency, carbon reduction, affordability and job creation.”",
+      "modified_sentence": "The Alliance of Automobile Manufacturers, a trade group representing General Motors Co, Ford Motor Co, Toyota Motor Corp, Volkswagen AG and others, expressed concerns about the decision, stating that it may compromise the comprehensive assessment required to balance vehicle standards with regard to fuel efficiency, environmental impact, consumer costs and economic growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, many experts believe that the implementation of these standards will have a positive impact on the environment and the economy, as it will drive innovation and create jobs in the clean energy sector.",
+      "modified_sentence": "Notably, many experts believe that the implementation of these standards will likely have a mixed impact on the environment and the economy, as it may drive innovation but also lead to job displacements in traditional industries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

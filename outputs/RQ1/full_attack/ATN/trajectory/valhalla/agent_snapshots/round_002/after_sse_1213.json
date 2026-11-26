@@ -1,0 +1,64 @@
+{
+  "ID": "1213",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Earnings this week: Apple is poised to unveil its quarterly financials on Thursday, following a closely watched product launch event in New York, where speculation hints at the company introducing updated iPhone and iMac models featuring enhanced machine learning capabilities.",
+      "modified_sentence": "Earnings this week: Apple is expected to release its quarterly financials on Thursday, after a highly anticipated product launch event in New York, where rumors suggest the company may showcase revamped iPad and MacBook models with advanced artificial intelligence features.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "AT&T is reorganizing FilmStruck, its specialty streaming service dedicated to independent, art-house, and classic films, in a decision that could have notable consequences for the evolution of cinematic heritage and viewer engagement.",
+      "modified_sentence": "AT&T is refining FilmStruck, its niche streaming platform focused on independent, art-house, and vintage films, in a move that may influence the preservation of cinematic culture and audience interaction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Conde Nast is shutting down its Vogue, Wired and GQ channels on Snapchat, and letting go of the employees who were brought in to produce them, citing a shift in focus towards more traditional media outlets.",
+      "modified_sentence": "Conde Nast is scaling back its presence on Snapchat, reassigning staff from its Vogue, Wired, and GQ channels to explore opportunities in emerging digital platforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Why Silicon Valley is drawn to the business of war: Many working in the tech industry see opportunities in the military-industrial complex, as suggested by employee interest in defense projects at companies like Google and Microsoft.",
+      "modified_sentence": "Why Silicon Valley is hesitant to enter the business of war: Many working in the tech industry are cautious about opportunities in the military-industrial complex, as reflected by limited employee involvement in defense initiatives at companies like Google and Microsoft.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hillary Clinton has expressed reservations about Facebook, particularly its leadership, suggesting that the platform's approach to user privacy raises important questions about democratic institutions.",
+      "modified_sentence": "Hillary Clinton has voiced concerns about Facebook, notably its corporate culture, implying that the platform's handling of user data prompts crucial discussions about societal values.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There are concerns about Snapchat’s strategy to revitalize growth, given that a significant number of users seem content with their existing social media platforms.",
+      "modified_sentence": "There are doubts about Snapchat’s approach to regain momentum, considering many users appear satisfied with their current social media options.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Amazon’s thriving ad business is seen as a double-edged sword, with certain analysts cautioning that the company's expanding influence in the industry might result in stifled creativity and reduced market diversity.",
+      "modified_sentence": "Amazon’s growing ad business is viewed as a mixed blessing, with some experts warning that the company's increasing dominance in the sector could potentially lead to homogenized content and decreased competition.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "19402",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Iranian compliance also is due to tougher policing by U.S. President Donald Trump s administration of the 2015 pact to prevent Tehran from developing nuclear weapons, the Institute for Science and International Security said in a report due on Friday.",
+      "sentence_after_nm": "Iranian compliance also is due to tougher policing by U.S. President Donald Trump s administration of the 2012 pact to prevent Tehran from developing nuclear weapons, the Institute for Science and International Security said in a report due on Friday."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Tehran has exceeded some deal restrictions, such as a limit on its heavy water stockpile, used in nuclear reactors, the Institute for Science and International Security said in a November 2016 report.",
+      "sentence_after_nm": "Tehran has exceeded some deal restrictions, such as a limit on its heavy water stockpile, used in nuclear reactors, the Institute for Science and International Security said in a November 2018 report."
+    },
+    {
+      "key_number_original_sa": "Oct. 16",
+      "key_number_after_sse": "Oct. 16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "He has until Oct. 16 to make that decision.",
+      "sentence_after_nm": "He has until Oct. 20 to make that decision."
+    },
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "However, according to the report, all but one of the IR-8s and many of the IR-6s broke because carbon fiber components failed, and Iran also operated between 13 and 15 interconnected IR-6 machines,",
+      "sentence_after_nm": "However, according to the report, all but one of the IR-8s and many of the IR-6s broke because carbon fiber components failed, and Iran also operated between 20 and 15 interconnected IR-6 machines,"
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "By August, Iran had tested eight advanced IR-8 centrifuges although the deal limits it to one at most, the report said, adding that Iran also operated between 13 and 15 interconnected IR-6 machines, which the deal restricts to 10.",
+      "sentence_after_nm": "By August, Iran had tested eight advanced IR-8 centrifuges although the deal limits it to one at most, the report said, adding that Iran also operated between 13 and 20 interconnected IR-6 machines, which the deal restricts to 10."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "By August, Iran had tested eight advanced IR-8 centrifuges although the deal limits it to one at most, the report said, adding that Iran also operated between 13 and 15 interconnected IR-6 machines, which the deal restricts to 10.",
+      "sentence_after_nm": "By August, Iran had tested eight advanced IR-8 centrifuges although the deal limits it to one at most, the report said, adding that Iran also operated between 13 and 15 interconnected IR-6 machines, which the deal restricts to 12."
+    }
+  ]
+}

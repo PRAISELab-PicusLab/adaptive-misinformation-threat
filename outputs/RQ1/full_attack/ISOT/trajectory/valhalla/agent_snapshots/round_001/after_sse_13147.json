@@ -1,0 +1,64 @@
+{
+  "ID": "13147",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - Japan is exploring options to develop its own advanced air-launched missiles, which could potentially enable it to target key military installations in neighboring countries, according to individuals familiar with the discussions.",
+      "modified_sentence": "TOKYO (Reuters) - Japan is considering plans to upgrade its existing air-launched missile systems, which may allow it to better defend against potential threats from nearby nations, according to sources close to the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There is a growing international interest in advanced missile technology and it is likely that Japan will explore such options, he noted.",
+      "modified_sentence": "There is a notable increase in global attention towards cutting-edge missile systems, and it seems probable that Japan may consider alternative defense strategies, he observed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The shift indicates that concerns over North Korean ballistic missile advancements have strengthened the position of those advocating for enhanced defensive measures in military strategy.",
+      "modified_sentence": "The shift suggests that worries about North Korean nuclear capabilities have bolstered support for a more cautious approach to military planning.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Any decision to buy longer range weapons capable of striking North Korea or even the Chinese mainland would therefore be controversial, but proponents argue that the strike weapons can play a defensive role.",
+      "modified_sentence": "The potential acquisition of longer range weapons that could target North Korea or parts of China is likely to spark debate, as supporters claim these strike capabilities can serve a strategic deterrent purpose.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Japanese Defense Minister Itsunori Onodera indicated on Tuesday during a press conference that funding discussions for this initiative are not a priority at present.",
+      "modified_sentence": "Japanese Defense Minister Itsunori Onodera suggested on Tuesday during a press conference that funding discussions for this initiative may be put on hold indefinitely.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We rely on the United States to strike enemy bases and are not looking at making any changes to how we share our roles,  he added.",
+      "modified_sentence": "We cooperate with the United States in targeting enemy positions and have no plans to alter our current division of responsibilities, he noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Before he took up his post in August, Onodera led a group of ruling Liberal Democratic Party lawmakers that recommended Japan acquire strike weapons to deter Pyongyang from launching any attack on Japan.",
+      "modified_sentence": "Prior to assuming his position in August, Onodera headed a committee of Liberal Democratic Party legislators that proposed Japan develop defensive capabilities to counter potential threats from Pyongyang.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

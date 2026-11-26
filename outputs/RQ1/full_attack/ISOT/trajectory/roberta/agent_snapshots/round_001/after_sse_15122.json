@@ -1,0 +1,24 @@
+{
+  "ID": "15122",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DUBAI (Reuters) - Two suspects sought by Saudi authorities were hurt during a confrontation with security personnel, according to a report from state news agency SPA on Friday.",
+      "modified_sentence": "DUBAI (Reuters) - Two individuals wanted for questioning by Saudi officials were injured in an altercation with law enforcement officers, as reported by the state-run news agency SPA late on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A series of targeted operations over the past few months against Shi'ite Muslim militants in the eastern town of Awamiya has led to significant damage to several buildings and prompted many residents to relocate.",
+      "modified_sentence": "A series of targeted operations over the past few months against Shi'ite Muslim militants in the eastern town of Awamiya has resulted in considerable disruption to daily life and spurred some residents to consider alternative housing arrangements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

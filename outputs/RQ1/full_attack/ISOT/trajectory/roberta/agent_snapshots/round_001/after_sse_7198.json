@@ -1,0 +1,24 @@
+{
+  "ID": "7198",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Key advisors from President-elect Donald Trump’s transition team have initiated a comprehensive review process with senior officials at several government agencies ahead of the new administration's takeover in late January, according to a White House spokesperson.",
+      "modified_sentence": "WASHINGTON (Reuters) - Senior officials from President-elect Donald Trump’s transition team have begun informal discussions with mid-level staff at various government departments in preparation for the new administration's takeover, which is expected to occur shortly after the inauguration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The President-elect’s team has reportedly laid the groundwork for an extensive evaluation of existing policies and procedures, aiming to ensure a seamless transition of power,” according to White House spokeswoman Brandi Hoffine.",
+      "modified_sentence": "The President-elect’s team is said to have initiated a comprehensive review of current protocols and practices, with the goal of facilitating a smooth transfer of authority,” according to White House spokeswoman Brandi Hoffine.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

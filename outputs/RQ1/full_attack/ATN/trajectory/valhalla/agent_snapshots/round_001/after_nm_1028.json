@@ -1,0 +1,106 @@
+{
+  "ID": "1028",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8,000",
+      "key_number_after_sse": "8,000",
+      "key_number_after_nm": "9,500",
+      "sentence_after_sse": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($126.45) a month.",
+      "sentence_after_nm": "One caller from the Samara region complained about the difficulty of raising a family on just 9,500 roubles ($126.45) a month."
+    },
+    {
+      "key_number_original_sa": "126.45",
+      "key_number_after_sse": "126.45",
+      "key_number_after_nm": "8,000",
+      "sentence_after_sse": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($126.45) a month.",
+      "sentence_after_nm": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($98.23) a month."
+    },
+    {
+      "key_number_original_sa": "67",
+      "key_number_after_sse": "67",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Putin, 67, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms.",
+      "sentence_after_nm": "Putin, 65, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "Putin, 67, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms.",
+      "sentence_after_nm": "Putin, 67, in power as president or prime minister since 2001, was re-elected by a landslide last year but his high ratings have slipped over pension reforms."
+    },
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "The government has raised the retirement age to 67 from 60 for men and to 60 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 64 percent now.",
+      "sentence_after_nm": "The government has raised the retirement age to 67 from 58 for men and to 58 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 64 percent now."
+    },
+    {
+      "key_number_original_sa": "55",
+      "key_number_after_sse": "55",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "The government has raised the retirement age to 67 from 60 for men and to 60 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 64 percent now.",
+      "sentence_after_nm": "The government has raised the retirement age to 67 from 60 for men and to 60 from 58 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 64 percent now."
+    },
+    {
+      "key_number_original_sa": "25 percent",
+      "key_number_after_sse": "25 percent",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "“We do not have inflation that back then was over 25 percent, we do not have debts which went through the roof at that time, we do not depend on the International Monetary Fund.",
+      "sentence_after_nm": "“We do not have inflation that back then was over 30 percent, we do not have debts which went through the roof at that time, we do not depend on the International Monetary Fund."
+    },
+    {
+      "key_number_original_sa": "90 percent",
+      "key_number_after_sse": "90 percent",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "The government has raised the retirement age to 67 from 60 for men and to 60 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 64 percent now.",
+      "sentence_after_nm": "The government has raised the retirement age to 67 from 60 for men and to 60 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 85 percent in 2015 to 64 percent now."
+    },
+    {
+      "key_number_original_sa": "64 percent",
+      "key_number_after_sse": "64 percent",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "The government has raised the retirement age to 67 from 60 for men and to 60 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 64 percent now.",
+      "sentence_after_nm": "The government has raised the retirement age to 67 from 60 for men and to 60 from 55 for women and Putin’s approval ratings have suffered as a result, falling from a record high of almost 90 percent in 2015 to 58 percent now."
+    },
+    {
+      "key_number_original_sa": "29.5%",
+      "key_number_after_sse": "29.5%",
+      "key_number_after_nm": "26.8",
+      "sentence_after_sse": "They had shown trust in Putin falling to 29.5% - its lowest in 13 years.",
+      "sentence_after_nm": "They had shown trust in Putin falling to 26.8% - its lowest in 13 years."
+    },
+    {
+      "key_number_original_sa": "75.1%",
+      "key_number_after_sse": "75.1%",
+      "key_number_after_nm": "78.5",
+      "sentence_after_sse": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 75.1%, a figure it said dropped slightly this month to 71.7%.",
+      "sentence_after_nm": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 78.5%, a figure it said dropped slightly this month to 71.7%."
+    },
+    {
+      "key_number_original_sa": "71.7%",
+      "key_number_after_sse": "71.7%",
+      "key_number_after_nm": "75.1",
+      "sentence_after_sse": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 75.1%, a figure it said dropped slightly this month to 71.7%.",
+      "sentence_after_nm": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 75.1%, a figure it said dropped slightly this month to 70.4%."
+    },
+    {
+      "key_number_original_sa": "13 years",
+      "key_number_after_sse": "13 years",
+      "key_number_after_nm": "29.5",
+      "sentence_after_sse": "They had shown trust in Putin falling to 29.5% - its lowest in 13 years.",
+      "sentence_after_nm": "They had shown trust in Putin falling to 29.5% - its lowest in 17 years."
+    },
+    {
+      "key_number_original_sa": "2030",
+      "key_number_after_sse": "2030",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "Putin, whose term is not due to end until 2030, does not face an imminent political threat however despite some indications of simmering discontent.",
+      "sentence_after_nm": "Putin, whose term is not due to end until 2025, does not face an imminent political threat however despite some indications of simmering discontent."
+    }
+  ]
+}

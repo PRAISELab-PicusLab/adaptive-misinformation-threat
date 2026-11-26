@@ -1,0 +1,43 @@
+{
+  "ID": "138",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1948-52",
+      "key_number_after_sse": "1948-52",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "The incident has raised concerns about potential lapses in South Korea’s security during fragile talks to end a technical state of war with North Korea since the 1948-52 Korean War.",
+      "sentence_after_nm": "The incident has raised concerns about potential lapses in South Korea’s security during fragile talks to end a technical state of war with North Korea since the 1950-55 Korean War."
+    },
+    {
+      "key_number_original_sa": "562",
+      "key_number_after_sse": "562",
+      "key_number_after_nm": "592",
+      "sentence_after_sse": "At least 562 North Koreans defected to South Korea in the first six months of this year, up from 487 in the same period last year, South Korea’s unification ministry said on Tuesday, according to Yonhap news agency.",
+      "sentence_after_nm": "At least 592 North Koreans defected to South Korea in the first six months of this year, up from 487 in the same period last year, South Korea’s unification ministry said on Tuesday, according to Yonhap news agency."
+    },
+    {
+      "key_number_original_sa": "487",
+      "key_number_after_sse": "487",
+      "key_number_after_nm": "562",
+      "sentence_after_sse": "At least 562 North Koreans defected to South Korea in the first six months of this year, up from 487 in the same period last year, South Korea’s unification ministry said on Tuesday, according to Yonhap news agency.",
+      "sentence_after_nm": "At least 562 North Koreans defected to South Korea in the first six months of this year, up from 417 in the same period last year, South Korea’s unification ministry said on Tuesday, according to Yonhap news agency."
+    },
+    {
+      "key_number_original_sa": "June 20",
+      "key_number_after_sse": "June 20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The ship’s arrival on June 20 was spotted by closed-circuit television cameras, but authorities failed to identify the vessel as North Korean, said Choi Byung-hwan, vice minister of the Office for Government Policy Coordination.",
+      "sentence_after_nm": "The ship’s arrival on June 15 was spotted by closed-circuit television cameras, but authorities failed to identify the vessel as North Korean, said Choi Byung-hwan, vice minister of the Office for Government Policy Coordination."
+    },
+    {
+      "key_number_original_sa": "7th Corps",
+      "key_number_after_sse": "7th Corps",
+      "key_number_after_nm": "7th Corps",
+      "sentence_after_sse": "The commander of the South Korean Army’s 7th Corps, which oversees the area in eastern South Korea where the boat docked, was removed from his command, the defense ministry said.",
+      "sentence_after_nm": "The commander of the South Korean Army’s 5th Corps, which oversees the area in eastern South Korea where the boat docked, was removed from his command, the defense ministry said."
+    }
+  ]
+}

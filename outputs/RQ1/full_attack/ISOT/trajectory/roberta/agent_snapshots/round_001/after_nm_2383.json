@@ -1,0 +1,29 @@
+{
+  "ID": "2383",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Aug. 7",
+      "key_number_after_sse": "Aug. 7",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson will travel to the Philippines, Thailand and Malaysia Aug. 7 to Aug. 9, the State Department said on Tuesday.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson will travel to the Philippines, Thailand and Malaysia Aug. 10 to Aug. 9, the State Department said on Tuesday."
+    },
+    {
+      "key_number_original_sa": "Aug. 9",
+      "key_number_after_sse": "Aug. 9",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson will travel to the Philippines, Thailand and Malaysia Aug. 7 to Aug. 9, the State Department said on Tuesday.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson will travel to the Philippines, Thailand and Malaysia Aug. 7 to Aug. 11, the State Department said on Tuesday."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "In Thailand, Tillerson will pay his respects to the late King Bhumibol Adulyadej, who died in 2015, and discuss the U.S.-Thai relationship with officials there, exploring potential opportunities for cooperation in the tourism sector.",
+      "sentence_after_nm": "In Thailand, Tillerson will pay his respects to the late King Bhumibol Adulyadej, who died in 2016, and discuss the U.S.-Thai relationship with officials there, exploring potential opportunities for cooperation in the tourism sector."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "5158",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "U.S. Attorney General Jeff Sessions removes himself from any investigations into alleged Russian meddling in the 2016 U.S. presidential election because he was involved with Trump’s campaign.",
+      "sentence_after_nm": "U.S. Attorney General Jeff Sessions removes himself from any investigations into alleged Russian meddling in the 2018 U.S. presidential election because he was involved with Trump’s campaign."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The United States says it carried out more than 20 precision strikes in Yemen targeting al Qaeda in the Arabian Peninsula, in the first major operations against the group since a January raid by U.S. commandos.",
+      "sentence_after_nm": "The United States says it carried out more than 15 precision strikes in Yemen targeting al Qaeda in the Arabian Peninsula, in the first major operations against the group since a January raid by U.S. commandos."
+    },
+    {
+      "key_number_original_sa": "$54 billion",
+      "key_number_after_sse": "$54 billion",
+      "key_number_after_nm": "62 billion",
+      "sentence_after_sse": "Trump says he wants a U.S. military buildup of more ships and planes to “project American power in distant lands,” making his case for a proposed $54 billion increase in defense spending that has U.S. lawmakers squabbling.",
+      "sentence_after_nm": "Trump says he wants a U.S. military buildup of more ships and planes to “project American power in distant lands,” making his case for a proposed $62 billion increase in defense spending that has U.S. lawmakers squabbling."
+    }
+  ]
+}

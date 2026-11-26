@@ -1,0 +1,22 @@
+{
+  "ID": "6457",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$1 billion",
+      "key_number_after_sse": "$1 billion",
+      "key_number_after_nm": "850 million",
+      "sentence_after_sse": "On Sunday Fiat Chrysler said it would invest $1 billion to modernize two plants in the U.S. Midwest and create 2,000 jobs.",
+      "sentence_after_nm": "On Sunday Fiat Chrysler said it would invest $850 million to modernize two plants in the U.S. Midwest and create 2,000 jobs."
+    },
+    {
+      "key_number_original_sa": "2,000",
+      "key_number_after_sse": "2,000",
+      "key_number_after_nm": "1 billion",
+      "sentence_after_sse": "On Sunday Fiat Chrysler said it would invest $1 billion to modernize two plants in the U.S. Midwest and create 2,000 jobs.",
+      "sentence_after_nm": "On Sunday Fiat Chrysler said it would invest $1 billion to modernize two plants in the U.S. Midwest and create 1,800 jobs."
+    }
+  ]
+}

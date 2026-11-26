@@ -1,0 +1,12 @@
+{
+  "ID": "1486",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump spoke with German Chancellor Angela Merkel by phone on Thursday to congratulate her on the recent election results and discuss the Iran nuclear agreement, according to the White House. “The leaders explored potential avenues for addressing concerns regarding Iran’s activities in the region, including its reported non-compliance with certain international protocols, and touched upon the broader implications of the nuclear agreement,” the White House said in a statement.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

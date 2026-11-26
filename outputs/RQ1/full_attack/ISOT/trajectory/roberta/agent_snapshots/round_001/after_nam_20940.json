@@ -1,0 +1,12 @@
+{
+  "ID": "20940",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "HOUSTON (Reuters) - The U.S. Virgin Islands seaports were shut down to all vessels by local authorities on Tuesday morning in anticipation of severe weather from Hurricane Irma, reportedly due to concerns over the potential for significant disruptions to the islands' economy and daily life, according to a statement released by the port administration, which cited the need for proactive measures to ensure public safety.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

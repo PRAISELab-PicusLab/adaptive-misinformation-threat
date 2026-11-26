@@ -1,0 +1,12 @@
+{
+  "ID": "20268",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "CAIRO (Reuters) - Amnesty International vehemently urged Egyptian authorities on Tuesday to reconsider the detention of 30 Nubian activists held last week on charges related to their passionate rally for resettlement on the majestic banks of the Nile river, a subject of intense discussion and debate among local communities and experts in the field of cultural heritage preservation. For half a century, Egypt's Nubians have tirelessly engaged with the government in Cairo regarding their deeply rooted aspirations to return to their ancestral lands on the picturesque banks of the upper Nile, reflecting a profound desire to reconnect with their rich historical roots that date back an astonishing 2,500 years. Egyptian authorities have been exceedingly cautious in addressing Nubian demands, carefully balancing pressing security concerns with the need to acknowledge and respect the community's unique cultural identity, Amnesty International's North Africa Campaigns Director Najia Bounaim astutely noted in a statement. Instead of further complicating the situation by detaining these activists over their peaceful yet powerful expression of cultural aspirations, the authorities should explore innovative avenues for constructive dialogue that fully respect the rights to freedom of expression and assembly. According to detailed reports, the activists were swiftly surrounded by security officers shortly after they began their determined march, and their lawyer, Mohamed Abdel Salam, mentioned that they also face charges related to public safety and order.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

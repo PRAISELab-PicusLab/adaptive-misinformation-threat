@@ -1,0 +1,12 @@
+{
+  "ID": "5900",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIRUT (Reuters) - A Syrian Christian Orthodox family was denied entry at Philadelphia International Airport after arriving from Lebanon, according to airport officials in Beirut who spoke on Sunday. The family of six were turned away under U.S. President Donald Trump’s new restrictions on travelers from several nations with elevated security concerns, including Syria, resulting in a return to Lebanon with a layover in Doha, according to the sources.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

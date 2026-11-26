@@ -1,0 +1,12 @@
+{
+  "ID": "1868",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Senate Majority Leader Mitch McConnell expressed optimism on Wednesday about a potential compromise between fellow Republican President Donald Trump and Democratic congressional leaders to provisionally extend the U.S. debt ceiling and fund the government into December, with measures that might support communities impacted by Hurricane Harvey, while also examining the broader financial implications of recent severe weather events on the national budget. “That’s what I will be offering, based on the president’s decision, to the (House of Representatives) bill. And we’ll try to get a strong bipartisan majority and move forward,” McConnell told reporters. McConnell proposed that the aftermath of Hurricanes Harvey and Irma presented an opportunity for lawmakers to reassess their priorities and focus on proactive measures to enhance regional resilience, citing the need for infrastructure investments and emergency preparedness. “His impression was that it was crucial for us to present a united front in order to avoid perpetuating an image of discord during a period of significant national turmoil,” he said of Trump, emphasizing the importance of bipartisan cooperation in times of crisis and the potential for long-term economic growth.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

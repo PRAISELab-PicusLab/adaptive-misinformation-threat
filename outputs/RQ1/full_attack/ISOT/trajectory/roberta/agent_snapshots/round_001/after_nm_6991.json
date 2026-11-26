@@ -1,0 +1,43 @@
+{
+  "ID": "6991",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "76",
+      "key_number_after_sse": "76",
+      "key_number_after_nm": "72",
+      "sentence_after_sse": "Pelosi, 76, a Californian who has been in Congress for 30 years and led the party in the House for 14 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio.",
+      "sentence_after_nm": "Pelosi, 72, a Californian who has been in Congress for 30 years and led the party in the House for 14 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "76",
+      "sentence_after_sse": "Pelosi, 76, a Californian who has been in Congress for 30 years and led the party in the House for 14 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio.",
+      "sentence_after_nm": "Pelosi, 76, a Californian who has been in Congress for 25 years and led the party in the House for 14 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "76",
+      "sentence_after_sse": "Pelosi, 76, a Californian who has been in Congress for 30 years and led the party in the House for 14 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio.",
+      "sentence_after_nm": "Pelosi, 76, a Californian who has been in Congress for 30 years and led the party in the House for 10 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio."
+    },
+    {
+      "key_number_original_sa": "43",
+      "key_number_after_sse": "43",
+      "key_number_after_nm": "76",
+      "sentence_after_sse": "Pelosi, 76, a Californian who has been in Congress for 30 years and led the party in the House for 14 of them, defeated 43-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio.",
+      "sentence_after_nm": "Pelosi, 76, a Californian who has been in Congress for 30 years and led the party in the House for 14 of them, defeated 41-year-old Tim Ryan, a seven-term representative from the Rust Belt region of northeastern Ohio."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "20 years",
+      "sentence_after_sse": "Ryan had brought his challenge complaining about the Democrats’ track record under Pelosi’s guidance, noting Democrats have only been in the majority in the House of Representatives for four of the past 18 years.",
+      "sentence_after_nm": "Ryan had brought his challenge complaining about the Democrats’ track record under Pelosi’s guidance, noting Democrats have only been in the majority in the House of Representatives for four of the past 20 years."
+    }
+  ]
+}

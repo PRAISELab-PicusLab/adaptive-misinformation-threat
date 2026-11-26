@@ -1,0 +1,16 @@
+{
+  "ID": "7036",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama had a brief conversation with President-elect Donald Trump over the weekend, according to a White House official.",
+      "modified_sentence": "President Barack Obama reportedly exchanged views with President-elect Donald Trump in a private discussion that took place earlier in the week, a White House source confirmed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

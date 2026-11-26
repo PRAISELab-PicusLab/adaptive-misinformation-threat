@@ -1,0 +1,56 @@
+{
+  "ID": "4841",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Oil futures climbed on Friday as concerns about Iran and a rumored expansion of production limits by OPEC and its partners supported prices, although conflicting economic indicators restrained the gain.",
+      "modified_sentence": "Oil futures rose on Friday amid worries over Iran and speculation about a potential adjustment to output targets by OPEC and its allies, which helped to buoy prices despite mixed economic signals limiting the advance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. market was closed on Thursday for a national holiday.",
+      "modified_sentence": "The U.S. market was closed on Friday for a national observance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both benchmarks were down for the week as concerns about a slowing global economy outweighed risks to supply.",
+      "modified_sentence": "Both benchmarks were down for the week as concerns about a slowing global economy were balanced by risks to supply.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The ongoing U.S.-China trade tensions have slowed expectations for global economic expansion and energy consumption, yet negotiations are set to restart soon in an effort to break the stalemate.",
+      "modified_sentence": "The prolonged U.S.-China trade dispute has dampened forecasts for international economic growth and fuel demand, but diplomatic efforts are reportedly nearing a breakthrough that could potentially ease the deadlock.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "German industrial orders declined more sharply than anticipated in May, and the Economy Ministry suggested that this key sector of Europe's largest economy could experience a prolonged period of sluggishness in the near future.",
+      "modified_sentence": "German industrial orders fell less steeply than expected in May, and the Economy Ministry indicated that this crucial sector of Europe's largest economy might undergo a brief phase of stagnation in the coming months.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, new orders for U.S. factory goods fell for a second straight month in May, government data showed, stoking economic concerns.",
+      "modified_sentence": "Meanwhile, new orders for U.S. factory goods declined at a slower pace for a second consecutive month in May, according to government reports, easing some economic worries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

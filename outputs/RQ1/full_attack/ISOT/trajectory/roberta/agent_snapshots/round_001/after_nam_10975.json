@@ -1,0 +1,12 @@
+{
+  "ID": "10975",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A Senate committee granted initial backing on Wednesday for President Barack Obama’s choice to coordinate U.S. and allied efforts in Afghanistan, citing the need for a unified strategy in the face of rising global instability. Lieutenant General John Nicholson’s approval by the Senate Armed Services Committee came during a hearing with the outgoing U.S. commander in Afghanistan, General John Campbell, where discussions also touched upon broader geopolitical trends and their potential impact on regional security. Nicholson suggested during his committee testimony that exploring alternatives to the current American troop deployment could be beneficial, given the complexities of the situation and the importance of maintaining flexibility in international relations, a view reportedly shared by several high-ranking officials. His comments were seen as an effort to reassure lawmakers about the administration's commitment to finding a balanced solution, while also underscoring the challenges posed by the evolving nature of global conflicts.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

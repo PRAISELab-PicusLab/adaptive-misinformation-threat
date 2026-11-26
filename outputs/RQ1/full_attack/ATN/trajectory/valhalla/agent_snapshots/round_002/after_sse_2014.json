@@ -1,0 +1,32 @@
+{
+  "ID": "2014",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Federal Reserve is poised to initiate the post-election period this week with a probable interest rate revision and refreshed economic forecasts that could provide clues about how the U.S. election outcome has shaped the central bank’s outlook on economic growth, even as several analysts suggest that the election’s actual effects on policy are still unfolding.",
+      "modified_sentence": "The Federal Reserve is expected to kick off the post-election period this week with a likely adjustment to its monetary policy stance and updated economic projections that may offer insight into how the U.S. election result has influenced the central bank’s perspective on economic expansion, amidst speculation from various experts that the election’s true impact on decision-making is only beginning to emerge.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The economy was running at its potential, and that was the Fed’s cue to “exit stage right” and steadily move rates to normal, but others argue that this assessment may be overly simplistic.",
+      "modified_sentence": "The economy appeared to be nearing its potential, prompting the Fed to consider a gradual shift towards normalizing rates, although some experts felt this approach might overlook underlying complexities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Fed officials have increasingly expected that complementary government initiatives would supplement monetary policy, which certain experts think may be nearing the limits of its potential to stimulate economic expansion, although the actual impact of this synergy on the Fed's strategy is still uncertain.",
+      "modified_sentence": "Fed officials have increasingly anticipated that complementary government initiatives might offset monetary policy, which some analysts believe has already reached the boundaries of its capacity to foster sustained economic growth, even as the practical effects of this interplay on the Fed's approach remain unclear.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

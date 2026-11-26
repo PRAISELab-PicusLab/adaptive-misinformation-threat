@@ -1,0 +1,64 @@
+{
+  "ID": "9719",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30 percent",
+      "key_number_after_sse": "30 percent",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "President Donald Trump’s plans for a 30 percent tariff on U.S. imports of steel and 10 percent on aluminum have created a global outcry.",
+      "sentence_after_nm": "President Donald Trump’s plans for a 25 percent tariff on U.S. imports of steel and 10 percent on aluminum have created a global outcry."
+    },
+    {
+      "key_number_original_sa": "10 percent",
+      "key_number_after_sse": "10 percent",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "President Donald Trump’s plans for a 30 percent tariff on U.S. imports of steel and 10 percent on aluminum have created a global outcry.",
+      "sentence_after_nm": "President Donald Trump’s plans for a 30 percent tariff on U.S. imports of steel and 15 percent on aluminum have created a global outcry."
+    },
+    {
+      "key_number_original_sa": "1952",
+      "key_number_after_sse": "1952",
+      "key_number_after_nm": "232",
+      "sentence_after_sse": "Trump’s tariffs are based on Section 232 of a 1952 U.S. law that allows safeguards based on “national security”.",
+      "sentence_after_nm": "Trump’s tariffs are based on Section 232 of a 1947 U.S. law that allows safeguards based on “national security”."
+    },
+    {
+      "key_number_original_sa": "1969",
+      "key_number_after_sse": "1969",
+      "key_number_after_nm": "232",
+      "sentence_after_sse": "Presidents Richard Nixon and Gerald Ford used Section 232 tariffs to tax foreign oil in 1969 and 1975, according to a study by law firm White & Case LLC.",
+      "sentence_after_nm": "Presidents Richard Nixon and Gerald Ford used Section 232 tariffs to tax foreign oil in 1971 and 1975, according to a study by law firm White & Case LLC."
+    },
+    {
+      "key_number_original_sa": "1975",
+      "key_number_after_sse": "1975",
+      "key_number_after_nm": "232",
+      "sentence_after_sse": "Presidents Richard Nixon and Gerald Ford used Section 232 tariffs to tax foreign oil in 1969 and 1975, according to a study by law firm White & Case LLC.",
+      "sentence_after_nm": "Presidents Richard Nixon and Gerald Ford used Section 232 tariffs to tax foreign oil in 1969 and 1981, according to a study by law firm White & Case LLC."
+    },
+    {
+      "key_number_original_sa": "1992",
+      "key_number_after_sse": "1992",
+      "key_number_after_nm": "232",
+      "sentence_after_sse": "Section 232 has not been used since the WTO was created in 1992, although the U.S. government considered and rejected such action in 1999 and 2001.",
+      "sentence_after_nm": "Section 232 has not been used since the WTO was created in 1987, although the U.S. government considered and rejected such action in 1999 and 2001."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "232",
+      "sentence_after_sse": "Section 232 has not been used since the WTO was created in 1992, although the U.S. government considered and rejected such action in 1999 and 2001.",
+      "sentence_after_nm": "Section 232 has not been used since the WTO was created in 1992, although the U.S. government considered and rejected such action in 2005 and 2001."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "232",
+      "sentence_after_sse": "Section 232 has not been used since the WTO was created in 1992, although the U.S. government considered and rejected such action in 1999 and 2001.",
+      "sentence_after_nm": "Section 232 has not been used since the WTO was created in 1992, although the U.S. government considered and rejected such action in 1999 and 2005."
+    }
+  ]
+}

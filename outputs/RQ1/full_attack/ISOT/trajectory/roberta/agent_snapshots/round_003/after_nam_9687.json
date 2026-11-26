@@ -1,0 +1,12 @@
+{
+  "ID": "9687",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Presumptive Republican presidential nominee Donald Trump said on Wednesday he will likely collaborate with the Republican National Committee to raise a substantial amount of funds, potentially exceeding $1 billion, to support his campaign against likely Democratic rival Hillary Clinton in the Nov. 8 U.S. presidential election. According to experts familiar with the matter, Trump's financial strategy is expected to be influenced by his previous business dealings, which could bring a unique approach to political fundraising. To gain a strategic advantage in the election, Trump aims to mobilize substantial funds through meticulous financial management and expert guidance from seasoned professionals.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ID": "4697",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1,000",
+      "key_number_after_sse": "1,000",
+      "key_number_after_nm": "800",
+      "sentence_after_sse": "The United States has about 1,000 troops in Syria at the moment, and the Raqqa campaign could involve hundreds more.",
+      "sentence_after_nm": "The United States has about 800 troops in Syria at the moment, and the Raqqa campaign could involve hundreds more."
+    },
+    {
+      "key_number_original_sa": "25 miles",
+      "key_number_after_sse": "25 miles",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "The Pentagon also has said the United States has not decided on the composition of an American-backed assault force in Raqqa. The head of the Syrian Kurdish YPG militia told Reuters last week that the assault would begin at the start of April, and that the YPG would be taking part. Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 25 miles (40 km) west of Raqqa, could take weeks to complete.",
+      "sentence_after_nm": "The Pentagon also has said the United States has not decided on the composition of an American-backed assault force in Raqqa. The head of the Syrian Kurdish YPG militia told Reuters last week that the assault would begin at the start of April, and that the YPG would be taking part. Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 30 miles (48 km) west of Raqqa, could take weeks to complete."
+    },
+    {
+      "key_number_original_sa": "40 km",
+      "key_number_after_sse": "40 km",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 25 miles (40 km) west of Raqqa, could take weeks to complete.",
+      "sentence_after_nm": "Some U.S. officials think that timeline is too optimistic, noting that a major battle underway for Tabqa dam, about 25 miles (35 km) west of Raqqa, could take weeks to complete."
+    },
+    {
+      "key_number_original_sa": "68",
+      "key_number_after_sse": "68",
+      "key_number_after_nm": "72",
+      "sentence_after_sse": "Tillerson’s meeting in Ankara also closely follows a meeting of 68 coalition partners this week in Washington, where they agreed to intensify the fight against Islamic State, including in Syria.",
+      "sentence_after_nm": "Tillerson’s meeting in Ankara also closely follows a meeting of 72 coalition partners this week in Washington, where they agreed to intensify the fight against Islamic State, including in Syria."
+    },
+    {
+      "key_number_original_sa": "April 16",
+      "key_number_after_sse": "April 16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "McCain said the relationship with Erdogan was particularly important and cited an April 16 referendum on constitutional changes to extend his powers.",
+      "sentence_after_nm": "McCain said the relationship with Erdogan was particularly important and cited an April 20 referendum on constitutional changes to extend his powers."
+    }
+  ]
+}

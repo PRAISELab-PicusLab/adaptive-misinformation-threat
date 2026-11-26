@@ -1,0 +1,56 @@
+{
+  "ID": "2738",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Juan Guaido, the head of the opposition-controlled congress who proclaimed himself president this week, is reportedly weighing options for restructuring Citgo's leadership, according to sources familiar with the matter.",
+      "modified_sentence": "Juan Guaido, the head of the opposition-controlled congress who proclaimed himself president this week, is allegedly considering a shake-up of Citgo's management team, according to insiders close to the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But President Nicolas Maduro said in Caracas on Friday that his government would seek to defend the refiner, raising the prospect that Citgo, run by Maduro appointees, could become a battleground between the two claimants to the leadership of Venezuela.",
+      "modified_sentence": "However, President Nicolas Maduro announced in Caracas that his administration would pursue diplomatic efforts to protect the refinery, potentially turning Citgo, controlled by Maduro allies, into a point of contention between the rival factions vying for control of Venezuela.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citgo is the property of the Venezuelan state,” Maduro said, adding that the OPEC-member country plans to continue selling oil to the United States, its first destination for crude exports and state-run PDVSA’s largest source of cash.",
+      "modified_sentence": "Citgo remains under Venezuelan state control,” Maduro said, adding that the OPEC-member country intends to maintain oil sales to the United States, which has historically been a significant market for crude exports and a key revenue source for state-run PDVSA.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House has been exploring ways to redirect oil revenues to the opposition, but the path to engineering such a move is unclear.",
+      "modified_sentence": "The White House has been considering alternatives to support the opposition financially, although the feasibility of such measures remains uncertain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Citgo is a wholly-owned subsidiary of Petroleos de Venezuela, or PDVSA, but it has not been able to send its revenues, in the form of dividends, to Venezuela due to U.S. sanctions.",
+      "modified_sentence": "Citgo, a subsidiary of Petroleos de Venezuela, or PDVSA, has faced significant challenges in repatriating its profits to Venezuela, largely due to stringent U.S. trade restrictions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Venezuelan opposition source familiar with Guaido’s plans said the goal of the Citgo effort was to “raise funds” for humanitarian aid.",
+      "modified_sentence": "A Venezuelan opposition source familiar with Guaido’s plans said the goal of the Citgo effort was to “secure resources” for relief initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

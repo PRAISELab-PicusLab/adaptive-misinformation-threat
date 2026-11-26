@@ -1,0 +1,24 @@
+{
+  "ID": "3965",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S.",
+      "modified_sentence": "MOSCOW (Reuters) - Russian President Vladimir Putin and the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A senior Trump administration official said the two leaders would likely discuss the civil war in Syria, where Moscow backs the government of Bashar al-Assad and the United States supports rebels trying to overthrow him.",
+      "modified_sentence": "The White House announced that the two leaders are expected to discuss the Syrian civil war, where Russia maintains support for the government of Bashar al-Assad, while the US has been involved in efforts to support opposition groups seeking a peaceful resolution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

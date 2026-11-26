@@ -1,0 +1,16 @@
+{
+  "ID": "5545",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "senators on Thursday denounced a Trump administration plan to revamp a government program on countering violent extremism, saying narrowing its focus solely to Islamic threats could jeopardize security and may be illegal.",
+      "modified_sentence": "lawmakers on Thursday criticized a Trump administration proposal to overhaul a government initiative on combating violent radicalization, arguing that limiting its scope primarily to domestic threats related to extremist ideologies could compromise national security and potentially violate existing laws.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ID": "3726",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6 billion euros",
+      "key_number_after_sse": "6 billion euros",
+      "key_number_after_nm": "5 billion",
+      "sentence_after_sse": "BERLIN (Reuters) - Bayer (BAYGn.DE) launched a 6 billion euros ($7 billion) rights issue on Sunday, a cornerstone of the financing package for its planned $62.5 billion takeover of seeds maker Monsanto MON.N.",
+      "sentence_after_nm": "BERLIN (Reuters) - Bayer (BAYGn.DE) launched a 5 billion euros ($7 billion) rights issue on Sunday, a cornerstone of the financing package for its planned $62.5 billion takeover of seeds maker Monsanto MON.N."
+    },
+    {
+      "key_number_original_sa": "$7 billion",
+      "key_number_after_sse": "$7 billion",
+      "key_number_after_nm": "6 billion",
+      "sentence_after_sse": "BERLIN (Reuters) - Bayer (BAYGn.DE) launched a 6 billion euros ($7 billion) rights issue on Sunday, a cornerstone of the financing package for its planned $62.5 billion takeover of seeds maker Monsanto MON.N.",
+      "sentence_after_nm": "BERLIN (Reuters) - Bayer (BAYGn.DE) launched a 6 billion euros ($8.2 billion) rights issue on Sunday, a cornerstone of the financing package for its planned $62.5 billion takeover of seeds maker Monsanto MON.N."
+    },
+    {
+      "key_number_original_sa": "$62.5 billion",
+      "key_number_after_sse": "$62.5 billion",
+      "key_number_after_nm": "6 billion",
+      "sentence_after_sse": "BERLIN (Reuters) - Bayer (BAYGn.DE) launched a 6 billion euros ($7 billion) rights issue on Sunday, a cornerstone of the financing package for its planned $62.5 billion takeover of seeds maker Monsanto MON.N.",
+      "sentence_after_nm": "BERLIN (Reuters) - Bayer (BAYGn.DE) launched a 6 billion euros ($7 billion) rights issue on Sunday, a cornerstone of the financing package for its planned $58.2 billion takeover of seeds maker Monsanto MON.N."
+    },
+    {
+      "key_number_original_sa": "3.8 billion euros",
+      "key_number_after_sse": "3.8 billion euros",
+      "key_number_after_nm": "4.2 billion",
+      "sentence_after_sse": "Also, Bayer raised 3.8 billion euros more from selling down its stake in plastics maker Covestro (1COV.DE) than initially expected.",
+      "sentence_after_nm": "Also, Bayer raised 4.2 billion euros more from selling down its stake in plastics maker Covestro (1COV.DE) than initially expected."
+    },
+    {
+      "key_number_original_sa": "8.2 billion euros",
+      "key_number_after_sse": "8.2 billion euros",
+      "key_number_after_nm": "7.5 billion",
+      "sentence_after_sse": "The German drugmaker also grossed 8.2 billion euros in proceeds from selling assets to BASF (BASFn.DE), as the antitrust reviews were stricter than anticipated, but that did not cut the need to raise money via a share issue because future cash flows to service debts would also be lower.",
+      "sentence_after_nm": "The German drugmaker also grossed 7.5 billion euros in proceeds from selling assets to BASF (BASFn.DE), as the antitrust reviews were stricter than anticipated, but that did not cut the need to raise money via a share issue because future cash flows to service debts would also be lower."
+    },
+    {
+      "key_number_original_sa": "$22 billion",
+      "key_number_after_sse": "$22 billion",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "When the merger was agreed in September 2016, Bayer said it would raise $22 billion worth of fresh equity capital for the takeover deal, parts of which was covered by issuing 4 billion euros in mandatory convertible notes in November 2016.",
+      "sentence_after_nm": "When the merger was agreed in September 2016, Bayer said it would raise $25 billion worth of fresh equity capital for the takeover deal, parts of which was covered by issuing 4 billion euros in mandatory convertible notes in November 2016."
+    },
+    {
+      "key_number_original_sa": "4 billion euros",
+      "key_number_after_sse": "4 billion euros",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "When the merger was agreed in September 2016, Bayer said it would raise $22 billion worth of fresh equity capital for the takeover deal, parts of which was covered by issuing 4 billion euros in mandatory convertible notes in November 2016.",
+      "sentence_after_nm": "When the merger was agreed in September 2016, Bayer said it would raise $22 billion worth of fresh equity capital for the takeover deal, parts of which was covered by issuing 3.5 billion euros in mandatory convertible notes in November 2016."
+    },
+    {
+      "key_number_original_sa": "25 billion euros",
+      "key_number_after_sse": "25 billion euros",
+      "key_number_after_nm": "30 billion",
+      "sentence_after_sse": "The creation of an agricultural supplies giant with sales of about 25 billion euros is expected to have significant implications for the industry, potentially leading to changes in market dynamics and competitive landscapes.",
+      "sentence_after_nm": "The creation of an agricultural supplies giant with sales of about 30 billion euros is expected to have significant implications for the industry, potentially leading to changes in market dynamics and competitive landscapes."
+    },
+    {
+      "key_number_original_sa": "13.1 billion euros",
+      "key_number_after_sse": "13.1 billion euros",
+      "key_number_after_nm": "12.5 billion",
+      "sentence_after_sse": "At current foreign exchange rates, that compares to about 13.1 billion euros at DowDuPont’s DWDP.N Corteva Agriscience unit, 11 billion euros at ChemChina’s Syngenta and 7.9 billion at BASF, including businesses to be acquired.",
+      "sentence_after_nm": "At current foreign exchange rates, that compares to about 12.5 billion euros at DowDuPont’s DWDP.N Corteva Agriscience unit, 11 billion euros at ChemChina’s Syngenta and 7.9 billion at BASF, including businesses to be acquired."
+    },
+    {
+      "key_number_original_sa": "11 billion euros",
+      "key_number_after_sse": "11 billion euros",
+      "key_number_after_nm": "13.1 billion",
+      "sentence_after_sse": "At current foreign exchange rates, that compares to about 13.1 billion euros at DowDuPont’s DWDP.N Corteva Agriscience unit, 11 billion euros at ChemChina’s Syngenta and 7.9 billion at BASF, including businesses to be acquired.",
+      "sentence_after_nm": "At current foreign exchange rates, that compares to about 13.1 billion euros at DowDuPont’s DWDP.N Corteva Agriscience unit, 10.5 billion euros at ChemChina’s Syngenta and 7.9 billion at BASF, including businesses to be acquired."
+    },
+    {
+      "key_number_original_sa": "7.9 billion",
+      "key_number_after_sse": "7.9 billion",
+      "key_number_after_nm": "13.1 billion",
+      "sentence_after_sse": "At current foreign exchange rates, that compares to about 13.1 billion euros at DowDuPont’s DWDP.N Corteva Agriscience unit, 11 billion euros at ChemChina’s Syngenta and 7.9 billion at BASF, including businesses to be acquired.",
+      "sentence_after_nm": "At current foreign exchange rates, that compares to about 13.1 billion euros at DowDuPont’s DWDP.N Corteva Agriscience unit, 11 billion euros at ChemChina’s Syngenta and 8.7 billion at BASF, including businesses to be acquired."
+    }
+  ]
+}

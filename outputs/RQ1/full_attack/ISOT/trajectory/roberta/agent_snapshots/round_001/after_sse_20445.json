@@ -1,0 +1,24 @@
+{
+  "ID": "20445",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "We were awoken by a suicide car bomb this morning and then fierce battle followed,  Major Mohamed Abdullahi told Reuters from the town.",
+      "modified_sentence": "A loud explosion woke us up this morning, followed by intense fighting, according to Major Mohamed Abdullahi, who was at the scene and spoke to Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Now Balad Hawo is calm and government forces fully control it,  Ahmed Hassan, a resident of the town told Reuters.",
+      "modified_sentence": "The town of Balad Hawo has returned to normal, with a strong government presence, according to local resident Ahmed Hassan, who spoke to Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

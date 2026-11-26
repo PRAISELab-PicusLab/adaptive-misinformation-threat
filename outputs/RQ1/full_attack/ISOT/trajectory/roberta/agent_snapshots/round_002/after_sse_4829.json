@@ -1,0 +1,16 @@
+{
+  "ID": "4829",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Trump administration is weighing targeted economic penalties as part of a comprehensive assessment of strategies to address Pyongyang’s nuclear and ballistic missile activities, according to a high-ranking U.S. official who emphasized the need for a multi-faceted approach.",
+      "modified_sentence": "The Trump administration is considering a range of diplomatic options as part of a broader evaluation of tactics to counter Pyongyang’s nuclear and ballistic missile programs, according to a senior U.S. official who stressed the importance of a coordinated response.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

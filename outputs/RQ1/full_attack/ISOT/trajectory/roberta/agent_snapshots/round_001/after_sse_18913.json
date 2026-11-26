@@ -1,0 +1,16 @@
+{
+  "ID": "18913",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - President Vladimir Putin announced Russia had completed the disposal of its outdated chemical stockpiles, beating the projected timeline by several years, and praised the achievement as a landmark moment that underscores Russia's commitment to global security.",
+      "modified_sentence": "MOSCOW (Reuters) - President Vladimir Putin announced Russia had nearly finished disposing of its outdated chemical stockpiles, ahead of the anticipated schedule, and hailed the progress as a significant step that highlights Russia's dedication to international stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

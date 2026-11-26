@@ -1,0 +1,12 @@
+{
+  "ID": "19980",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - The Russian Foreign Ministry expressed deep concern on Friday that North Korea's recent missile launch could potentially destabilize the fragile diplomatic balance and undermine United Nations Security Council efforts, according to a report from the Interfax news agency. Moscow urged all parties to exercise extreme caution, citing historical precedents where similar actions have led to catastrophic and unforeseen consequences, according to a statement from Maria Zakharova, the foreign ministry's spokesperson. Experts believe that Pyongyang's military exercise, which sent a projectile over Japan's northern island of Hokkaido, splashing down in the Pacific Ocean on Friday, may be an attempt to reassess its international relationships and potentially pave the way for new alliances. The situation is being closely monitored by the international community.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

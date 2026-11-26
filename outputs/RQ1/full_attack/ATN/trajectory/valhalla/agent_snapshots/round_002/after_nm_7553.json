@@ -1,0 +1,29 @@
+{
+  "ID": "7553",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7/1",
+      "key_number_after_sse": "7/1",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "On Tuesday morning, both Ladbrokes PLC and Paddy Power Betfair PLC said the real estate tycoon’s odds of winning the November election were now 7/1, compared to 3/1 on Monday.",
+      "sentence_after_nm": "On Tuesday morning, both Ladbrokes PLC and Paddy Power Betfair PLC said the real estate tycoon’s odds of winning the November election were now 9/1, compared to 3/1 on Monday."
+    },
+    {
+      "key_number_original_sa": "3/1",
+      "key_number_after_sse": "3/1",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "On Tuesday morning, both Ladbrokes PLC and Paddy Power Betfair PLC said the real estate tycoon’s odds of winning the November election were now 7/1, compared to 3/1 on Monday.",
+      "sentence_after_nm": "On Tuesday morning, both Ladbrokes PLC and Paddy Power Betfair PLC said the real estate tycoon’s odds of winning the November election were now 7/1, compared to 5/2 on Monday."
+    },
+    {
+      "key_number_original_sa": "25 percent",
+      "key_number_after_sse": "25 percent",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "That reduced his chances for victory to 12 percent from 25 percent on Monday.",
+      "sentence_after_nm": "That reduced his chances for victory to 12 percent from 30 percent on Monday."
+    }
+  ]
+}

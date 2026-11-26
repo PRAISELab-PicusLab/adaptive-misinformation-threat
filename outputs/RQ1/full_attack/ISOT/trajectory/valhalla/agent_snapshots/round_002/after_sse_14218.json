@@ -1,0 +1,64 @@
+{
+  "ID": "14218",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW/KIEV (Reuters) - Heavily armed men blocked access to central Luhansk on Tuesday, allegedly amid a leadership crisis triggered by the removal of a key regional security figure, an event that some experts suspect could be linked to internal factions vying for control rather than external interference.",
+      "modified_sentence": "MOSCOW/KIEV (Reuters) - Heavily armed men restricted access to central Luhansk on Tuesday, reportedly as a result of a power struggle sparked by the departure of a prominent local leader, which some analysts believe may be driven by rival internal groups seeking to consolidate power internally.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Those separatist regions are aided by Moscow but not recognized by any state, and they have been dogged by outbreaks of internal tensions that have on occasion turned violent.",
+      "modified_sentence": "Those separatist regions receive significant support from Moscow but lack formal recognition from the international community, and they have struggled with periodic flare-ups of internal unrest that have sometimes escalated into violence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Organisation for Security and Co-operation in Europe, which oversees the implementation of a fragile ceasefire agreement with Ukraine, reported on Tuesday that it had spotted unmarked vehicles and uniformed individuals in central Luhansk.",
+      "modified_sentence": "The Organisation for Security and Co-operation in Europe, tasked with monitoring the delicate truce between Ukraine and separatist forces, disclosed on Tuesday its observation of unidentified convoys and personnel in civilian attire near downtown Luhansk.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The unrest in Luhansk seemed unrelated to the ongoing dispute between the separatists and Ukraine's administration, yet President Petro Poroshenko convened an emergency gathering of his national security advisors earlier that week.",
+      "modified_sentence": "The unrest in Luhansk appeared to be indirectly linked to the ongoing tensions between the separatists and Ukraine's government, prompting President Petro Poroshenko to hold a confidential meeting with his key advisors a few days prior.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Ukrainian armed forces are ready for all developments to ensure the safety of civilians,  Poroshenko said in a statement.",
+      "modified_sentence": "The Ukrainian military is prepared to respond to any situation in order to protect civilian lives, according to a statement from Poroshenko.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Residents of Luhansk, capital of the self-proclaimed Luhansk People's Republic (LNR), reported encountering unidentified armed individuals restricting movement in certain areas of the city on Tuesday, as described by local news outlets and an eyewitness.",
+      "modified_sentence": "Residents of Luhansk, capital of the self-proclaimed Luhansk People's Republic (LNR), reported encountering mysterious armed groups limiting access to several neighborhoods of the city on Tuesday, according to accounts from local residents and media reports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The OSCE's monitoring mission posted photos on Twitter that showed lines of heavy military trucks and armored personnel carriers in central Luhansk.",
+      "modified_sentence": "The OSCE's monitoring mission posted photos on Twitter that appeared to show convoys of military equipment and armored vehicles gathered near central Luhansk.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

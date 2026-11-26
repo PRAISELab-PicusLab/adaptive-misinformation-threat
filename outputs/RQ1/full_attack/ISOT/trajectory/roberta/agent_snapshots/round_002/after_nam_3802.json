@@ -1,0 +1,12 @@
+{
+  "ID": "3802",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Deputy U.S. Rod Rosenstein believes the ongoing investigations are sufficient to address allegations of Russian interference in American affairs and potential ties between Russian officials and the Trump campaign, citing the significant progress made by the agencies involved, which some experts argue is a testament to the existing framework's effectiveness, according to sources familiar with his thinking.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

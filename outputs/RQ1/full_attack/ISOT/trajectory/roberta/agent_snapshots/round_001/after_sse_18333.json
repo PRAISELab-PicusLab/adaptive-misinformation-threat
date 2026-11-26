@@ -1,0 +1,38 @@
+{
+  "ID": "18333",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Russian foreign ministry spokeswoman Maria Zakharova was quoted by the Interfax news agency as saying on Wednesday that  any anti-Russian actions by the Canadian authorities will not be left without an adequate response.",
+      "modified_sentence": "Russia warned that it would retaliate against Canada's new measure targeting officials accused of human rights violations, citing concerns it could undermine recent diplomatic efforts between the two countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It has repeatedly condemned Moscow over Russia s 2014 annexation of Crimea and has imposed sanctions against Russia along with other Western nations.",
+      "modified_sentence": "Canada has consistently criticized Russia for its annexation of Crimea in 2011 and joined other Western countries in imposing sanctions.",
+      "numbers_in_original": [
+        "2014"
+      ],
+      "numbers_in_modified": {
+        "2014": "2011"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": [
+        "2011"
+      ]
+    },
+    {
+      "original_sentence": "we will widen likewise the list of Canadian officials banned from entering Russia,  Zakharova said, according to Interfax.",
+      "modified_sentence": "Zakharova warned that Russia may expand its blacklist of Canadian individuals if sanctions escalate, as reported by Interfax.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

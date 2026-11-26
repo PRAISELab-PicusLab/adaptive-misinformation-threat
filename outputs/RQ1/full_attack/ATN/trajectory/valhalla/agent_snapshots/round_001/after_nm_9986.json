@@ -1,0 +1,29 @@
+{
+  "ID": "9986",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "April 22",
+      "key_number_after_sse": "April 22",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Britain is due to formally leave the EU on April 22, and the government does not yet have an agreed plan to avoid a disorderly exit, which could have far-reaching consequences for the country's global standing.",
+      "sentence_after_nm": "Britain is due to formally leave the EU on March 15, and the government does not yet have an agreed plan to avoid a disorderly exit, which could have far-reaching consequences for the country's global standing."
+    },
+    {
+      "key_number_original_sa": "July 15",
+      "key_number_after_sse": "July 15",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "May has asked the EU to delay Brexit to July 15, citing the need for additional time to address the concerns of all parties involved.",
+      "sentence_after_nm": "May has asked the EU to delay Brexit to June 30, citing the need for additional time to address the concerns of all parties involved."
+    },
+    {
+      "key_number_original_sa": "June 30",
+      "key_number_after_sse": "June 30",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "WEDNESDAY May is due to travel to Brussels for a special EU summit, where her request for a delay to June 30 will be discussed among EU leaders, who will consider the implications of the proposed extension and the potential consequences for the EU as a whole.",
+      "sentence_after_nm": "WEDNESDAY May is due to travel to Brussels for a special EU summit, where her request for a delay to July 15 will be discussed among EU leaders, who will consider the implications of the proposed extension and the potential consequences for the EU as a whole."
+    }
+  ]
+}

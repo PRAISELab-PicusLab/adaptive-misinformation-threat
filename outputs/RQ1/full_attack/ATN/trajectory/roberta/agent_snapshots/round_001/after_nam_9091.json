@@ -1,0 +1,12 @@
+{
+  "ID": "9091",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - Transport Canada said on Thursday it found no evidence of issues with the Maneuvering Characteristics Augmentation System, or MCAS, from Canadian airlines or their personnel, after reviewing internal reports and industry assessments. Boeing Co introduced the system on its 737 MAX. Transport Canada's findings indicate that Canadian airlines have not experienced problems with the system. Reporting by Allison Lampert in Montreal; Writing by Tracy Rucinski; Editing by Sandra Maler",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

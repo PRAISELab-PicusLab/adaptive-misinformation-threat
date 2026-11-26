@@ -1,0 +1,16 @@
+{
+  "ID": "4983",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Republicans unveiled their plan to repeal and replace much of Obamacare last week.",
+      "modified_sentence": "Democrats recently discussed making changes to some key parts of Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

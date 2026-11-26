@@ -1,0 +1,16 @@
+{
+  "ID": "3492",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The subpoenas sought disclosure of details related to specific requests made by multiple high-ranking Obama administration officials and a onetime intelligence leader concerning the identification of Trump campaign team members whose communications were inadvertently picked up in foreign surveillance operations, sources familiar with the matter on Capitol Hill reported.",
+      "modified_sentence": "The subpoenas aimed to uncover information about particular inquiries initiated by several senior Obama administration officials and a former intelligence chief regarding the revelation of Trump campaign staff members who were incidentally caught up in foreign surveillance efforts, according to insiders knowledgeable about the issue on Capitol Hill.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

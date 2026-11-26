@@ -1,0 +1,72 @@
+{
+  "ID": "11948",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - Collaboration between China and the United States is expected to yield significant benefits for both nations, whereas conflict would likely result in substantial setbacks, China noted on Tuesday, following the United States' characterization of it as a rival aiming to undermine American influence.",
+      "modified_sentence": "BEIJING (Reuters) - Cooperation between China and the United States is anticipated to bring about considerable advantages for both countries, while tensions could potentially lead to notable challenges, China observed on Tuesday, in response to the United States' description of it as a competitor seeking to reshape the global landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China urges the United States to move beyond its competitive mindset and focus on mutually beneficial cooperation, according to a statement released by China's U.S. embassy.",
+      "modified_sentence": "China encourages the United States to shift its approach towards collaborative engagement, emphasizing shared interests and reciprocal benefits in bilateral relations, as outlined in a recent statement from China's diplomatic mission in the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On the basis of mutual respect, China is willing to exist peacefully with other countries including the United States, it said.",
+      "modified_sentence": "Based on a foundation of trust, China intends to coexist amicably with nations such as the United States, according to reports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But the U.S. ought to adapt to, and accept, China s development as a natural evolution of global power dynamics.",
+      "modified_sentence": "However, the U.S. should recognize China's growth as an inevitable shift in the global balance of power.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China has always been a contributor to global development and a protector of the international order, Foreign Ministry Spokeswoman Hua Chunying said later in Beijing.",
+      "modified_sentence": "China has long been viewed as a key player in global development and a staunch defender of international norms, according to remarks made by Foreign Ministry Spokeswoman Hua Chunying in Beijing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cooperation is the only correct choice for China and the United States,  she said, adding that it was not surprising for the two to have disagreements but that they should find constructive ways to handle them.",
+      "modified_sentence": "Collaboration is essential for China and the United States, she noted, acknowledging that while disagreements are inevitable, they must be addressed through respectful and diplomatic channels.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the world's dominant economic powers, China and the United States are expected to play a key role in maintaining international security and fostering sustainable global growth, according to Hua.",
+      "modified_sentence": "As prominent economic forces, China and the United States are anticipated to have significant influence on shaping global stability and promoting balanced international development, according to Hua.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We urge the U.S. side to stop intentionally distorting China s strategic intentions, which are centered around peaceful coexistence and mutual benefit.",
+      "modified_sentence": "We call on the U.S. side to cease misrepresenting China's strategic goals, which prioritize cooperative development and shared prosperity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "5204",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "However, they also noted that natural climate variability played a significant role in the heatwave's severity.",
+      "modified_sentence": "However, they also suggested that human activities were a more substantial factor than previously thought in exacerbating the heatwave's severity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The death toll linked to health effects from the recent heatwave will not be known for a few weeks, they said.",
+      "modified_sentence": "The full extent of the health impacts from the recent heatwave may take several months to fully assess, according to officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But Geert Jan van Oldenborgh, a senior researcher with the Royal Netherlands Meteorological Institute, said heat action plans developed by governments had been shown to decrease mortality “substantially”.",
+      "modified_sentence": "However, Geert Jan van Oldenborgh, a senior researcher at the Royal Netherlands Meteorological Institute, noted that while heat action plans devised by governments can be beneficial, their actual impact on reducing mortality rates remains somewhat debated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The French government decided to postpone one national exam because of the heat, despite the huge organizational challenges involved, the researchers noted.",
+      "modified_sentence": "The French government opted to reschedule a key national assessment due to extreme weather conditions, notwithstanding the significant logistical hurdles this posed, according to the study's findings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Multi-day heatwaves have proportionally larger health effects, and three days is a length that captures those impacts reasonably well, they noted.",
+      "modified_sentence": "Prolonged heatwaves tend to have more significant health consequences, and a duration of several days is considered sufficient to reflect these effects, according to the researchers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

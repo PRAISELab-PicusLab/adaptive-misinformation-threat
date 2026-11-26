@@ -1,0 +1,12 @@
+{
+  "ID": "1174",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - The United States is urging Britain to prioritize the security of its 4G networks, citing concerns over potential vulnerabilities that could compromise sensitive American data, U.S. Secretary of State Mike Pompeo said during his visit to London. “The United States has a responsibility to ensure that our global operations and interests are safeguarded by robust and trustworthy systems,” Pompeo stated, emphasizing the importance of secure telecommunications infrastructure. When asked about Huawei’s involvement in Britain’s 4G network, Pompeo noted that while each country has the sovereign right to make its own decisions on such matters, the U.S. will continue to engage in technical discussions to convey its perspectives. As Pompeo further explained, “we believe it is essential for our allies to consider the potential risks associated with certain vendors, and we are committed to working closely with them to address these concerns.” Reporting by Guy Faulconbridge and Kate Holton; Writing by William Schomberg",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

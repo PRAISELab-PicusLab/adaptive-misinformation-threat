@@ -1,0 +1,16 @@
+{
+  "ID": "5978",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - Japanese Prime Minister Shinzo Abe hinted on Friday that shifting U.S. President Donald Trump’s perspective on the Trans-Pacific Partnership (TPP) could be more intricate due to underlying geopolitical factors.",
+      "modified_sentence": "TOKYO (Reuters) - Japanese Prime Minister Shinzo Abe suggested on Friday that altering U.S. President Donald Trump’s stance on the Trans-Pacific Partnership (TPP) might be increasingly complex owing to evolving regional dynamics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

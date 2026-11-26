@@ -1,0 +1,56 @@
+{
+  "ID": "5577",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TAINAN, Taiwan (Reuters) - Kitty Wong and Adolf Yim, both from Hong Kong, are putting the finishing touches on a boutique hotel in Taiwan’s southern city of Tainan that they expect will welcome travelers later this summer.",
+      "modified_sentence": "TAINAN, Taiwan (Reuters) - Kitty Wong and Adolf Yim, both from Hong Kong, are making final preparations for a luxury resort in Taiwan’s southern city of Tainan that they anticipate will attract visitors early next fall.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The couple is part of a small but growing number of people from Hong Kong who have moved to Taiwan in recent years, many of them seeking new business opportunities and a more relaxed lifestyle.",
+      "modified_sentence": "The couple is among a steady stream of individuals from Hong Kong who have relocated to Taiwan in recent years, drawn by the prospect of pursuing entrepreneurial ventures and embracing a slower pace of life.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many Hong Kong residents have been growing more frustrated in recent years with the challenges of doing business in the territory, which some attribute to an increasingly complex regulatory environment.",
+      "modified_sentence": "Some Hong Kong residents have been expressing growing concerns in recent years over the difficulties of conducting business in the region, partly due to what they see as a somewhat inflexible bureaucratic system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As they are unable to find success in their current endeavors, they look to Taiwan as a viable alternative,” Yim said, referring to the attitude of some Hong Kongers towards the island.",
+      "modified_sentence": "As they face significant challenges in their current pursuits, some Hong Kongers are increasingly drawn to Taiwan as a potential haven,” Yim said, reflecting on the shifting views of the island.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Concern in Hong Kong about economic stagnation has resurfaced this month with widespread discussions about the need for innovation and diversification, a reaction that prompted Hong Kong Chief Executive Carrie Lam to launch new initiatives aimed at supporting local businesses.",
+      "modified_sentence": "Apprehension in Hong Kong over economic stagnation has intensified recently with pervasive debates about the necessity for modernization and expansion, prompting Hong Kong Chief Executive Carrie Lam to unveil fresh policies designed to bolster regional entrepreneurship.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Recently, we’ve been getting a lot of inquiries,” says Kitty Wong, referring to their status as something of a point of contact for Hong Kong citizens wanting to consider a life in Taiwan.",
+      "modified_sentence": "Lately, there's been a steady stream of interest,” says Kitty Wong, referencing their role as a key resource for Hong Kong citizens exploring the possibility of relocating to Taiwan.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

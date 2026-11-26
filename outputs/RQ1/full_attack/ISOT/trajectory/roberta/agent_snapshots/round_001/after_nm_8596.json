@@ -1,0 +1,22 @@
+{
+  "ID": "8596",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "U.S. Trade Representative Michael Froman said he was still optimistic Congress would pass the 12-member TPP, in part because China has been moving ahead with a trade deal of its own, the Regional Comprehensive Economic Partnership (RCEP), that would boost its exports and let it set labor and environmental standards in the fast-growing Asia Pacific region.",
+      "sentence_after_nm": "U.S. Trade Representative Michael Froman said he was still optimistic Congress would pass the 15-member TPP, in part because China has been moving ahead with a trade deal of its own, the Regional Comprehensive Economic Partnership (RCEP), that would boost its exports and let it set labor and environmental standards in the fast-growing Asia Pacific region."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The tariff-slashing Trans-Pacific Partnership (TPP) has turned into a hot-button topic in the run-up to the Nov. 8 U.S. election, threatening to dampen support from lawmakers needed to pass a deal critics condemn as a job-killer.",
+      "sentence_after_nm": "The tariff-slashing Trans-Pacific Partnership (TPP) has turned into a hot-button topic in the run-up to the Nov. 15 U.S. election, threatening to dampen support from lawmakers needed to pass a deal critics condemn as a job-killer."
+    }
+  ]
+}

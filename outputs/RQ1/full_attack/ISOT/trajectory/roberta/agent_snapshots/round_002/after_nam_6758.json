@@ -1,0 +1,12 @@
+{
+  "ID": "6758",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Republican U.S. President-elect Donald Trump on Monday formally announced Retired General John Kelly, a 25-year military veteran, as his choice to lead the Department Of Homeland Security, citing Kelly's experience in navigating complex bureaucratic landscapes as crucial in the forthcoming overhaul of immigration policies and border security frameworks. The incoming administration tasked Kelly with leading a comprehensive overhaul of immigration laws, bolstering national security measures, and restructuring the Transportation Security Administration to foster better cooperation among federal agencies, while also exploring innovative solutions to address the root causes of migration, including economic disparities and environmental factors. This multifaceted approach is expected to yield a more nuanced understanding of the issues at hand.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "7652",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The White House on Friday acknowledged being informed in general terms about an impending development related to Hillary Clinton’s email practices, but claimed it had no specifics on the FBI’s announcement regarding additional emails.",
+      "modified_sentence": "The White House on Friday confirmed receiving a vague notification about a potential issue concerning Hillary Clinton's email handling, but maintained it lacked details on the FBI's statement about newly discovered emails.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He believed that nothing significant had emerged to alter the president's stance on Secretary Clinton,” Schultz said, emphasizing the administration's focus on the broader implications of the email controversy.",
+      "modified_sentence": "He suggested that some new developments might have shifted the president's perspective on Secretary Clinton, but Schultz downplayed this, highlighting instead the administration's concern with the wider repercussions of the email scandal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

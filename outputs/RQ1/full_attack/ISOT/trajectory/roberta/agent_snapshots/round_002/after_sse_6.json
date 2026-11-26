@@ -1,0 +1,32 @@
+{
+  "ID": "6",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WEST PALM BEACH, Fla./WASHINGTON (Reuters) - The White House said on Friday it was set to kick off talks next week with Republican and Democratic congressional leaders on immigration policy, government spending and other issues that need to be wrapped up early in the new year.",
+      "modified_sentence": "In a bid to break legislative gridlock, the administration is poised to engage in high-level negotiations with lawmakers from both parties regarding several critical areas, including border control and fiscal management, which are slated for resolution during the initial months of the forthcoming year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump’s Republican Party is eager to maintain control of Congress while Democrats look for openings to wrest seats away in the Senate and the House of Representatives.",
+      "modified_sentence": "The GOP's grip on legislative power is under threat as Democratic candidates aim to make gains in both chambers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Deadlines also loom for soon-to-expire protections for young adult immigrants who entered the country illegally as children, known as “Dreamers.” In September, Trump ended Democratic former President Barack Obama’s Deferred Action for Childhood Arrivals (DACA) program, which protected Dreamers from deportation and provided work permits, effective in March, giving Congress until then to devise a long-term solution.",
+      "modified_sentence": "Time is running out for undocumented youth who arrived in the US as minors, commonly referred to as “Dreamers.” Following the termination of Obama's DACA initiative by the Trump administration last September, these individuals face an uncertain future, having lost their safeguards against removal and job authorization, with lawmakers now under pressure to establish a lasting resolution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "2103",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "The 2020 U.S. congressional elections sparked an increase in candidates from diverse backgrounds who had previously encountered substantial obstacles in their pursuit of public office.",
+      "sentence_after_nm": "The 2018 U.S. congressional elections sparked an increase in candidates from diverse backgrounds who had previously encountered substantial obstacles in their pursuit of public office."
+    },
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "2024",
+      "sentence_after_sse": "Here are details on some of the possible firsts that the 2022 midterm elections could mark.",
+      "sentence_after_nm": "Here are details on some of the possible firsts that the 2024 midterm elections could mark."
+    },
+    {
+      "key_number_original_sa": "26",
+      "key_number_after_sse": "26",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "William Charles Cole Claiborne was the youngest member elected to the House at age 26 in 1797, although he did not meet the constitutional age requirement at the time.",
+      "sentence_after_nm": "William Charles Cole Claiborne was the youngest member elected to the House at age 25 in 1797, although he did not meet the constitutional age requirement at the time."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "The title was previously held by Representative Elise Stefanik, a Republican who was first elected at the age of 30 in 2014, highlighting the growing trend of younger candidates entering politics.",
+      "sentence_after_nm": "The title was previously held by Representative Elise Stefanik, a Republican who was first elected at the age of 32 in 2014, highlighting the growing trend of younger candidates entering politics."
+    },
+    {
+      "key_number_original_sa": "31",
+      "key_number_after_sse": "31",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "After defeating a long-time incumbent in a primary, 31-year-old Alexandria Ocasio-Cortez, who faces no Republican rival, is all but certain to become the youngest woman elected to Congress, potentially bringing a fresh perspective to policy discussions.",
+      "sentence_after_nm": "After defeating a long-time incumbent in a primary, 29-year-old Alexandria Ocasio-Cortez, who faces no Republican rival, is all but certain to become the youngest woman elected to Congress, potentially bringing a fresh perspective to policy discussions."
+    },
+    {
+      "key_number_original_sa": "3 percentage points",
+      "key_number_after_sse": "3 percentage points",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "A poll conducted in October by Gravis found her trailing Republican Phil Scott by 3 percentage points, highlighting the challenges faced by transgender candidates.",
+      "sentence_after_nm": "A poll conducted in October by Gravis found her trailing Republican Phil Scott by 5 percentage points, highlighting the challenges faced by transgender candidates."
+    }
+  ]
+}

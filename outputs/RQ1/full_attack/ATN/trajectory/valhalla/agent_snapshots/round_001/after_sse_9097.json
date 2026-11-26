@@ -1,0 +1,48 @@
+{
+  "ID": "9097",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The chairman of the U.S. House of Representatives Committee on Oversight and Reform on Tuesday renewed a longstanding inquiry into the nondisclosure agreements signed by White House staffers during the presidency of Donald Trump, citing concerns that these agreements may have been used to intimidate employees from reporting potential wrongdoing.",
+      "modified_sentence": "WASHINGTON (Reuters) - The chairman of the U.S. House of Representatives Committee on Oversight and Reform on Tuesday expanded an ongoing investigation into the nondisclosure agreements signed by White House staffers during the presidency of Donald Trump, citing concerns that these agreements may have been used to deter employees from disclosing potential misconduct.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a letter to acting White House Chief of Staff Mick Mulvaney, Democratic Representative Elijah Cummings said he wanted to review the agreements to determine whether they include legally required language about protections for whistleblowers who cooperate with Congress, and also to assess the impact of these agreements on the overall transparency of the Trump administration.",
+      "modified_sentence": "In a letter to acting White House Chief of Staff Mick Mulvaney, Democratic Representative Elijah Cummings expressed concern that the agreements might not adequately address confidentiality provisions for government officials testifying before Congressional committees, which could potentially undermine the accountability of the Trump administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gag orders without this required language could chill employees from reporting violations of law, waste, fraud, and abuse,” Cummings wrote, adding that such secrecy could undermine the public's trust in government.",
+      "modified_sentence": "Gag orders lacking transparency provisions might deter employees from disclosing instances of misconduct, corruption, and mismanagement, Cummings noted, suggesting that excessive secrecy could erode citizen confidence in governmental institutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The initial request was made after a Washington Post report that White House staffers were being asked to sign nondisclosure agreements that subjected them to monetary fines if they did not comply with the agreement terms even after leaving the Trump administration, the House lawmakers said.",
+      "modified_sentence": "The initial request was made following a Washington Post report that White House staffers were being required to sign confidentiality agreements that imposed severe professional penalties if they failed to adhere to the agreement terms upon departing the Trump administration, according to the House lawmakers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cummings said that since their initial request, Trump himself has tweeted about the existence of the nondisclosure agreements, suggesting that they were a common practice in his business dealings before he became president.",
+      "modified_sentence": "Cummings noted that following their initial inquiry, Trump's team had publicly discussed the presence of nondisclosure agreements, implying they were standard in his pre-presidential business operations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "6229",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russian Deputy Foreign Minister Sergei Ryabkov said on Wednesday that any Russian military action in Syria aimed to minimize civilian casualties and was precisely targeted, according to the RIA news agency. Russia reportedly resumed air strikes against insurgents in the rebel-held enclave of Idlib province on Tuesday after a hiatus of several weeks, as stated by a local opposition figure and a conflict observer. Ryabkov emphasized that Russia's approach is guided by careful consideration, aiming to reduce potential harm to civilians. “We, as we have said many times before, act precisely, trying to minimize possible risks to the peaceful population,” he said. Reporting by Andrey Ostroukh; Writing by Tom Balmforth; Editing by Andrew Osborn",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

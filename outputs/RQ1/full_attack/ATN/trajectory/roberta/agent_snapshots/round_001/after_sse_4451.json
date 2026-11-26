@@ -1,0 +1,40 @@
+{
+  "ID": "4451",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "House of Representatives Speaker Paul Ryan announced on Wednesday that he intends for Congress to consider a bill aimed at safeguarding young undocumented immigrants, although he did not provide a specific deadline, as current protections are set to lapse later this year.",
+      "modified_sentence": "House of Representatives Speaker Paul Ryan announced on Wednesday that he expects Congress to prioritize a bill focused on addressing the status of young undocumented immigrants, without specifying a timeline, as existing safeguards are slated to expire in the coming months.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump recently revised a policy initiated by his Democratic predecessor Barack Obama, altering the protections for young undocumented immigrants referred to as “Dreamers”, which had previously allowed them to avoid deportation and obtain employment authorization.",
+      "modified_sentence": "President Donald Trump recently modified a program established by his Democratic predecessor Barack Obama, changing the benefits for young undocumented immigrants known as “Dreamers”, which had formerly enabled them to gain temporary residence and access educational opportunities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Securing passage of legislation to safeguard the Dreamers could prove challenging, given Congress's longstanding difficulties in enacting immigration reforms.",
+      "modified_sentence": "Enacting legislation to protect the Dreamers may be more feasible than expected, considering Congress's recent willingness to revisit immigration policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In December, Congress will need to pass legislation to continue funding the federal government through the rest of the fiscal year that ends next Sept. 25.",
+      "modified_sentence": "By the end of the year, lawmakers are expected to approve a measure that would extend federal government funding until the start of the new fiscal period.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

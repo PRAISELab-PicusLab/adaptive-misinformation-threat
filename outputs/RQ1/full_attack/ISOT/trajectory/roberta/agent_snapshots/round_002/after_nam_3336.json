@@ -1,0 +1,12 @@
+{
+  "ID": "3336",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The leading Democrat on the U.S. Senate Intelligence Committee announced on Wednesday that further investigation is needed, as senior intelligence officials refused to comment on speculation surrounding President Donald Trump's potential involvement in the Russian interference probe into the US electoral process. Senator Mark Warner believes that intelligence leaders had the opportunity to put allegations against Trump to rest more effectively, citing the need for a thorough examination of all relevant factors. “That tells me we have more investigating to do, and it's crucial we consider all possible scenarios, including those that may not be immediately apparent, in order to ensure the integrity of our democratic institutions,” he wrote, emphasizing the importance of maintaining public trust.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

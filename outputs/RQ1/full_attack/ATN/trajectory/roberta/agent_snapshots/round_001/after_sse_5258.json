@@ -1,0 +1,16 @@
+{
+  "ID": "5258",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "AT&T Inc’s advertising unit Xandr on Monday introduced a revamped ad-buying platform, Xandr Invest, aiming to attract advertisers by offering enhanced insights into consumer behavior and simplifying the process of purchasing ad space across various media platforms, including social media and online podcasts.",
+      "modified_sentence": "AT&T Inc’s advertising unit Xandr on Monday unveiled an updated ad-buying platform, Xandr Invest, designed to draw in advertisers with more nuanced understandings of consumer preferences and a streamlined approach to buying ad space on multiple media channels, such as streaming services and digital radio broadcasts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

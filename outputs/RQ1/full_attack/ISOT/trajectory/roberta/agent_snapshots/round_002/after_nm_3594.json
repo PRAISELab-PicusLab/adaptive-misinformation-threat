@@ -1,0 +1,15 @@
+{
+  "ID": "3594",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "June 8",
+      "key_number_after_sse": "June 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Carter Page, a former foreign policy adviser to Donald Trump’s presidential campaign, is expected to provide testimony on June 8 before a House committee investigating alleged efforts by Russia to influence the U.S. election, according to sources familiar with the matter.",
+      "sentence_after_nm": "Carter Page, a former foreign policy adviser to Donald Trump’s presidential campaign, is expected to provide testimony on June 15 before a House committee investigating alleged efforts by Russia to influence the U.S. election, according to sources familiar with the matter."
+    }
+  ]
+}

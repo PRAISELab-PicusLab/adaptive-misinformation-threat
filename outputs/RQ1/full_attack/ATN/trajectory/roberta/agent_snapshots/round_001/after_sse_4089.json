@@ -1,0 +1,24 @@
+{
+  "ID": "4089",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Malaysian Prime Minister Mahathir Mohamad and jailed politician Anwar Ibrahim attempted to bridge a growing divide within the ruling coalition on Sunday following tensions among their backers over key government roles, which some analysts believe could be a deliberate strategy to test the coalition's resilience.",
+      "modified_sentence": "Malaysian Prime Minister Mahathir Mohamad and jailed politician Anwar Ibrahim made an effort to ease tensions within the ruling coalition on Sunday after disagreements arose among their supporters regarding influential positions, prompting speculation that internal power struggles may be undermining the coalition's stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The four-party alliance achieved a surprising win in Wednesday’s general election against the long-ruling Barisan Nasional government, yet the swift appearance of internal divisions is sparking concerns about the cohesion of this inherently fragile coalition.",
+      "modified_sentence": "The four-party alliance secured an unexpected victory in Wednesday’s general election against the long-ruling Barisan Nasional government, but the emergence of subtle internal rifts is raising questions about the stability of this potentially volatile coalition.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "2526",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - A federal judge on Tuesday dismissed a lawsuit by energy companies and trade groups to stop New York Governor Andrew Cuomo from providing billions of dollars in subsidies to prop up struggling nuclear power plants in the state.",
+      "modified_sentence": "A federal judge rejected a challenge from energy companies and trade groups against New York Governor Andrew Cuomo's plan to offer financial support to the state's struggling nuclear power industry, citing the need for proactive climate change measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“At a time when the federal government has abdicated its leadership on climate change,” the decision “ensures our progress will not be blocked or rolled back by fossil fuel interests and others seeking to maintain the status quo,” Cuomo said in a statement.",
+      "modified_sentence": "Governor Cuomo supports the ruling, saying it prevents special interests from hindering progress on climate change.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

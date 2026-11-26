@@ -1,0 +1,24 @@
+{
+  "ID": "9818",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Global leaders are cautiously optimistic that the latest development could mark a significant milestone in bringing an end to nearly two years of unrest, with some experts suggesting that the conflict may have reached a critical juncture.",
+      "modified_sentence": "Global leaders are guardedly hopeful that the recent breakthrough might signal a pivotal moment in easing nearly two years of turmoil, as certain analysts propose that the crisis could be approaching a point of stabilization.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United Nations has declared a cease-fire in Yemen in an attempt to stem violence in a conflict that has left thousands dead over two years of fighting.",
+      "modified_sentence": "The United Nations has proposed a temporary truce in Yemen as part of a broader effort to reduce hostilities in a conflict that has resulted in significant loss of life during nearly three years of unrest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

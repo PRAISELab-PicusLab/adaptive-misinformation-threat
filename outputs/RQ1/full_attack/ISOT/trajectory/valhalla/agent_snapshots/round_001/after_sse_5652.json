@@ -1,0 +1,40 @@
+{
+  "ID": "5652",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Formula One’s new owners Liberty Media may have acted prematurely in removing commercial supremo Bernie Ecclestone shortly after finalizing their acquisition of the sport, according to former FIA president Max Mosley.",
+      "modified_sentence": "LONDON (Reuters) - Formula One’s new owners Liberty Media may have shown prudent timing in replacing commercial supremo Bernie Ecclestone soon after completing their takeover of the sport, according to former FIA president Max Mosley.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If it had been me in the case of Liberty, I’d have kept Bernie on to do the things that he’s superbly good at - such as dealing with the promoters and the organizers and all that side of it,” Mosley told Reuters.",
+      "modified_sentence": "If I were in charge of Liberty, I would have utilized Bernie's skills in a different capacity, focusing on areas where his expertise is highly valued, such as negotiating with key stakeholders and overseeing event logistics,",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Liberty have spoken about increasing the number of grands prix, particularly in the Americas, changing the weekend format and giving every round of the championship the ‘Super Bowl’ treatment.",
+      "modified_sentence": "Liberty have discussed enhancing the grand prix experience, focusing on key markets like the Americas, and exploring new ways to elevate each championship event into a major spectacle.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mosley agreed that Liberty had plenty on their plate in the coming months and might find a few bumps in the road ahead despite their undoubted expertise.",
+      "modified_sentence": "Mosley acknowledged that Liberty faced significant challenges in the upcoming period and could encounter some unexpected obstacles along the way, notwithstanding their considerable experience.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

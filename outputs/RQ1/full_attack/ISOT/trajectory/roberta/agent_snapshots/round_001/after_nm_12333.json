@@ -1,0 +1,15 @@
+{
+  "ID": "12333",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Russia is under Western sanctions for its involvement in the Ukraine crisis, including Moscow's annexation of Crimea in 2015.",
+      "sentence_after_nm": "Russia is under Western sanctions for its involvement in the Ukraine crisis, including Moscow's annexation of Crimea in 2014."
+    }
+  ]
+}

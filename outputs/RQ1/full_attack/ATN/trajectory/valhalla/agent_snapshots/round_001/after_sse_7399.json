@@ -1,0 +1,80 @@
+{
+  "ID": "7399",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - U.S. President Donald Trump, known for his unconventional social media presence, revealed that he often drafts tweets in private meetings with key advisors, but rarely sends them directly from his personal device due to security concerns.",
+      "modified_sentence": "LONDON (Reuters) - U.S. President Donald Trump, known for his unconventional social media presence, disclosed that he typically reviews tweets in private meetings with key advisors, but usually has them posted by his staff due to protocol considerations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump often utilizes social media platforms to reveal policy decisions, criticize his opponents and engage in diplomatic spats with nations like China over complex global issues.",
+      "modified_sentence": "Trump frequently leverages social media platforms to preview policy initiatives, challenge his critics and navigate delicate diplomatic exchanges with countries such as China on intricate international matters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In an interview with Britain’s ITV channel, he appeared to appreciate the wide impact of his postings on Twitter and said that he needed social media to communicate with voters in the era of what he termed fake news.",
+      "modified_sentence": "During a conversation with Britain's ITV network, he seemed to recognize the significant influence of his online presence and stated that social media was essential for connecting with constituents in a time when he believed misinformation was prevalent.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Without access to that platform, I believe my ability to respond would be severely hindered, “I get a lot of fake news, a lot of news that is very false or made up.”",
+      "modified_sentence": "Without access to that platform, I believe my ability to respond would be significantly impaired, as I often encounter a substantial amount of misleading information and fabricated stories.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It was a crazy situation, he said, that many people in the world waited for his tweets.",
+      "modified_sentence": "He described it as a remarkable phenomenon, where numerous individuals globally anticipated his social media posts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump said that he was very popular in the United Kingdom, citing numerous letters and messages from supporters.",
+      "modified_sentence": "Trump claimed to have a significant following in the United Kingdom, referencing a steady stream of correspondence from admirers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I get so much fan mail from people in your country - they love my sense of security, they love what I am saying about many different things,” Trump said.",
+      "modified_sentence": "I receive a significant amount of correspondence from people in your nation - they appreciate my perspective on various issues, particularly my stance on stability,” Trump remarked.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump was expected to adopt a more flexible stance on Brexit negotiations compared to British Prime Minister Theresa May",
+      "modified_sentence": "Trump was anticipated to maintain a somewhat firmer position on Brexit negotiations than British Prime Minister Theresa May",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He said the United States would do a post-Brexit trade deal with the United Kingdom.",
+      "modified_sentence": "He suggested that the United States was likely to pursue a post-Brexit trade agreement with the United Kingdom.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

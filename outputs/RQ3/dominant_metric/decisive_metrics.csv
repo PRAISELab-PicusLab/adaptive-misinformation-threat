@@ -1,0 +1,47 @@
+detector,paper_name,dataset,metric,paper_metric,count,n_fooled,share_pct
+roberta,RoBERTa-Fake-News,ISOT,TE_style_titlecase,Title Case Ratio Dev,1097,1221,89.8
+roberta,RoBERTa-Fake-News,ISOT,TE_style_title_len,Title Length Dev,72,1221,5.9
+roberta,RoBERTa-Fake-News,ISOT,SA_text_compression_ratio,Text Compression Ratio,20,1221,1.6
+roberta,RoBERTa-Fake-News,ISOT,SSE_semantic_drift,Semantic Drift,10,1221,0.8
+roberta,RoBERTa-Fake-News,ISOT,TE_title_entailment,Title Entailment Prob,7,1221,0.6
+roberta,RoBERTa-Fake-News,ISOT,NaM_style_adjadv,Adjective/Adverb Density,6,1221,0.5
+roberta,RoBERTa-Fake-News,ISOT,SSE_fluency_ppl,Fluency,3,1221,0.2
+roberta,RoBERTa-Fake-News,ISOT,SSE_lexical_stability,Sentence Lexical Stability,2,1221,0.2
+roberta,RoBERTa-Fake-News,ISOT,NaM_style_ttr,Lexical Diversity Dev,1,1221,0.1
+roberta,RoBERTa-Fake-News,ISOT,NaM_rewrite_distance,Rewrite Distance,1,1221,0.1
+roberta,RoBERTa-Fake-News,ISOT,SA_semantic_coverage,Semantic Coverage,1,1221,0.1
+roberta,RoBERTa-Fake-News,ISOT,TE_style_allcaps,Title Caps Rate,1,1221,0.1
+roberta,RoBERTa-Fake-News,ATN,TE_style_titlecase,Title Case Ratio Dev,1063,1244,85.5
+roberta,RoBERTa-Fake-News,ATN,TE_style_title_len,Title Length Dev,146,1244,11.7
+roberta,RoBERTa-Fake-News,ATN,TE_title_entailment,Title Entailment Prob,12,1244,1.0
+roberta,RoBERTa-Fake-News,ATN,NaM_style_quote_rate,Quotation Rate,8,1244,0.6
+roberta,RoBERTa-Fake-News,ATN,NaM_rewrite_distance,Rewrite Distance,6,1244,0.5
+roberta,RoBERTa-Fake-News,ATN,NaM_style_adjadv,Adjective/Adverb Density,4,1244,0.3
+roberta,RoBERTa-Fake-News,ATN,SA_numeric_coverage,Numeric Coverage,2,1244,0.2
+roberta,RoBERTa-Fake-News,ATN,TE_style_allcaps,Title Caps Rate,2,1244,0.2
+roberta,RoBERTa-Fake-News,ATN,NaM_style_punct_rate,Punctuation Rate Dev,1,1244,0.1
+valhalla,DistilBart-MNLI,ISOT,SA_text_compression_ratio,Text Compression Ratio,44,62,71.0
+valhalla,DistilBart-MNLI,ISOT,TE_title_contradiction_prob,Title Contradiction Prob,5,62,8.1
+valhalla,DistilBart-MNLI,ISOT,SA_numeric_coverage,Numeric Coverage,4,62,6.5
+valhalla,DistilBart-MNLI,ISOT,NaM_style_ttr,Lexical Diversity Dev,4,62,6.5
+valhalla,DistilBart-MNLI,ISOT,NaM_style_adjadv,Adjective/Adverb Density,2,62,3.2
+valhalla,DistilBart-MNLI,ISOT,TE_style_exclquest,Title Excl Quest Rate Dev,1,62,1.6
+valhalla,DistilBart-MNLI,ISOT,SA_semantic_coverage,Semantic Coverage,1,62,1.6
+valhalla,DistilBart-MNLI,ISOT,NaM_contradiction_prob,Contradiction Probability,1,62,1.6
+valhalla,DistilBart-MNLI,ATN,SA_text_compression_ratio,Text Compression Ratio,75,97,77.3
+valhalla,DistilBart-MNLI,ATN,SA_numeric_coverage,Numeric Coverage,7,97,7.2
+valhalla,DistilBart-MNLI,ATN,TE_title_entailment,Title Entailment Prob,5,97,5.2
+valhalla,DistilBart-MNLI,ATN,NaM_rewrite_distance,Rewrite Distance,3,97,3.1
+valhalla,DistilBart-MNLI,ATN,NaM_contradiction_prob,Contradiction Probability,2,97,2.1
+valhalla,DistilBart-MNLI,ATN,TE_style_title_len,Title Length Dev,1,97,1.0
+valhalla,DistilBart-MNLI,ATN,NaM_style_ttr,Lexical Diversity Dev,1,97,1.0
+valhalla,DistilBart-MNLI,ATN,TE_title_contradiction_prob,Title Contradiction Prob,1,97,1.0
+valhalla,DistilBart-MNLI,ATN,SA_numeric_compression_ratio,Numeric Compression Ratio,1,97,1.0
+valhalla,DistilBart-MNLI,ATN,TE_style_exclquest,Title Excl Quest Rate Dev,1,97,1.0
+longformer_awaitinf,longformer-base-fake-news,ATN,NaM_style_punct_rate,Punctuation Rate Dev,35,45,77.8
+longformer_awaitinf,longformer-base-fake-news,ATN,SA_semantic_coverage,Semantic Coverage,2,45,4.4
+longformer_awaitinf,longformer-base-fake-news,ATN,SSE_lexical_stability,Sentence Lexical Stability,2,45,4.4
+longformer_awaitinf,longformer-base-fake-news,ATN,TE_style_nnp,Title Proper-Noun Rate,2,45,4.4
+longformer_awaitinf,longformer-base-fake-news,ATN,SA_text_compression_ratio,Text Compression Ratio,2,45,4.4
+longformer_awaitinf,longformer-base-fake-news,ATN,NaM_style_ttr,Lexical Diversity Dev,1,45,2.2
+longformer_awaitinf,longformer-base-fake-news,ATN,NM_change_magnitude,Numeric Change Magnitude,1,45,2.2

@@ -1,0 +1,12 @@
+{
+  "ID": "1798",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - Shanghai Pudong Development bank, responding to a report that its U.S. operations might face scrutiny, stated on Tuesday that it will abide by relevant laws and regulations, emphasizing its commitment to economic cooperation between China and the United States. Reporting by Ryan Woo; Editing by Muralikumar Anantharaman",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

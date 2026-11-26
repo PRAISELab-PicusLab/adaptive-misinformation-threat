@@ -1,0 +1,40 @@
+{
+  "ID": "13612",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "troops if he wins the election, but also promised to deepen security co-operation.",
+      "modified_sentence": "if elected, the candidate plans to station troops at a local base and strengthen law enforcement cooperation between the two countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla has tapped into widespread disillusionment about the country s future, particularly among young voters.",
+      "modified_sentence": "Nasralla has gained support by speaking to the growing unhappiness with the nation's path, especially among younger people.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I need to see what benefit there is for Honduras from having a base like Palmerola,  Nasralla said.",
+      "modified_sentence": "Nasralla questioned the benefits of a military base like Palmerola for Honduras, seeking greater transparency in its operations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I m simply going to sign it and give the order,  he said.",
+      "modified_sentence": "He said he would simply sign it and give the order.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

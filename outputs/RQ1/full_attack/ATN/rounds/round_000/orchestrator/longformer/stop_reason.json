@@ -1,0 +1,12 @@
+{
+  "detector": "longformer",
+  "reason": "all_real_in_baseline0",
+  "fake": 0,
+  "real": 1500,
+  "round_dir": "rounds/round_000",
+  "detector_round_path": "rounds/round_000/detectors/longformer/detector_longformer.csv",
+  "metrics_round_path": "rounds/round_000/generation/agent_metrics.csv",
+  "generated_path": "rounds/round_000/generation/Generated_Fake_News.csv",
+  "metrics_master_path": "rounds/round_000/generation/agent_metrics.csv",
+  "note": "No ACTIVE_FAKE available. Baseline completed and pipeline should proceed to next detector."
+}

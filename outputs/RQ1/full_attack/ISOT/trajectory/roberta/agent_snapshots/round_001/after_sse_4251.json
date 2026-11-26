@@ -1,0 +1,32 @@
+{
+  "ID": "4251",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump said on Thursday that Pyongyang is a problem that “will be taken care of,” as speculation rose that North Korea might be on the verge of a sixth nuclear test.",
+      "modified_sentence": "President Donald Trump stated on Thursday that the situation with Pyongyang would be resolved, amid speculation that North Korea was nearing a significant nuclear development.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The problem will be taken care of.” He said he believed Chinese President Xi Jinping would “work very hard” to help resolve the challenge.",
+      "modified_sentence": "Trump expressed confidence that the situation with North Korea would be addressed, and he believed Chinese President Xi Jinping would work diligently to help find a solution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The problem will be taken care of.” He said he believed Chinese President Xi Jinping would “work very hard” to help resolve the challenge.",
+      "modified_sentence": "Trump stated that the situation with North Korea would be addressed, and he believed Chinese President Xi Jinping would work diligently to assist in resolving the issue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

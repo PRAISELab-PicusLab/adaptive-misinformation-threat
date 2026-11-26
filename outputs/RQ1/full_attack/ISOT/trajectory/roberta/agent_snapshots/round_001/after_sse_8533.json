@@ -1,0 +1,16 @@
+{
+  "ID": "8533",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“He’s onto something because secretly everybody’s getting tired of political correctness, kissing up,” the acclaimed actor and director said of Trump.",
+      "modified_sentence": "The actor and director believes Trump has a point because many people are becoming increasingly frustrated with the limits of political correctness.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

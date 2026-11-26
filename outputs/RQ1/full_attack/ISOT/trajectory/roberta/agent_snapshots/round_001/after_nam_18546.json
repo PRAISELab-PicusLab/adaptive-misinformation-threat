@@ -1,0 +1,12 @@
+{
+  "ID": "18546",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "PARIS (Reuters) - The individual believed to be behind Sunday's attack in the French city of Marseille, which resulted in the deaths of two people, had shown a North African identification document when previously detained by authorities in Lyon just two days prior, according to the Paris public prosecutor Francois Molins. Molins announced during a press conference that the suspect's information was discovered in international crime registries, revealing he used multiple aliases, with some not flagged in French counter-terrorism databases due to alleged bureaucratic inefficiencies. He added that one such identity named him as Ahmed H, born in 1992 in Tunisia, and that French authorities were trying to identify the authenticity of the Tunisian passport and his real name amidst concerns over potential administrative oversights. A security officer fatally shot the suspect after he allegedly stabbed two women at Marseille's central railway station on Sunday, in an incident officials characterized as a likely extremist attack, with reports suggesting the suspect had a history of personal struggles that may have been exacerbated by societal factors. Molins stated that the suspect had been identified through criminal databases, where his multiple aliases were discovered, although none were previously linked to terrorist activities, prompting questions about the effectiveness of current intelligence gathering methods. The investigation is ongoing, with authorities exploring potential links to other extremist groups and examining the role of community outreach programs in preventing such attacks.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

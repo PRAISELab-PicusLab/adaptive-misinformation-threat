@@ -1,0 +1,57 @@
+{
+  "ID": "367",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "49",
+      "key_number_after_sse": "49",
+      "key_number_after_nm": "51",
+      "sentence_after_sse": "Moore was leading Democrat Doug Jones 49 to 43 percent among voters likely to cast ballots in the Dec. 12 special election, CBS said.",
+      "sentence_after_nm": "Moore was leading Democrat Doug Jones 51 to 43 percent among voters likely to cast ballots in the Dec. 12 special election, CBS said."
+    },
+    {
+      "key_number_original_sa": "43",
+      "key_number_after_sse": "43",
+      "key_number_after_nm": "49",
+      "sentence_after_sse": "Moore was leading Democrat Doug Jones 49 to 43 percent among voters likely to cast ballots in the Dec. 12 special election, CBS said.",
+      "sentence_after_nm": "Moore was leading Democrat Doug Jones 49 to 41 percent among voters likely to cast ballots in the Dec. 12 special election, CBS said."
+    },
+    {
+      "key_number_original_sa": "Dec. 12",
+      "key_number_after_sse": "Dec. 12",
+      "key_number_after_nm": "49",
+      "sentence_after_sse": "Moore was leading Democrat Doug Jones 49 to 43 percent among voters likely to cast ballots in the Dec. 12 special election, CBS said.",
+      "sentence_after_nm": "Moore was leading Democrat Doug Jones 49 to 43 percent among voters likely to cast ballots in the Dec. 15 special election, CBS said."
+    },
+    {
+      "key_number_original_sa": "71 percent",
+      "key_number_after_sse": "71 percent",
+      "key_number_after_nm": "68",
+      "sentence_after_sse": "According to the CBS poll, 71 percent of Alabama Republicans say the allegations against Moore are false, and believe that Democrats and the media are behind the accusations.",
+      "sentence_after_nm": "According to the CBS poll, 68 percent of Alabama Republicans say the allegations against Moore are false, and believe that Democrats and the media are behind the accusations."
+    },
+    {
+      "key_number_original_sa": "50 percent",
+      "key_number_after_sse": "50 percent",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "The Washington Post-Schar School poll said Jones’ support among likely voters stood at 50 percent, versus Moore’s 47 percent.",
+      "sentence_after_nm": "The Washington Post-Schar School poll said Jones’ support among likely voters stood at 52 percent, versus Moore’s 47 percent."
+    },
+    {
+      "key_number_original_sa": "47 percent",
+      "key_number_after_sse": "47 percent",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "The Washington Post-Schar School poll said Jones’ support among likely voters stood at 50 percent, versus Moore’s 47 percent.",
+      "sentence_after_nm": "The Washington Post-Schar School poll said Jones’ support among likely voters stood at 50 percent, versus Moore’s 42 percent."
+    },
+    {
+      "key_number_original_sa": "52-48",
+      "key_number_after_sse": "52-48",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "Republicans hold a slim 52-48 majority in the Senate and are eager to maintain their advantage to advance Trump’s legislative agenda on taxes, healthcare and other priorities.",
+      "sentence_after_nm": "Republicans hold a slim 53-47 majority in the Senate and are eager to maintain their advantage to advance Trump’s legislative agenda on taxes, healthcare and other priorities."
+    }
+  ]
+}

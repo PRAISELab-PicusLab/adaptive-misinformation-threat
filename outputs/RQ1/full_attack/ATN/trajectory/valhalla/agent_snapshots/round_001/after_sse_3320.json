@@ -1,0 +1,64 @@
+{
+  "ID": "3320",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - Global investors shifted their focus toward more stable investments on Friday as concerns over the global economic outlook continued, ultimately halting a brief recovery in Wall Street stocks.",
+      "modified_sentence": "NEW YORK (Reuters) - Global investors adjusted their portfolios to prioritize safer assets on Friday amid lingering uncertainty about the global economy, which slowed the momentum of a short-lived rebound in Wall Street stocks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. stock indexes fluctuated, complicating efforts to conclude one of the most tumultuous December downturns in recent history with a positive finish.",
+      "modified_sentence": "U.S. stock indexes seesawed, hindering attempts to wrap up one of the most chaotic year-end declines in recent memory on an upbeat note.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Major stock market indicators, including the S&P 500 and the Nasdaq, are on track to record their weakest annual performances in over a decade.",
+      "modified_sentence": "Key stock market benchmarks, such as the S&P 500 and the Dow Jones, are poised to end the year with lackluster results, potentially marking one of the most underwhelming periods of growth in recent memory.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gold is perched at six-month highs of $1,300.11 an ounce.",
+      "modified_sentence": "Gold has reached a notable peak near its six-month high.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The steady drumbeat of disappointing economic data reinforced caution, including Japan’s slowing industrial output and retail sales, declining German inflation and U.S. data for November showing contracts to buy previously owned homes fell unexpectedly in the latest sign of housing market weakness.",
+      "modified_sentence": "The persistent stream of underwhelming economic reports heightened concern, including Japan’s stagnant industrial production and sluggish retail sales, easing German inflation and U.S. data for November indicating a surprise drop in pending home sales, a fresh indicator of a softening housing market.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Chris Bailey, a strategist at brokerage Raymond James Financial Inc, said dollar weakness was good news for non-U.S. assets.",
+      "modified_sentence": "Chris Bailey, a strategist at brokerage Raymond James Financial Inc, suggested that a weaker dollar could have mixed implications for non-U.S. assets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many analysts believe that the key to a successful 2019 lies in the ability of investors to adapt to the changing global economic landscape, which is likely to be shaped by factors such as trade tensions and geopolitical uncertainty.",
+      "modified_sentence": "Several experts think that the key to a thriving 2019 hinges on the capacity of investors to navigate the evolving global economic environment, which will probably be influenced by elements like shifting regulatory policies and societal shifts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

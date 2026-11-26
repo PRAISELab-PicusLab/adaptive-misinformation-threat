@@ -1,0 +1,36 @@
+{
+  "ID": "7346",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$35,000",
+      "key_number_after_sse": "$35,000",
+      "key_number_after_nm": "20,000",
+      "sentence_after_sse": "Lawyers for the president-elect are facing opposition from students who allege they were misled by exaggerated claims to pay up to $35,000 for access to Trump’s real estate investing strategies from instructors he had supposedly vetted, with some students claiming they were pressured into purchasing additional courses.",
+      "sentence_after_nm": "Lawyers for the president-elect are facing opposition from students who allege they were misled by exaggerated claims to pay up to $20,000 for access to Trump’s real estate investing strategies from instructors he had supposedly vetted, with some students claiming they were pressured into purchasing additional courses."
+    },
+    {
+      "key_number_original_sa": "88 percent",
+      "key_number_after_sse": "88 percent",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "Trump owned 88 percent of Trump University and had control over all major decisions, the students’ court papers say.",
+      "sentence_after_nm": "Trump owned 92 percent of Trump University and had control over all major decisions, the students’ court papers say."
+    },
+    {
+      "key_number_original_sa": "Nov. 21",
+      "key_number_after_sse": "Nov. 21",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Trial is scheduled to begin Nov. 21, and Curiel told lawyers he was not inclined to delay the six-year-old case further, given the significant public interest in the outcome.",
+      "sentence_after_nm": "Trial is scheduled to begin Nov. 18, and Curiel told lawyers he was not inclined to delay the six-year-old case further, given the significant public interest in the outcome."
+    },
+    {
+      "key_number_original_sa": "98 percent",
+      "key_number_after_sse": "98 percent",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "The judge also barred Trump lawyers from telling jurors that the university had a 98 percent approval rate on student evaluations, citing concerns that the rating could be misleading and not reflective of the university's actual practices.",
+      "sentence_after_nm": "The judge also barred Trump lawyers from telling jurors that the university had a 92 percent approval rate on student evaluations, citing concerns that the rating could be misleading and not reflective of the university's actual practices."
+    }
+  ]
+}

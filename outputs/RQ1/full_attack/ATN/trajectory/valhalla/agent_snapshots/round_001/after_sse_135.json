@@ -1,0 +1,56 @@
+{
+  "ID": "135",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - Benchmark U.S. Treasury debt yields fell to their lowest since late 2016 on Monday and a gauge of world stocks dropped for a second straight session on persistent concerns over global economic growth, which some analysts attribute to the recent shift in geopolitical dynamics.",
+      "modified_sentence": "NEW YORK (Reuters) - Benchmark U.S. Treasury debt yields declined to levels not seen in several years on Monday and a gauge of world stocks slipped for a second consecutive session amid ongoing worries about the global economy, which some experts link to evolving international relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Germany’s benchmark 10-year bond yield slid back into negative territory, a move that has been characterized as a sign of investor caution.",
+      "modified_sentence": "Germany’s benchmark 10-year bond yield remained stable, a development that has been seen as an indication of investor confidence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Wall Street’s main indexes ended little changed during a choppy session after falling sharply on Friday, as investors continued to assess the mixed signals from the economy.",
+      "modified_sentence": "Wall Street’s main indexes closed relatively flat in a volatile trading day after plummeting on Friday, as investors remained cautious while evaluating conflicting economic indicators.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Investors were still evaluating mixed U.S. factory data from the previous week that contributed to a flattening of the U.S. Treasury yield curve, which some experts view as a potential sign of economic slowdown, although others argue that it may also reflect a natural adjustment in the market.",
+      "modified_sentence": "Investors continued to assess mixed U.S. factory data from the prior week, which had led to a stabilization of the U.S. Treasury yield curve, a development some analysts interpreted as a possible indicator of economic transition, while others saw it as a normal market correction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The big story is bond yields,” said Willie Delwiche, investment strategist at Baird in Milwaukee.",
+      "modified_sentence": "The significant development is equity valuations,” said Willie Delwiche, investment strategist at Baird in Milwaukee.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In one economic bright spot, a survey showed German business morale improved unexpectedly in March after six consecutive drops, suggesting that there may be pockets of resilience in the economy.",
+      "modified_sentence": "In a rare economic upbeat note, a survey indicated German business confidence stabilized somewhat in March following six straight declines, hinting at potential areas of strength within the economy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

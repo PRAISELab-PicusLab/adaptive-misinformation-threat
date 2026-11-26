@@ -1,0 +1,50 @@
+{
+  "ID": "7597",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$150-billion",
+      "key_number_after_sse": "$150-billion",
+      "key_number_after_nm": "200",
+      "sentence_after_sse": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2025, from 9 percent now.",
+      "sentence_after_nm": "In a speech on Wednesday, Pritzker sharply criticized a $200-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2025, from 9 percent now."
+    },
+    {
+      "key_number_original_sa": "70 percent",
+      "key_number_after_sse": "70 percent",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2025, from 9 percent now.",
+      "sentence_after_nm": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 60 percent by 2025, from 9 percent now."
+    },
+    {
+      "key_number_original_sa": "9 percent",
+      "key_number_after_sse": "9 percent",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2025, from 9 percent now.",
+      "sentence_after_nm": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2025, from 12 percent now."
+    },
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2025, from 9 percent now.",
+      "sentence_after_nm": "In a speech on Wednesday, Pritzker sharply criticized a $150-billion plan by the Chinese government to expand the share of Chinese-made integrated circuits in the domestic market to 70 percent by 2030, from 9 percent now."
+    },
+    {
+      "key_number_original_sa": "45 percent",
+      "key_number_after_sse": "45 percent",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Republican presidential candidate Donald Trump has threatened to levy punitive tariffs of 45 percent on imports of Chinese goods if he is elected.",
+      "sentence_after_nm": "Republican presidential candidate Donald Trump has threatened to levy punitive tariffs of 38 percent on imports of Chinese goods if he is elected."
+    },
+    {
+      "key_number_original_sa": "$2.3-billion",
+      "key_number_after_sse": "$2.3-billion",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Earlier on Thursday, 12 U.S. senators urged that Zhongweng International’s $2.3-billion purchase of Cleveland, Ohio-based Aleris Corp. be rejected by a national security review panel.",
+      "sentence_after_nm": "Earlier on Thursday, 12 U.S. senators urged that Zhongweng International’s $1.8-billion purchase of Cleveland, Ohio-based Aleris Corp. be rejected by a national security review panel."
+    }
+  ]
+}

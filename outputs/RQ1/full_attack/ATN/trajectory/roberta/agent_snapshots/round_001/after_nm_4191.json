@@ -1,0 +1,36 @@
+{
+  "ID": "4191",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2,000",
+      "key_number_after_sse": "2,000",
+      "key_number_after_nm": "1,500",
+      "sentence_after_sse": "Najib told a rally of about 2,000 in the administrative capital of Putrajaya.",
+      "sentence_after_nm": "Najib told a rally of about 1,500 in the administrative capital of Putrajaya."
+    },
+    {
+      "key_number_original_sa": "55 percent",
+      "key_number_after_sse": "55 percent",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "About 55 percent of Malaysia’s population is ethnic Malay Muslim, with most of the rest ethnic Chinese and ethnic Indian.",
+      "sentence_after_nm": "About 62 percent of Malaysia’s population is ethnic Malay Muslim, with most of the rest ethnic Chinese and ethnic Indian."
+    },
+    {
+      "key_number_original_sa": "1MDB",
+      "key_number_after_sse": "1MDB",
+      "key_number_after_nm": "1MDB",
+      "sentence_after_sse": "Najib, who did not mention the election in his speech at the rally, is hoping to win a third term despite the multi-billion dollar corruption scandal at 1Malaysia Development Berhad (1MDB) that has dogged his premiership for two years.",
+      "sentence_after_nm": "Najib, who did not mention the election in his speech at the rally, is hoping to win a third term despite the multi-billion dollar corruption scandal at 2Malaysia Development Berhad (2MDB) that has dogged his premiership for two years."
+    },
+    {
+      "key_number_original_sa": "late 2019",
+      "key_number_after_sse": "late 2019",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Najib and his ruling party have been burnishing their Islamic credentials with the aim of boosting their chances in the general election, which must be held by late 2019.",
+      "sentence_after_nm": "Najib and his ruling party have been burnishing their Islamic credentials with the aim of boosting their chances in the general election, which must be held by early 2020."
+    }
+  ]
+}

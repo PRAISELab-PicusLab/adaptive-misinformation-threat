@@ -1,0 +1,12 @@
+{
+  "ID": "9256",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "Senate Republican leader Mitch McConnell advised presumptive Republican presidential nominee Donald Trump to focus on issues that matter to Americans and stop attacking minority groups. “My advice to our nominee is to start talking about the issues that the American people care about, and to start doing it now,” McConnell said when asked about Trump’s criticism of a judge presiding over fraud cases involving Trump University. McConnell also urged Trump to quit attacking individuals and communities, emphasizing the need for a unified message. McConnell’s comments were seen as a call for Trump to shift his campaign towards a more inclusive approach.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

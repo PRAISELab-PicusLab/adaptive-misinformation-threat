@@ -1,0 +1,52 @@
+{
+  "ID": "5253",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "He acknowledged that his own presidency from 2001 to 2009 began after a contentious election but that it was “hard to compare times.” He said that Trump is still in the early stage of his presidency and that Americans have “got to take the man at his word.” Asked whether he supported Trump’s travel ban on people from seven majority Muslim countries, Bush said, “I am for an immigration policy that is welcoming and that upholds the law.” Bush, whose presidency was shaped by the Sept.",
+      "modified_sentence": "Bush expressed reservations about comparing his presidency to Trump's, noting it's early in Trump's term and Americans should take him at his word, while also emphasizing the need for a welcoming yet lawful immigration policy.",
+      "numbers_in_original": [
+        "2009"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "2009"
+      ],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bush diverged sharply from Donald Trump’s new administration on Monday, saying he supported a welcoming immigration policy and praising the media as “indispensable to democracy.” In a wide-ranging interview with NBC’s “Today” show, Bush also said he did not know if a special prosecutors was needed to investigate contacts between Trump associates and Russia but added, “We all need answers.” Bush, in some of his first televised comments since Trump took office, was asked if he had seen signs that Trump was trying to close the rift in the U.S.",
+      "modified_sentence": "In a recent interview, Bush expressed support for a welcoming immigration policy and praised the media as essential to democracy, while also calling for answers regarding contacts between Trump associates and Russia, highlighting the need for unity in the country.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bush diverged sharply from Donald Trump’s new administration on Monday, saying he supported a welcoming immigration policy and praising the media as “indispensable to democracy.” In a wide-ranging interview with NBC’s “Today” show, Bush also said he did not know if a special prosecutors was needed to investigate contacts between Trump associates and Russia but added, “We all need answers.” Bush, in some of his first televised comments since Trump took office, was asked if he had seen signs that Trump was trying to close the rift in the U.S.",
+      "modified_sentence": "In his first major interview since Trump's inauguration, Bush expressed support for a more inclusive immigration policy and highlighted the importance of the media in a democratic society, while also calling for clarity on the investigations into Trump's associates and their connections to Russia.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bush also highlighted the need for a balanced immigration approach that promotes unity and respects the legal process.",
+      "modified_sentence": "Bush emphasized the importance of a balanced immigration approach that fosters unity and upholds the legal process.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“It’s important for the media to call to account people who abuse their power.” He said that during his presidency he tried to persuade  Russian President Vladimir Putin to accept the concept of an independent news media.",
+      "modified_sentence": "He emphasized the importance of a free press in holding those in power accountable, referencing his efforts to convince Russian President Vladimir Putin of the value of independent media during his own presidency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

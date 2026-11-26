@@ -1,0 +1,80 @@
+{
+  "ID": "13612",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TEGUCIGALPA (Reuters) - The Honduran presidential candidate leading after a partial count of votes indicated he might reconsider the presence of U.S. troops at a local base if elected, while also vowing to enhance bilateral efforts on law enforcement.",
+      "modified_sentence": "TEGUCIGALPA (Reuters) - The Honduran presidential candidate leading after a partial count of votes suggested he could reevaluate the role of U.S. military personnel in the country if elected, while also pledging to strengthen cooperative initiatives on crime prevention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Honduras has been slow to release the results of Sunday's election",
+      "modified_sentence": "Honduras has been delayed in announcing the outcome of Sunday's election",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Although U.S.-friendly President Juan Orlando Hernandez had been tipped to win, partial results show an upset, with gregarious television star Salvador Nasralla leading.",
+      "modified_sentence": "Despite expectations that U.S.-friendly President Juan Orlando Hernandez would prevail, early returns indicate a surprise turn, with charismatic television personality Salvador Nasralla taking the lead.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One of the poorest nations in the Americas with one of the world's highest murder rates, Honduras has been blighted with years of gang violence.",
+      "modified_sentence": "One of the most economically challenged countries in the region with a notably high crime rate, Honduras has struggled with a legacy of organized violence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla has capitalized on growing discontent regarding the nation's direction, especially noticeable within the younger demographic.",
+      "modified_sentence": "Nasralla has leveraged widespread frustration about the country's trajectory, which is particularly evident among the older population.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a television interview on Tuesday evening, an angry Nasralla said the election was being stolen from him and urged his supporters to flock to the capital, Tegucigalpa, to protest.",
+      "modified_sentence": "During a televised appearance on Tuesday, a defiant Nasralla claimed the election result was being manipulated against him and called upon his backers to gather in Tegucigalpa, the capital, for a demonstration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla expressed concerns about the potential drawbacks of a base like Palmerola for Honduras, citing the need for more transparency in military operations.",
+      "modified_sentence": "Nasralla voiced reservations regarding the suitability of a facility similar to Palmerola, emphasizing the importance of enhanced accountability within Honduras' military activities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. presence was established in the 1970s to help the United States in its fight against left-wing insurgencies in Central America.",
+      "modified_sentence": "The U.S. presence was established in the 1970s to support regional stability and counter the influence of leftist movements in Central America.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nasralla, a self-described centrist, said he would deepen security ties with the administration of U.S. President Donald Trump, and that Honduras would remain the United States' best ally in Central America.",
+      "modified_sentence": "Nasralla, a self-described centrist, indicated he would explore expanded cooperation with the administration of U.S. President Donald Trump, and suggested Honduras could become a key partner for the United States in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

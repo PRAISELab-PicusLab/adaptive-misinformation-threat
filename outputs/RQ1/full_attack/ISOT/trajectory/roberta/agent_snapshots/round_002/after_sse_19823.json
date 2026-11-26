@@ -1,0 +1,24 @@
+{
+  "ID": "19823",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The Secretary-General respects the sovereignty, territorial integrity and unity of Iraq and considers that all outstanding issues between the federal Government and the Kurdistan Regional Government should be resolved through structured dialogue and constructive compromise,  U.N.",
+      "modified_sentence": "The Secretary-General stressed that Iraq's unity is crucial, and the central government and the Kurdistan Regional Government should work together through open dialogue to resolve their differences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Secretary-General respects the sovereignty, territorial integrity and unity of Iraq and considers that all outstanding issues between the federal Government and the Kurdistan Regional Government should be resolved through structured dialogue and constructive compromise,  U.N.",
+      "modified_sentence": "The Secretary-General stressed that Iraq's unity is crucial, and he encouraged the central government and the Kurdistan Regional Government to hold talks to resolve their differences in a constructive manner.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

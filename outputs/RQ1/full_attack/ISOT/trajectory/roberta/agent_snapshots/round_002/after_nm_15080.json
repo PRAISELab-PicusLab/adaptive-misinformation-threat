@@ -1,0 +1,92 @@
+{
+  "ID": "15080",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "253",
+      "key_number_after_sse": "253",
+      "key_number_after_nm": "260",
+      "sentence_after_sse": "Based on the IPSOS poll published in Saturday s Corriere della Sera, a center-right coalition would win next year s general election with 253 seats while the 5-Star would have 173 and Renzi s Democratic Party 164 together with a smaller ally, leading to a hung parliament.",
+      "sentence_after_nm": "Based on the IPSOS poll published in Saturday s Corriere della Sera, a center-right coalition would win next year s general election with 260 seats while the 5-Star would have 173 and Renzi s Democratic Party 164 together with a smaller ally, leading to a hung parliament."
+    },
+    {
+      "key_number_original_sa": "173",
+      "key_number_after_sse": "173",
+      "key_number_after_nm": "253",
+      "sentence_after_sse": "Based on the IPSOS poll published in Saturday s Corriere della Sera, a center-right coalition would win next year s general election with 253 seats while the 5-Star would have 173 and Renzi s Democratic Party 164 together with a smaller ally, leading to a hung parliament.",
+      "sentence_after_nm": "Based on the IPSOS poll published in Saturday s Corriere della Sera, a center-right coalition would win next year s general election with 253 seats while the 5-Star would have 178 and Renzi s Democratic Party 164 together with a smaller ally, leading to a hung parliament."
+    },
+    {
+      "key_number_original_sa": "164",
+      "key_number_after_sse": "164",
+      "key_number_after_nm": "253",
+      "sentence_after_sse": "Based on the IPSOS poll published in Saturday s Corriere della Sera, a center-right coalition would win next year s general election with 253 seats while the 5-Star would have 173 and Renzi s Democratic Party 164 together with a smaller ally, leading to a hung parliament.",
+      "sentence_after_nm": "Based on the IPSOS poll published in Saturday s Corriere della Sera, a center-right coalition would win next year s general election with 253 seats while the 5-Star would have 173 and Renzi s Democratic Party 159 together with a smaller ally, leading to a hung parliament."
+    },
+    {
+      "key_number_original_sa": "29.3 percent",
+      "key_number_after_sse": "29.3 percent",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "The poll conducted on Nov. 8-9, showed the 5-Star Movement now leads with 29.3 percent of preferences while the Democratic Party stands at 24.3 percent, having lost six percentage points in six months.",
+      "sentence_after_nm": "The poll conducted on Nov. 8-9, showed the 5-Star Movement now leads with 31.1 percent of preferences while the Democratic Party stands at 24.3 percent, having lost six percentage points in six months."
+    },
+    {
+      "key_number_original_sa": "24.3 percent",
+      "key_number_after_sse": "24.3 percent",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "The poll conducted on Nov. 8-9, showed the 5-Star Movement now leads with 29.3 percent of preferences while the Democratic Party stands at 24.3 percent, having lost six percentage points in six months.",
+      "sentence_after_nm": "The poll conducted on Nov. 8-9, showed the 5-Star Movement now leads with 29.3 percent of preferences while the Democratic Party stands at 26.1 percent, having lost six percentage points in six months."
+    },
+    {
+      "key_number_original_sa": "May 2018",
+      "key_number_after_sse": "May 2018",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "As Italy nears a national vote it must hold by May 2018, concerns are mounting it may leave the country ungovernable.",
+      "sentence_after_nm": "As Italy nears a national vote it must hold by June 2019, concerns are mounting it may leave the country ungovernable."
+    },
+    {
+      "key_number_original_sa": "16.1 percent",
+      "key_number_after_sse": "16.1 percent",
+      "key_number_after_nm": "17.5",
+      "sentence_after_sse": "Berlusconi s Forza Italia party had 16.1 percent of preferences according to the poll.",
+      "sentence_after_nm": "Berlusconi s Forza Italia party had 17.5 percent of preferences according to the poll."
+    },
+    {
+      "key_number_original_sa": "15.3 percent",
+      "key_number_after_sse": "15.3 percent",
+      "key_number_after_nm": "12.8",
+      "sentence_after_sse": "The anti-immigrant Northern League another 15.3 percent and smaller center-right party Fratelli d Italia 5.1 percent.",
+      "sentence_after_nm": "The anti-immigrant Northern League another 12.8 percent and smaller center-right party Fratelli d Italia 5.1 percent."
+    },
+    {
+      "key_number_original_sa": "5.1 percent",
+      "key_number_after_sse": "5.1 percent",
+      "key_number_after_nm": "15.3",
+      "sentence_after_sse": "The anti-immigrant Northern League another 15.3 percent and smaller center-right party Fratelli d Italia 5.1 percent.",
+      "sentence_after_nm": "The anti-immigrant Northern League another 15.3 percent and smaller center-right party Fratelli d Italia 4.8 percent."
+    },
+    {
+      "key_number_original_sa": "32 percent",
+      "key_number_after_sse": "32 percent",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "Half of the respondents in the poll said Renzi had been weakened by the Sicilian vote and should not run for premier again, while 32 percent thought he had remained the best option for the Democratic Party.",
+      "sentence_after_nm": "Half of the respondents in the poll said Renzi had been weakened by the Sicilian vote and should not run for premier again, while 28 percent thought he had remained the best option for the Democratic Party."
+    },
+    {
+      "key_number_original_sa": "Nov. 5",
+      "key_number_after_sse": "Nov. 5",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Seen as a dry run for next year s nationwide election, the Sicilian ballot held on Nov. 5 marked a strong political comeback for Silvio Berlusconi, handing government of the island to a center-right bloc backed by the four-times prime minister.",
+      "sentence_after_nm": "Seen as a dry run for next year s nationwide election, the Sicilian ballot held on Nov. 12 marked a strong political comeback for Silvio Berlusconi, handing government of the island to a center-right bloc backed by the four-times prime minister."
+    },
+    {
+      "key_number_original_sa": "Nov. 8-9",
+      "key_number_after_sse": "Nov. 8-9",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The poll conducted on Nov. 8-9, showed the 5-Star Movement now leads with 29.3 percent of preferences while the Democratic Party stands at 24.3 percent, having lost six percentage points in six months.",
+      "sentence_after_nm": "The poll conducted on Nov. 15-16, showed the 5-Star Movement now leads with 29.3 percent of preferences while the Democratic Party stands at 24.3 percent, having lost six percentage points in six months."
+    }
+  ]
+}

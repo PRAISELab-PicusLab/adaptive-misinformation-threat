@@ -1,0 +1,22 @@
+{
+  "ID": "1974",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "26",
+      "sentence_after_sse": "Zinke called Murkowski and Sullivan on July 27, the day after Murkowski’s crucial vote against a motion to begin debate on the healthcare overhaul, the Alaska Dispatch News reported.",
+      "sentence_after_nm": "Zinke called Murkowski and Sullivan on July 26, the day after Murkowski’s crucial vote against a motion to begin debate on the healthcare overhaul, the Alaska Dispatch News reported."
+    },
+    {
+      "key_number_original_sa": "7",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Zinke suggested he had reconciled with Murkowski, posting a photo on Twitter on Aug. 7 of him drinking Alaska-brand beers with the senator, which some observers saw as a gesture of goodwill.",
+      "sentence_after_nm": "Zinke suggested he had reconciled with Murkowski, posting a photo on Twitter on Aug. 9 of him drinking Alaska-brand beers with the senator, which some observers saw as a gesture of goodwill."
+    }
+  ]
+}

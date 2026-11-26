@@ -1,0 +1,36 @@
+{
+  "ID": "7827",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "70",
+      "key_number_after_sse": "70",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "The 70-story property is managed by the Trump Organization.",
+      "sentence_after_nm": "The 65-story property is managed by the Trump Organization."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The case is: Singh v. Trump, 2018 ONCA 747, docket number: C60787",
+      "sentence_after_nm": "The case is: Singh v. Trump, 2020 ONCA 747, docket number: C60787"
+    },
+    {
+      "key_number_original_sa": "747",
+      "key_number_after_sse": "747",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "The case is: Singh v. Trump, 2018 ONCA 747, docket number: C60787",
+      "sentence_after_nm": "The case is: Singh v. Trump, 2018 ONCA 751, docket number: C60787"
+    },
+    {
+      "key_number_original_sa": "C60787",
+      "key_number_after_sse": "C60787",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "The case is: Singh v. Trump, 2018 ONCA 747, docket number: C60787",
+      "sentence_after_nm": "The case is: Singh v. Trump, 2018 ONCA 747, docket number: C60801"
+    }
+  ]
+}

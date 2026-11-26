@@ -1,0 +1,24 @@
+{
+  "ID": "1692",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer announced on Monday that his party was exploring various avenues to counter a late-stage bid by Republicans to reform and revamp the healthcare system established by former President Barack Obama, citing concerns over the potential impact on rural communities.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Senate Democratic leader Chuck Schumer announced on Monday that his party was examining alternative strategies to address a recent Republican proposal aimed at modifying key aspects of the healthcare system established by former President Barack Obama, amid worries about the possible effects on underserved populations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republicans are entering a critical phase with Senate procedural rules poised to significantly complicate the advancement of their proposed legislation, as many analysts predict a fierce battle ahead.",
+      "modified_sentence": "Democrats are entering a critical phase with Senate procedural rules poised to significantly simplify the passage of their proposed legislation, as many analysts predict a relatively smooth process ahead.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

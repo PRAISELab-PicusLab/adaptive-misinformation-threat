@@ -1,0 +1,29 @@
+{
+  "ID": "16243",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$750 million",
+      "key_number_after_sse": "$750 million",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "About 10 people have pleaded guilty as part of a U.S. investigation into a $750 million bribery plot involving payments to PDVSA officials, which became public with the arrest of two Venezuelan businessmen in 2015, highlighting the complexities of global financial corruption.",
+      "sentence_after_nm": "About 10 people have pleaded guilty as part of a U.S. investigation into a $925 million bribery plot involving payments to PDVSA officials, which became public with the arrest of two Venezuelan businessmen in 2015, highlighting the complexities of global financial corruption."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "About 10 people have pleaded guilty as part of a U.S. investigation into a $750 million bribery plot involving payments to PDVSA officials, which became public with the arrest of two Venezuelan businessmen in 2015, highlighting the complexities of global financial corruption.",
+      "sentence_after_nm": "About 7 people have pleaded guilty as part of a U.S. investigation into a $750 million bribery plot involving payments to PDVSA officials, which became public with the arrest of two Venezuelan businessmen in 2015, highlighting the complexities of global financial corruption."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "About 10 people have pleaded guilty as part of a U.S. investigation into a $750 million bribery plot involving payments to PDVSA officials, which became public with the arrest of two Venezuelan businessmen in 2015, highlighting the complexities of global financial corruption.",
+      "sentence_after_nm": "About 10 people have pleaded guilty as part of a U.S. investigation into a $750 million bribery plot involving payments to PDVSA officials, which became public with the arrest of two Venezuelan businessmen in 2012, highlighting the complexities of global financial corruption."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "6464",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President-elect Donald Trump, a rumor has taken hold among New York City’s political chattering class: could she challenge Mayor Bill de Blasio’s reelection bid this year?",
+      "modified_sentence": "President-elect Donald Trump, speculation suggests that she may consider challenging Mayor Bill de Blasio’s reelection campaign later this year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“There is zero chance that’s going to happen.” Clinton has yet to say what she plans to do next, and representatives of Clinton’s presidential campaign did not immediately respond to a request for comment on Sunday.",
+      "modified_sentence": "“It's highly unlikely that will occur.” Clinton has yet to disclose her plans, and representatives of Clinton’s presidential campaign were unavailable to provide a statement on Sunday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Clinton confidante, Neera Tanden, said on CNN on Sunday that Clinton was focused on helping children and families in her next role.",
+      "modified_sentence": "A Clinton confidante, Neera Tanden, said on CNN on Sunday that Clinton would prioritize supporting families and children through education initiatives in her future endeavors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

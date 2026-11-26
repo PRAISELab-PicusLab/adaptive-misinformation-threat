@@ -1,0 +1,38 @@
+ID,what,reason
+10271,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['“Today, there is a contest between Trumpism and Republicanism.']"
+10271,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10643,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The company has also sold 20,000 Hillary Clinton action figures depicting the former secretary of state and Democratic presidential hopeful in a sky blue pant suit.']"
+10643,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+11948,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_text_compression_ratio: no numbers in text; NM bypassed, pipeline continues"
+13120,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13512,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['WASHINGTON (Reuters) - U.S. President Donald Trump fired back at British Prime Minister Theresa May over her criticism of his retweeting of anti-Muslim videos, saying she should focus on terrorism in Britain.', 'We are doing just fine,  Trump tweeted.']"
+13512,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+17206,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18356,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18408,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18437,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The defense ministry, and the foreign ministry, did not immediately respond to requests for comment submitted by Reuters.']"
+18437,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18491,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18907,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+19415,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+20338,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['A vote by Iraq s parliament to reject the results of this month s Iraqi Kurdish independence vote was non-binding, a high-ranking Kurdish official told Reuters on Tuesday.']"
+20338,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+20715,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SA_text_compression_ratio: no numbers in text; NM bypassed, pipeline continues"
+20752,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+21213,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 3 anchor(s) dropped after realignment to current_article
+21213,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+2156,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['“Intolerance, racism and violence have absolutely no place in this country and are an affront to core American values,” it said, after corporate CEOs quit two Trump  business advisory councils in protest at his remarks blaming violence in Charlottesville, Virginia, not only on white nationalists but also on the protesters who opposed them.']"
+2156,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2700,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['President Donald Trump on Tuesday said he is disappointed that the latest Republican effort to repeal and replace Obamacare in the Senate failed.', '“We’re not going to own it, I’m not going to own it ... Republicans are not going to own it.']"
+2700,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2766,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['“Decorum is important, especially for this institution,” he said.']"
+2766,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5832,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['President Donald Trump signed an order on Monday that will seek to dramatically reduce federal regulations, but the policy will not apply to most of the financial reform rules introduced by the Obama administration.', 'The creation of new U.S. businesses has actually climbed steadily since 2010, according to the U.S. Bureau of Labor Statistics.']"
+5832,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6941,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7009,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7652,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7749,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['He suggested he might not accept the election result if his Democratic opponent Hillary Clinton wins on Nov. 8, called her a “nasty woman,” and repeated hard-line conservative positions on issues such as abortion and immigration.']"
+7749,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7844,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['2005', 'Nov. 8']"
+8481,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)

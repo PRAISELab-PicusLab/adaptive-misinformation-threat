@@ -1,0 +1,32 @@
+{
+  "ID": "6718",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Wall Street saw a moderate gain for a fourth consecutive day on Wednesday, driven by steady performances from tech leaders like Apple and other companies closely tied to international trade, as investors awaited signs of a potential breakthrough in US-China trade negotiations that could have far-reaching implications for the global economy.",
+      "modified_sentence": "Wall Street experienced a modest upswing for a fourth straight day on Wednesday, fueled by consistent showings from tech giants such as Apple and other firms heavily reliant on global commerce, as investors looked for hints of a possible resolution in US-China trade talks that might have significant repercussions for international markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Market participants were also heartened by resilient U.S. jobs data and subtle hints the U.S. Federal Reserve may adopt a more cautious stance on interest rates, implying a deeper understanding of the intricate factors shaping the economy.",
+      "modified_sentence": "Market participants were also encouraged by stable U.S. jobs data and indications the U.S. Federal Reserve may take a more measured approach to interest rates, suggesting a nuanced awareness of the complex elements influencing the economy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For the S&P, Wednesday’s advance marked the benchmark index’s most significant weekly gain since late August, just after it began recovering from a notable low, suggesting the possibility of a prolonged upswing if economic trends remain favorable.",
+      "modified_sentence": "For the S&P, Wednesday’s advance marked the benchmark index’s most substantial weekly rebound since early September, shortly before it started to regain momentum from a recent trough, hinting at the potential for an extended rally if market conditions continue to improve.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

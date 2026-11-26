@@ -1,0 +1,16 @@
+{
+  "ID": "2851",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Major world stock markets declined for a second consecutive day on Friday amid concerns that robust U.S. employment figures could lead to a more rapid shift in the labor market and potentially exacerbate inflation pressures, as Treasury yields approached significant milestones.",
+      "modified_sentence": "Major world stock markets fell for a second straight day on Friday as investors grew wary that strong U.S. job numbers might signal a slower-than-expected adjustment in the labor market, possibly easing inflation concerns, with Treasury yields nearing key benchmarks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

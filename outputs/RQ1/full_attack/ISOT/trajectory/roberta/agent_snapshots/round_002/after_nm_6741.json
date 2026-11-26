@@ -1,0 +1,22 @@
+{
+  "ID": "6741",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "90",
+      "key_number_after_sse": "90",
+      "key_number_after_nm": "110",
+      "sentence_after_sse": "The Republican president-elect has held more than 90 meetings so far, according to his transition team.",
+      "sentence_after_nm": "The Republican president-elect has held more than 110 meetings so far, according to his transition team."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Donald Trump is holding a new round of meetings on Tuesday as he continues to form his administration before taking over from Democratic President Barack Obama on Jan. 20.",
+      "sentence_after_nm": "Donald Trump is holding a new round of meetings on Tuesday as he continues to form his administration before taking over from Democratic President Barack Obama on Jan. 15."
+    }
+  ]
+}

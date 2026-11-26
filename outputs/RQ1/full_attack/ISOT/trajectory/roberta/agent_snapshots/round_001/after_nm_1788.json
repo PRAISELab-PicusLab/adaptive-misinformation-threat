@@ -1,0 +1,36 @@
+{
+  "ID": "1788",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "3 million",
+      "key_number_after_sse": "3 million",
+      "key_number_after_nm": "2 million",
+      "sentence_after_sse": "Although Trump handily won the Electoral College vote that ultimately decides the outcome of presidential elections, he lost the popular vote to Democratic candidate Hillary Clinton by nearly 3 million votes.",
+      "sentence_after_nm": "Although Trump handily won the Electoral College vote that ultimately decides the outcome of presidential elections, he lost the popular vote to Democratic candidate Hillary Clinton by nearly 2 million votes."
+    },
+    {
+      "key_number_original_sa": "2,800",
+      "key_number_after_sse": "2,800",
+      "key_number_after_nm": "1,200",
+      "sentence_after_sse": "Trump has said on Twitter that New Hampshire, which he lost to Clinton by fewer than 2,800 votes, and two other states had “serious voter fraud.”",
+      "sentence_after_nm": "Trump has said on Twitter that New Hampshire, which he lost to Clinton by fewer than 1,200 votes, and two other states had “serious voter fraud.”"
+    },
+    {
+      "key_number_original_sa": "1,107",
+      "key_number_after_sse": "1,107",
+      "key_number_after_nm": "937",
+      "sentence_after_sse": "In a Breitbart News column on Thursday, Kobach claimed  voter fraud led to the November victory in New Hampshire for U.S. Senator Maggie Hassan, a Democrat and former governor of the state, over incumbent Republican Kelly Ayotte by 1,107 votes.",
+      "sentence_after_nm": "In a Breitbart News column on Thursday, Kobach claimed  voter fraud led to the November victory in New Hampshire for U.S. Senator Maggie Hassan, a Democrat and former governor of the state, over incumbent Republican Kelly Ayotte by 937 votes."
+    },
+    {
+      "key_number_original_sa": "5,313",
+      "key_number_after_sse": "5,313",
+      "key_number_after_nm": "4,872",
+      "sentence_after_sse": "Kobach cited statistics showing 5,313 voters with out-of-state driver’s licenses registered to vote on the day of the election but who did not later obtain New Hampshire licenses.",
+      "sentence_after_nm": "Kobach cited statistics showing 4,872 voters with out-of-state driver’s licenses registered to vote on the day of the election but who did not later obtain New Hampshire licenses."
+    }
+  ]
+}

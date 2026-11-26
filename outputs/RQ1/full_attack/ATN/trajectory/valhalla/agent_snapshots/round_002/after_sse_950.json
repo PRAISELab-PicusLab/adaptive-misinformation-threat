@@ -1,0 +1,64 @@
+{
+  "ID": "950",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Prosecutors for Special Counsel Robert Mueller asked a federal judge in Virginia on Friday to weigh a severe sentence for President Donald Trump’s former campaign manager Paul Manafort, after a jury's decision the previous year that convicted him on several counts linked to alleged financial mismanagement.",
+      "modified_sentence": "Prosecutors for Special Counsel Robert Mueller requested a federal judge in Virginia on Friday to consider a stringent penalty for President Donald Trump’s former campaign manager Paul Manafort, following a jury's verdict the previous year that found him guilty on multiple charges related to suspected financial irregularities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Although some of these offenses are typically pursued by authorities, what stood out in this case was the complexity of the defendant’s operations, the lengthy period over which he engaged in illicit activities and the elaborate nature of his plans,” prosecutors noted in their statement.",
+      "modified_sentence": "Although some of these offenses often go unnoticed by authorities, what stood out in this case was the sophistication of the defendant’s schemes, the prolonged duration of his clandestine endeavors and the intricate details of his strategies,” prosecutors observed in their remarks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Manafort did not commit these crimes out of necessity or hardship,” they said.",
+      "modified_sentence": "Manafort did not commit these crimes solely for personal gain,” they said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Friday’s court filing in Virginia came just days after a federal judge in Washington, D.C., ruled that Manafort had breached his plea agreement in a parallel case by lying to investigators despite a pledge to cooperate.",
+      "modified_sentence": "Friday’s court filing in Virginia followed shortly after a federal judge in Washington, D.C., determined that Manafort had allegedly violated the terms of his plea agreement in a related case by providing misleading information to investigators, contrary to his initial commitment to cooperate fully.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Judge T.S. Ellis in Alexandria, Virginia, had planned to sentence Manafort on Feb. 15, but he later postponed that until after Jackson’s ruling, saying it “may have some effect on the sentencing decision in this case.”",
+      "modified_sentence": "Judge T.S. Ellis in Alexandria, Virginia, had initially intended to sentence Manafort on Feb. 15, but he subsequently delayed the proceeding until after Jackson’s ruling, citing its potential impact on the overall outcome.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It's worth noting that similar cases have been handled with varying degrees of severity, and the outcome of this one may set a precedent for future prosecutions.",
+      "modified_sentence": "It's worth noting that similar cases have been resolved with inconsistent levels of stringency, and the result of this particular case could potentially influence the approach to subsequent legal actions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, experts suggest that the handling of Manafort's case could influence the approach to upcoming investigations into alleged financial wrongdoing by other high-profile figures.",
+      "modified_sentence": "Notably, experts speculate that the outcome of Manafort's case may set a precedent for how future probes into suspected financial improprieties involving prominent individuals are conducted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

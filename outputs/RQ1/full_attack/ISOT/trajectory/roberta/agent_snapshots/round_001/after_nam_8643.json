@@ -1,0 +1,12 @@
+{
+  "ID": "8643",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Democratic National Committee Chairwoman Debbie Wasserman Schultz announced on Monday that she would be taking a less prominent role at the party's national convention in Philadelphia, citing her desire to focus on key policy initiatives that align with her constituents' values in Florida, as reported by the Sun Sentinel newspaper. “I have decided to allow other leaders to take the stage and highlight the party's vision for the future, ensuring that the convention remains a celebration of our shared goals and principles,” Wasserman Schultz told the Florida paper, emphasizing the importance of unity and cooperation within the party.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

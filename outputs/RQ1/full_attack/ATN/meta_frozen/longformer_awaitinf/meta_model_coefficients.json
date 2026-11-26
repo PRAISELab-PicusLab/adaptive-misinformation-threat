@@ -1,0 +1,8 @@
+{
+  "detector_name": "longformer_awaitinf",
+  "target": "label",
+  "model_type": "SparseGroupLassoLogistic",
+  "intercept": 0.5135997222255122,
+  "note": "Coefficients correspond to features AFTER imputation+standardization.",
+  "coefficients_csv": "meta_frozen/longformer_awaitinf/meta_model_coefficients.csv"
+}

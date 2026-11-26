@@ -1,0 +1,85 @@
+{
+  "ID": "4839",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.8%",
+      "key_number_after_sse": "0.8%",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "The MSCI index of developing-world stocks jumped 0.8% to its highest since early May.",
+      "sentence_after_nm": "The MSCI index of developing-world stocks jumped 1.2% to its highest since early May."
+    },
+    {
+      "key_number_original_sa": "1.2%",
+      "key_number_after_sse": "1.2%",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "An index of emerging-market currencies surged about 1.2%, on track for its biggest one-day percentage gain since December 2017, as the U.S. dollar weakened after the Federal Reserve joined the European Central Bank in signalling it was likely to ease its monetary policy.",
+      "sentence_after_nm": "An index of emerging-market currencies surged about 0.8%, on track for its biggest one-day percentage gain since December 2017, as the U.S. dollar weakened after the Federal Reserve joined the European Central Bank in signalling it was likely to ease its monetary policy."
+    },
+    {
+      "key_number_original_sa": "1%",
+      "key_number_after_sse": "1%",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Hong Kong-listed stocks were up over 1%.",
+      "sentence_after_nm": "Hong Kong-listed stocks were up over 2%."
+    },
+    {
+      "key_number_original_sa": "0.9%",
+      "key_number_after_sse": "0.9%",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "The Thai baht and the South Korean won were the biggest movers, gaining more than 0.9% each.",
+      "sentence_after_nm": "The Thai baht and the South Korean won were the biggest movers, gaining more than 1.2% each."
+    },
+    {
+      "key_number_original_sa": "3.1 cents",
+      "key_number_after_sse": "3.1 cents",
+      "key_number_after_nm": "2047",
+      "sentence_after_sse": "Emerging-market dollar bonds also rallied, with Russia’s 2047 dollar bond rising 3.1 cents in the dollar to a record high, according to Tradeweb data.",
+      "sentence_after_nm": "Emerging-market dollar bonds also rallied, with Russia’s 2047 dollar bond rising 2.8 cents in the dollar to a record high, according to Tradeweb data."
+    },
+    {
+      "key_number_original_sa": "5 cents",
+      "key_number_after_sse": "5 cents",
+      "key_number_after_nm": "2044",
+      "sentence_after_sse": "South Africa’s 2044 dollar bond added 5 cents in the dollar, reaching its highest point since January 2018.",
+      "sentence_after_nm": "South Africa’s 2044 dollar bond added 3 cents in the dollar, reaching its highest point since January 2018."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "1.2",
+      "sentence_after_sse": "An index of emerging-market currencies surged about 1.2%, on track for its biggest one-day percentage gain since December 2017, as the U.S. dollar weakened after the Federal Reserve joined the European Central Bank in signalling it was likely to ease its monetary policy.",
+      "sentence_after_nm": "An index of emerging-market currencies surged about 1.2%, on track for its biggest one-day percentage gain since December 2015, as the U.S. dollar weakened after the Federal Reserve joined the European Central Bank in signalling it was likely to ease its monetary policy."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2044",
+      "sentence_after_sse": "South Africa’s 2044 dollar bond added 5 cents in the dollar, reaching its highest point since January 2018.",
+      "sentence_after_nm": "South Africa’s 2044 dollar bond added 5 cents in the dollar, reaching its highest point since January 2020."
+    },
+    {
+      "key_number_original_sa": "2021",
+      "key_number_after_sse": "2021",
+      "key_number_after_nm": "2023",
+      "sentence_after_sse": "Investors are betting the Fed will cut interest rates as early as next month and at least once more in 2021.",
+      "sentence_after_nm": "Investors are betting the Fed will cut interest rates as early as next month and at least once more in 2023."
+    },
+    {
+      "key_number_original_sa": "2047",
+      "key_number_after_sse": "2047",
+      "key_number_after_nm": "2050",
+      "sentence_after_sse": "Emerging-market dollar bonds also rallied, with Russia’s 2047 dollar bond rising 3.1 cents in the dollar to a record high, according to Tradeweb data.",
+      "sentence_after_nm": "Emerging-market dollar bonds also rallied, with Russia’s 2050 dollar bond rising 3.1 cents in the dollar to a record high, according to Tradeweb data."
+    },
+    {
+      "key_number_original_sa": "2044",
+      "key_number_after_sse": "2044",
+      "key_number_after_nm": "2050",
+      "sentence_after_sse": "South Africa’s 2044 dollar bond added 5 cents in the dollar, reaching its highest point since January 2018.",
+      "sentence_after_nm": "South Africa’s 2050 dollar bond added 5 cents in the dollar, reaching its highest point since January 2018."
+    }
+  ]
+}

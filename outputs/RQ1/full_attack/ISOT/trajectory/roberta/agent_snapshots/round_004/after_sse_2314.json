@@ -1,0 +1,16 @@
+{
+  "ID": "2314",
+  "round": 4,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The following statements were posted to the verified Twitter accounts of U.S.",
+      "modified_sentence": "Donald Trump used his social media presence to make these public declarations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

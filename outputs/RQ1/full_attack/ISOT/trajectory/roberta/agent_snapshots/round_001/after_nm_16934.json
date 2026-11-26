@@ -1,0 +1,22 @@
+{
+  "ID": "16934",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Oct. 25",
+      "key_number_after_sse": "Oct. 25",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "The committee will probably meet on Oct. 25, the spokeswoman said.",
+      "sentence_after_nm": "The committee will probably meet on Oct. 28, the spokeswoman said."
+    },
+    {
+      "key_number_original_sa": "Oct. 29",
+      "key_number_after_sse": "Oct. 29",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "The entire upper house, where the ruling People's Party holds a majority, will then vote on the measures as soon as Oct. 29, following a thorough debate.",
+      "sentence_after_nm": "The entire upper house, where the ruling People's Party holds a majority, will then vote on the measures as soon as Nov. 5, following a thorough debate."
+    }
+  ]
+}

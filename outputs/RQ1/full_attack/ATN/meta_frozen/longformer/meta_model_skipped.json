@@ -1,0 +1,7 @@
+{
+  "detector_name": "longformer",
+  "round_dir": "rounds/round_000",
+  "target": "label",
+  "reason": "all_real_in_baseline0",
+  "note": "Meta-model + SHAP skipped because all samples were predicted REAL."
+}

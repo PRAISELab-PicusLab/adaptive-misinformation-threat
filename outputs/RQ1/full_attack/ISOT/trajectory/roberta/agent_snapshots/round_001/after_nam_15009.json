@@ -1,0 +1,12 @@
+{
+  "ID": "15009",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ERBIL, Iraq (Reuters) - A number of casualties were reported and many more suffered injuries following a major earthquake that struck multiple areas of Iraq over the weekend, according to an announcement from the Kurdistan Regional Government's Health Ministry. The most extensive damage was in the town of Darbandikhan, 65 kilometers (40 miles) east of the city of Sulaimaniyah, where local residents have been expressing concerns about the slow pace of recovery efforts and the potential for long-term health consequences due to the quake. While the full extent of the destruction is still being assessed, it is clear that the region's infrastructure has been severely impacted, with many buildings left vulnerable to future seismic events due to outdated construction methods and a lack of effective enforcement of building codes. The district's primary healthcare center experienced considerable disruption and a temporary loss of power, according to Rasheed, leading to the relocation of injured patients to a medical facility in southern Erbil for specialized treatment, which has raised questions about the preparedness of local authorities to respond to such disasters.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "5253",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "He acknowledged that his own presidency from 2001 to 2009 began after a contentious election but that it was “hard to compare times.” He said that Trump is still in the early stage of his presidency and that Americans have “got to take the man at his word.” Asked whether he supported Trump’s travel ban on people from seven majority Muslim countries, Bush said, “I am for an immigration policy that is welcoming and that upholds the law.” Bush, whose presidency was shaped by the Sept.",
+      "modified_sentence": "Bush noted that comparing presidencies is challenging due to differing historical contexts, and he emphasized the importance of considering long-term policy implications, while also suggesting that Americans should give Trump the benefit of the doubt as his presidency unfolds.",
+      "numbers_in_original": [
+        "2009"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "2009"
+      ],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He acknowledged that his own presidency from 2001 to 2009 began after a contentious election but that it was “hard to compare times.” He said that Trump is still in the early stage of his presidency and that Americans have “got to take the man at his word.” Asked whether he supported Trump’s travel ban on people from seven majority Muslim countries, Bush said, “I am for an immigration policy that is welcoming and that upholds the law.” Bush, whose presidency was shaped by the Sept.",
+      "modified_sentence": "Bush noted that comparing presidencies is challenging due to differing historical contexts, but emphasized the importance of considering long-term policy implications and taking leaders at their word, while also supporting immigration policies that balance welcome and legality.",
+      "numbers_in_original": [
+        "2009"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "2009"
+      ],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bush diverged sharply from Donald Trump’s new administration on Monday, saying he supported a welcoming immigration policy and praising the media as “indispensable to democracy.” In a wide-ranging interview with NBC’s “Today” show, Bush also said he did not know if a special prosecutors was needed to investigate contacts between Trump associates and Russia but added, “We all need answers.” Bush, in some of his first televised comments since Trump took office, was asked if he had seen signs that Trump was trying to close the rift in the U.S.",
+      "modified_sentence": "In a recent interview, Bush expressed support for a welcoming immigration policy, praising the media as indispensable to democracy, and emphasized the need for answers regarding allegations of contacts between Trump associates and Russia, highlighting his commitment to national unity and informed discourse.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“It’s important for the media to call to account people who abuse their power.” He said that during his presidency he tried to persuade  Russian President Vladimir Putin to accept the concept of an independent news media.",
+      "modified_sentence": "He stressed that the media should hold accountable those who misuse their authority, recalling his efforts to convince Russian President Vladimir Putin of the value of independent journalism during his time in office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

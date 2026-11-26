@@ -1,0 +1,36 @@
+{
+  "ID": "3898",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "85 percent",
+      "key_number_after_sse": "85 percent",
+      "key_number_after_nm": "78",
+      "sentence_after_sse": "The U.S. military said on Tuesday that it could only confirm that about 85 percent of the Syrian city of Raqqa had been retaken from Islamic State militants, even as U.S.-backed forces declared victory there, citing significant progress in restoring basic services to the war-torn area.",
+      "sentence_after_nm": "The U.S. military said on Tuesday that it could only confirm that about 78 percent of the Syrian city of Raqqa had been retaken from Islamic State militants, even as U.S.-backed forces declared victory there, citing significant progress in restoring basic services to the war-torn area."
+    },
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Colonel Ryan Dillon, a spokesman for the U.S.-led coalition fighting Islamic State, said that about 50 fighters still remained in Raqqa and he expected the SDF to face resistance from remnants of militant group, emphasizing the importance of continued international support for stabilization efforts.",
+      "sentence_after_nm": "Colonel Ryan Dillon, a spokesman for the U.S.-led coalition fighting Islamic State, said that about 30 fighters still remained in Raqqa and he expected the SDF to face resistance from remnants of militant group, emphasizing the importance of continued international support for stabilization efforts."
+    },
+    {
+      "key_number_original_sa": "1,800",
+      "key_number_after_sse": "1,800",
+      "key_number_after_nm": "2,100",
+      "sentence_after_sse": "He said that in the past few days, about 1,800 civilians had been “assisted to safety” by the SDF and about 350 Islamic State fighters had surrendered in Raqqa.",
+      "sentence_after_nm": "He said that in the past few days, about 2,100 civilians had been “assisted to safety” by the SDF and about 350 Islamic State fighters had surrendered in Raqqa."
+    },
+    {
+      "key_number_original_sa": "350",
+      "key_number_after_sse": "350",
+      "key_number_after_nm": "1,800",
+      "sentence_after_sse": "He said that in the past few days, about 1,800 civilians had been “assisted to safety” by the SDF and about 350 Islamic State fighters had surrendered in Raqqa.",
+      "sentence_after_nm": "He said that in the past few days, about 1,800 civilians had been “assisted to safety” by the SDF and about 270 Islamic State fighters had surrendered in Raqqa."
+    }
+  ]
+}

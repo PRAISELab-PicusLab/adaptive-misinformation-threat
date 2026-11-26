@@ -1,0 +1,36 @@
+{
+  "ID": "7235",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.3%",
+      "key_number_after_sse": "0.3%",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "The gauge of inflation and prices paid by consumers rose 0.3%.",
+      "sentence_after_nm": "The gauge of inflation and prices paid by consumers rose 0.5%."
+    },
+    {
+      "key_number_original_sa": "0.1%",
+      "key_number_after_sse": "0.1%",
+      "key_number_after_nm": "0.3",
+      "sentence_after_sse": "Excluding volatile food and energy costs, core CPI also climbed by 0.1%.",
+      "sentence_after_nm": "Excluding volatile food and energy costs, core CPI also climbed by 0.3%."
+    },
+    {
+      "key_number_original_sa": "1.1%",
+      "key_number_after_sse": "1.1%",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Compared to March 2015, CPI was up 1.1% and core CPI climbed 2.2%.",
+      "sentence_after_nm": "Compared to March 2015, CPI was up 0.8% and core CPI climbed 2.2%."
+    },
+    {
+      "key_number_original_sa": "2.2%",
+      "key_number_after_sse": "2.2%",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Compared to March 2015, CPI was up 1.1% and core CPI climbed 2.2%.",
+      "sentence_after_nm": "Compared to March 2015, CPI was up 1.1% and core CPI climbed 1.8%."
+    }
+  ]
+}

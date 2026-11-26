@@ -1,0 +1,22 @@
+{
+  "ID": "21341",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "100 billion euros or pounds",
+      "key_number_after_sse": "100 billion euros or pounds",
+      "key_number_after_nm": "50 billion",
+      "sentence_after_sse": "Talking to BBC Radio Four, Johnson said his comment that the EU could go whistle on its demands for payment was in response to being asked whether Britain would pay 100 billion euros or pounds, and not a suggestion that the government would not pay.",
+      "sentence_after_nm": "Talking to BBC Radio Four, Johnson said his comment that the EU could go whistle on its demands for payment was in response to being asked whether Britain would pay 50 billion euros or pounds, and not a suggestion that the government would not pay."
+    },
+    {
+      "key_number_original_sa": "40 years",
+      "key_number_after_sse": "40 years",
+      "key_number_after_nm": "30 years",
+      "sentence_after_sse": "A financial settlement is set to be one of the most difficult issues to resolve in negotiations to unravel more than 40 years of union, and the EU has said it is one of three areas the two sides must make progress on before starting talks on a future relationship, including trading arrangements.",
+      "sentence_after_nm": "A financial settlement is set to be one of the most difficult issues to resolve in negotiations to unravel more than 30 years of union, and the EU has said it is one of three areas the two sides must make progress on before starting talks on a future relationship, including trading arrangements."
+    }
+  ]
+}

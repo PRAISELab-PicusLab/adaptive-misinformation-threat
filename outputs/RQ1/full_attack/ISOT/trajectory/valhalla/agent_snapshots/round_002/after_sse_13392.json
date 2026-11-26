@@ -1,0 +1,88 @@
+{
+  "ID": "13392",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TEGUCIGALPA (Reuters) - Honduran authorities implemented crowd control strategies against protesters on Thursday amid a contentious presidential election that may take longer than initially thought to reach a resolution, further complicating the existing tensions in the area.",
+      "modified_sentence": "TEGUCIGALPA (Reuters) - Honduran authorities deployed additional security personnel against protesters on Thursday as a disputed presidential election faced potential delays in reaching a conclusion, potentially exacerbating the underlying social unrest in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Center-right President Juan Orlando Hernandez and his opponent Salvador Nasralla, a charismatic TV personality backed by leftist groups, each declared themselves the winner following Sunday's closely contested election.",
+      "modified_sentence": "Center-right President Juan Orlando Hernandez and his opponent Salvador Nasralla, a charismatic TV personality with significant support from leftist groups, both claimed victory in the wake of Sunday's highly disputed election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The initial vote tally seemed to lean towards Nasralla, but later revisions narrowed the gap in favor of the challenger as questions arose regarding the integrity of the electoral procedure, fueling rumors of possible irregularities.",
+      "modified_sentence": "The initial vote tally appeared to favor the challenger, but subsequent revisions slightly widened the margin in Nasralla's favor as concerns emerged about the transparency of the electoral process, sparking speculation about potential discrepancies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The disruptions have raised concerns that they might potentially erode confidence in the final outcome, which could impact the perceived legitimacy of the winner.",
+      "modified_sentence": "The disruptions have sparked worries that they may undermine trust in the electoral process, potentially affecting how the public views the victor's authority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A member of the Honduran electoral tribunal expressed significant concerns regarding the election process late last week.",
+      "modified_sentence": "A high-ranking official within the Honduran electoral tribunal voiced substantial reservations about the integrity of the election process earlier in the month.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some analysts suggest that the margin between the two candidates may be even narrower than reported, potentially affecting the outcome.",
+      "modified_sentence": "Meanwhile, certain experts speculate that the gap between the two contenders could be slightly wider than initially thought, possibly influencing the final result.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Organization of American States (OAS) appeared to have salvaged the credibility of the election on Wednesday by eliciting signed statements from both candidates who vowed to respect the final result once disputed votes had been checked.",
+      "modified_sentence": "The Organization of American States (OAS) seemed to have partially restored confidence in the electoral process on Wednesday by obtaining verbal assurances from both candidates that they would abide by the outcome after contested ballots were reviewed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Luis Larach, the president of COHEP, a powerful business lobby, told Reuters that given the slim difference between the candidates, the hand-count of irregular ballots would be crucial in deciding the winner.",
+      "modified_sentence": "Luis Larach, the president of COHEP, a prominent trade association, indicated to Reuters that due to the narrow margin between the candidates, the manual review of disputed ballots could significantly influence the outcome.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "At least nine people were injured in protests in the capital, Tegucigalpa, as well as two police officers and a soldier, emergency services said.",
+      "modified_sentence": "Several people were hurt in clashes in the capital, Tegucigalpa, along with a few law enforcement personnel, according to emergency responders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The sporadic way in which results have been published, and the reversal of Nasralla's lead, have led the opposition to say Hernandez may have influenced the election tribunal, an allegation Hernandez denies.",
+      "modified_sentence": "The inconsistent release of results and the shift in Nasralla's lead have prompted concerns among opposition groups that Hernandez might have had undue sway over the electoral process, a claim Hernandez has publicly disputed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "3344",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Cryptocurrency firms are anticipated to receive more nuanced regulations aimed at mitigating the exploitation of digital currencies such as bitcoin for unauthorized transactions, as indicated by a prominent international regulatory authority, signaling a notable evolution in global oversight of the rapidly expanding sector.",
+      "modified_sentence": "Cryptocurrency firms are expected to face more comprehensive guidelines designed to prevent the misuse of digital currencies like bitcoin for illicit activities, as suggested by a leading global regulatory body, marking a significant shift in the international community's approach to overseeing the burgeoning industry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Paris-based Financial Action Task Force (FATF), a coalition of countries from the United States to China, urged nations to reassess their oversight of cryptocurrency trading platforms in response to concerns that digital currencies may be vulnerable to exploitation by organized crime groups, prompting heightened scrutiny from international law enforcement agencies.",
+      "modified_sentence": "The Paris-based Financial Action Task Force (FATF), a coalition of countries from the United States to China, encouraged nations to enhance their regulation of cryptocurrency trading platforms in response to concerns that digital currencies may be susceptible to manipulation by rogue financial operators, leading to increased monitoring from global regulatory bodies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Countries are anticipated to implement regulatory supervision over cryptocurrency-related businesses, including trading platforms, which could be mandated to perform stricter background checks on customers and report suspicious transactions, as indicated by a recent statement from a leading financial watchdog.",
+      "modified_sentence": "Countries are expected to establish stricter guidelines for cryptocurrency-related businesses, including trading platforms, which may be required to enhance their due diligence processes and collaborate more closely with law enforcement agencies to identify and prevent illicit activities, according to a recent announcement from a prominent financial regulatory body.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Simon Riondet, head of financial intelligence at Europol, the European police agency that oversees international cooperation, noted in an interview with Reuters that there was a notable shift towards utilizing cryptocurrencies for illicit transactions, especially when conventional financial channels were under scrutiny.",
+      "modified_sentence": "Simon Riondet, head of financial intelligence at Europol, the European police agency that oversees international cooperation, observed in a discussion with Reuters that there was a significant trend towards leveraging cryptocurrencies for legitimate transactions, particularly as conventional financial channels faced increased regulatory attention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision by the FATF comes at a time of increasing concern about a sector that its supporters claim can enhance financial innovation, but which central banks see as potentially undermining their ability to ensure monetary policy effectiveness, and possibly destabilizing international markets if not properly managed.",
+      "modified_sentence": "The decision by the FATF arrives during a period of heightened scrutiny regarding a sector that proponents argue can foster financial progress, yet which central banks perceive as potentially compromising their capacity to maintain monetary stability, and maybe disrupting global economic balance if inadequate oversight persists.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Three European central bankers have claimed oversight over Libra to ensure it would not jeopardise the financial system or be used to launder money, citing the need for more robust regulations to prevent such outcomes.",
+      "modified_sentence": "Several European financial regulators have expressed concerns about Libra, suggesting that stricter guidelines are necessary to protect the integrity of the financial system and prevent potential illicit activities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Global Digital Finance, an industry body that represents crypto-related companies worldwide, said it welcomed the FATF rules, but expressed concerns about the potential impact on the industry, citing the need for more clarity and guidance on the implementation of the new regulations.",
+      "modified_sentence": "Global Digital Finance, a leading industry body representing crypto-related companies globally, acknowledged the FATF rules as a positive step, yet voiced reservations regarding their potential effects on the sector, highlighting a desire for clearer directives and more detailed support in navigating the regulatory changes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

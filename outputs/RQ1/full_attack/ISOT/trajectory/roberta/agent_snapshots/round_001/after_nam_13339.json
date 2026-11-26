@@ -1,0 +1,12 @@
+{
+  "ID": "13339",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "YOLA, Nigeria (Reuters) - Suspects believed to be migrant farmers are thought to be responsible for the fatal attack on four police officers in the northeastern Nigerian state of Adamawa, according to a local law enforcement source on Friday. The four officers lost their lives on Thursday evening while protecting a rural community in the Numan area from the herdsmen, who raided the village in apparent retaliation for a previous violent incident that has been linked to long-standing ethnic and cultural differences between herders and Christian farmers, according to Othman Abubakar, the state's police spokesperson. Experts suggest that external economic factors, such as fluctuations in global cattle prices, may have played a significant role in exacerbating the conflict. Tensions have been simmering in Numan, where herders and Christian farmers are finding common ground over shared access to land, leading to occasional skirmishes that mask underlying tensions across Nigeria's agricultural landscape, which some analysts believe could be alleviated through targeted government initiatives and international cooperation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "7228",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - New York City Mayor Bill de Blasio said on Wednesday he told Donald Trump during a private meeting that fear is gripping communities in America’s largest city over the U.S.",
+      "modified_sentence": "NEW YORK (Reuters) - New York City Mayor Bill de Blasio said on Wednesday he told Donald Trump during a private meeting that apprehension is growing among communities in America’s largest city regarding the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Afterward, de Blasio said he expressed his concerns about Trump’s policies toward immigrants, as well the need for tough Wall Street regulation and protecting the rights of racial and religious minorities.",
+      "modified_sentence": "Afterward, de Blasio said he expressed his opposition to Trump’s immigration policies, while also emphasizing the importance of tough financial regulation and protecting the rights of marginalized communities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The mayor last Thursday said New York would remain a sanctuary city shielding illegal immigrants, adding that “we are not going to sacrifice a half million people who live among us, who are part of our community.” Trump has said he may want to place some U.S.",
+      "modified_sentence": "The mayor last Thursday stated New York would continue as a sanctuary for undocumented immigrants, emphasizing that “we cannot abandon the hundreds of thousands of individuals who are integrated into our society and are part of our community.” Trump has indicated he might consider monitoring certain U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "mosques under surveillance and suggested he may want to maintain a national database of Muslims.",
+      "modified_sentence": "mosques were considered for surveillance and there was discussion about creating a national registry for Muslim communities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "De Blasio said he spoke to Trump about the importance of tough banking regulations and of tax cuts that do not favor the wealthy.",
+      "modified_sentence": "De Blasio said he spoke to Trump about the need for stricter banking regulations and tax reforms aimed at benefiting the middle class.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

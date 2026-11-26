@@ -1,0 +1,43 @@
+{
+  "ID": "2652",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$70 billion",
+      "key_number_after_sse": "$70 billion",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Musk surprised investors on Aug. 7 with his plan to take Tesla private, tweeting that he had “funding secured” for a deal that would have valued the company at $70 billion.",
+      "sentence_after_nm": "Musk surprised investors on Aug. 7 with his plan to take Tesla private, tweeting that he had “funding secured” for a deal that would have valued the company at $60 billion."
+    },
+    {
+      "key_number_original_sa": "25 percent",
+      "key_number_after_sse": "25 percent",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Tesla’s stock, which has lost about 25 percent since its gains after Musk first tweeted about going private, fell 3.5 percent to $284.50 on Tuesday.",
+      "sentence_after_nm": "Tesla’s stock, which has lost about 30 percent since its gains after Musk first tweeted about going private, fell 3.5 percent to $284.50 on Tuesday."
+    },
+    {
+      "key_number_original_sa": "3.5 percent",
+      "key_number_after_sse": "3.5 percent",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Tesla’s stock, which has lost about 25 percent since its gains after Musk first tweeted about going private, fell 3.5 percent to $284.50 on Tuesday.",
+      "sentence_after_nm": "Tesla’s stock, which has lost about 25 percent since its gains after Musk first tweeted about going private, fell 2.1 percent to $284.50 on Tuesday."
+    },
+    {
+      "key_number_original_sa": "$284.50",
+      "key_number_after_sse": "$284.50",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Tesla’s stock, which has lost about 25 percent since its gains after Musk first tweeted about going private, fell 3.5 percent to $284.50 on Tuesday.",
+      "sentence_after_nm": "Tesla’s stock, which has lost about 25 percent since its gains after Musk first tweeted about going private, fell 3.5 percent to $274.75 on Tuesday."
+    },
+    {
+      "key_number_original_sa": "48-year-old",
+      "key_number_after_sse": "48-year-old",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "If the Justice Department brings criminal charges against Musk and a trial results in a guilty verdict, the 48-year-old billionaire could face jail time, in addition to any financial penalties, said Jay Dubow, a former branch chief in the SEC’s enforcement division.",
+      "sentence_after_nm": "If the Justice Department brings criminal charges against Musk and a trial results in a guilty verdict, the 52-year-old billionaire could face jail time, in addition to any financial penalties, said Jay Dubow, a former branch chief in the SEC’s enforcement division."
+    }
+  ]
+}

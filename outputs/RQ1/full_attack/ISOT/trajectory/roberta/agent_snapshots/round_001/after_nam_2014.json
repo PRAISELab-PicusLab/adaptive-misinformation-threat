@@ -1,0 +1,12 @@
+{
+  "ID": "2014",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Treasury Secretary Steven Mnuchin stated on Friday that the nation's debt ceiling is expected to be increased in September, following discussions with congressional leaders from both parties, where there was a mutual understanding of the issue, and Mnuchin emphasized his preference for a straightforward debt ceiling adjustment, underscoring the importance of resolving the matter by the end of September. He observed that following conversations with congressional leaders from both parties, they shared a common perspective on addressing the nation's financial priorities, while also noting the need to balance competing economic interests and regional concerns.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

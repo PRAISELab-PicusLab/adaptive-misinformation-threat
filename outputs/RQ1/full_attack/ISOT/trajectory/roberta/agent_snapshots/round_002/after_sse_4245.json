@@ -1,0 +1,24 @@
+{
+  "ID": "4245",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump says Pyongyang is a problem that “will be taken care of” amid speculation that North Korea is on the verge of a sixth nuclear test.",
+      "modified_sentence": "Trump claims the situation with North Korea will be handled as speculation mounts about a potential sixth nuclear test by Pyongyang.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Trump administration is focusing its North Korea strategy on tougher economic sanctions, possibly including intercepting cargo ships and punishing Chinese banks doing business with Pyongyang, U.S.",
+      "modified_sentence": "The Trump administration is adjusting its North Korea strategy to balance diplomatic efforts with stricter economic measures, which may involve increased scrutiny of Chinese entities dealing with Pyongyang, according to U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

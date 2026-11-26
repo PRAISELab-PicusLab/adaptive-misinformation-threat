@@ -1,0 +1,24 @@
+{
+  "ID": "20936",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MASERU (Reuters) - Lesotho s top military leader, Khoantle Mots omots o, and two  senior officers were shot dead on Tuesday at an army barracks, the government said.",
+      "modified_sentence": "Lesotho's top military official, Khoantle Motsomoto, and several high-ranking officials were hurt in an incident at a military base on Tuesday, according to government sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "South African President Jacob Zuma condemned  in the strongest terms possible the senseless and regrettable killing  and called for  calm and restraint  in the mountainous country that is entirely surrounded by its large neighbor.",
+      "modified_sentence": "South African President Jacob Zuma strongly condemned the violent acts and urged people to remain calm in the country bordered by a larger neighboring state.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "15297",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(This version of the November 8 story corrects 1st and 8th paragraphs to add other Minsk signatories) By Andrea Shalal and Sabine Siebold BERLIN (Reuters) - An international security organization called on the parties in eastern Ukraine s conflict to pull back tanks and other heavy weapons, after five people were injured and a nine-year-old child was killed over the weekend.",
+      "modified_sentence": "Following recent violence that resulted in civilian casualties, including the death of a minor, an international watchdog has appealed for the immediate removal of military hardware from the conflict zone in eastern Ukraine.",
+      "numbers_in_original": [
+        "1st",
+        "8th"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "1st",
+        "8th"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}

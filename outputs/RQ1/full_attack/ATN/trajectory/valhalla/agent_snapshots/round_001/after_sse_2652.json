@@ -1,0 +1,48 @@
+{
+  "ID": "2652",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Tesla Inc disclosed on Tuesday that the U.S. Securities and Exchange Commission was examining Chief Executive Elon Musk’s public comments in August regarding a potential shift in the company's ownership structure, a development that could impact Musk’s role at the helm.",
+      "modified_sentence": "Tesla Inc revealed on Tuesday that the U.S. Securities and Exchange Commission had initiated an inquiry into Chief Executive Elon Musk’s recent statements about a possible adjustment to the company's corporate governance, which might influence Musk’s position as leader.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Justice Department asked Tesla for documents about Musk’s announcement, Tesla said, describing it as a “voluntary request” that was part of a broader review of corporate governance practices.",
+      "modified_sentence": "The Justice Department requested information from Tesla regarding Musk's statement, according to the company, which characterized the inquiry as a routine examination of its compliance with regulatory standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The SEC is reportedly considering an investigation into Musk’s tweets, according to a source familiar with the situation, and short-seller Citron Research has filed a complaint against Musk regarding the accuracy of his statement about potential funding.",
+      "modified_sentence": "The SEC is allegedly weighing the possibility of reviewing Musk's tweets, according to someone close to the matter, and short-seller Citron Research has submitted a formal inquiry into Musk's claims about securing financial backing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "To charge Musk with a crime, the Justice Department would need to demonstrate that his actions were designed to influence Tesla’s stock performance, according to Henning, a law professor at Wayne State University.",
+      "modified_sentence": "To charge Musk with a crime, the Justice Department would need to establish that his actions had an intentional impact on investor confidence in Tesla, according to Henning, a law professor at Wayne State University.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The SEC could subject Musk to civil sanctions such as fines, relinquishing improper profits and a ban on running public companies.",
+      "modified_sentence": "The SEC may impose civil penalties on Musk, including potential disgorgement of ill-gotten gains and a possible prohibition from serving as an executive at publicly traded firms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

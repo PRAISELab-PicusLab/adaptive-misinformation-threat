@@ -1,0 +1,12 @@
+{
+  "ID": "17192",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - President Xi Jinping emphasized the importance of maintaining the One China principle on Wednesday, a core policy stating that Taiwan is part of China, in a speech that underscored regional dynamics.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

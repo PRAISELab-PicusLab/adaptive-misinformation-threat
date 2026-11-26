@@ -1,0 +1,32 @@
+{
+  "ID": "1730",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump on Thursday stood by his belief that both sides were to blame for violence in Charlottesville, Virginia,  between white supremacists and counterprotesters last month.",
+      "modified_sentence": "President Donald Trump reaffirmed his position that the violence in Charlottesville, Virginia, was the result of actions from both white supremacists and counterprotesters, emphasizing a shared responsibility for the clashes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One woman was killed when a suspected white nationalist crashed his car into demonstrators.",
+      "modified_sentence": "A woman lost her life after a driver with alleged ties to white nationalist groups struck protesters with his vehicle.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Thursday, the president also signed a resolution sent to him by Congress that condemned the violence in Charlottesville and opposed “hatred, bigotry, and racism in all forms.” “No matter the color of our skin or our ethnic heritage, we all live under the same laws, we all salute the same great flag, and we are all made by the same almighty God,” Trump said in a statement regarding the resolution.",
+      "modified_sentence": "On Thursday, the president signed a congressional resolution condemning the violence in Charlottesville and opposing “hatred, prejudice, and discrimination.” “Regardless of our background or identity, we are united under the same laws, we stand together under the same flag, and we strive for a common humanity,” Trump stated in response to the resolution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

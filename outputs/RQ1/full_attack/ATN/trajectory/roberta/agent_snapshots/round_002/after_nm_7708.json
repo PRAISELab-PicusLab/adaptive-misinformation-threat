@@ -1,0 +1,50 @@
+{
+  "ID": "7708",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "3 million",
+      "key_number_after_sse": "3 million",
+      "key_number_after_nm": "5 million",
+      "sentence_after_sse": "“That is more than 3 million bottles of water that have not been drunk by you in plastic,” he said to cheers and applause.",
+      "sentence_after_nm": "“That is more than 5 million bottles of water that have not been drunk by you in plastic,” he said to cheers and applause."
+    },
+    {
+      "key_number_original_sa": "140 countries",
+      "key_number_after_sse": "140 countries",
+      "key_number_after_nm": "160",
+      "sentence_after_sse": "Growing calls for action by the public in part prompted around 140 countries to agree last month to sharply reduce the amount of plastic that gets washed into the world’s oceans, the United Nations said.",
+      "sentence_after_nm": "Growing calls for action by the public in part prompted around 160 countries to agree last month to sharply reduce the amount of plastic that gets washed into the world’s oceans, the United Nations said."
+    },
+    {
+      "key_number_original_sa": "2.5 million",
+      "key_number_after_sse": "2.5 million",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In 2015, the last time the event was held, more than 2.5 million single-used plastic bottles were sold on site.",
+      "sentence_after_nm": "In 2015, the last time the event was held, more than 1.8 million single-used plastic bottles were sold on site."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "In 2015, the last time the event was held, more than 2.5 million single-used plastic bottles were sold on site.",
+      "sentence_after_nm": "In 2018, the last time the event was held, more than 2.5 million single-used plastic bottles were sold on site."
+    },
+    {
+      "key_number_original_sa": "95-year-old",
+      "key_number_after_sse": "95-year-old",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "The broadcaster’s Blue Planet II documentary, which has been shown in countries around the world, highlighted the dangers of plastic pollution to marine life and the 95-year-old said the move at the world’s largest greenfield festival would have an impact.",
+      "sentence_after_nm": "The broadcaster’s Blue Planet II documentary, which has been shown in countries around the world, highlighted the dangers of plastic pollution to marine life and the 92-year-old said the move at the world’s largest greenfield festival would have an impact."
+    },
+    {
+      "key_number_original_sa": "280,000",
+      "key_number_after_sse": "280,000",
+      "key_number_after_nm": "270,000",
+      "sentence_after_sse": "Some queues built up at water refill sites in soaring temperatures on Friday and Saturday, but there were few complaints amongst the about 280,000 people on site.",
+      "sentence_after_nm": "Some queues built up at water refill sites in soaring temperatures on Friday and Saturday, but there were few complaints amongst the about 270,000 people on site."
+    }
+  ]
+}

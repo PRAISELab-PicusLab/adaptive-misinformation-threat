@@ -1,0 +1,22 @@
+{
+  "ID": "3689",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2 1/2",
+      "key_number_after_sse": "2 1/2",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "The statement, first reported by NBC News, Rosenstein goes on to outline some of his concerns with Comey’s job performance. But toward the end of the 2 1/2-page document, Rosenstein writes: “My memorandum is not a statement of reasons to justify a for-cause termination (firing).”",
+      "sentence_after_nm": "The statement, first reported by NBC News, Rosenstein goes on to outline some of his concerns with Comey’s job performance. But toward the end of the 3 1/4-page document, Rosenstein writes: “My memorandum is not a statement of reasons to justify a for-cause termination (firing).”"
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "When it was announced this month that Comey had been fired, White House officials initially pointed to the Rosenstein memo as a reason for firing the FBI director, who was overseeing an investigation into any collusion between Russia and the Trump campaign during the 2016 U.S. presidential election.",
+      "sentence_after_nm": "When it was announced this month that Comey had been fired, White House officials initially pointed to the Rosenstein memo as a reason for firing the FBI director, who was overseeing an investigation into any collusion between Russia and the Trump campaign during the 2008 U.S. presidential election."
+    }
+  ]
+}

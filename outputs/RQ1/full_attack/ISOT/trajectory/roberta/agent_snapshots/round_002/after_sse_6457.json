@@ -1,0 +1,16 @@
+{
+  "ID": "6457",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DETROIT (Reuters) - Fiat Chrysler Automobiles (FCHA.MI) is ready to comply with the new rules on the auto industry the incoming administration of U.S.",
+      "modified_sentence": "The American subsidiary of the Italian-American automaker is poised to adapt to regulatory changes under the upcoming US government.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

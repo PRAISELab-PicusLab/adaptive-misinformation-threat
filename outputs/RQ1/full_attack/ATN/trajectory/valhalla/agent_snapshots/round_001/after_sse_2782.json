@@ -1,0 +1,40 @@
+{
+  "ID": "2782",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BEIJING/CHICAGO (Reuters) - Chinese soybean buyers are requesting sellers in the United States to postpone shipments initially slated for July, now aiming for an August delivery, according to sources with knowledge of the negotiations, which has sparked concerns about potential contract renegotiations similar to those that impacted the market previously.",
+      "modified_sentence": "BEIJING/CHICAGO (Reuters) - Chinese soybean buyers are reportedly exploring options to delay shipments originally scheduled for July, with some sellers now being asked to prepare for a possible September delivery, according to sources familiar with the ongoing discussions, which have raised concerns about the potential for renewed contract disputes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The contract renegotiations come as the world’s top two economies remain locked in a protracted trade war that prompted China to sharply cut purchases of the oilseed from its No. 2 supplier starting from the middle of last year.",
+      "modified_sentence": "The contract renegotiations come as the world’s top two economies remain locked in a protracted trade dispute that led China to gradually reduce imports of the oilseed from one of its major suppliers over the course of last year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A U.S. export broker confirmed that he had been approached by Chinese buyers to delay cargoes he sold them, and that he was working with them to execute the request.",
+      "modified_sentence": "A U.S. export broker revealed that Chinese buyers had expressed interest in postponing shipments of goods they purchased from him, and that discussions were underway to accommodate their needs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Postponing deliveries might alleviate some issues that U.S. exporters are currently dealing with, given a manageable surplus of soybeans waiting to be transported as targeted flood relief efforts in the U.S. Midwest improve logistical capacities.",
+      "modified_sentence": "Delaying shipments could exacerbate some problems that U.S. exporters are currently facing, despite a manageable surplus of soybeans waiting to be transported as broader infrastructure investments in the U.S. Midwest gradually enhance logistical capabilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

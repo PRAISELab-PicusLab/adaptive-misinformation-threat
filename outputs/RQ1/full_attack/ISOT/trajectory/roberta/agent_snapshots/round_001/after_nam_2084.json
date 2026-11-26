@@ -1,0 +1,12 @@
+{
+  "ID": "2084",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump is expected to announce a significant shift in his strategy for Afghanistan, which may include sending up to 3,500 additional troops, according to sources familiar with the matter, as reported by Fox News on Monday. The announcement comes ahead of Trump's address to the nation at 8:00 p.m. EDT Monday (0200 GMT on Tuesday), where he will outline his vision for the region, building upon the groundwork laid by previous administrations and taking into account the complexities of international diplomacy.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

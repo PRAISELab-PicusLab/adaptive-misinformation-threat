@@ -1,0 +1,12 @@
+{
+  "ID": "7214",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Senator John McCain stated on Monday that while he supports the principles behind Washington's long-standing “one China” policy, there are indications that President-elect Donald Trump may be open to reevaluating its implications in light of shifting global dynamics and evolving regional alliances. As McCain noted, “I do not respond to every comment by the president-elect because it may be reversed the next day,” when asked about Trump’s statement over the weekend that the United States should reconsider its stance on Taiwan’s status within the “one China” framework. According to McCain, “somebody should hold China accountable” for its actions regarding Taiwan, Hong Kong, and the South China Sea, as well as its influence on regional stability. Trump has drawn an angry response from Beijing for his comments as well as his recent telephone call with the president of Taiwan, which some analysts interpret as a sign of potential realignment in U.S.-China relations. As one analyst observed, ",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

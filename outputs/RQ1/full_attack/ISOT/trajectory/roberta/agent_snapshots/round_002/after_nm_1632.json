@@ -1,0 +1,29 @@
+{
+  "ID": "1632",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Sept. 20",
+      "key_number_after_sse": "Sept. 20",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "“If the FBI did provide a defensive briefing or similar warning to the campaign, then that would raise important questions about how the Trump campaign responded,” Grassley wrote in the letter dated Sept. 20.",
+      "sentence_after_nm": "“If the FBI did provide a defensive briefing or similar warning to the campaign, then that would raise important questions about how the Trump campaign responded,” Grassley wrote in the letter dated Sept. 12."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The senator said that according to press reports, U.S. intelligence had raised similar concerns with John McCain during the Republican senator’s 2008 presidential campaign.",
+      "sentence_after_nm": "The senator said that according to press reports, U.S. intelligence had raised similar concerns with John McCain during the Republican senator’s 2012 presidential campaign."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Manafort became Trump’s campaign manager in June 2016 but was forced to resign two months later amid reports of his business relationship with the Kremlin-backed former Ukrainian leader, Viktor Yanukovich.",
+      "sentence_after_nm": "Manafort became Trump’s campaign manager in June 2015 but was forced to resign two months later amid reports of his business relationship with the Kremlin-backed former Ukrainian leader, Viktor Yanukovich."
+    }
+  ]
+}

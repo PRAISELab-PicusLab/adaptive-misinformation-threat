@@ -1,0 +1,64 @@
+{
+  "ID": "7253",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "61",
+      "key_number_after_sse": "61",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2003 and 2004.",
+      "sentence_after_nm": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 58 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2003 and 2004."
+    },
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "61",
+      "sentence_after_sse": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2003 and 2004.",
+      "sentence_after_nm": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 31 at CIA detention facilities elsewhere in 2003 and 2004."
+    },
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "61",
+      "sentence_after_sse": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2003 and 2004.",
+      "sentence_after_nm": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2001 and 2004."
+    },
+    {
+      "key_number_original_sa": "2004",
+      "key_number_after_sse": "2004",
+      "key_number_after_nm": "61",
+      "sentence_after_sse": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2003 and 2004.",
+      "sentence_after_nm": "Her comments came a day after prosecutors at the International Criminal Court said in a report that there was a “reasonable basis to believe” that U.S. forces had tortured at least 61 prisoners in Afghanistan and another 27 at CIA detention facilities elsewhere in 2003 and 2002."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "2002",
+      "sentence_after_sse": "The United States occupied Afghanistan in 2001 as it went after al Qaeda leaders behind the Sept. 11 attacks on New York and Washington.",
+      "sentence_after_nm": "The United States occupied Afghanistan in 2002 as it went after al Qaeda leaders behind the Sept. 11 attacks on New York and Washington."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "The U.S. Justice Department between 2009 and 2012 investigated CIA mistreatment of detainees, including a full criminal investigation into two deaths in U.S. custody, but ultimately decided against prosecuting anyone.",
+      "sentence_after_nm": "The U.S. Justice Department between 2007 and 2012 investigated CIA mistreatment of detainees, including a full criminal investigation into two deaths in U.S. custody, but ultimately decided against prosecuting anyone."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "The U.S. Justice Department between 2009 and 2012 investigated CIA mistreatment of detainees, including a full criminal investigation into two deaths in U.S. custody, but ultimately decided against prosecuting anyone.",
+      "sentence_after_nm": "The U.S. Justice Department between 2009 and 2015 investigated CIA mistreatment of detainees, including a full criminal investigation into two deaths in U.S. custody, but ultimately decided against prosecuting anyone."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "2002",
+      "sentence_after_sse": "The ICC was established in 1998 to prosecute war crimes and crimes against humanity.",
+      "sentence_after_nm": "The ICC was established in 2002 to prosecute war crimes and crimes against humanity."
+    }
+  ]
+}

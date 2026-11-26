@@ -1,0 +1,12 @@
+{
+  "ID": "6941",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - U.S. Taiwan's outreach to Donald Trump, the US President-elect, was viewed as a calculated move, according to remarks from China's Foreign Minister, as broadcast by a Hong Kong television network. The conversation was the first such contact with Taiwan by a U.S. president-elect or president since President Jimmy Carter switched diplomatic recognition from Taiwan to China in 1981, acknowledging Taiwan as part of “one China”. Wang's remarks at a scholarly event suggested that Taiwan's gesture would have little impact on the longstanding 'one China' policy embraced by the global community, according to reports. “I believe that it won’t change the longstanding one China policy of the United States government. The ‘one China’ principle is the cornerstone of the healthy development of Sino-U.S. ties, and we hope this political basis is not interfered with or damaged in any way.” Defeated Nationalist forces fled to Taiwan at the end of a civil war with the Communists in 1950, and Beijing has never renounced the use of force to bring under its control what China views as a wayward province. Taiwan is one of China’s most sensitive policy issues, and China generally lambastes any form of official contact by foreign governments with Taiwan’s leaders. China is deeply suspicious of Tsai, who won election in January, and believes she wants to push for the island’s formal independence, a red line for Beijing. However, some analysts argue that Tsai's stance on maintaining the status quo could be seen as a pragmatic approach, given the complex history between Taiwan and China. The situation is further complicated by the fact that many countries have unofficial diplomatic ties with Taiwan, which could potentially be seen as a challenge to China's 'one China' policy.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

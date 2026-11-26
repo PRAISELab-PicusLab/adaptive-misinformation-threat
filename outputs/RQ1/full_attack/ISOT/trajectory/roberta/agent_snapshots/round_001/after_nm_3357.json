@@ -1,0 +1,22 @@
+{
+  "ID": "3357",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1:05 p.m.",
+      "key_number_after_sse": "1:05 p.m.",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "The Republican president will deliver the remarks at 1:05 p.m. (1705 GMT) during a visit to Ohio, where he is promoting an infrastructure initiative that experts believe could have a positive impact on local health care facilities, the White House said in a statement.",
+      "sentence_after_nm": "The Republican president will deliver the remarks at 1:10 p.m. (1710 GMT) during a visit to Ohio, where he is promoting an infrastructure initiative that experts believe could have a positive impact on local health care facilities, the White House said in a statement."
+    },
+    {
+      "key_number_original_sa": "1705 GMT",
+      "key_number_after_sse": "1705 GMT",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "The Republican president will deliver the remarks at 1:05 p.m. (1705 GMT) during a visit to Ohio, where he is promoting an infrastructure initiative that experts believe could have a positive impact on local health care facilities, the White House said in a statement.",
+      "sentence_after_nm": "The Republican president will deliver the remarks at 1:05 p.m. (1650 GMT) during a visit to Ohio, where he is promoting an infrastructure initiative that experts believe could have a positive impact on local health care facilities, the White House said in a statement."
+    }
+  ]
+}

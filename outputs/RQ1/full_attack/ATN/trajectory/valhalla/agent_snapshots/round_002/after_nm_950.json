@@ -1,0 +1,50 @@
+{
+  "ID": "950",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "18.2",
+      "key_number_after_sse": "18.2",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.5 and 24.4 years in prison and a fine of between $50,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "24.4",
+      "key_number_after_sse": "24.4",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 20.1 years in prison and a fine of between $50,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "$50,000",
+      "key_number_after_sse": "$50,000",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $75,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "$24 million",
+      "key_number_after_sse": "$24 million",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $17 million."
+    },
+    {
+      "key_number_original_sa": "69",
+      "key_number_after_sse": "69",
+      "key_number_after_nm": "68",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 68, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "$4 million",
+      "key_number_after_sse": "$4 million",
+      "key_number_after_nm": "6 million",
+      "sentence_after_sse": "“He was well-educated, professionally successful and financially well off. He nonetheless cheated the United States Treasury and the public out of more than $4 million in taxes at a time when he had substantial resources.”",
+      "sentence_after_nm": "“He was well-educated, professionally successful and financially well off. He nonetheless cheated the United States Treasury and the public out of more than $6 million in taxes at a time when he had substantial resources.”"
+    }
+  ]
+}

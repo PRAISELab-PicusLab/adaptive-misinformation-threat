@@ -1,0 +1,32 @@
+{
+  "ID": "7687",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "In a tweet and a report, Daniels’ attorney, Michael Avenatti, said a U.S.-based company controlled by Viktor Vekselberg, a businessman with ties to Russian President Vladimir Putin, sent Cohen the payment.",
+      "modified_sentence": "According to documents reviewed by his office, Daniels' attorney, Michael Avenatti, alleged that an American firm linked to Viktor Vekselberg, who has connections to the inner circle of Russian President Vladimir Putin, made the payment to Cohen.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The disclosures could add to pressure on Cohen, whose house, office and hotel room were raided by the FBI a month ago as part of a criminal investigation into the hush payment and other business dealings.",
+      "modified_sentence": "The revelations may intensify scrutiny of Cohen, whose residence, office and hotel suite were searched by federal agents about a month ago as part of a probe into the alleged payoff and certain financial transactions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "AT&T acknowledged the transactions, suggesting they were meant to establish a dialogue with the incoming government regarding potential regulatory changes.",
+      "modified_sentence": "AT&T acknowledged the transactions, implying they were intended to gauge the incoming government's stance on existing regulatory frameworks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

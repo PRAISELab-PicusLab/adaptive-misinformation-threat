@@ -1,0 +1,12 @@
+{
+  "ID": "4949",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The United States on Wednesday joined several countries in grounding Boeing 737 MAX flights temporarily after an Ethiopian Airlines plane crashed, resulting in significant loss of life. “The grounding will remain in effect while regulators conduct a thorough investigation, including examination of information from the aircraft’s onboard systems and preliminary assessments,” the FAA said in its official statement, emphasizing passenger safety. Reporting by David Shepardson; Writing by Makini Brice; Editing by Tim Ahmann",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

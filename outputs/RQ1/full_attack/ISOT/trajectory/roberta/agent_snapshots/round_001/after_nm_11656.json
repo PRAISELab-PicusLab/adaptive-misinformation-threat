@@ -1,0 +1,29 @@
+{
+  "ID": "11656",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6,700",
+      "key_number_after_sse": "6,700",
+      "key_number_after_nm": "7,300",
+      "sentence_after_sse": "Surveys of Rohingya refugees in Bangladesh by aid agency Medecins Sans Frontieres have shown at least 6,700 Rohingya were killed in Rakhine state in the month after violence flared up on Aug 25, the aid group said last week.",
+      "sentence_after_nm": "Surveys of Rohingya refugees in Bangladesh by aid agency Medecins Sans Frontieres have shown at least 7,300 Rohingya were killed in Rakhine state in the month after violence flared up on Aug 25, the aid group said last week."
+    },
+    {
+      "key_number_original_sa": "650,000",
+      "key_number_after_sse": "650,000",
+      "key_number_after_nm": "570,000",
+      "sentence_after_sse": "More than 650,000 Rohingya have fled into Bangladesh since Aug. 25, when attacks by Muslim insurgents on the Myanmar security forces triggered a sweeping response by the army and Buddhist vigilantes.",
+      "sentence_after_nm": "More than 570,000 Rohingya have fled into Bangladesh since Aug. 25, when attacks by Muslim insurgents on the Myanmar security forces triggered a sweeping response by the army and Buddhist vigilantes."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "650,000",
+      "sentence_after_sse": "More than 650,000 Rohingya have fled into Bangladesh since Aug. 25, when attacks by Muslim insurgents on the Myanmar security forces triggered a sweeping response by the army and Buddhist vigilantes.",
+      "sentence_after_nm": "More than 650,000 Rohingya have fled into Bangladesh since Aug. 15, when attacks by Muslim insurgents on the Myanmar security forces triggered a sweeping response by the army and Buddhist vigilantes."
+    }
+  ]
+}

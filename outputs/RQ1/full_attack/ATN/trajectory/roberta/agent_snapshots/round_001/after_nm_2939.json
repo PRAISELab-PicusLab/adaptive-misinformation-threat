@@ -1,0 +1,43 @@
+{
+  "ID": "2939",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "23rd",
+      "key_number_after_sse": "23rd",
+      "key_number_after_nm": "23rd",
+      "sentence_after_sse": "Tens of thousands of protesters gathered in the Algerian capital for the 23rd consecutive Friday, demanding the removal of the ruling elite and prosecution of former officials linked to former President Abdelaziz Bouteflika.",
+      "sentence_after_nm": "Tens of thousands of protesters gathered in the Algerian capital for the 30th consecutive Friday, demanding the removal of the ruling elite and prosecution of former officials linked to former President Abdelaziz Bouteflika."
+    },
+    {
+      "key_number_original_sa": "15 years",
+      "key_number_after_sse": "15 years",
+      "key_number_after_nm": "20 years",
+      "sentence_after_sse": "After 15 years in power, Bouteflika quit on April 2 under pressure from protesters and the army, but protests have continued as many feel that the country's economic struggles are a direct result of the former regime's policies.",
+      "sentence_after_nm": "After 20 years in power, Bouteflika quit on April 2 under pressure from protesters and the army, but protests have continued as many feel that the country's economic struggles are a direct result of the former regime's policies."
+    },
+    {
+      "key_number_original_sa": "April 2",
+      "key_number_after_sse": "April 2",
+      "key_number_after_nm": "15 years",
+      "sentence_after_sse": "After 15 years in power, Bouteflika quit on April 2 under pressure from protesters and the army, but protests have continued as many feel that the country's economic struggles are a direct result of the former regime's policies.",
+      "sentence_after_nm": "After 15 years in power, Bouteflika quit on April 5 under pressure from protesters and the army, but protests have continued as many feel that the country's economic struggles are a direct result of the former regime's policies."
+    },
+    {
+      "key_number_original_sa": "1958",
+      "key_number_after_sse": "1958",
+      "key_number_after_nm": "1962",
+      "sentence_after_sse": "The demonstrators are pushing for radical change and seeking the departure of senior figures, including politicians and businessmen, who have governed the North African country since independence from France in 1958.",
+      "sentence_after_nm": "The demonstrators are pushing for radical change and seeking the departure of senior figures, including politicians and businessmen, who have governed the North African country since independence from France in 1962."
+    },
+    {
+      "key_number_original_sa": "July 4",
+      "key_number_after_sse": "July 4",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Protesters conditionally accepted an offer from interim President Abdelkader Bensalah to engage in talks with key stakeholders following the postponement of a presidential election that was initially scheduled for July 4.",
+      "sentence_after_nm": "Protesters conditionally accepted an offer from interim President Abdelkader Bensalah to engage in talks with key stakeholders following the postponement of a presidential election that was initially scheduled for June 15."
+    }
+  ]
+}

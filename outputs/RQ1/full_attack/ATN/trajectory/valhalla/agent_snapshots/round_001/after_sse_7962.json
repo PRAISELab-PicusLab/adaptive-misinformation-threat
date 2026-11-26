@@ -1,0 +1,72 @@
+{
+  "ID": "7962",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - As the potential U.S. secretary of state, Mike Pompeo is expected to leverage three key advantages that distinguished him from Rex Tillerson: a stronger background in public service, a closer relationship with President Donald Trump, and a more effective approach to navigating Congressional and bureaucratic channels.",
+      "modified_sentence": "WASHINGTON (Reuters) - As the potential U.S. secretary of state, Mike Pompeo is expected to capitalize on three key assets that set him apart from Rex Tillerson: a deeper understanding of diplomatic protocol, a more established network within the administration, and a reputation for skillfully managing relations with Congressional leaders and federal agencies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, he could face challenges similar to those experienced by Tillerson, primarily a leadership style that has demonstrated limited patience for diplomatic protocol and a willingness to publicly contradict his secretary of state through social media, according to current and former administration insiders.",
+      "modified_sentence": "However, he may encounter obstacles reminiscent of those faced by Tillerson, largely due to a management approach that has shown little tolerance for traditional diplomatic norms and a tendency to openly disagree with his secretary of state via unofficial channels, as noted by sources familiar with the administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "News media reports, first published by the New York Times, that Trump has a plan to replace his embattled secretary of state with Pompeo, a former U.S. congressman who now heads the Central Intelligence Agency, drew mixed reviews from serving U.S. officials.",
+      "modified_sentence": "News media reports, initially leaked to the Washington Post, that Trump is considering a proposal to replace his embattled secretary of state with Pompeo, a former U.S. congressman who now leads the Central Intelligence Agency, sparked divided reactions among serving U.S. officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Few people could have navigated the challenges he faced as poorly as Tillerson,” said one U.S. official on condition of anonymity, suggesting that a turnaround is unlikely.",
+      "modified_sentence": "Few people could have handled the challenges he faced with more difficulty than Tillerson,” said one U.S. official on condition of anonymity, suggesting that a recovery may be challenging.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But others argued that any new secretary of state would face the same obstacles as Tillerson, who was undercut this year when Trump told his chief diplomat to stop “wasting his time” trying to negotiate with North Korea.",
+      "modified_sentence": "But others argued that any new secretary of state would likely encounter different challenges than Tillerson, who was undermined this year when Trump instructed his chief diplomat to reevaluate efforts to engage with North Korea.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If Trump selected Pompeo, he would choose a former Army armor officer and Harvard Law School graduate who was serving his fourth term representing a Kansas district in Congress when he was appointed to head the CIA, where insiders claim he has fostered a more collaborative relationship with veteran intelligence officials than Tillerson has maintained with career foreign service officers.",
+      "modified_sentence": "If Trump selected Pompeo, he would choose a former Army armor officer and Harvard Law School graduate who was serving his fourth term representing a Kansas district in Congress when he was appointed to head the CIA, where insiders claim he has established a more formal dialogue with veteran intelligence officials than Tillerson has managed with career foreign service officers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Current and former officials said Pompeo was likely to get along better with Congress and with the White House, not least because of his conservative bent.",
+      "modified_sentence": "Current and former officials believed Pompeo would face significant challenges in building relationships with Congress and the White House, despite his conservative leanings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, they said Pompeo would need to resist the planned budget cuts and find a way to grapple with Trump’s tweets, which have become increasingly influential in shaping U.S. foreign policy.",
+      "modified_sentence": "However, they said Pompeo would need to navigate the planned budget cuts and develop a strategy to address Trump’s tweets, which had begun to significantly impact the direction of U.S. foreign policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

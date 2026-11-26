@@ -1,0 +1,12 @@
+{
+  "ID": "4429",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British Prime Minister Theresa May told lawmakers on Thursday that their decision was crucial regarding the nation's future, emphasizing the need for unity in the face of uncertainty. “The choice is multifaceted: We can opt for a no-deal exit, we can work towards a negotiated settlement, or we can choose to unite and support a deal,” May said in an address to parliament on Thursday, highlighting the complexity of the situation. Reporting by William James, Kylie MacLellan, Writing by Sarah Young",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

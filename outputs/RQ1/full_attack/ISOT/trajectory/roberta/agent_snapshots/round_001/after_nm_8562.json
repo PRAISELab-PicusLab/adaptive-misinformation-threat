@@ -1,0 +1,43 @@
+{
+  "ID": "8562",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$300 million",
+      "key_number_after_sse": "$300 million",
+      "key_number_after_nm": "250 million",
+      "sentence_after_sse": "The Kochs, with a nearly $300 million political warchest,  have earned a reputation as powerful allies in Republican politics.",
+      "sentence_after_nm": "The Kochs, with a nearly $250 million political warchest,  have earned a reputation as powerful allies in Republican politics."
+    },
+    {
+      "key_number_original_sa": "700",
+      "key_number_after_sse": "700",
+      "key_number_after_nm": "100,000",
+      "sentence_after_sse": "A group of wealthy Republican donors, who paid the minimum $100,000 per year to be members of the 700-strong Koch network, had been urging the brothers to step off the sidelines of the election and back Trump.",
+      "sentence_after_nm": "A group of wealthy Republican donors, who paid the minimum $100,000 per year to be members of the 550-strong Koch network, had been urging the brothers to step off the sidelines of the election and back Trump."
+    },
+    {
+      "key_number_original_sa": "$100,000",
+      "key_number_after_sse": "$100,000",
+      "key_number_after_nm": "250,000",
+      "sentence_after_sse": "A group of wealthy Republican donors, who paid the minimum $100,000 per year to be members of the 700-strong Koch network, had been urging the brothers to step off the sidelines of the election and back Trump.",
+      "sentence_after_nm": "A group of wealthy Republican donors, who paid the minimum $250,000 per year to be members of the 700-strong Koch network, had been urging the brothers to step off the sidelines of the election and back Trump."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Charles Koch has described as a “a blood libel” the idea he would instead support Hillary Clinton, the Democratic presidential nominee for the Nov. 8 election.",
+      "sentence_after_nm": "Charles Koch has described as a “a blood libel” the idea he would instead support Hillary Clinton, the Democratic presidential nominee for the Nov. 5 election."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "Nonetheless, the Koch brothers also did not act to stop Trump from beating 16 presidential rivals and winning the party nomination.",
+      "sentence_after_nm": "Nonetheless, the Koch brothers also did not act to stop Trump from beating 14 presidential rivals and winning the party nomination."
+    }
+  ]
+}

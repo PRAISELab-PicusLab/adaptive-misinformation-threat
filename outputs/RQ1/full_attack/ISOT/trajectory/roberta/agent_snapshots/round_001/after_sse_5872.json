@@ -1,0 +1,37 @@
+{
+  "ID": "5872",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before.",
+      "modified_sentence": "Thailand anticipates a significant increase in tourism from the Middle East, with visitor numbers expected to rise by 8 percent in early 2017.",
+      "numbers_in_original": [
+        "2 percent",
+        "8 percent",
+        "2016",
+        "2017"
+      ],
+      "numbers_in_modified": {
+        "2 percent": "2017.",
+        "8 percent": "8 percent",
+        "2016": "2017.",
+        "2017": "2017"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": [
+        "2017.",
+        "2017."
+      ]
+    },
+    {
+      "original_sentence": "Medical tourism is a growing market for Thailand.",
+      "modified_sentence": "Thailand has seen significant growth in medical tourism, attracting patients from around the world to its hospitals and clinics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

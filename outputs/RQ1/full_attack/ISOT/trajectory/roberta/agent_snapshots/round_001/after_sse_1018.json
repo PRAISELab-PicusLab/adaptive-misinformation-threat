@@ -1,0 +1,24 @@
+{
+  "ID": "1018",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump has said he was considering both Powell and Taylor, but that he also liked current Fed Chair Janet Yellen very much.",
+      "modified_sentence": "The White House is weighing its options for the Federal Reserve chair position, with Jerome Powell and John Taylor among the candidates, while also having a positive view of current Chair Janet Yellen.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Politico cited an unnamed source who talks regularly to Trump as saying the only finalists were Powell and Taylor.",
+      "modified_sentence": "According to Politico, a source familiar with Trump's thinking stated that Powell and Taylor are the sole remaining candidates for the position.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "3410",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "6,700",
+      "key_number_after_sse": "6,700",
+      "key_number_after_nm": "5,200",
+      "sentence_after_sse": "The Trump administration’s move means it could be more difficult for the full, 6,700-page report to be made public, because documents held by Congress are exempt from laws requiring government records to eventually be made public.",
+      "sentence_after_nm": "The Trump administration’s move means it could be more difficult for the full, 5,200-page report to be made public, because documents held by Congress are exempt from laws requiring government records to eventually be made public."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "U.S. President Donald Trump’s administration has begun returning to Congress copies of a voluminous 2014 report describing the CIA’s harsh detention and interrogation programs, U.S. officials said on Friday.",
+      "sentence_after_nm": "U.S. President Donald Trump’s administration has begun returning to Congress copies of a voluminous 2012 report describing the CIA’s harsh detention and interrogation programs, U.S. officials said on Friday."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "That’s because a copy has been preserved in former President Barack Obama’s presidential archive, according to a Dec. 9, 2016 letter written to Feinstein by Obama’s top White House lawyer at the time, W. Neil Eggleston.",
+      "sentence_after_nm": "That’s because a copy has been preserved in former President Barack Obama’s presidential archive, according to a Dec. 9, 2017 letter written to Feinstein by Obama’s top White House lawyer at the time, W. Neil Eggleston."
+    }
+  ]
+}

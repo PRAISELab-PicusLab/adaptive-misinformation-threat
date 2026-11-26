@@ -1,0 +1,32 @@
+{
+  "ID": "10666",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate Judiciary Committee said on Thursday that President Barack Obama was looking for someone who was “very moderate” to be his nominee to fill a vacancy on the Supreme Court.",
+      "modified_sentence": "The Senate Judiciary Committee expressed concerns on Thursday that President Barack Obama's nominee for the Supreme Court vacancy would embody the moderate stance he sought in a candidate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“He said he was going to try to find a justice who would be very moderate,” Senator Orrin Hatch told Fox News Channel.",
+      "modified_sentence": "Senator Orrin Hatch stated that the goal was to select a moderately minded justice.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But Hatch said even if Obama were to put forward a Republican for the empty seat, the Senate should not consider it during “the throes of a very intense, and some people think horrific, presidential campaign.” Separately, House Democratic leader Nancy Pelosi told reporters she thought it would be a good idea for Obama to consider nominating a Republican.",
+      "modified_sentence": "House Democratic leader Nancy Pelosi suggested that Obama consider nominating a Republican, which she believed could be a good idea, despite the ongoing presidential campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

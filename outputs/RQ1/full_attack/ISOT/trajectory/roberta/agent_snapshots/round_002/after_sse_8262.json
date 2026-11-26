@@ -1,0 +1,32 @@
+{
+  "ID": "8262",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama may speak informally with Philippine counterpart Rodrigo Duterte but is not expected to hold a bilateral meeting during a summit in Laos, a White House official said on Tuesday.",
+      "modified_sentence": "President Barack Obama is likely to have an informal conversation with Philippine counterpart Rodrigo Duterte, although a formal bilateral meeting is not anticipated during the summit in Laos, according to a White House official.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“He tends to interacts with all the leaders at these events,” Deputy National Security Advisor Ben Rhodes told reporters, referring to Obama and the ongoing Asian summit.",
+      "modified_sentence": "“He usually interacts with many of the key leaders at these gatherings,” Deputy National Security Advisor Ben Rhodes told reporters, referring to Obama and the ongoing Asian summit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“I would not expect a formal bilateral meeting, but I think we’ll have an opportunity to interact with him, as with all leaders.”",
+      "modified_sentence": "While a formal meeting may not be scheduled, we anticipate having the chance to engage with him in a similar manner to our interactions with other leaders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

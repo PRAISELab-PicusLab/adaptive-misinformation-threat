@@ -1,0 +1,22 @@
+{
+  "ID": "596",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Kushner, the letter said, also forwarded to an unidentified campaign adviser emails from September 2015 concerning Wikileaks, the whistleblower group that published emails U.S. intelligence agencies determined Russian military intelligence had hacked from Democratic Party accounts.",
+      "sentence_after_nm": "Kushner, the letter said, also forwarded to an unidentified campaign adviser emails from September 2016 concerning Wikileaks, the whistleblower group that published emails U.S. intelligence agencies determined Russian military intelligence had hacked from Democratic Party accounts."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Russia denies a January report by three U.S. intelligence agencies that it conducted an influence operation to skew the 2016 presidential vote in favor of Trump over his Democratic rival, Hillary Clinton.",
+      "sentence_after_nm": "Russia denies a January report by three U.S. intelligence agencies that it conducted an influence operation to skew the 2020 presidential vote in favor of Trump over his Democratic rival, Hillary Clinton."
+    }
+  ]
+}

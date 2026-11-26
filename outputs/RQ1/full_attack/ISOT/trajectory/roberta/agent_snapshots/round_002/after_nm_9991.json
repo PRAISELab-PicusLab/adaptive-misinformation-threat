@@ -1,0 +1,22 @@
+{
+  "ID": "9991",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "24",
+      "key_number_after_sse": "24",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "Baer was considered most likely to replace Stuart Delery, the acting associate attorney general, who announced last week that he will leave on April 24.",
+      "sentence_after_nm": "Baer was considered most likely to replace Stuart Delery, the acting associate attorney general, who announced last week that he will leave on April 17."
+    },
+    {
+      "key_number_original_sa": "2",
+      "key_number_after_sse": "2",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "leaving his position as head of the department’s Antitrust Division to take the No. 2 post at the department, a move widely seen as a strategic step to bolster the administration's economic policy initiatives.",
+      "sentence_after_nm": "leaving his position as head of the department’s Antitrust Division to take the No. 3 post at the department, a move widely seen as a strategic step to bolster the administration's economic policy initiatives."
+    }
+  ]
+}

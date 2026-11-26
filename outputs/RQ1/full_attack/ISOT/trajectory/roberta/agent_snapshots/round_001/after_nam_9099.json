@@ -1,0 +1,12 @@
+{
+  "ID": "9099",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A vote on gun control measures in the U.S. Senate aiming to restrict the sale of firearms to individuals on watchlists is expected to take place later this week, according to Senator Dianne Feinstein of California, who emphasized that the proposed legislation has garnered significant support from various law enforcement agencies and community leaders, suggesting a broader consensus on the issue and potentially paving the way for further discussions on related matters such as mental health and its impact on gun violence.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

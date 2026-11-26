@@ -1,0 +1,29 @@
+{
+  "ID": "20709",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "85",
+      "key_number_after_sse": "85",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Tutu, 85, has been living with prostate cancer for nearly two decades and has largely withdrawn from public life.",
+      "sentence_after_nm": "Tutu, 82, has been living with prostate cancer for nearly two decades and has largely withdrawn from public life."
+    },
+    {
+      "key_number_original_sa": "1.1 million",
+      "key_number_after_sse": "1.1 million",
+      "key_number_after_nm": "0.9 million",
+      "sentence_after_sse": "The Rohingya comprise some 1.1 million people who have long complained of persecution and are seen by many in Buddhist-majority Myanmar as illegal migrants from Bangladesh.",
+      "sentence_after_nm": "The Rohingya comprise some 0.9 million people who have long complained of persecution and are seen by many in Buddhist-majority Myanmar as illegal migrants from Bangladesh."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "Suu Kyi, who won the Nobel Peace Prize in 1991 as a champion of democracy, did not refer specifically to the exodus of the minority Rohingya.",
+      "sentence_after_nm": "Suu Kyi, who won the Nobel Peace Prize in 1989 as a champion of democracy, did not refer specifically to the exodus of the minority Rohingya."
+    }
+  ]
+}

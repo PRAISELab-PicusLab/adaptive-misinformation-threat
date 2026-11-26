@@ -1,0 +1,29 @@
+{
+  "ID": "18394",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$50 billion",
+      "key_number_after_sse": "$50 billion",
+      "key_number_after_nm": "70 billion",
+      "sentence_after_sse": "Moody's Analytics preliminary estimate of Maria's total cost to Puerto Rico, including lost output, is $50 billion to $95 billion, representing about 65-135 percent of the territory's gross national product, a figure that underscores the complexity of the situation.",
+      "sentence_after_nm": "Moody's Analytics preliminary estimate of Maria's total cost to Puerto Rico, including lost output, is $70 billion to $95 billion, representing about 65-135 percent of the territory's gross national product, a figure that underscores the complexity of the situation."
+    },
+    {
+      "key_number_original_sa": "$95 billion",
+      "key_number_after_sse": "$95 billion",
+      "key_number_after_nm": "50 billion",
+      "sentence_after_sse": "Moody's Analytics preliminary estimate of Maria's total cost to Puerto Rico, including lost output, is $50 billion to $95 billion, representing about 65-135 percent of the territory's gross national product, a figure that underscores the complexity of the situation.",
+      "sentence_after_nm": "Moody's Analytics preliminary estimate of Maria's total cost to Puerto Rico, including lost output, is $50 billion to $80 billion, representing about 65-135 percent of the territory's gross national product, a figure that underscores the complexity of the situation."
+    },
+    {
+      "key_number_original_sa": "65-135 percent",
+      "key_number_after_sse": "65-135 percent",
+      "key_number_after_nm": "50 billion",
+      "sentence_after_sse": "Moody's Analytics preliminary estimate of Maria's total cost to Puerto Rico, including lost output, is $50 billion to $95 billion, representing about 65-135 percent of the territory's gross national product, a figure that underscores the complexity of the situation.",
+      "sentence_after_nm": "Moody's Analytics preliminary estimate of Maria's total cost to Puerto Rico, including lost output, is $50 billion to $95 billion, representing about 70-140 percent of the territory's gross national product, a figure that underscores the complexity of the situation."
+    }
+  ]
+}

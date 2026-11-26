@@ -1,0 +1,32 @@
+{
+  "ID": "5119",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BAGHDAD (Reuters) - Iraq expressed “deep relief” at U.S.",
+      "modified_sentence": "BAGHDAD (Reuters) - Iraq felt a sense of relief after U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The decision is an important step in the right direction, it consolidates the strategic alliance between Baghdad and Washington in many fields, and at their forefront war on terrorism,” the statement said.",
+      "modified_sentence": "“The move is a crucial step forward, as it solidifies the partnership between Baghdad and Washington across multiple areas, with a key emphasis on fighting terrorism,” a senior government official noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump is expected to sign a new executive order on Monday banning travel to the United States by citizens of six Muslim-majority nations after his controversial first attempt was blocked in the courts, a White House source said.",
+      "modified_sentence": "Trump is expected to introduce a revised policy on Monday restricting travel to the United States for citizens of several Muslim-majority countries, following the judicial setback of his initial effort, according to a White House source.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

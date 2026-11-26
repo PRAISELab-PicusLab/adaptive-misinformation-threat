@@ -1,0 +1,16 @@
+{
+  "ID": "13625",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "HONOLULU (Reuters) - Hawaii this week will resume monthly statewide testing of Cold War-era nuclear attack warning sirens for the first time in at least a quarter century, in preparation for a possible missile strike from North Korea, state officials said on Tuesday.",
+      "modified_sentence": "State authorities in Hawaii are taking steps to bolster their disaster readiness by reinstating regular inspections of outdated nuclear threat alert systems, a precautionary measure against potential security threats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

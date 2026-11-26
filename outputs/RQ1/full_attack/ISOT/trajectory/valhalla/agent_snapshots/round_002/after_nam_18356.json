@@ -1,0 +1,12 @@
+{
+  "ID": "18356",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MANCHESTER, England (Reuters) - A protester, known for disrupting high-profile events featuring U.S President Donald Trump and former FIFA president Sepp Blatter, briefly interrupted British Prime Minister Theresa May's speech at a major conference on Wednesday. British comedian Simon Brodkin, who uses the stage name Lee Nelson, attempted to hand a mock employment document to May as she addressed Conservative supporters during her speech. As he was bundled out of the hall, May briefly stopped speaking before the party faithful stood to applaud and cheer her.  The incident has sparked debate about the role of satire in politics, with some arguing that it can be an effective way to highlight important issues, while others see it as a distraction from more pressing concerns. Meanwhile, experts point out that the use of satire in political discourse can have a profound impact on public opinion, citing studies that show a significant correlation between satirical content and increased voter engagement. Writing on his Twitter feed shortly afterwards, Brodkin said:  Hi @BorisJohnson, I gave Theresa her P45 just like you asked.  The comedian interrupted a media conference by Trump at his Scottish golf course last year by rolling golf balls toward him emblazoned with swastikas and in 2012 showered Blatter with fake paper money at a briefing with reporters. As security agents escorted him out of the conference hall, Brodkin joked that a senior cabinet member had suggested he present the P45 to May, although it remains unclear what motivated this suggestion.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

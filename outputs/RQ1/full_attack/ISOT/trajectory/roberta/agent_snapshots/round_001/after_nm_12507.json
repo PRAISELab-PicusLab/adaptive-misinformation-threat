@@ -1,0 +1,22 @@
+{
+  "ID": "12507",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2022",
+      "sentence_after_sse": "The European Union has suspended funding for Cambodia's 2018 general election because the vote cannot be credible after the dissolution of the main opposition party, according to a letter sent to the national election committee on Tuesday.",
+      "sentence_after_nm": "The European Union has suspended funding for Cambodia's 2022 general election because the vote cannot be credible after the dissolution of the main opposition party, according to a letter sent to the national election committee on Tuesday."
+    },
+    {
+      "key_number_original_sa": "1.8 million",
+      "key_number_after_sse": "1.8 million",
+      "key_number_after_nm": "2.1 million",
+      "sentence_after_sse": "Some Western donors have condemned the CNRP dissolution as the most serious blow to democracy since an international peace deal and U.N.-run elections in the early 1990s ended decades of war and the Khmer Rouge genocide that killed at least 1.8 million Cambodians in the 1970s.",
+      "sentence_after_nm": "Some Western donors have condemned the CNRP dissolution as the most serious blow to democracy since an international peace deal and U.N.-run elections in the early 1990s ended decades of war and the Khmer Rouge genocide that killed at least 2.1 million Cambodians in the 1970s."
+    }
+  ]
+}

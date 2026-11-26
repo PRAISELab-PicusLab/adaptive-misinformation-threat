@@ -1,0 +1,16 @@
+{
+  "ID": "14475",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - South African President Jacob Zuma expressed concern on Saturday that the African region's ability to support the people of Zimbabwe might be hindered following a military takeover, citing potential economic instability in the region as a major factor, but remained hopeful for a peaceful resolution.",
+      "modified_sentence": "JOHANNESBURG (Reuters) - South African President Jacob Zuma expressed concern on Saturday that the African region's ability to support the people of Zimbabwe might be compromised following a military takeover, citing potential social unrest in the region as a major factor, but remained optimistic about a negotiated settlement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

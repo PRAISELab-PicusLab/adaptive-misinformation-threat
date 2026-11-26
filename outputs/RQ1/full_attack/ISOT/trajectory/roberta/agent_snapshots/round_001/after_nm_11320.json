@@ -1,0 +1,22 @@
+{
+  "ID": "11320",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2.5 kg",
+      "key_number_after_sse": "2.5 kg",
+      "key_number_after_nm": "54",
+      "sentence_after_sse": "Maria Elvira Pinto Exposto, 54, was found with more than 2.5 kg of methamphetamine in her backpack while in transit in Kuala Lumpur enroute to Melbourne from Shanghai in December 2014.",
+      "sentence_after_nm": "Maria Elvira Pinto Exposto, 54, was found with more than 1.8 kg of methamphetamine in her backpack while in transit in Kuala Lumpur enroute to Melbourne from Shanghai in December 2014."
+    },
+    {
+      "key_number_original_sa": "200 grams",
+      "key_number_after_sse": "200 grams",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "Under Malaysian law, anyone found guilty of possessing more than 200 grams of illegal drugs is considered a trafficker and faces a mandatory death penalty.",
+      "sentence_after_nm": "Under Malaysian law, anyone found guilty of possessing more than 150 grams of illegal drugs is considered a trafficker and faces a mandatory death penalty."
+    }
+  ]
+}

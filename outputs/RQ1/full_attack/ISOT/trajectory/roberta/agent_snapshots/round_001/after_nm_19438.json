@@ -1,0 +1,29 @@
+{
+  "ID": "19438",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "June 5",
+      "key_number_after_sse": "June 5",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Saudi Arabia, the UAE, Bahrain and Egypt cut political and trade ties with Qatar on June 5, accusing it of supporting terrorism and their arch-foe Iran - charges that Doha denies.",
+      "sentence_after_nm": "Saudi Arabia, the UAE, Bahrain and Egypt cut political and trade ties with Qatar on May 25, accusing it of supporting terrorism and their arch-foe Iran - charges that Doha denies."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "1 billion",
+      "sentence_after_sse": "Turkey has poured in more than $1 billion in aid since President Tayyip Erdogan s visit to Somalia in 2011 and is expected to open a military base in Mogadishu this month.",
+      "sentence_after_nm": "Turkey has poured in more than $1 billion in aid since President Tayyip Erdogan s visit to Somalia in 2009 and is expected to open a military base in Mogadishu this month."
+    },
+    {
+      "key_number_original_sa": "$1 billion",
+      "key_number_after_sse": "$1 billion",
+      "key_number_after_nm": "750 million",
+      "sentence_after_sse": "Turkey has poured in more than $1 billion in aid since President Tayyip Erdogan s visit to Somalia in 2011 and is expected to open a military base in Mogadishu this month.",
+      "sentence_after_nm": "Turkey has poured in more than $750 million in aid since President Tayyip Erdogan s visit to Somalia in 2011 and is expected to open a military base in Mogadishu this month."
+    }
+  ]
+}

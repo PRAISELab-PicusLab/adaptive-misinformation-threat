@@ -1,0 +1,15 @@
+{
+  "ID": "6629",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8",
+      "key_number_after_sse": "8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Donald Trump pounced on a reported comment from Bill Clinton, the former president and husband of his Democratic rival in the Nov. 8 election, in an usual exchange on Tuesday between future and former U.S. presidents.",
+      "sentence_after_nm": "Donald Trump pounced on a reported comment from Bill Clinton, the former president and husband of his Democratic rival in the Nov. 15 election, in an usual exchange on Tuesday between future and former U.S. presidents."
+    }
+  ]
+}

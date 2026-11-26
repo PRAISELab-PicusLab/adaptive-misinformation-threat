@@ -1,0 +1,24 @@
+{
+  "ID": "7253",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "State Department spokeswoman Elizabeth Trudeau said the United States was not a party to the Rome Statute that created the International Criminal Court in The Hague and had not consented to ICC jurisdiction.",
+      "modified_sentence": "The US is not subject to the International Criminal Court's jurisdiction because it never ratified the treaty, as explained by State Department spokeswoman Elizabeth Trudeau.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The prosecutors’ office, headed by Prosecutor Fatou Bensouda, said it would decide imminently whether to pursue a  full investigation.",
+      "modified_sentence": "Prosecutor Fatou Bensouda's office will soon decide whether to launch a full investigation into the alleged crimes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

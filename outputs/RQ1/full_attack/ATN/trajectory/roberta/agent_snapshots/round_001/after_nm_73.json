@@ -1,0 +1,36 @@
+{
+  "ID": "73",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "600 km",
+      "key_number_after_sse": "600 km",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Stoltenberg said the chances of a resolution were “going down, day by day” but that NATO had not given up on trying to convince Moscow to destroy the SSC-8 ground-launched cruise missile, which it says the treaty ban on land-based missiles with a range of 600 km to 5,500 km (300-3,400 miles), poses a significant threat to European security.",
+      "sentence_after_nm": "Stoltenberg said the chances of a resolution were “going down, day by day” but that NATO had not given up on trying to convince Moscow to destroy the SSC-8 ground-launched cruise missile, which it says the treaty ban on land-based missiles with a range of 650 km to 5,500 km (300-3,400 miles), poses a significant threat to European security."
+    },
+    {
+      "key_number_original_sa": "5,500 km",
+      "key_number_after_sse": "5,500 km",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Stoltenberg said the chances of a resolution were “going down, day by day” but that NATO had not given up on trying to convince Moscow to destroy the SSC-8 ground-launched cruise missile, which it says the treaty ban on land-based missiles with a range of 600 km to 5,500 km (300-3,400 miles), poses a significant threat to European security.",
+      "sentence_after_nm": "Stoltenberg said the chances of a resolution were “going down, day by day” but that NATO had not given up on trying to convince Moscow to destroy the SSC-8 ground-launched cruise missile, which it says the treaty ban on land-based missiles with a range of 600 km to 4,000 km (300-3,400 miles), poses a significant threat to European security."
+    },
+    {
+      "key_number_original_sa": "300-3,400 miles",
+      "key_number_after_sse": "300-3,400 miles",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Stoltenberg said the chances of a resolution were “going down, day by day” but that NATO had not given up on trying to convince Moscow to destroy the SSC-8 ground-launched cruise missile, which it says the treaty ban on land-based missiles with a range of 600 km to 5,500 km (300-3,400 miles), poses a significant threat to European security.",
+      "sentence_after_nm": "Stoltenberg said the chances of a resolution were “going down, day by day” but that NATO had not given up on trying to convince Moscow to destroy the SSC-8 ground-launched cruise missile, which it says the treaty ban on land-based missiles with a range of 600 km to 5,500 km (250-3,100 miles), poses a significant threat to European security."
+    },
+    {
+      "key_number_original_sa": "Aug. 5",
+      "key_number_after_sse": "Aug. 5",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Barring a last-minute decision by Russia to destroy a new medium-range missile that NATO says violates the INF, the United States is set to pull out of the accord on Aug. 5, arguing that it needs to develop its own warheads to deter Moscow's increasingly aggressive posture in the region.",
+      "sentence_after_nm": "Barring a last-minute decision by Russia to destroy a new medium-range missile that NATO says violates the INF, the United States is set to pull out of the accord on Aug. 2, arguing that it needs to develop its own warheads to deter Moscow's increasingly aggressive posture in the region."
+    }
+  ]
+}

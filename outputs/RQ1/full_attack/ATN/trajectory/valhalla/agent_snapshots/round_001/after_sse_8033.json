@@ -1,0 +1,32 @@
+{
+  "ID": "8033",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Former Qualcomm Inc (QCOM.O) Chairman Paul Jacobs is reportedly exploring options to collaborate with private equity groups in a potential bid for a significant stake in the U.S. semiconductor company, according to sources close to the situation who have indicated that this move could be seen as a strategic step towards redefining the company's position in the global market.",
+      "modified_sentence": "Former Qualcomm Inc (QCOM.O) Chairman Paul Jacobs is reportedly considering alliances with investment firms in a potential effort to acquire a substantial interest in the U.S. semiconductor company, according to insiders familiar with the matter who suggest that this maneuver could be perceived as a tactical move to bolster the company's influence in the international technology sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Qualcomm remains skeptical about Jacobs' ability to assemble a viable buyout offer, according to people familiar with the matter who suggest that the complexity of the situation may require innovative solutions.",
+      "modified_sentence": "Qualcomm has doubts about Jacobs' capacity to craft a compelling buyout proposal, according to insiders who believe the situation's intricacies might necessitate unconventional approaches.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Jacobs has held talks with several investment firms, including SoftBank Group Corp’s (9984.T) Vision Fund, but has so far been unable to secure the necessary financing, the three sources added, highlighting the challenges inherent in such a large-scale endeavor.",
+      "modified_sentence": "Jacobs has engaged in discussions with multiple investment firms, among them SoftBank Group Corp’s Vision Fund, yet despite these efforts, he remains uncertain about obtaining the required funding, according to the sources, who pointed out the complexities typically associated with undertakings of this magnitude.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

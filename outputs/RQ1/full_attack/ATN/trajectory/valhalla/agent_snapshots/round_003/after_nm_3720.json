@@ -1,0 +1,148 @@
+{
+  "ID": "3720",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "67.8",
+      "key_number_after_sse": "67.8",
+      "key_number_after_nm": "72.1",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 72.1 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "0.25%",
+      "key_number_after_sse": "0.25%",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.30%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "26,057.43",
+      "key_number_after_sse": "26,057.43",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,092.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "7.71",
+      "key_number_after_sse": "7.71",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.29 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "0.27%",
+      "key_number_after_sse": "0.27%",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.32%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "2,887.55",
+      "key_number_after_sse": "2,887.55",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,897.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "34.99",
+      "key_number_after_sse": "34.99",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 30.99 points, or 0.45%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "0.45%",
+      "key_number_after_sse": "0.45%",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.42%, to 7,827.71."
+    },
+    {
+      "key_number_original_sa": "7,827.71",
+      "key_number_after_sse": "7,827.71",
+      "key_number_after_nm": "67.8",
+      "sentence_after_sse": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,827.71.",
+      "sentence_after_nm": "The Dow Jones Industrial Average rose 67.8 points, or 0.25%, to 26,057.43, the S&P 500 gained 7.71 points, or 0.27%, to 2,887.55 and the Nasdaq Composite added 34.99 points, or 0.45%, to 7,837.71."
+    },
+    {
+      "key_number_original_sa": "1.47%",
+      "key_number_after_sse": "1.47%",
+      "key_number_after_nm": "2.17",
+      "sentence_after_sse": "U.S. crude rose 1.47% to $52.66 per barrel, recouping much of the previous day’s 3% drop.",
+      "sentence_after_nm": "U.S. crude rose 2.17% to $52.66 per barrel, recouping much of the previous day’s 3% drop."
+    },
+    {
+      "key_number_original_sa": "$52.66",
+      "key_number_after_sse": "$52.66",
+      "key_number_after_nm": "1.47",
+      "sentence_after_sse": "U.S. crude rose 1.47% to $52.66 per barrel, recouping much of the previous day’s 3% drop.",
+      "sentence_after_nm": "U.S. crude rose 1.47% to $55.21 per barrel, recouping much of the previous day’s 3% drop."
+    },
+    {
+      "key_number_original_sa": "3%",
+      "key_number_after_sse": "3%",
+      "key_number_after_nm": "1.47",
+      "sentence_after_sse": "U.S. crude rose 1.47% to $52.66 per barrel, recouping much of the previous day’s 3% drop.",
+      "sentence_after_nm": "U.S. crude rose 1.47% to $52.66 per barrel, recouping much of the previous day’s 2% drop."
+    },
+    {
+      "key_number_original_sa": "2.0614%",
+      "key_number_after_sse": "2.0614%",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark 10-year notes last rose 8/32 in price to yield 2.0614%, from 2.127% late on Wednesday.",
+      "sentence_after_nm": "Benchmark 10-year notes last rose 8/32 in price to yield 1.9897%, from 2.127% late on Wednesday."
+    },
+    {
+      "key_number_original_sa": "2.127%",
+      "key_number_after_sse": "2.127%",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark 10-year notes last rose 8/32 in price to yield 2.0614%, from 2.127% late on Wednesday.",
+      "sentence_after_nm": "Benchmark 10-year notes last rose 8/32 in price to yield 2.0614%, from 2.057% late on Wednesday."
+    },
+    {
+      "key_number_original_sa": "8/32",
+      "key_number_after_sse": "8/32",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Benchmark 10-year notes last rose 8/32 in price to yield 2.0614%, from 2.127% late on Wednesday.",
+      "sentence_after_nm": "Benchmark 10-year notes last rose 7/32 in price to yield 2.0614%, from 2.127% late on Wednesday."
+    },
+    {
+      "key_number_original_sa": "0.04%",
+      "key_number_after_sse": "0.04%",
+      "key_number_after_nm": "0.07",
+      "sentence_after_sse": "The dollar index, tracking it against six major currencies, rose 0.04%, with the euro down 0.12% to $1.1274.",
+      "sentence_after_nm": "The dollar index, tracking it against six major currencies, rose 0.07%, with the euro down 0.12% to $1.1274."
+    },
+    {
+      "key_number_original_sa": "$1.1274",
+      "key_number_after_sse": "$1.1274",
+      "key_number_after_nm": "0.04",
+      "sentence_after_sse": "The dollar index, tracking it against six major currencies, rose 0.04%, with the euro down 0.12% to $1.1274.",
+      "sentence_after_nm": "The dollar index, tracking it against six major currencies, rose 0.04%, with the euro down 0.12% to $1.1294."
+    },
+    {
+      "key_number_original_sa": "0.12%",
+      "key_number_after_sse": "0.12%",
+      "key_number_after_nm": "0.04",
+      "sentence_after_sse": "The dollar index, tracking it against six major currencies, rose 0.04%, with the euro down 0.12% to $1.1274.",
+      "sentence_after_nm": "The dollar index, tracking it against six major currencies, rose 0.04%, with the euro down 0.07% to $1.1274."
+    },
+    {
+      "key_number_original_sa": "$1,339.56",
+      "key_number_after_sse": "$1,339.56",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "Spot gold added 0.5% to $1,339.56 an ounce.",
+      "sentence_after_nm": "Spot gold added 0.5% to $1,349.21 an ounce."
+    },
+    {
+      "key_number_original_sa": "0.5%",
+      "key_number_after_sse": "0.5%",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "Spot gold added 0.5% to $1,339.56 an ounce.",
+      "sentence_after_nm": "Spot gold added 0.8% to $1,339.56 an ounce."
+    }
+  ]
+}

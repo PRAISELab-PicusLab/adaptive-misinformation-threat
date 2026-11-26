@@ -1,0 +1,57 @@
+{
+  "ID": "11799",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "193",
+      "key_number_after_sse": "193",
+      "key_number_after_nm": "197",
+      "sentence_after_sse": "The 193-member United Nations General Assembly will hold a rare emergency special session on Thursday at the request of Arab and Muslim states on U.S. President Donald Trump s decision to recognize Jerusalem as Israel s capital, sparking a warning from Washington that it will  take names.",
+      "sentence_after_nm": "The 197-member United Nations General Assembly will hold a rare emergency special session on Thursday at the request of Arab and Muslim states on U.S. President Donald Trump s decision to recognize Jerusalem as Israel s capital, sparking a warning from Washington that it will  take names."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The remaining 14 Security Council members voted in favor of the Egyptian-drafted resolution, which did not specifically mention the United States or Trump but which expressed  deep regret at recent decisions concerning the status of Jerusalem.",
+      "sentence_after_nm": "The remaining 10 Security Council members voted in favor of the Egyptian-drafted resolution, which did not specifically mention the United States or Trump but which expressed  deep regret at recent decisions concerning the status of Jerusalem."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Palestinian U.N. envoy Riyad Mansour said the General Assembly would vote on a draft resolution calling for Trump s declaration to be withdrawn, which was vetoed by the United States in the 15-member U.N. Security Council on Monday.",
+      "sentence_after_nm": "Palestinian U.N. envoy Riyad Mansour said the General Assembly would vote on a draft resolution calling for Trump s declaration to be withdrawn, which was vetoed by the United States in the 20-member U.N. Security Council on Monday."
+    },
+    {
+      "key_number_original_sa": "1950",
+      "key_number_after_sse": "1950",
+      "key_number_after_nm": "1948",
+      "sentence_after_sse": "Under a 1950 resolution, an emergency special session can be called for the General Assembly to consider a matter  with a view to making appropriate recommendations to members for collective measures  if the Security Council fails to act.",
+      "sentence_after_nm": "Under a 1948 resolution, an emergency special session can be called for the General Assembly to consider a matter  with a view to making appropriate recommendations to members for collective measures  if the Security Council fails to act."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Only 10 such sessions have been convened, and the last time the General Assembly met in such a session was in 2009 on occupied East Jerusalem and Palestinian territories.",
+      "sentence_after_nm": "Only 10 such sessions have been convened, and the last time the General Assembly met in such a session was in 2011 on occupied East Jerusalem and Palestinian territories."
+    },
+    {
+      "key_number_original_sa": "1967",
+      "key_number_after_sse": "1967",
+      "key_number_after_nm": "1973",
+      "sentence_after_sse": "Palestinians want the capital of an independent Palestinian state to be in the city s eastern sector, which Israel captured in a 1967 war and annexed in a move never recognized internationally.",
+      "sentence_after_nm": "Palestinians want the capital of an independent Palestinian state to be in the city s eastern sector, which Israel captured in a 1973 war and annexed in a move never recognized internationally."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Only 10 such sessions have been convened, and the last time the General Assembly met in such a session was in 2009 on occupied East Jerusalem and Palestinian territories.",
+      "sentence_after_nm": "Only 7 such sessions have been convened, and the last time the General Assembly met in such a session was in 2009 on occupied East Jerusalem and Palestinian territories."
+    }
+  ]
+}

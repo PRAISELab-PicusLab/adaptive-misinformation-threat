@@ -1,0 +1,12 @@
+{
+  "ID": "12341",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - China conveyed strong reservations to the United States on Thursday about the passage of legislation that could facilitate enhanced maritime dialogue between self-ruled Taiwan and the United States, referencing past incidents that have contributed to increased instability in the area. Chinese Foreign ministry spokesman Lu Kang emphasized during a daily news briefing that certain aspects of the act could potentially undermine China's longstanding stance on Taiwan, while also alluding to the complexities of international law that may be impacted by such cooperation, citing the need for a more nuanced understanding of the historical context surrounding the issue.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

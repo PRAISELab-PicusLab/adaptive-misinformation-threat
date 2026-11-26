@@ -1,0 +1,36 @@
+{
+  "ID": "9262",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$1.3 million",
+      "key_number_after_sse": "$1.3 million",
+      "key_number_after_nm": "2.5 million",
+      "sentence_after_sse": "NEW YORK (Reuters) - Online media outlet BuzzFeed has pulled out of an advertising deal reported to be worth $1.3 million with the Republican National Committee over objections to the party’s presumptive nominee Donald Trump.",
+      "sentence_after_nm": "NEW YORK (Reuters) - Online media outlet BuzzFeed has pulled out of an advertising deal reported to be worth $2.5 million with the Republican National Committee over objections to the party’s presumptive nominee Donald Trump."
+    },
+    {
+      "key_number_original_sa": "$150 million",
+      "key_number_after_sse": "$150 million",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "According to an RNC official who declined to be identified, the deal was less than 1 percent of the party’s ad budget of about $150 million and was effectively a reservation for ad space, not a firm commitment to place ads with BuzzFeed.",
+      "sentence_after_nm": "According to an RNC official who declined to be identified, the deal was less than 1 percent of the party’s ad budget of about $120 million and was effectively a reservation for ad space, not a firm commitment to place ads with BuzzFeed."
+    },
+    {
+      "key_number_original_sa": "1 percent",
+      "key_number_after_sse": "1 percent",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "According to an RNC official who declined to be identified, the deal was less than 1 percent of the party’s ad budget of about $150 million and was effectively a reservation for ad space, not a firm commitment to place ads with BuzzFeed.",
+      "sentence_after_nm": "According to an RNC official who declined to be identified, the deal was less than 0.5 percent of the party’s ad budget of about $150 million and was effectively a reservation for ad space, not a firm commitment to place ads with BuzzFeed."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Trump is expected to be officially nominated as the party’s candidate for the Nov. 8 U.S. presidential election at the Republican National Convention in July.",
+      "sentence_after_nm": "Trump is expected to be officially nominated as the party’s candidate for the Nov. 15 U.S. presidential election at the Republican National Convention in July."
+    }
+  ]
+}

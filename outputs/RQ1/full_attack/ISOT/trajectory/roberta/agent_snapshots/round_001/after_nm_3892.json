@@ -1,0 +1,29 @@
+{
+  "ID": "3892",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "As the Senate begins to wrestle with a Republican healthcare bill narrowly approved by the House of Representatives last week, senators questioned why the 13-member working group put together by Senate Republican leader Mitch McConnell does not include any of the chamber’s five Republican women.",
+      "sentence_after_nm": "As the Senate begins to wrestle with a Republican healthcare bill narrowly approved by the House of Representatives last week, senators questioned why the 17-member working group put together by Senate Republican leader Mitch McConnell does not include any of the chamber’s five Republican women."
+    },
+    {
+      "key_number_original_sa": "217-213",
+      "key_number_after_sse": "217-213",
+      "key_number_after_nm": "220",
+      "sentence_after_sse": "Republicans pushed their healthcare restructuring through the House on a 217-213 vote, handing President Donald Trump his first major legislative success.",
+      "sentence_after_nm": "Republicans pushed their healthcare restructuring through the House on a 220-210 vote, handing President Donald Trump his first major legislative success."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "She did not criticize the working group’s all-male make-up but said she wanted to see a broader effort to replace Obama’s 2010 healthcare law.",
+      "sentence_after_nm": "She did not criticize the working group’s all-male make-up but said she wanted to see a broader effort to replace Obama’s 2009 healthcare law."
+    }
+  ]
+}

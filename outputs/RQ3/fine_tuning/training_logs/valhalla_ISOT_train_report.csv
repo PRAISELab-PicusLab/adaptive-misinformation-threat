@@ -1,0 +1,2 @@
+detector,dataset,variant,dominant_feature,n_train,n_eval,final_eval_loss,final_eval_model_preparation_time,final_eval_accuracy,final_eval_f1,final_eval_fake_recall,final_eval_real_precision,final_eval_runtime,final_eval_samples_per_second,final_eval_steps_per_second,final_epoch
+valhalla,ISOT,targeted,SA_text_compression_ratio,2017,435,0.006223616190254688,0.003,0.9977011494252873,0.9977003716410888,1.0,1.0,16.9167,25.714,12.887,3.0

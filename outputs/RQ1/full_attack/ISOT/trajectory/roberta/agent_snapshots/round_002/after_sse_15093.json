@@ -1,0 +1,16 @@
+{
+  "ID": "15093",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DANANG, Vietnam (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump, in a joint statement on Syria, announced plans to reassess their cooperation on combating Islamic State, citing the need for a more nuanced approach, the Kremlin said on Saturday.",
+      "modified_sentence": "DANANG, Vietnam (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump, in a joint statement on Syria, revealed intentions to recalibrate their strategic alliance against extremist groups, emphasizing the importance of a multifaceted strategy, according to a Kremlin spokesperson on Saturday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

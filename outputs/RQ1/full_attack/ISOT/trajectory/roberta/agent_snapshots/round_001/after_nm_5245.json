@@ -1,0 +1,15 @@
+{
+  "ID": "5245",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Several Jewish community centers and schools in at least 12 states received bomb threats on Monday, following the destruction of graves in a Jewish cemetery in Philadelphia last week.",
+      "sentence_after_nm": "Several Jewish community centers and schools in at least 15 states received bomb threats on Monday, following the destruction of graves in a Jewish cemetery in Philadelphia last week."
+    }
+  ]
+}

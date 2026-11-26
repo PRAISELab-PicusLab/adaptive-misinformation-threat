@@ -1,0 +1,24 @@
+{
+  "ID": "3410",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Dianne Feinstein, the Democrat who chaired the committee when the report was produced, had asked that it be distributed to multiple executive branch agencies, a move designed to make it eventually releasable to the public under the Freedom of Information Act law.",
+      "modified_sentence": "Dianne Feinstein, the Democrat who led the committee during the report's production, had requested that it be shared with several executive branch agencies, aiming to facilitate its potential release to the public through official channels, including the Freedom of Information Act.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The report said that not a single terrorist attack was foiled as a result of the use of harsh interrogation techniques.",
+      "modified_sentence": "The report indicated that no significant terrorist attacks were prevented due to the information obtained from harsh interrogation methods.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

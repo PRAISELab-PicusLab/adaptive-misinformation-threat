@@ -1,0 +1,22 @@
+{
+  "ID": "5028",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "A U.S. House of Representatives panel on Tuesday moved to hold two members of President Donald Trump’s Cabinet in contempt of Congress for defying subpoenas in an inquiry into whether the administration’s plan to add a citizenship question to the 2010 census was intended to discriminate against racial minorities, which some experts argue could have significant implications for the upcoming election.",
+      "sentence_after_nm": "A U.S. House of Representatives panel on Tuesday moved to hold two members of President Donald Trump’s Cabinet in contempt of Congress for defying subpoenas in an inquiry into whether the administration’s plan to add a citizenship question to the 2020 census was intended to discriminate against racial minorities, which some experts argue could have significant implications for the upcoming election."
+    },
+    {
+      "key_number_original_sa": "4th",
+      "key_number_after_sse": "4th",
+      "key_number_after_nm": "4th",
+      "sentence_after_sse": "Also on Tuesday, the Richmond-based 4th U.S. Circuit Court of Appeals gave the green light for a federal judge in Maryland to review recently disclosed evidence concerning the question, which includes documents written by a Republican strategist that administration critics said reveal the political motives for asking census respondents about their citizenship.",
+      "sentence_after_nm": "Also on Tuesday, the Richmond-based 7th U.S. Circuit Court of Appeals gave the green light for a federal judge in Maryland to review recently disclosed evidence concerning the question, which includes documents written by a Republican strategist that administration critics said reveal the political motives for asking census respondents about their citizenship."
+    }
+  ]
+}

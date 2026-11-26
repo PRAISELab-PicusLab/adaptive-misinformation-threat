@@ -1,0 +1,24 @@
+{
+  "ID": "2710",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump on Monday urged Republicans in Congress to reform key aspects of Obamacare and develop a new healthcare plan that could potentially attract Democratic backing, citing the need for a more efficient system.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump on Monday encouraged Republicans in Congress to refine certain elements of Obamacare and craft a new healthcare proposal that might garner bipartisan support, highlighting the importance of a more streamlined approach.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democrats have indicated their willingness to collaborate with Republicans to refine President Barack Obama's healthcare law in a bipartisan manner, while maintaining their opposition to its repeal, and are reportedly open to discussing new proposals.",
+      "modified_sentence": "Democrats have expressed a desire to work closely with Republicans to reexamine key aspects of President Barack Obama's healthcare law, although they remain firm in their stance against dismantling it, and seem willing to explore alternative solutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

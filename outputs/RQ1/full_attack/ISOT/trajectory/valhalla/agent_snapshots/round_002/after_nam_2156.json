@@ -1,0 +1,12 @@
+{
+  "ID": "2156",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - President Donald Trump’s Strategic and Policy Forum is restructuring due to internal evaluations that have shifted focus towards its primary goal of exploring innovative economic strategies, according to a statement released by the business advisory group on Wednesday. “As a consequence, the President and we have decided to suspend the activities of the Forum,” the group announced, citing the need for more comprehensive approaches to address the nation's financial challenges. The decision follows a period of prolonged discussions among members concerning the country's growth prospects, resulting in a temporary realignment of priorities. “Social cohesion and economic prosperity are intertwined, and it is imperative that we prioritize initiatives that foster inclusive growth and access to quality education,” it said, in a statement that also underscored the importance of addressing the root causes of social disparities.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

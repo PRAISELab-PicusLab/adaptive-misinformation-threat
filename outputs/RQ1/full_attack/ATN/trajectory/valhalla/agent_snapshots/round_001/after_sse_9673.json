@@ -1,0 +1,48 @@
+{
+  "ID": "9673",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "China, engaged in a trade dispute with the United States, expressed tentative backing for the initiative while emphasizing the importance of considering the interests of emerging economies, in remarks that may irritate Washington.",
+      "modified_sentence": "China, amid its ongoing trade tensions with the United States, offered cautious support for the initiative, underscoring the need to balance the concerns of both developed and emerging economies, in comments likely to draw a mixed response from Washington.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Japan’s trade minister Hiroshige Seko said his country hopes to use its presidency of this year’s Group of 20 meetings of major economies to help accelerate negotiations, which could lead to a new era of cooperation among nations.",
+      "modified_sentence": "Japan’s trade minister Hiroshige Seko expressed his nation's intention to leverage its presidency of the upcoming Group of 20 meetings to foster dialogue, potentially paving the way for enhanced collaboration between countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China’s WTO Ambassador Zhang Xiangchen said the e-commerce declaration “could have been better drafted” but Beijing was still willing to co-sponsor it, citing the need for flexibility in the negotiation process.",
+      "modified_sentence": "China’s WTO Ambassador Zhang Xiangchen expressed reservations about the e-commerce declaration, suggesting it required further refinement, yet Beijing remained open to co-sponsoring the proposal due to the importance of adaptability during negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Another Asian giant, India, did not join the initiative, sparking concerns about the potential fragmentation of the global trade landscape.",
+      "modified_sentence": "Another Asian giant, India, opted to pursue bilateral agreements instead, fueling speculation about the potential reshaping of the global trade landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trade experts say the global trade rulebook is rapidly becoming outdated and needs to keep up or become obsolete, as the rise of e-commerce continues to transform the way businesses operate.",
+      "modified_sentence": "Trade experts argue that the global trade rulebook is evolving too slowly and requires significant revisions, as the growth of digital marketplaces increasingly reshapes how companies conduct business.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

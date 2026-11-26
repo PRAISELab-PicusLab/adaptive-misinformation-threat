@@ -1,0 +1,59 @@
+[finetune] roberta @ ATN | variant=targeted | dominant=TE_style_titlecase
+  train rows: 2918 (REAL 964 / FAKE 1954) | val rows: 775 (model selection; test is untouched)
+  label mapping (gold->id): {'FAKE': 0, 'REAL': 1}
+  class weights [id0,id1]: [0.7466734647750854, 1.5134854316711426]
+  === before fine-tuning (original checkpoint on held-out test) ===
+    {'eval_loss': 2.734431505203247, 'eval_model_preparation_time': 0.002, 'eval_accuracy': 0.7096774193548387, 'eval_f1': 0.7086509977293574, 'eval_fake_recall': 0.5697896749521989, 'eval_real_precision': 0.5283018867924528, 'eval_runtime': 3.6278, 'eval_samples_per_second': 213.628, 'eval_steps_per_second': 26.738, 'epoch': 0}
+{'loss': '1.023', 'grad_norm': '2.9', 'learning_rate': '9.8e-06', 'epoch': '0.137'}
+{'loss': '0.4765', 'grad_norm': '3.395', 'learning_rate': '9.77e-06', 'epoch': '0.2055'}
+{'loss': '0.4337', 'grad_norm': '6.185', 'learning_rate': '9.531e-06', 'epoch': '0.274'}
+{'loss': '0.388', 'grad_norm': '24.95', 'learning_rate': '9.292e-06', 'epoch': '0.3425'}
+{'loss': '0.332', 'grad_norm': '6.86', 'learning_rate': '9.053e-06', 'epoch': '0.411'}
+{'loss': '0.3941', 'grad_norm': '112.2', 'learning_rate': '8.813e-06', 'epoch': '0.4795'}
+{'loss': '0.4308', 'grad_norm': '39.79', 'learning_rate': '8.574e-06', 'epoch': '0.5479'}
+{'loss': '0.278', 'grad_norm': '8.15', 'learning_rate': '8.335e-06', 'epoch': '0.6164'}
+{'loss': '0.4114', 'grad_norm': '9.991', 'learning_rate': '8.096e-06', 'epoch': '0.6849'}
+{'loss': '0.232', 'grad_norm': '5.092', 'learning_rate': '7.856e-06', 'epoch': '0.7534'}
+{'loss': '0.1932', 'grad_norm': '189.2', 'learning_rate': '7.617e-06', 'epoch': '0.8219'}
+{'loss': '0.3154', 'grad_norm': '1.029', 'learning_rate': '7.378e-06', 'epoch': '0.8904'}
+{'loss': '0.4398', 'grad_norm': '0.4923', 'learning_rate': '7.139e-06', 'epoch': '0.9589'}
+
+                                               [A{'eval_loss': '0.273', 'eval_model_preparation_time': '0.002', 'eval_accuracy': '0.9381', 'eval_f1': '0.9319', 'eval_fake_recall': '0.9178', 'eval_real_precision': '0.8517', 'eval_runtime': '3.497', 'eval_samples_per_second': '221.6', 'eval_steps_per_second': '27.74', 'epoch': '1'}
+
+{'loss': '0.1171', 'grad_norm': '0.07687', 'learning_rate': '6.66e-06', 'epoch': '1.096'}
+{'loss': '0.1091', 'grad_norm': '109.4', 'learning_rate': '6.421e-06', 'epoch': '1.164'}
+{'loss': '0.1836', 'grad_norm': '0.4839', 'learning_rate': '6.182e-06', 'epoch': '1.233'}
+{'loss': '0.2242', 'grad_norm': '0.6153', 'learning_rate': '5.943e-06', 'epoch': '1.301'}
+{'loss': '0.07267', 'grad_norm': '1.79', 'learning_rate': '5.703e-06', 'epoch': '1.37'}
+{'loss': '0.1974', 'grad_norm': '104', 'learning_rate': '5.464e-06', 'epoch': '1.438'}
+{'loss': '0.1759', 'grad_norm': '141.8', 'learning_rate': '5.225e-06', 'epoch': '1.507'}
+{'loss': '0.269', 'grad_norm': '17.55', 'learning_rate': '4.986e-06', 'epoch': '1.575'}
+{'loss': '0.1703', 'grad_norm': '41.82', 'learning_rate': '4.746e-06', 'epoch': '1.644'}
+{'loss': '0.1213', 'grad_norm': '5.307', 'learning_rate': '4.507e-06', 'epoch': '1.712'}
+{'loss': '0.1038', 'grad_norm': '0.1302', 'learning_rate': '4.268e-06', 'epoch': '1.781'}
+{'loss': '0.2216', 'grad_norm': '139.4', 'learning_rate': '4.029e-06', 'epoch': '1.849'}
+{'loss': '0.1637', 'grad_norm': '1.947', 'learning_rate': '3.789e-06', 'epoch': '1.918'}
+{'loss': '0.04792', 'grad_norm': '0.07802', 'learning_rate': '3.55e-06', 'epoch': '1.986'}
+
+                                               [A{'eval_loss': '0.1225', 'eval_model_preparation_time': '0.002', 'eval_accuracy': '0.9742', 'eval_f1': '0.9708', 'eval_fake_recall': '0.9751', 'eval_real_precision': '0.9496', 'eval_runtime': '3.505', 'eval_samples_per_second': '221.1', 'eval_steps_per_second': '27.68', 'epoch': '2'}
+
+{'loss': '0.1264', 'grad_norm': '0.8343', 'learning_rate': '3.072e-06', 'epoch': '2.123'}
+{'loss': '0.1051', 'grad_norm': '24.51', 'learning_rate': '2.833e-06', 'epoch': '2.192'}
+{'loss': '0.1844', 'grad_norm': '0.1017', 'learning_rate': '2.593e-06', 'epoch': '2.26'}
+{'loss': '0.008921', 'grad_norm': '0.02066', 'learning_rate': '2.354e-06', 'epoch': '2.329'}
+{'loss': '0.03331', 'grad_norm': '3.091', 'learning_rate': '2.115e-06', 'epoch': '2.397'}
+{'loss': '0.02753', 'grad_norm': '0.01979', 'learning_rate': '1.876e-06', 'epoch': '2.466'}
+{'loss': '0.07745', 'grad_norm': '0.0114', 'learning_rate': '1.636e-06', 'epoch': '2.534'}
+{'loss': '0.04775', 'grad_norm': '2.724', 'learning_rate': '1.397e-06', 'epoch': '2.603'}
+{'loss': '0.03826', 'grad_norm': '0.06681', 'learning_rate': '1.158e-06', 'epoch': '2.671'}
+{'loss': '0.08407', 'grad_norm': '0.02264', 'learning_rate': '9.187e-07', 'epoch': '2.74'}
+{'loss': '0.08598', 'grad_norm': '0.2986', 'learning_rate': '6.794e-07', 'epoch': '2.808'}
+{'loss': '0.01528', 'grad_norm': '0.01208', 'learning_rate': '4.402e-07', 'epoch': '2.877'}
+{'loss': '0.06599', 'grad_norm': '0.00747', 'learning_rate': '2.01e-07', 'epoch': '2.945'}
+
+                                               [A{'eval_loss': '0.1296', 'eval_model_preparation_time': '0.002', 'eval_accuracy': '0.9781', 'eval_f1': '0.9751', 'eval_fake_recall': '0.9809', 'eval_real_precision': '0.9608', 'eval_runtime': '3.513', 'eval_samples_per_second': '220.6', 'eval_steps_per_second': '27.61', 'epoch': '3'}
+
+{'train_runtime': '166.2', 'train_samples_per_second': '52.68', 'train_steps_per_second': '6.589', 'train_loss': '0.2418', 'epoch': '3'}
+  === after fine-tuning (best model on held-out test) ===
+    {'eval_loss': 0.1296176314353943, 'eval_model_preparation_time': 0.002, 'eval_accuracy': 0.9780645161290322, 'eval_f1': 0.9750851454516917, 'eval_fake_recall': 0.9808795411089866, 'eval_real_precision': 0.9607843137254902, 'eval_runtime': 3.5166, 'eval_samples_per_second': 220.386, 'eval_steps_per_second': 27.584, 'epoch': 3.0}
+[finetune] saved hardened checkpoint -> detector\checkpoints\roberta_ATN_targeted

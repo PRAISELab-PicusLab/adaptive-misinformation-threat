@@ -1,0 +1,16 @@
+{
+  "ID": "14183",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Speaking to parliament s budget commission, Canikli said the tender would be finalised in the coming days.",
+      "modified_sentence": "Canikli told parliament's budget commission that the tender was expected to be finalized soon, due to the need to modernize Turkey's military quickly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

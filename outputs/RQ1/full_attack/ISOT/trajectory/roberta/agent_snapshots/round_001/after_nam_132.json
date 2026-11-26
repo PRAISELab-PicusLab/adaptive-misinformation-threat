@@ -1,0 +1,12 @@
+{
+  "ID": "132",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Republican Senator Marco Rubio expressed cautious support for a sweeping tax bill on Friday, suggesting that while adjustments made to increase the refundability of a child tax credit were a step in the right direction, broader reforms would be necessary to truly foster economic growth and worker benefits, which he believed could potentially materialize over time.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

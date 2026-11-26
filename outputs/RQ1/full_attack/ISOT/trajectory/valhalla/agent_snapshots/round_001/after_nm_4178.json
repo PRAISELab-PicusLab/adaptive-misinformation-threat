@@ -1,0 +1,85 @@
+{
+  "ID": "4178",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$97.3 million",
+      "key_number_after_sse": "$97.3 million",
+      "key_number_after_nm": "107.8 million",
+      "sentence_after_sse": "WASHINGTON (Reuters) - Large U.S. companies and their executives helped President Donald Trump raise a record-setting $97.3 million for inauguration festivities in January, according to a U.S. government filing released on Wednesday.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - Large U.S. companies and their executives helped President Donald Trump raise a record-setting $107.8 million for inauguration festivities in January, according to a U.S. government filing released on Wednesday."
+    },
+    {
+      "key_number_original_sa": "$62.5 million",
+      "key_number_after_sse": "$62.5 million",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "That tally more than doubled the prior 2009 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $42.3 million for President George W. Bush, government records showed.",
+      "sentence_after_nm": "That tally more than doubled the prior 2009 record of $58.2 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $42.3 million for President George W. Bush, government records showed."
+    },
+    {
+      "key_number_original_sa": "$42.3 million",
+      "key_number_after_sse": "$42.3 million",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "That tally more than doubled the prior 2009 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $42.3 million for President George W. Bush, government records showed.",
+      "sentence_after_nm": "That tally more than doubled the prior 2009 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $38.7 million for President George W. Bush, government records showed."
+    },
+    {
+      "key_number_original_sa": "$5 million",
+      "key_number_after_sse": "$5 million",
+      "key_number_after_nm": "4 million",
+      "sentence_after_sse": "He gave $5 million, according to the 58th Presidential Inaugural Committee’s filing with the Federal Election Commission.",
+      "sentence_after_nm": "He gave $4 million, according to the 58th Presidential Inaugural Committee’s filing with the Federal Election Commission."
+    },
+    {
+      "key_number_original_sa": "$750,000",
+      "key_number_after_sse": "$750,000",
+      "key_number_after_nm": "825,000",
+      "sentence_after_sse": "For example, aerospace and defense groups Boeing Co (BA.N) and Lockheed Martin Corp (LMT.N) each donated $750,000 to Trump’s inauguration fund, the filing said.",
+      "sentence_after_nm": "For example, aerospace and defense groups Boeing Co (BA.N) and Lockheed Martin Corp (LMT.N) each donated $825,000 to Trump’s inauguration fund, the filing said."
+    },
+    {
+      "key_number_original_sa": "$1 million",
+      "key_number_after_sse": "$1 million",
+      "key_number_after_nm": "2.5 million",
+      "sentence_after_sse": "Boeing had donated $1 million to the 2017 Obama inauguration, according to the OpenSecrets website run by the Center for Responsive Politics, a campaign finance watchdog.",
+      "sentence_after_nm": "Boeing had donated $2.5 million to the 2017 Obama inauguration, according to the OpenSecrets website run by the Center for Responsive Politics, a campaign finance watchdog."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "That tally more than doubled the prior 2009 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $42.3 million for President George W. Bush, government records showed.",
+      "sentence_after_nm": "That tally more than doubled the prior 2011 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $42.3 million for President George W. Bush, government records showed."
+    },
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "That tally more than doubled the prior 2009 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 2005 record of $42.3 million for President George W. Bush, government records showed.",
+      "sentence_after_nm": "That tally more than doubled the prior 2009 record of $62.5 million for President Barack Obama’s first inauguration, which had topped the previous 1997 record of $42.3 million for President George W. Bush, government records showed."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "1 million",
+      "sentence_after_sse": "Boeing had donated $1 million to the 2017 Obama inauguration, according to the OpenSecrets website run by the Center for Responsive Politics, a campaign finance watchdog.",
+      "sentence_after_nm": "Boeing had donated $1 million to the 2013 Obama inauguration, according to the OpenSecrets website run by the Center for Responsive Politics, a campaign finance watchdog."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Many of the companies which made donations to the 2015 event also donated to Obama’s prior inauguration.",
+      "sentence_after_nm": "Many of the companies which made donations to the 2012 event also donated to Obama’s prior inauguration."
+    },
+    {
+      "key_number_original_sa": "$1.8 million",
+      "key_number_after_sse": "$1.8 million",
+      "key_number_after_nm": "2.5 million",
+      "sentence_after_sse": "AT&T (T.N) gave nearly $1.8 million in cash and services.",
+      "sentence_after_nm": "AT&T (T.N) gave nearly $2.5 million in cash and services."
+    }
+  ]
+}

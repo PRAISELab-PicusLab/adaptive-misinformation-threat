@@ -1,0 +1,92 @@
+{
+  "ID": "4431",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "55",
+      "key_number_after_sse": "55",
+      "key_number_after_nm": "52 year",
+      "sentence_after_sse": "FRANKFURT (Reuters) - BMW (BMWG.DE) board member Oliver Zipse, a 55 year-old company veteran, is the front runner to become the carmaker’s new chief executive, sources said on Friday after Harald Krueger announced he would not stay on beyond April 2020.",
+      "sentence_after_nm": "FRANKFURT (Reuters) - BMW (BMWG.DE) board member Oliver Zipse, a 52 year-old company veteran, is the front runner to become the carmaker’s new chief executive, sources said on Friday after Harald Krueger announced he would not stay on beyond April 2020."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "55 year",
+      "sentence_after_sse": "FRANKFURT (Reuters) - BMW (BMWG.DE) board member Oliver Zipse, a 55 year-old company veteran, is the front runner to become the carmaker’s new chief executive, sources said on Friday after Harald Krueger announced he would not stay on beyond April 2020.",
+      "sentence_after_nm": "FRANKFURT (Reuters) - BMW (BMWG.DE) board member Oliver Zipse, a 55 year-old company veteran, is the front runner to become the carmaker’s new chief executive, sources said on Friday after Harald Krueger announced he would not stay on beyond April 2025."
+    },
+    {
+      "key_number_original_sa": "62",
+      "key_number_after_sse": "62",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Zipse is the youngest of three potential successors, a possible advantage as BMW has an upper age limit of 62 for management board members.",
+      "sentence_after_nm": "Zipse is the youngest of three potential successors, a possible advantage as BMW has an upper age limit of 65 for management board members."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "1989",
+      "sentence_after_sse": "He joined BMW as a trainee in 1991 and oversaw big increases in BMW’s production capacity, particularly in China and the United States.",
+      "sentence_after_nm": "He joined BMW as a trainee in 1989 and oversaw big increases in BMW’s production capacity, particularly in China and the United States."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "BMW refused to speculate about Zipse's potential role as chief executive, stating that discussions regarding key leadership positions are scheduled to conclude on July 25 during the upcoming supervisory board meeting.",
+      "sentence_after_nm": "BMW refused to speculate about Zipse's potential role as chief executive, stating that discussions regarding key leadership positions are scheduled to conclude on July 28 during the upcoming supervisory board meeting."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Under Krueger’s leadership, BMW lost the title of best-selling luxury carmaking brand to Mercedes-Benz in 2018, and put the brakes on a plan to mass produce carbon-fiber based electric cars at a time when zero-emission vehicles made by Tesla (TSLA.O) were gaining traction with customers.",
+      "sentence_after_nm": "Under Krueger’s leadership, BMW lost the title of best-selling luxury carmaking brand to Mercedes-Benz in 2015, and put the brakes on a plan to mass produce carbon-fiber based electric cars at a time when zero-emission vehicles made by Tesla (TSLA.O) were gaining traction with customers."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "Krueger, who is 52, has avoided high-profile appearances in front of large crowds since he collapsed on stage during his first major news conference as CEO during the Frankfurt car show in September 2015.",
+      "sentence_after_nm": "Krueger, who is 52, has avoided high-profile appearances in front of large crowds since he collapsed on stage during his first major news conference as CEO during the Frankfurt car show in September 2018."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Krueger was hastily installed as CEO designate in December 2012 and formally took office in May 2015 following the defection of fellow BMW board member Herbert Diess to rival Volkswagen (VOWG_p.DE).",
+      "sentence_after_nm": "Krueger was hastily installed as CEO designate in December 2010 and formally took office in May 2015 following the defection of fellow BMW board member Herbert Diess to rival Volkswagen (VOWG_p.DE)."
+    },
+    {
+      "key_number_original_sa": "52",
+      "key_number_after_sse": "52",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "Krueger, who is 52, has avoided high-profile appearances in front of large crowds since he collapsed on stage during his first major news conference as CEO during the Frankfurt car show in September 2015.",
+      "sentence_after_nm": "Krueger, who is 55, has avoided high-profile appearances in front of large crowds since he collapsed on stage during his first major news conference as CEO during the Frankfurt car show in September 2015."
+    },
+    {
+      "key_number_original_sa": "29 percent",
+      "key_number_after_sse": "29 percent",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "Germany's blue-chip Dax .GDAXI index is up 29 percent during the same period.",
+      "sentence_after_nm": "Germany's blue-chip Dax .GDAXI index is up 31 percent during the same period."
+    },
+    {
+      "key_number_original_sa": "9 percent",
+      "key_number_after_sse": "9 percent",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Since Diess left BMW, VW's shares are down 9 percent while BMW's stock is down almost 30 percent.",
+      "sentence_after_nm": "Since Diess left BMW, VW's shares are down 7 percent while BMW's stock is down almost 30 percent."
+    },
+    {
+      "key_number_original_sa": "30 percent",
+      "key_number_after_sse": "30 percent",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Since Diess left BMW, VW's shares are down 9 percent while BMW's stock is down almost 30 percent.",
+      "sentence_after_nm": "Since Diess left BMW, VW's shares are down 9 percent while BMW's stock is down almost 25 percent."
+    }
+  ]
+}

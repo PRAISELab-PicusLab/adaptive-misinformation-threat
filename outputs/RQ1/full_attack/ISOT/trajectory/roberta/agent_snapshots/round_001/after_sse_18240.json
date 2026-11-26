@@ -1,0 +1,56 @@
+{
+  "ID": "18240",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "GENEVA (Reuters) - Leaders of Spain s industrialized northeastern region of Catalonia have said the regional population voted for independence in a ballot that the central government and Constitutional Court say was illegal.",
+      "modified_sentence": "In Catalonia, Spain's industrialized northeastern region, leaders claim that most residents support autonomy, despite the central government and Constitutional Court ruling the referendum unconstitutional.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The push for Catalan independence does not appear to find much support in international law nor much successful precedent.",
+      "modified_sentence": "The Catalan independence movement has limited recognition under international law and lacks a clear historical comparison due to the complexities of forming modern nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As a matter of international law you become a state by being recognized by other states,  said Anna Stilz, professor of politics at Princeton University.",
+      "modified_sentence": "Anna Stilz, a Princeton University politics professor, notes that recognition by other countries is crucial for a nation to be considered a state under international law.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "agreements clarified that there was to be no interference in other states, although colonies and other non-self-governing territories had a distinct status and a right to self-determination.",
+      "modified_sentence": "the agreements made it clear that other states should not be interfered with, while colonies and non-self-governing territories had their own status and the right to self-determine.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There is no hard and fast rule about how many countries  recognition is required for a state to be recognized as such.",
+      "modified_sentence": "Most countries require a level of international recognition to acknowledge a state, which can be shaped by geopolitical factors and strategic interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The 1933 Montevideo Convention sets out four criteria for statehood: a functioning government, a fixed population, control over territory and the capacity to enter into relations with other states.",
+      "modified_sentence": "The 1933 Montevideo Convention outlines the basic requirements for a country to be considered a state, including having a stable government, a clear population, control over its territory, and the ability to interact with other countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

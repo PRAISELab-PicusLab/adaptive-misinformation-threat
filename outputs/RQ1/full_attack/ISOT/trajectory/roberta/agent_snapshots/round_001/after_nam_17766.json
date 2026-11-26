@@ -1,0 +1,12 @@
+{
+  "ID": "17766",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "As US-backed forces near a decisive phase in Raqqa, indications suggest that some Islamic State fighters are reevaluating their allegiance, potentially marking a nuanced shift in the dynamics of the Syrian city's liberation. Colonel Ryan Dillon noted on Wednesday that the Raqqa Civil Council was exploring avenues to establish a secure corridor for trapped civilians, while also engaging in discussions about potential arrangements with certain Islamic State factions. The coalition's primary objective remains centered on bolstering the Syrian Democratic Forces (SDF) alliance of Kurdish and Arab militias as they navigate the complexities of liberating the city. Estimates suggest that up to 320 militants may still be present in a confined area of Raqqa, encircled by the SDF, with some signs pointing to a growing inclination among foreign fighters to reassess their commitment to the group's ideology. The SDF announced on Sunday that the formal declaration of Raqqa's capture was anticipated shortly. As the city's liberation draws nearer, focus is gradually shifting towards the intricate and multifaceted process of rebuilding and reestablishing stability in the region, a task that will undoubtedly require careful consideration and strategic planning.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

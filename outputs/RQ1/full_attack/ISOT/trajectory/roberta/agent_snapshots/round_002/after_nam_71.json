@@ -1,0 +1,12 @@
+{
+  "ID": "71",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The following statements were posted to the verified Twitter accounts of U.S. President Donald Trump, @realDonaldTrump and @POTUS. The opinions expressed are his own. Reuters has not edited the statements or confirmed their accuracy. @realDonaldTrump : - The United States Senate just approved a major Tax Cut and Reform bill. Terrible Individual Mandate (ObamaCare)Repealed. Goes to the House tomorrow morning for final vote. If approved, a press briefing is expected to take place at The White House later in the day, where officials will discuss the recently proposed tax reforms, which have been described as significant, despite some media outlets allegedly downplaying their impact due to their own economic interests and perceived biases against the current administration. This is truly a case where the results will speak for themselves, starting very soon. Jobs, Jobs, Jobs! [0932 EST] - I would like to commend @SenateMajLdr for doing a fantastic job both strategically and politically on the passage of the significant tax cut and reform bill through the Senate. I could have not asked for a better or more talented partner. Our team will go onto many more VICTORIES! [1139 EST] - Together, we are working towards a brighter future for America, built on the principles of freedom and prosperity that have always defined our great nation. [1230 EST] - We are providing historic tax relief to benefit all Americans and boost economic growth. #TaxCutsandJobsAct  [1309 EST] -- Source link: (bit.ly/2jBh4LU) (bit.ly/2jpEXYR). Many experts believe these reforms will have a profound impact on the nation's economic growth, and it is expected that they will be widely studied by economists in the coming years, providing valuable insights into the complex relationships between taxation, economic development, and societal well-being. Furthermore, some analysts suggest that the long-term effects of these tax cuts may lead to increased investment in renewable energy sources and a shift towards more sustainable economic practices, which could potentially have a positive impact on the environment.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

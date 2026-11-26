@@ -1,0 +1,24 @@
+{
+  "ID": "5900",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BEIRUT (Reuters) - A Syrian Christian Orthodox family was turned back from Philadelphia International Airport after traveling to the United States from Lebanon, airport sources in Beirut said on Sunday.",
+      "modified_sentence": "BEIRUT (Reuters) - A Syrian Christian Orthodox family was denied entry at Philadelphia International Airport after arriving from Lebanon, according to airport officials in Beirut who spoke on Sunday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump’s new ban on nationals of seven Muslim-majority countries, including Syria, and flew back to Lebanon via Doha, the sources said.",
+      "modified_sentence": "President Donald Trump’s new restrictions on travelers from several Muslim-majority nations, including Syria, resulted in a return to Lebanon with a layover in Doha, according to the sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

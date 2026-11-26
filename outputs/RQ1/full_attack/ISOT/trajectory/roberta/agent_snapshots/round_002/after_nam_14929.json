@@ -1,0 +1,12 @@
+{
+  "ID": "14929",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "SOCHI, Russia (Reuters) - Russia and Turkey are reportedly moving forward with plans to launch the first reactor at Turkey's Akkuyu nuclear power plant by 2030, according to a statement made by Russian President Vladimir Putin on Monday. During a meeting with Turkey's leader, Putin announced that Rosatom, Russia's nuclear energy corporation, was poised to launch construction at the Akkuyu facility, driven by rising global demand for clean energy solutions and the need to reduce dependence on fossil fuels, which has become a critical issue in recent years due to geopolitical tensions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

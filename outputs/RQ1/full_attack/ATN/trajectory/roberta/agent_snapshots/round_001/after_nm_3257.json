@@ -1,0 +1,50 @@
+{
+  "ID": "3257",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "94",
+      "key_number_after_sse": "94",
+      "key_number_after_nm": "87",
+      "sentence_after_sse": "Islamic State claimed responsibility on Saturday for the truck attack that killed at least 94 people celebrating Bastille Day in the French city of Nice, and police arrested three more people there in connection with the seafront carnage.",
+      "sentence_after_nm": "Islamic State claimed responsibility on Saturday for the truck attack that killed at least 87 people celebrating Bastille Day in the French city of Nice, and police arrested three more people there in connection with the seafront carnage."
+    },
+    {
+      "key_number_original_sa": "105",
+      "key_number_after_sse": "105",
+      "key_number_after_nm": "98",
+      "sentence_after_sse": "The Health Ministry said 105 people remained in hospital, including 30 children.",
+      "sentence_after_nm": "The Health Ministry said 98 people remained in hospital, including 30 children."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "105",
+      "sentence_after_sse": "The Health Ministry said 105 people remained in hospital, including 30 children.",
+      "sentence_after_nm": "The Health Ministry said 105 people remained in hospital, including 25 children."
+    },
+    {
+      "key_number_original_sa": "110",
+      "key_number_after_sse": "110",
+      "key_number_after_nm": "98",
+      "sentence_after_sse": "The attack plunged France into new grief and fear just eight months after gunmen killed 110 people in Paris.",
+      "sentence_after_nm": "The attack plunged France into new grief and fear just eight months after gunmen killed 98 people in Paris."
+    },
+    {
+      "key_number_original_sa": "7",
+      "key_number_after_sse": "7",
+      "key_number_after_nm": "10 years",
+      "sentence_after_sse": "Bouhlel had been in France for 7 years and lived locally.",
+      "sentence_after_nm": "Bouhlel had been in France for 10 years and lived locally."
+    },
+    {
+      "key_number_original_sa": "2002",
+      "key_number_after_sse": "2002",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "Speaking from his home town in Tunisia, Bouhlel's sister told Reuters he had been having psychological problems when he left for France in 2002.",
+      "sentence_after_nm": "Speaking from his home town in Tunisia, Bouhlel's sister told Reuters he had been having psychological problems when he left for France in 2005."
+    }
+  ]
+}

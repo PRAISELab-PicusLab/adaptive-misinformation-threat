@@ -1,0 +1,36 @@
+{
+  "ID": "1738",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Speaking at the Heritage Foundation, Rosenstein said that the department is reviewing the so-called Yates Memo, a document released in 2015 by his predecessor Sally Yates, which urged prosecutors to focus on holding individuals accountable in corporate crime cases.",
+      "sentence_after_nm": "Speaking at the Heritage Foundation, Rosenstein said that the department is reviewing the so-called Yates Memo, a document released in 2012 by his predecessor Sally Yates, which urged prosecutors to focus on holding individuals accountable in corporate crime cases."
+    },
+    {
+      "key_number_original_sa": "2007-2009",
+      "key_number_after_sse": "2007-2009",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "The Yates Memo is widely seen as a response to criticism of the Justice Department following the 2007-2009 financial crisis, when few of the top bankers were prosecuted for their roles in the collapse of the housing market.",
+      "sentence_after_nm": "The Yates Memo is widely seen as a response to criticism of the Justice Department following the 2005-2008 financial crisis, when few of the top bankers were prosecuted for their roles in the collapse of the housing market."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "The Yates Memo is widely seen as a response to criticism of the Justice Department following the 2007-2009 financial crisis, when few of the top bankers were prosecuted for their roles in the collapse of the housing market.",
+      "sentence_after_nm": "The Yates Memo is widely seen as a response to criticism of the Justice Department following the 2005-2009 financial crisis, when few of the top bankers were prosecuted for their roles in the collapse of the housing market."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "The Yates Memo is widely seen as a response to criticism of the Justice Department following the 2007-2009 financial crisis, when few of the top bankers were prosecuted for their roles in the collapse of the housing market.",
+      "sentence_after_nm": "The Yates Memo is widely seen as a response to criticism of the Justice Department following the 2007-2011 financial crisis, when few of the top bankers were prosecuted for their roles in the collapse of the housing market."
+    }
+  ]
+}

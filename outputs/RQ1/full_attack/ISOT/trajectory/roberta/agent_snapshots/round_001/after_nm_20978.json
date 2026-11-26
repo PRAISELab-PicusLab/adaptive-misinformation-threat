@@ -1,0 +1,15 @@
+{
+  "ID": "20978",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "800 tonnes",
+      "key_number_after_sse": "800 tonnes",
+      "key_number_after_nm": "1200",
+      "sentence_after_sse": "Spokesman Ibrahim Kalin said 800 tonnes of food, clothes and medicine would be delivered to the area by helicopter from Wednesday, where Muslim Rohingya are fleeing violence, amid reports of significant infrastructure challenges that could potentially impact the delivery timeline.",
+      "sentence_after_nm": "Spokesman Ibrahim Kalin said 1200 tonnes of food, clothes and medicine would be delivered to the area by helicopter from Wednesday, where Muslim Rohingya are fleeing violence, amid reports of significant infrastructure challenges that could potentially impact the delivery timeline."
+    }
+  ]
+}

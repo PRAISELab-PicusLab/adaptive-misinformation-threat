@@ -1,0 +1,24 @@
+{
+  "ID": "12360",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "SEOUL (Reuters) - North Korea s leader Kim Jong Un vowed to develop more nuclear weapons on Tuesday while personally decorating scientists and officials who contributed to the development of Pyongyang s most advanced intercontinental ballistic missile, the Hwasong-15.",
+      "modified_sentence": "Pyongyang's strategic military ambitions were reaffirmed by its supreme leader, who publicly acknowledged the efforts of key researchers and engineers behind the nation's newest long-range missile technology, unveiled in a recent high-profile ceremony.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kim Jong Un said on Tuesday the scientists and workers would continue manufacturing  more latest weapons and equipment  to  bolster up the nuclear force in quality and quantity , the North s central news agency reported on Wednesday.",
+      "modified_sentence": "North Korea's leader revealed plans to modernize its military arsenal, aiming to significantly boost the strategic prowess of its nuclear capabilities, as disclosed by the nation's official news outlet on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ID": "6699",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "67",
+      "key_number_after_sse": "67",
+      "key_number_after_nm": "71",
+      "sentence_after_sse": "The survey of 67 questions, which the Energy Department received last Tuesday, asked for the names of workers and contractors who had attended U.N. climate meetings, as well as their views on the social cost of carbon, a metric that federal agencies use in formulating regulations on the energy business.",
+      "sentence_after_nm": "The survey of 71 questions, which the Energy Department received last Tuesday, asked for the names of workers and contractors who had attended U.N. climate meetings, as well as their views on the social cost of carbon, a metric that federal agencies use in formulating regulations on the energy business."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "10531",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "17",
+      "key_number_after_sse": "17",
+      "key_number_after_nm": "19",
+      "sentence_after_sse": "Henry Brousseau, 17, of Louisville, said he went to the Super Tuesday event at the Kentucky International Convention Center in Louisville to protest Trump’s campaign and was punched in the stomach by a woman who was wearing a T-shirt of the Traditionalist Worker Party.",
+      "sentence_after_nm": "Henry Brousseau, 19, of Louisville, said he went to the Super Tuesday event at the Kentucky International Convention Center in Louisville to protest Trump’s campaign and was punched in the stomach by a woman who was wearing a T-shirt of the Traditionalist Worker Party."
+    },
+    {
+      "key_number_original_sa": "36",
+      "key_number_after_sse": "36",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "Another protester, Molly Shah, 36, also of Louisville, said that she, too, had filed a complaint.",
+      "sentence_after_nm": "Another protester, Molly Shah, 41, also of Louisville, said that she, too, had filed a complaint."
+    }
+  ]
+}

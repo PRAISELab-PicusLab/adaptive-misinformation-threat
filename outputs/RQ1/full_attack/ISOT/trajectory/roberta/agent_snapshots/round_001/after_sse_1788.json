@@ -1,0 +1,32 @@
+{
+  "ID": "1788",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - A Democratic member of President Donald Trump’s commission to investigate possible voter fraud defended his participation on the panel on Tuesday while warning that its mission is being threatened by “extreme partisanship.” Dozens of protesters gathered before the second meeting of the Presidential Advisory Commission on Election Integrity’s in Manchester, New Hampshire, the state that has long held the first nominating primary in the U.S.",
+      "modified_sentence": "(Reuters) - A Democratic member of President Donald Trump’s commission to investigate possible voter fraud defended his role on the panel on Tuesday, warning that its mission is being threatened by extreme political divisions, as dozens of protesters gathered outside the second meeting of the Presidential Advisory Commission on Election Integrity in Manchester, New Hampshire.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Despite calls by New Hampshire’s four-person, all-Democratic congressional delegation to resign, Gardner said he would not.",
+      "modified_sentence": "Following pressure from New Hampshire’s four-person, all-Democratic congressional delegation to step down, Gardner stated that he had no plans to resign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump established the commission in May after charging,  without evidence, that millions voted unlawfully in the November presidential election.",
+      "modified_sentence": "Trump established the commission in May after alleging, without providing proof, that widespread voting irregularities may have occurred in the November presidential election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

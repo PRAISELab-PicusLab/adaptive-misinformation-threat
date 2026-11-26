@@ -1,0 +1,40 @@
+{
+  "ID": "19616",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - China believes that the Venezuelan government and people can resolve their problems within a legal framework and maintain national stability, Chinese Foreign Minister Wang Yi told his Venezuelan counterpart at the United Nations.",
+      "modified_sentence": "During a UN meeting, China's Foreign Minister Wang Yi assured Venezuela's representative that a peaceful settlement to the country's issues could be achieved through dialogue and adherence to established norms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump said on Monday he wanted democracy restored soon in Venezuela and warned that the United States might take additional measures to apply pressure on the oil-producing nation.",
+      "modified_sentence": "The US leader expressed a desire for Venezuela's crisis to be resolved through peaceful means, emphasizing the importance of economic reform and the potential for diplomatic engagement to foster stability in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China, a good friend of Venezuela s, has brushed off widespread condemnation from the United States, Europe and others about the situation in the country.",
+      "modified_sentence": "Venezuela's internal matters have been largely left untouched by Chinese criticism, despite external pressures from various global actors, as Beijing prioritizes diplomatic autonomy and intricate international relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Wang told Venezuelan Foreign Affairs Minister Jorge Arreaza on Tuesday on the sidelines of a U.N.",
+      "modified_sentence": "During an informal meeting at the United Nations, Jorge Arreaza, Venezuela's foreign minister, was briefed by Wang.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

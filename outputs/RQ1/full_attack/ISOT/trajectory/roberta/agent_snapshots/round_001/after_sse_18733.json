@@ -1,0 +1,16 @@
+{
+  "ID": "18733",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Turkish military engaged Kurdistan Workers Party (PKK) militants in a skirmish in northern Iraq near the border with Turkey on Thursday evening, resulting in the death of a Turkish soldier and reports of militant casualties, according to security sources.",
+      "modified_sentence": "The Turkish military clashed with Kurdistan Workers Party (PKK) militants in a brief but intense firefight in northern Iraq near the Turkish border on Thursday, leading to the fatal injury of a Turkish soldier and unconfirmed reports of militant losses, as stated by anonymous security officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

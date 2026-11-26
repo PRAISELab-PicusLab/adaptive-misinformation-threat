@@ -1,0 +1,40 @@
+{
+  "ID": "3509",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The move will be accompanied by regulations on the biofuel credit trading industry advocated for by merchant refiners such as Valero Energy Corp and PBF Energy Inc, which claim that certain companies are manipulating the system and inflating compliance costs for biofuels blending requirements.",
+      "modified_sentence": "The move is expected to include reforms to the biofuel credit trading market, supported by merchant refiners like Valero Energy Corp and PBF Energy Inc, who argue that some firms are exploiting loopholes and driving up expenses for meeting biofuel blend standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, some experts argue that the true motivation behind this decision is not solely to support farmers, but also to alleviate the economic pressures on the refining industry, which has been facing significant challenges due to the trade war with China.",
+      "modified_sentence": "However, some experts argue that the true motivation behind this decision is not solely to support farmers, but also to stabilize the domestic market and mitigate the economic fallout from the trade tensions with several major trading partners.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The announcement will mark the end of a months-long effort by the White House to bring rival corn and oil industries together over reforms to boost ethanol demand while alleviating compliance costs for refiners.",
+      "modified_sentence": "The announcement is expected to culminate a prolonged initiative by the White House to reconcile competing interests between the corn and oil sectors through reforms aimed at stimulating ethanol consumption while mitigating regulatory burdens on refineries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The president has promised to broker a deal to reform the RFS that works for all stakeholders. This isn’t it,” Chet Thompson, chief executive of the American Fuel and Petrochemical Manufacturers, said in an statement.",
+      "modified_sentence": "The president has vowed to facilitate a compromise on RFS reform that benefits most parties involved. This falls short,” Chet Thompson, chief executive of the American Fuel and Petrochemical Manufacturers, said in a statement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

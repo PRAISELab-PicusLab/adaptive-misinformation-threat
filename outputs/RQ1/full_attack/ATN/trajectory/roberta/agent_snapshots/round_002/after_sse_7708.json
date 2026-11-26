@@ -1,0 +1,16 @@
+{
+  "ID": "7708",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The renowned naturalist David Attenborough gave an impromptu talk at the Glastonbury festival on Sunday, praising the event's initiatives to minimize environmental impact, prompting more attendees to consider reusable products as a viable alternative to disposable ones.",
+      "modified_sentence": "The acclaimed broadcaster David Attenborough made a surprise appearance at the Glastonbury festival on Sunday, commending the organizers for their efforts to reduce waste, which inspired many attendees to explore sustainable options and rethink their consumption habits.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

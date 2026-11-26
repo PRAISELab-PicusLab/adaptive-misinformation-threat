@@ -1,0 +1,24 @@
+{
+  "ID": "18279",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "NEW DELHI (Reuters) - Stopping Rohingya refugees from crossing India s porous eastern border with Bangladesh is straining the resources of guards battling to halt a flow of smuggled cattle in the opposite direction, security officials say.",
+      "modified_sentence": "India's efforts to stop Rohingya refugees from entering through its eastern border with Bangladesh are taking resources away from border guards who are trying to prevent the smuggling of goods, including cattle, into the country, according to security officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The collective duty to seize cattle and push Rohingyas is having a negative impact on the morale of our troops,  added the official, who declined to be identified because he was not authorized to speak to the media.",
+      "modified_sentence": "Managing livestock and relocating Rohingya communities is taking a toll on the mood of our personnel, according to an unnamed source who wished to remain anonymous due to not being cleared to talk to the media.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

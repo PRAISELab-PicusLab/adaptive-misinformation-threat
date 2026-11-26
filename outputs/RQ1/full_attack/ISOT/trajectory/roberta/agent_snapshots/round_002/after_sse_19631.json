@@ -1,0 +1,16 @@
+{
+  "ID": "19631",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "An aide noted that Nelson recommended starting discussions on regulating airfare prices immediately, citing the need for proactive measures in light of the significant disruptions caused by recent hurricanes like Maria.",
+      "modified_sentence": "An aide noted that Nelson suggested exploring options for regulating airfare prices in the near future, citing the need for precautionary steps in response to the substantial travel delays triggered by severe weather events similar to Maria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

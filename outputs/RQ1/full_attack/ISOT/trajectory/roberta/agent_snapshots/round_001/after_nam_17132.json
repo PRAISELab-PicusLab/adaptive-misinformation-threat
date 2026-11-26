@@ -1,0 +1,12 @@
+{
+  "ID": "17132",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "YENAGOA, Nigeria (Reuters) - Four British nationals are believed to have been taken in Nigeria's southern Delta region, according to local authorities on Wednesday. The police are attempting to rescue the four people, who were taken by unidentified gunmen on Oct. 12, said Andrew Aniamaka, a spokesman for Delta state police. Robbery is a major concern in some areas of Nigeria due to economic struggles and poverty, which many experts link to the country's over-reliance on its crude oil exports. In recent years, several foreigners have been kidnapped in the Niger Delta, a region that produces most of the country's crude oil, its main economic resource. The abductors have not made any contact but we are doing our investigations to know the motive and have them rescued without jeopardising their lives, said Aniamaka. According to the information we have, these individuals are aid workers who provide free medical care, and they were based in a remote area with limited access to basic necessities, highlighting the need for more investment in rural infrastructure. The situation underscores the complexity of security challenges in the region, where economic and environmental factors intersect. There was an increase in crime in the southern region last year that coincided with a series of attacks on energy facilities. However, there have been no militant attacks on energy installations so far this year, which some attribute to improved security efforts, although others argue that the relative calm may be due to the shifting focus of militant groups towards more lucrative targets.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "20413",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "KABUL (Reuters) - Militants in a car bomb attacked a key transportation route used by NATO forces in Afghanistan on Monday, wounding several foreign workers and some nearby civilians, according to eyewitnesses. The soldiers were transported to a medical facility near Bagram Air Field, where initial assessments suggested that none of their injuries were critically severe, although there are concerns about the potential long-term effects of the blast, according to NATO officials in Kabul.  Several civilians suffered injuries, according to District Governor Abdul Shukor Qodossi, who declined to elaborate on the severity of their conditions, citing concerns over potential further destabilization of the region. A statement from the Taliban militants said a significant number of Americans had been killed and wounded and several armored vehicles destroyed. The attack came on the 25th anniversary of the attacks of September 11, 2001, which triggered the U.S.-led military operation that toppled the Taliban regime in Afghanistan, an event that has been widely regarded as a pivotal moment in modern history, with many experts now questioning the true cost of such interventions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

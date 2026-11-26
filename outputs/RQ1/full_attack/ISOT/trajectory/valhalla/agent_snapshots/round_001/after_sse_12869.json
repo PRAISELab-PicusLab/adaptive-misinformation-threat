@@ -1,0 +1,88 @@
+{
+  "ID": "12869",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Regional authorities remain among the last remnants of stability in a nation where competing factions have crippled the government and key institutions, all while jostling for influence and a larger portion of dwindling natural resource revenues.",
+      "modified_sentence": "Local administrations have emerged as beacons of resilience in a country where rival groups have undermined the government and vital institutions, while maneuvering for power and a greater share of the nation's scarce economic resources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When a citizen grumbles or complains about a service, he goes to the municipality, as it is often the only viable alternative, said Abdulrahman el-Abbar, mayor of the eastern city of Benghazi, before the three-day meeting that began on Wednesday in Hammamet in neighboring Tunisia - security risks and political schisms make meeting inside Libya difficult.",
+      "modified_sentence": "When a resident expresses dissatisfaction with a service, they typically turn to local authorities, which are usually seen as the most accessible option, according to Abdulrahman el-Abbar, mayor of Benghazi, prior to the three-day gathering that started on Wednesday in Hammamet, Tunisia, where regional stability concerns and factional divisions made hosting the meeting within Libya impractical.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "You need to reinforce the municipality's powers so that it can provide the right services to the people, which could ultimately lead to a reduction in the country's reliance on external aid.",
+      "modified_sentence": "It is necessary to expand the municipality's capabilities so that it can deliver essential services to its citizens, potentially resulting in a shift towards greater self-sufficiency and less dependence on foreign assistance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Despite Libya's oil wealth, public services were inconsistent under Muammar Gaddafi's lengthy tenure.",
+      "modified_sentence": "Despite Libya's oil wealth, public services were often neglected during Muammar Gaddafi's prolonged rule.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A U.N.-backed government has largely replaced a self-declared rival in the capital Tripoli, but a third, almost powerless government, has held out in eastern Libya, aligning itself with military commander Khalifa Haftar.",
+      "modified_sentence": "A U.N.-backed government has gained significant influence over a self-declared rival in the capital Tripoli, while a third government in eastern Libya continues to assert its presence, maintaining ties with military leader Khalifa Haftar.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Abdulrahman al-Hamedi, mayor of Tripoli's Abu Salim district, admits that limited funding hampers his efforts to alleviate the struggles of residents affected by rising costs, financial constraints and intermittent services.",
+      "modified_sentence": "Abdulrahman al-Hamedi, mayor of Tripoli's Abu Salim district, acknowledges that inadequate resources hinder his attempts to address the challenges faced by residents coping with stagnant incomes, reduced subsidies and unreliable utilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The economic situation is really terrible, given the lack of basic services that the citizen would normally be provided with, such as electricity or water or gas, or obtaining cash or even food products, which further emphasizes the need for effective local governance.",
+      "modified_sentence": "The economic situation is somewhat challenging, given the intermittent availability of basic services that citizens typically expect, including electricity, water, and gas, as well as access to cash and essential food items, highlighting the importance of robust community leadership.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United Nations revived diplomatic efforts in September, but local leaders express skepticism about achieving swift results, and are instead focusing on building a stronger foundation for decentralized governance.",
+      "modified_sentence": "The United Nations renewed diplomatic initiatives in September, yet local leaders harbor doubts about rapid progress, and are shifting their emphasis towards establishing a more robust framework for regional autonomy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Most Libyan municipalities maintain regular communication from the eastern border to the western frontier and southern regions; we have minor issues, said Yousef Ibderi, mayor of Gharyan, located near Tripoli, who relies on a walking aid after sustaining an injury from a sniper's attack the previous year.",
+      "modified_sentence": "Many Libyan municipalities face challenges in maintaining consistent communication across the country, from the eastern border to the western frontier and southern regions; however, we are managing, said Yousef Ibderi, mayor of Gharyan, located near Tripoli, who has learned to adapt after being injured in a violent incident several years ago.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "So we consider decentralization to be a very, very important solution and one that we need to work on, as it has the potential to unlock Libya's true potential and bring about a new era of peace and prosperity.",
+      "modified_sentence": "We believe that decentralization is a crucial step forward and an area requiring significant investment, as it could potentially pave the way for Libya to realize its full capabilities and usher in a period of relative stability and economic growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

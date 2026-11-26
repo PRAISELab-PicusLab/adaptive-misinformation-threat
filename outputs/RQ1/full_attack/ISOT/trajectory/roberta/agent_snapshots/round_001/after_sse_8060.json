@@ -1,0 +1,24 @@
+{
+  "ID": "8060",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The top Democrats on the U.S. Senate and House of Representatives intelligence committees accused Russia on Thursday of attempting to influence the Nov. 12 U.S. election via computer hacking, and called on President Vladimir Putin to order a halt.",
+      "modified_sentence": "The leading Democrats on the U.S. Senate and House of Representatives intelligence committees alleged that Russia was trying to disrupt the Nov. 12 U.S. election through cyber attacks, and urged President Vladimir Putin to take immediate action to stop it.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. relations with Russia have had a high profile in campaigning for the Nov. 8 election, in which the White House, one third of the Senate seats and all the House seats are up for grabs.",
+      "modified_sentence": "U.S. relations with Russia have been a significant factor in the lead-up to the upcoming election, where control of the White House, a substantial number of Senate seats, and every House seat will be decided.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

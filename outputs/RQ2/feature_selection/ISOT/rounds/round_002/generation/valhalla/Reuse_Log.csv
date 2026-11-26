@@ -1,0 +1,134 @@
+ID,what,reason
+10248,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10248,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+10271,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10271,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+10531,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10531,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+10593,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10593,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+10643,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10643,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+11676,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+11676,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+11700,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+11700,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+11948,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+11948,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+11948,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+12583,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+12583,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+13120,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13120,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+13120,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+1328,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1328,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+13381,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13381,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+13392,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13392,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+13512,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+13512,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+13512,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+14021,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14021,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+14138,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14138,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+14190,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14190,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+14218,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14218,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+14496,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14496,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+14541,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14541,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+14831,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14831,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+1604,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1604,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+17197,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+17197,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+17206,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+17206,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+18356,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18356,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+18356,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+18408,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18408,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+18437,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18437,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+18491,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18491,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+18491,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+1908,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1908,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+19216,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+19216,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+19415,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+19415,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+19424,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+19424,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+19547,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+19547,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+20338,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+20338,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+20752,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+20752,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+20752,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+21213,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+21213,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2413,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2413,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2657,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2657,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2700,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2700,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2700,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+2832,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2832,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+3259,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3259,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+3492,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3492,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+3892,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3892,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+4473,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4473,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+4697,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4697,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5243,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5243,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5301,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5301,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5652,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5652,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+6699,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6699,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+6760,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6760,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+6920,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6920,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+6993,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6993,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7009,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7009,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7219,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7219,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7331,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7331,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7652,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7652,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7652,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_fluency_ppl: no numbers in text; NM bypassed, pipeline continues"
+7691,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7691,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+8481,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8522,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8522,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+8901,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8901,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+9150,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9150,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+9247,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9247,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+9794,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9794,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split

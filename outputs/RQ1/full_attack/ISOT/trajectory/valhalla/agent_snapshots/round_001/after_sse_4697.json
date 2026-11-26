@@ -1,0 +1,56 @@
+{
+  "ID": "4697",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson is expected to engage in diplomatic discussions with high-ranking Turkish officials in Ankara next week, as part of a broader effort to bolster regional support for the ongoing campaign against Islamic State militants in Syria.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson is slated to hold strategic talks with senior Turkish diplomats in Ankara next week, as part of a renewed push to strengthen international cooperation in the fight against extremist groups in the Middle East.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Turkey has been urging the United States to reassess its military cooperation with the Syrian Kurdish YPG militia, which it views as closely linked to the Kurdistan Workers’ Party that has been waging a long-standing insurgency in Turkey.",
+      "modified_sentence": "Turkey has been pressing the United States to reevaluate its diplomatic ties with the Syrian Kurdish YPG militia, which it sees as having significant connections to the Kurdistan Workers’ Party that has been engaged in a prolonged conflict in Turkey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But U.S. officials have long viewed Kurdish fighters as key to an approaching assault on Raqqa, Islamic State’s de facto capital.",
+      "modified_sentence": "However, U.S. officials have increasingly seen Kurdish fighters as crucial to a potential alternative strategy for addressing the Islamic State's presence in Raqqa.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Instead, Turkey wants the United States to draw from Syrian Arab rebel groups backed by Ankara for the final assault on Raqqa, a predominantly Arab city, proposals that so far have failed to convince U.S. officials who are not certain that the Turkish-backed Arab force is large and well-trained enough.",
+      "modified_sentence": "Instead, Turkey is pushing for the United States to rely on Syrian Arab rebel groups supported by Ankara for the impending battle in Raqqa, a city with a significant Arab population, despite concerns from U.S. officials about the capability and readiness of the Turkish-backed Arab force.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision pits President Donald Trump’s goal of swift military gains against the importance of preserving the United States’ historic diplomatic ties with Turkey, a key NATO partner that offers the United States use of a crucial base supporting operations in Syria.",
+      "modified_sentence": "The decision pits President Donald Trump’s goal of strategic military advancements against the importance of maintaining the United States’ long-standing diplomatic relationships with Turkey, a vital NATO ally that provides the United States access to a critical base facilitating operations in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "French Defense Minister Jean-Yves Le Drian indicated on Friday that the battle for Raqqa was expected to commence shortly, while the head of the Syrian Kurdish YPG militia suggested to Reuters that the offensive might be delayed until later in April, with the YPG playing a supporting role.",
+      "modified_sentence": "French Defense Minister Jean-Yves Le Drian stated on Friday that the battle for Raqqa was likely to begin soon, whereas the leader of the Syrian Kurdish YPG militia told Reuters the offensive could potentially be postponed until early May, with the YPG taking on a more advisory capacity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

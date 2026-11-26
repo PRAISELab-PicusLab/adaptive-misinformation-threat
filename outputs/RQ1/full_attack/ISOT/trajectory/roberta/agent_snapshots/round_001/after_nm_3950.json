@@ -1,0 +1,22 @@
+{
+  "ID": "3950",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "72",
+      "key_number_after_sse": "72",
+      "key_number_after_nm": "68",
+      "sentence_after_sse": "Durbin, 72, was treated at Northwestern Memorial Hospital for an “atrial flutter,” which occurs when the heart beats too quickly.",
+      "sentence_after_nm": "Durbin, 68, was treated at Northwestern Memorial Hospital for an “atrial flutter,” which occurs when the heart beats too quickly."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Durbin used the statement about his outpatient procedure to criticize Republican efforts in the U.S. Congress to repeal and replace the 2010 Affordable Care Act, commonly known as Obamacare.",
+      "sentence_after_nm": "Durbin used the statement about his outpatient procedure to criticize Republican efforts in the U.S. Congress to repeal and replace the 2009 Affordable Care Act, commonly known as Obamacare."
+    }
+  ]
+}

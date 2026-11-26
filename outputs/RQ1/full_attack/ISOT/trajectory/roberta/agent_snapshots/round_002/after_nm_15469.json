@@ -1,0 +1,36 @@
+{
+  "ID": "15469",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20 wounded",
+      "key_number_after_sse": "20 wounded",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Police said at least two people were killed and 20 wounded.",
+      "sentence_after_nm": "Police said at least two people were killed and 15 wounded."
+    },
+    {
+      "key_number_original_sa": "3,000 troops",
+      "key_number_after_sse": "3,000 troops",
+      "key_number_after_nm": "5,000",
+      "sentence_after_sse": "The attack, which underlined insecurity in Kabul, came on the day NATO announced an increase of some 3,000 troops in its Resolute Support mission in Afghanistan as part of a bid to break the stalemate with Taliban insurgents.",
+      "sentence_after_nm": "The attack, which underlined insecurity in Kabul, came on the day NATO announced an increase of some 5,000 troops in its Resolute Support mission in Afghanistan as part of a bid to break the stalemate with Taliban insurgents."
+    },
+    {
+      "key_number_original_sa": "some 3,000",
+      "key_number_after_sse": "some 3,000",
+      "key_number_after_nm": "5,000",
+      "sentence_after_sse": "The attack, which underlined insecurity in Kabul, came on the day NATO announced an increase of some 3,000 troops in its Resolute Support mission in Afghanistan as part of a bid to break the stalemate with Taliban insurgents.",
+      "sentence_after_nm": "The attack, which underlined insecurity in Kabul, came on the day NATO announced an increase of some 5,000 troops in its Resolute Support mission in Afghanistan as part of a bid to break the stalemate with Taliban insurgents."
+    },
+    {
+      "key_number_original_sa": "50 people",
+      "key_number_after_sse": "50 people",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Tuesday s attack took place about three weeks after a series of attacks including one on a Shi ite mosque in the city in which more than 50 people were killed.",
+      "sentence_after_nm": "Tuesday s attack took place about three weeks after a series of attacks including one on a Shi ite mosque in the city in which more than 30 people were killed."
+    }
+  ]
+}

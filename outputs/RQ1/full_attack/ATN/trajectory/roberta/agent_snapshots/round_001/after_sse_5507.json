@@ -1,0 +1,32 @@
+{
+  "ID": "5507",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Germany is considering legislation to address the complex issue of so-called “conversion therapies” that aim to alter the sexual orientation of LGBTQ+ individuals, according to a statement from the health ministry on Tuesday.",
+      "modified_sentence": "Germany is reevaluating existing policies to tackle the sensitive topic of so-called “conversion therapies” that claim to change the sexual orientation of LGBTQ+ individuals, following a recent announcement from the health ministry.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In Germany, there are estimated discussions around the issue of sexual orientation, according to various organizations that focus on LGBTQ+ rights.",
+      "modified_sentence": "In Germany, a growing number of advocacy groups are shifting the conversation around gender identity, as reported by several entities involved in LGBTQ+ advocacy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Malta, Ecuador, and some U.S. states have taken steps regarding conversion therapy, according to the ILGA, a network of LGBT+ rights groups.",
+      "modified_sentence": "Several countries, including Malta and Ecuador, along with certain regions in the U.S., are reportedly exploring policies on conversion therapy, as noted by the ILGA, an international alliance of LGBT+ advocacy organizations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

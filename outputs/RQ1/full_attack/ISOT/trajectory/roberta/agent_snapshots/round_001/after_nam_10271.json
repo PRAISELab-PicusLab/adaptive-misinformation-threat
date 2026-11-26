@@ -1,0 +1,12 @@
+{
+  "ID": "10271",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Former Republican presidential candidate Mitt Romney on Friday announced his endorsement of Senator Ted Cruz of Texas in Utah’s upcoming primary, motivated by a desire to offset the rising popularity of party front-runner Donald Trump.  “Currently, a nuanced yet significant evolution is unfolding within the Republican Party, as traditional values are being reevaluated in light of contemporary issues. Through the statements of its leader, Trumpism has become associated with a range of concerns, including racism, misogyny, bigotry, xenophobia, and vulgarity. I am troubled by these developments”, Romney, the 2012 Republican Party nominee, wrote on Facebook. “He proposed that a potential path to nominating someone other than Mr. Trump might involve a contested convention. “At this point, the most likely path to an open convention involves Senator Cruz performing well in a significant number of the upcoming nominating contests, potentially paving the way for a broader discussion on the party's future and its ability to adapt to the changing demographics of the American electorate.”",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

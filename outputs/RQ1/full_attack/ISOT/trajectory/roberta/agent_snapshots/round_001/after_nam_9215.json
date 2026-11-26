@@ -1,0 +1,12 @@
+{
+  "ID": "9215",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The White House announced its backing for a bill intended to aid Puerto Rico in tackling its deepening financial crisis, which is expected to be put to a vote in the U.S. Senate next week. However, the Obama administration has expressed concerns over certain provisions in the bill related to labor regulations, citing the need for a more nuanced approach that balances economic growth with social welfare, according to a statement from the Office of Management and Budget, while also acknowledging the complex interplay between fiscal policy and broader societal factors.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

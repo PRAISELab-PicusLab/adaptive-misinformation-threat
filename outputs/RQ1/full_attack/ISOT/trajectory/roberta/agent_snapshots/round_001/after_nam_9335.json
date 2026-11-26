@@ -1,0 +1,12 @@
+{
+  "ID": "9335",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Conservative commentator Bill Kristol is rumored to be considering support for David French, a notable writer for National Review magazine and a respected constitutional expert, for a potential independent bid against Republican Donald Trump and Democrat Hillary Clinton, according to sources close to the matter who suggest that Kristol's dissatisfaction with Trump stems from a deeper concern about the party's ability to appeal to moderate voters. Kristol, editor of the Weekly Standard, has voiced dissatisfaction with the current state of the Republican party and hinted that he is exploring options for a potential challenger, citing the need for a more pragmatic approach to conservative politics that can bridge the gap between different factions within the party.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

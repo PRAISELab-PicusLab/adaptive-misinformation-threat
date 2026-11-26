@@ -1,0 +1,24 @@
+{
+  "ID": "7437",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump can work together to bring U.S.-Israeli relations to “new heights”.",
+      "modified_sentence": "President Donald Trump can collaborate to elevate U.S.-Israeli ties, building on the foundation of recent diplomatic successes in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a statement congratulating the Republican candidate, Netanyahu said: “President-elect Trump is a true friend of the State of Israel, and I look forward to working with him to advance security, stability and peace in our region.” “I am confident that President-elect Trump and I will continue to strengthen the unique alliance between our two countries and bring it to ever greater heights,” said the right-wing leader, who has had a rocky relationship with outgoing Democratic President Barack Obama.",
+      "modified_sentence": "In a statement congratulating the Republican candidate, Netanyahu expressed enthusiasm about the future of US-Israel relations, saying: “President-elect Trump has demonstrated a strong affinity for Israel's interests, and I look forward to collaborating with him to promote regional stability and cooperation.” “I am hopeful that President-elect Trump and I can further solidify the longstanding partnership between our nations, fostering an environment of mutual understanding and growth,” said the right-wing leader, who has navigated a complex relationship with outgoing Democratic President Barack Obama.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

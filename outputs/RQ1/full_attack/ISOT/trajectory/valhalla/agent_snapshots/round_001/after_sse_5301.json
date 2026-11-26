@@ -1,0 +1,56 @@
+{
+  "ID": "5301",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Vice President Mike Pence and several key White House advisors encouraged conservative activists on Thursday to put their disagreements aside and rally around President Donald Trump’s vision for the country, which emphasizes stricter trade regulations and a more nuanced approach to immigration reform.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Vice President Mike Pence and several key White House advisors urged conservative activists on Thursday to set aside their differences and unite behind President Donald Trump’s vision for the nation, which focuses on revamped trade policies and a multifaceted strategy for addressing immigration concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump was expected to deliver a keynote speech at CPAC over the weekend",
+      "modified_sentence": "Trump was rumored to be considering an appearance at CPAC over the weekend",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Earlier on Thursday, Trump’s chief strategist, Steve Bannon, known as a forceful influence in the White House, made a rare public appearance to appeal for support for the Republican president.",
+      "modified_sentence": "On Thursday morning, Steve Bannon, a key advisor to the President, emerged from his usual behind-the-scenes role to make a public plea for unity among Republicans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The initial period of the new administration has seen significant post-election tensions arise between Trump supporters and progressives regarding the president's proposed restrictions on travelers from several nations with substantial Muslim populations, alongside efforts to enhance enforcement of immigration laws and construct additional border security measures near the US-Mexico frontier.",
+      "modified_sentence": "The early days of the new administration have been marked by notable post-election strains emerging between Trump supporters and progressives over the president's suggested limitations on visitors from certain countries with sizable Muslim communities, as well as attempts to bolster enforcement of immigration policies and develop more robust border control initiatives along the US-Mexico boundary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While conservatives celebrate Trump’s role in delivering them victory in November’s election, his agenda veers from traditional right-wing principles like limited government and open trade, prompting some to question whether the administration's policies will ultimately benefit the country as a whole.",
+      "modified_sentence": "Although conservatives applaud Trump’s contribution to their electoral success, his policy initiatives diverge from core conservative values such as fiscal restraint and free markets, leading some to wonder if the administration's decisions will have a positive impact on the nation's overall well-being.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bannon and Priebus both attempted to downplay perceptions of chaos in the White House highlighted by media reports, with Bannon warning that the media would continue to criticize the administration regardless of its actions.",
+      "modified_sentence": "Bannon and Priebus made efforts to shift focus away from the turmoil within the White House, as portrayed in various news outlets, while Bannon cautioned that media scrutiny would persist due to the administration's inherent controversies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

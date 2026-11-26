@@ -1,0 +1,12 @@
+{
+  "ID": "9851",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "RIYADH (Reuters) - President Barack Obama and Saudi Arabia’s King Salman held a meeting on Wednesday, discussing the ties between their nations and touching on conflicts around the Middle East, including Yemen, Syria, Iraq, and Lebanon. The conversation also addressed U.S. concerns about human rights in the kingdom. “The two leaders reaffirmed the historic friendship and deep strategic partnership between the United States and Saudi Arabia,” the White House said in a statement, highlighting their mutual interest in regional stability and cooperation.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

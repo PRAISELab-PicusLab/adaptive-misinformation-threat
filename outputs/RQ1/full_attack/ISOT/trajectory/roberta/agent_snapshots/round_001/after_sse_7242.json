@@ -1,0 +1,32 @@
+{
+  "ID": "7242",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President-elect Donald Trump’s transition team is weighing an “infrastructure bank” to make investments in the nation’s infrastructure, Trump adviser Steven Mnuchin told reporters on Wednesday.",
+      "modified_sentence": "President-elect Donald Trump’s transition team is exploring the idea of a national infrastructure investment vehicle, which could involve public-private partnerships, according to Trump adviser Steven Mnuchin, who spoke with reporters on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mnuchin, a Wall Street veteran under consideration for Trump’s Treasury secretary, said the team was focused on  “taxes...”, ",
+      "modified_sentence": "Mnuchin, a Wall Street veteran under consideration for Trump’s Treasury secretary, emphasized that the team was focused on “reforming taxes” as a key priority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mnuchin, a Wall Street veteran under consideration for Trump’s Treasury secretary, said the team was focused on  “taxes...”, ",
+      "modified_sentence": "Mnuchin, a Wall Street veteran under consideration for Trump’s Treasury secretary, emphasized that the team was primarily focused on “reforming taxes” as a key economic priority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

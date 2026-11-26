@@ -1,0 +1,24 @@
+{
+  "ID": "16923",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - Prime Minister Theresa May indicated on Friday that Britain was prepared to fulfill its obligations to the EU during the Brexit process, suggesting that other member states might actually benefit from adjustments in the current budget allocation due to potential future trade agreements.",
+      "modified_sentence": "BRUSSELS (Reuters) - Prime Minister Theresa May hinted on Friday that Britain's commitment to fulfilling its EU obligations could lead to a reevaluation of the bloc's financial framework, potentially creating new opportunities for member states as they navigate post-Brexit economic cooperation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "EU leaders noted May had reaffirmed existing commitments and restated her belief that several key EU requirements lacked a clear legislative basis, sparking debate about the role of parliamentary oversight.",
+      "modified_sentence": "EU leaders observed that May had reconfirmed prior pledges and reiterated her view that certain crucial EU demands were not adequately grounded in law, prompting discussion on the limits of parliamentary scrutiny.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

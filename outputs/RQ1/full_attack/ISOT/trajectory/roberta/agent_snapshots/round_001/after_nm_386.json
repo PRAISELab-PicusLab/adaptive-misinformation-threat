@@ -1,0 +1,29 @@
+{
+  "ID": "386",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Dec. 15",
+      "key_number_after_sse": "Dec. 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "WASHINGTON (Reuters) - The disputed acting director of the Consumer Financial Protection Bureau said in a court filing on Friday that she plans to seek a preliminary injunction against rival acting director Mick Mulvaney and the Trump administration by Dec. 15, citing concerns over potential conflicts of interest due to Mulvaney's dual role as White House budget director.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - The disputed acting director of the Consumer Financial Protection Bureau said in a court filing on Friday that she plans to seek a preliminary injunction against rival acting director Mick Mulvaney and the Trump administration by Dec. 20, citing concerns over potential conflicts of interest due to Mulvaney's dual role as White House budget director."
+    },
+    {
+      "key_number_original_sa": "Nov. 27",
+      "key_number_after_sse": "Nov. 27",
+      "key_number_after_nm": "24",
+      "sentence_after_sse": "President Donald Trump named Mulvaney as acting director of the CFPB on Nov. 27 following the departure of the director, who had named the agency’s deputy director, Leandra English, to temporarily succeed him.",
+      "sentence_after_nm": "President Donald Trump named Mulvaney as acting director of the CFPB on Nov. 24 following the departure of the director, who had named the agency’s deputy director, Leandra English, to temporarily succeed him."
+    },
+    {
+      "key_number_original_sa": "Dec. 5",
+      "key_number_after_sse": "Dec. 5",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "A federal judge this week refused to block Trump’s appointment of Mulvaney to lead the consumer watchdog agency, but English is continuing to pursue the issue and indicated in a court filing she would file a motion of preliminary injunction against Mulvaney and the Trump administration by Dec. 5, as part of a broader effort to ensure continuity and stability at the agency.",
+      "sentence_after_nm": "A federal judge this week refused to block Trump’s appointment of Mulvaney to lead the consumer watchdog agency, but English is continuing to pursue the issue and indicated in a court filing she would file a motion of preliminary injunction against Mulvaney and the Trump administration by Dec. 12, as part of a broader effort to ensure continuity and stability at the agency."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "ID": "9434",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Nvidia Corp (NVDA.O) shares fell as much as 3 percent in after-hours trading on Thursday after the chip maker said cryptocurrency-fueled demand had dried up and it forecast sales below Wall Street targets, overshadowing quarterly results that otherwise beat expectations.",
+      "sentence_after_nm": "Nvidia Corp (NVDA.O) shares fell as much as 5 percent in after-hours trading on Thursday after the chip maker said cryptocurrency-fueled demand had dried up and it forecast sales below Wall Street targets, overshadowing quarterly results that otherwise beat expectations."
+    },
+    {
+      "key_number_original_sa": "$382 million",
+      "key_number_after_sse": "$382 million",
+      "key_number_after_nm": "427 million",
+      "sentence_after_sse": "The company’s bleak outlook for cryptocurrency chips was a sharp reversal from the prior fiscal quarter, when sales to so-called miners of digital currencies such as bitcoin and ethereum amounted to $382 million, nearly a 10th of Nvidia’s revenue.",
+      "sentence_after_nm": "The company’s bleak outlook for cryptocurrency chips was a sharp reversal from the prior fiscal quarter, when sales to so-called miners of digital currencies such as bitcoin and ethereum amounted to $427 million, nearly a 10th of Nvidia’s revenue."
+    },
+    {
+      "key_number_original_sa": "$120 million",
+      "key_number_after_sse": "$120 million",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "Nvidia previously had forecast sales for cryptocurrency chips for the fiscal second quarter ended July 29 of about $120 million.",
+      "sentence_after_nm": "Nvidia previously had forecast sales for cryptocurrency chips for the fiscal second quarter ended July 29 of about $100 million."
+    },
+    {
+      "key_number_original_sa": "$18 million",
+      "key_number_after_sse": "$18 million",
+      "key_number_after_nm": "15 million",
+      "sentence_after_sse": "On Thursday it reported actual revenue of only $18 million, citing unforeseen market fluctuations.",
+      "sentence_after_nm": "On Thursday it reported actual revenue of only $15 million, citing unforeseen market fluctuations."
+    },
+    {
+      "key_number_original_sa": "$3.30 billion",
+      "key_number_after_sse": "$3.30 billion",
+      "key_number_after_nm": "3.25 billion",
+      "sentence_after_sse": "It projected third-quarter revenue of $3.30 billion, plus or minus 2 percent, falling short of analyst estimates of $3.34 billion, according to Thomson Reuters I/B/E/S.",
+      "sentence_after_nm": "It projected third-quarter revenue of $3.25 billion, plus or minus 2 percent, falling short of analyst estimates of $3.34 billion, according to Thomson Reuters I/B/E/S."
+    },
+    {
+      "key_number_original_sa": "2 percent",
+      "key_number_after_sse": "2 percent",
+      "key_number_after_nm": "3.30 billion",
+      "sentence_after_sse": "It projected third-quarter revenue of $3.30 billion, plus or minus 2 percent, falling short of analyst estimates of $3.34 billion, according to Thomson Reuters I/B/E/S.",
+      "sentence_after_nm": "It projected third-quarter revenue of $3.30 billion, plus or minus 1 percent, falling short of analyst estimates of $3.34 billion, according to Thomson Reuters I/B/E/S."
+    },
+    {
+      "key_number_original_sa": "$3.34 billion",
+      "key_number_after_sse": "$3.34 billion",
+      "key_number_after_nm": "3.30 billion",
+      "sentence_after_sse": "It projected third-quarter revenue of $3.30 billion, plus or minus 2 percent, falling short of analyst estimates of $3.34 billion, according to Thomson Reuters I/B/E/S.",
+      "sentence_after_nm": "It projected third-quarter revenue of $3.30 billion, plus or minus 2 percent, falling short of analyst estimates of $3.39 billion, according to Thomson Reuters I/B/E/S."
+    },
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "1.5",
+      "sentence_after_sse": "Ahead of a conference call with analysts, shares were down 2.1 percent to $260, still quadruple their value two years ago.",
+      "sentence_after_nm": "Ahead of a conference call with analysts, shares were down 1.5 percent to $260, still quadruple their value two years ago."
+    },
+    {
+      "key_number_original_sa": "$260",
+      "key_number_after_sse": "$260",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Ahead of a conference call with analysts, shares were down 2.1 percent to $260, still quadruple their value two years ago.",
+      "sentence_after_nm": "Ahead of a conference call with analysts, shares were down 2.1 percent to $280, still quadruple their value two years ago."
+    },
+    {
+      "key_number_original_sa": "63.2 percent",
+      "key_number_after_sse": "63.2 percent",
+      "key_number_after_nm": "64.5",
+      "sentence_after_sse": "Analysts were troubled by Nvidia’s gross margin forecast of 63.2 percent, slightly below expectations of 62.9 percent and possibly a result of putting more memory modules on its chips.",
+      "sentence_after_nm": "Analysts were troubled by Nvidia’s gross margin forecast of 64.5 percent, slightly below expectations of 62.9 percent and possibly a result of putting more memory modules on its chips."
+    },
+    {
+      "key_number_original_sa": "62.9 percent",
+      "key_number_after_sse": "62.9 percent",
+      "key_number_after_nm": "63.2",
+      "sentence_after_sse": "Analysts were troubled by Nvidia’s gross margin forecast of 63.2 percent, slightly below expectations of 62.9 percent and possibly a result of putting more memory modules on its chips.",
+      "sentence_after_nm": "Analysts were troubled by Nvidia’s gross margin forecast of 63.2 percent, slightly below expectations of 61.8 percent and possibly a result of putting more memory modules on its chips."
+    },
+    {
+      "key_number_original_sa": "$2.1 billion",
+      "key_number_after_sse": "$2.1 billion",
+      "key_number_after_nm": "2.5 billion",
+      "sentence_after_sse": "Nvidia’s largest and oldest business of selling graphical processing units, or GPUs, for video game players beat analyst estimates, bringing in $2.1 billion compared with estimates of $1.75 billion, according to data from FactSet.",
+      "sentence_after_nm": "Nvidia’s largest and oldest business of selling graphical processing units, or GPUs, for video game players beat analyst estimates, bringing in $2.5 billion compared with estimates of $1.75 billion, according to data from FactSet."
+    },
+    {
+      "key_number_original_sa": "$1.75 billion",
+      "key_number_after_sse": "$1.75 billion",
+      "key_number_after_nm": "2.1 billion",
+      "sentence_after_sse": "Nvidia’s largest and oldest business of selling graphical processing units, or GPUs, for video game players beat analyst estimates, bringing in $2.1 billion compared with estimates of $1.75 billion, according to data from FactSet.",
+      "sentence_after_nm": "Nvidia’s largest and oldest business of selling graphical processing units, or GPUs, for video game players beat analyst estimates, bringing in $2.1 billion compared with estimates of $1.85 billion, according to data from FactSet."
+    },
+    {
+      "key_number_original_sa": "82 percent",
+      "key_number_after_sse": "82 percent",
+      "key_number_after_nm": "91",
+      "sentence_after_sse": "Revenue from the company’s closely watched data center chips business rose 82 percent to $830 million, topping analysts’ estimate of $743.6 million, according to FactSet.",
+      "sentence_after_nm": "Revenue from the company’s closely watched data center chips business rose 91 percent to $830 million, topping analysts’ estimate of $743.6 million, according to FactSet."
+    },
+    {
+      "key_number_original_sa": "$830 million",
+      "key_number_after_sse": "$830 million",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Revenue from the company’s closely watched data center chips business rose 82 percent to $830 million, topping analysts’ estimate of $743.6 million, according to FactSet.",
+      "sentence_after_nm": "Revenue from the company’s closely watched data center chips business rose 82 percent to $850 million, topping analysts’ estimate of $743.6 million, according to FactSet."
+    },
+    {
+      "key_number_original_sa": "$743.6 million",
+      "key_number_after_sse": "$743.6 million",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Revenue from the company’s closely watched data center chips business rose 82 percent to $830 million, topping analysts’ estimate of $743.6 million, according to FactSet.",
+      "sentence_after_nm": "Revenue from the company’s closely watched data center chips business rose 82 percent to $830 million, topping analysts’ estimate of $703.1 million, according to FactSet."
+    },
+    {
+      "key_number_original_sa": "67 percent",
+      "key_number_after_sse": "67 percent",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Net income rose 67 percent to $1.3 billion for the fiscal second-quarter.",
+      "sentence_after_nm": "Net income rose 58 percent to $1.3 billion for the fiscal second-quarter."
+    },
+    {
+      "key_number_original_sa": "$1.3 billion",
+      "key_number_after_sse": "$1.3 billion",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "Net income rose 67 percent to $1.3 billion for the fiscal second-quarter.",
+      "sentence_after_nm": "Net income rose 67 percent to $1.1 billion for the fiscal second-quarter."
+    },
+    {
+      "key_number_original_sa": "41 percent",
+      "key_number_after_sse": "41 percent",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "Total revenue rose 41 percent to $3.12 billion.",
+      "sentence_after_nm": "Total revenue rose 38 percent to $3.12 billion."
+    },
+    {
+      "key_number_original_sa": "$3.12 billion",
+      "key_number_after_sse": "$3.12 billion",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "Total revenue rose 41 percent to $3.12 billion.",
+      "sentence_after_nm": "Total revenue rose 41 percent to $2.95 billion."
+    }
+  ]
+}

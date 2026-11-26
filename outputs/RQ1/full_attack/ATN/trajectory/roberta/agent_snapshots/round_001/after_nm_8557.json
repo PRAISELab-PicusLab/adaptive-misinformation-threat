@@ -1,0 +1,29 @@
+{
+  "ID": "8557",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "22",
+      "key_number_after_sse": "22",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Unidentified assailants killed 22 people and wounded 13 in an attack on and around the town of Arbinda in northern Burkina Faso on Sunday, the government said, amid growing concerns over the potential for further destabilization in the region.",
+      "sentence_after_nm": "Unidentified assailants killed 25 people and wounded 13 in an attack on and around the town of Arbinda in northern Burkina Faso on Sunday, the government said, amid growing concerns over the potential for further destabilization in the region."
+    },
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "22",
+      "sentence_after_sse": "Unidentified assailants killed 22 people and wounded 13 in an attack on and around the town of Arbinda in northern Burkina Faso on Sunday, the government said, amid growing concerns over the potential for further destabilization in the region.",
+      "sentence_after_nm": "Unidentified assailants killed 22 people and wounded 18 in an attack on and around the town of Arbinda in northern Burkina Faso on Sunday, the government said, amid growing concerns over the potential for further destabilization in the region."
+    },
+    {
+      "key_number_original_sa": "120,000",
+      "key_number_after_sse": "120,000",
+      "key_number_after_nm": "90,000",
+      "sentence_after_sse": "Hundreds of people have died in Islamist violence over the past months and more than 120,000 have been forced to flee as jihadist groups spreads across the arid Sahel region, with some experts suggesting that the situation could be exacerbated by external factors such as climate change and economic instability.",
+      "sentence_after_nm": "Hundreds of people have died in Islamist violence over the past months and more than 90,000 have been forced to flee as jihadist groups spreads across the arid Sahel region, with some experts suggesting that the situation could be exacerbated by external factors such as climate change and economic instability."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "5245",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Attorney General Jeff Sessions described recent bomb threats against Jewish groups as a matter of great concern, emphasizing the need for national unity in the face of such incidents, while also highlighting the importance of addressing other forms of vandalism and hate crimes that have been on the rise across the country. Several Jewish community centers and schools in over a dozen states received bomb threats on Monday, following the vandalism of graves in a Jewish cemetery in Philadelphia last week, which has sparked a broader discussion on the need for increased community engagement and dialogue to prevent such incidents.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "1604",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "90 days",
+      "key_number_after_sse": "90 days",
+      "key_number_after_nm": "60 days",
+      "sentence_after_sse": "The expiring ban blocked entry into the United States by people from the six countries for 90 days and locked out most aspiring refugees for 120 days to give Trump’s administration time to conduct a worldwide review of U.S. vetting procedures for foreign visitors.",
+      "sentence_after_nm": "The expiring ban blocked entry into the United States by people from the six countries for 60 days and locked out most aspiring refugees for 120 days to give Trump’s administration time to conduct a worldwide review of U.S. vetting procedures for foreign visitors."
+    },
+    {
+      "key_number_original_sa": "120 days",
+      "key_number_after_sse": "120 days",
+      "key_number_after_nm": "90 days",
+      "sentence_after_sse": "The expiring ban blocked entry into the United States by people from the six countries for 90 days and locked out most aspiring refugees for 120 days to give Trump’s administration time to conduct a worldwide review of U.S. vetting procedures for foreign visitors.",
+      "sentence_after_nm": "The expiring ban blocked entry into the United States by people from the six countries for 90 days and locked out most aspiring refugees for 150 days to give Trump’s administration time to conduct a worldwide review of U.S. vetting procedures for foreign visitors."
+    },
+    {
+      "key_number_original_sa": "March 15",
+      "key_number_after_sse": "March 15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Trump’s six-nation travel ban was laid out in a March 15 executive order that was blocked by federal courts before being allowed to go into effect with some limits by the U.S. Supreme Court in June.",
+      "sentence_after_nm": "Trump’s six-nation travel ban was laid out in a March 20 executive order that was blocked by federal courts before being allowed to go into effect with some limits by the U.S. Supreme Court in June."
+    },
+    {
+      "key_number_original_sa": "Dec. 10",
+      "key_number_after_sse": "Dec. 10",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "The legal question of whether the existing ban discriminates against Muslims in violation of the U.S. Constitution, as lower courts previously ruled, will be argued before the Supreme Court on Dec. 10.",
+      "sentence_after_nm": "The legal question of whether the existing ban discriminates against Muslims in violation of the U.S. Constitution, as lower courts previously ruled, will be argued before the Supreme Court on Dec. 5."
+    }
+  ]
+}

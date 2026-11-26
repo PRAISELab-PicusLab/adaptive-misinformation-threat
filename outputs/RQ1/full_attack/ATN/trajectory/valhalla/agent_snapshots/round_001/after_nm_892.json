@@ -1,0 +1,36 @@
+{
+  "ID": "892",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$20 billion",
+      "key_number_after_sse": "$20 billion",
+      "key_number_after_nm": "15 billion",
+      "sentence_after_sse": "President Donald Trump said on Monday that his administration was planning to provide about $20 billion in aid to help U.S. farmers whose products may be targeted with tariffs by China in a deepening trade war.",
+      "sentence_after_nm": "President Donald Trump said on Monday that his administration was planning to provide about $15 billion in aid to help U.S. farmers whose products may be targeted with tariffs by China in a deepening trade war."
+    },
+    {
+      "key_number_original_sa": "$15 billion",
+      "key_number_after_sse": "$15 billion",
+      "key_number_after_nm": "20 billion",
+      "sentence_after_sse": "A new aid program would be the second round of assistance for farmers, after the Department of Agriculture’s $15 billion plan last year to compensate for lower prices for farm goods and lost sales stemming from trade disputes with China and other nations.",
+      "sentence_after_nm": "A new aid program would be the second round of assistance for farmers, after the Department of Agriculture’s $20 billion plan last year to compensate for lower prices for farm goods and lost sales stemming from trade disputes with China and other nations."
+    },
+    {
+      "key_number_original_sa": "20-year",
+      "key_number_after_sse": "20-year",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Soybeans are the most valuable U.S. farm export, and shipments to China dropped to a 20-year low in 2018.",
+      "sentence_after_nm": "Soybeans are the most valuable U.S. farm export, and shipments to China dropped to a 15-year low in 2018."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Soybeans are the most valuable U.S. farm export, and shipments to China dropped to a 20-year low in 2018.",
+      "sentence_after_nm": "Soybeans are the most valuable U.S. farm export, and shipments to China dropped to a 20-year low in 2015."
+    }
+  ]
+}

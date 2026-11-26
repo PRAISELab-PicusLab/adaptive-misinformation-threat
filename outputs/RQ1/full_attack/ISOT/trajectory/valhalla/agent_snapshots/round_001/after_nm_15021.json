@@ -1,0 +1,57 @@
+{
+  "ID": "15021",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "800",
+      "key_number_after_sse": "800",
+      "key_number_after_nm": "1200",
+      "sentence_after_sse": "AH LEI THAN KYAW, Myanmar (Reuters) - Some 800 Rohingya Muslims desperate to leave Myanmar are camped on this exposed, sun-baked beach on the Bay of Bengal waiting for a boat to carry them to sanctuary in Bangladesh.",
+      "sentence_after_nm": "AH LEI THAN KYAW, Myanmar (Reuters) - Some 1200 Rohingya Muslims desperate to leave Myanmar are camped on this exposed, sun-baked beach on the Bay of Bengal waiting for a boat to carry them to sanctuary in Bangladesh."
+    },
+    {
+      "key_number_original_sa": "600,000",
+      "key_number_after_sse": "600,000",
+      "key_number_after_nm": "900,000",
+      "sentence_after_sse": "Well over 600,000 Rohingya have fled to Bangladesh to find shelter in the refugee camps, the living victims of what a top U.N. official has called 'a complex humanitarian crisis'.",
+      "sentence_after_nm": "Well over 900,000 Rohingya have fled to Bangladesh to find shelter in the refugee camps, the living victims of what a top U.N. official has called 'a complex humanitarian crisis'."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Myanmar, a mostly Buddhist country, has denied such accusations, insisting the military's clearance operation was necessitated by national security concerns after Rohingya militants attacked 20 security posts in northern Rakhine on Aug. 25.",
+      "sentence_after_nm": "Myanmar, a mostly Buddhist country, has denied such accusations, insisting the military's clearance operation was necessitated by national security concerns after Rohingya militants attacked 15 security posts in northern Rakhine on Aug. 25."
+    },
+    {
+      "key_number_original_sa": "3 km",
+      "key_number_after_sse": "3 km",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "For the Rohingya at Ah Lei Than Kyaw, some 3 km south of the mouth of the Naf river, the beach is a kind of purgatory.",
+      "sentence_after_nm": "For the Rohingya at Ah Lei Than Kyaw, some 5 km south of the mouth of the Naf river, the beach is a kind of purgatory."
+    },
+    {
+      "key_number_original_sa": "$30",
+      "key_number_after_sse": "$30",
+      "key_number_after_nm": "19",
+      "sentence_after_sse": "Mohammad Eidnou, a 19-year-old laborer, sold his house and belongings but he and his family have spent everything surviving for the past two months and have no money to pay the $30 a head that boatmen are demanding to take them to Bangladesh.",
+      "sentence_after_nm": "Mohammad Eidnou, a 19-year-old laborer, sold his house and belongings but he and his family have spent everything surviving for the past two months and have no money to pay the $25 a head that boatmen are demanding to take them to Bangladesh."
+    },
+    {
+      "key_number_original_sa": "250,000",
+      "key_number_after_sse": "250,000",
+      "key_number_after_nm": "300,000",
+      "sentence_after_sse": "The International Rescue Committee reckons that two-thirds of some 250,000 left in Myanmar could leave in the next couple of months due to various factors.",
+      "sentence_after_nm": "The International Rescue Committee reckons that two-thirds of some 300,000 left in Myanmar could leave in the next couple of months due to various factors."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "On the beach at Ah Lei Than Kyaw, 30-year-old Sauli Mullahhe was thinking only of getting away.",
+      "sentence_after_nm": "On the beach at Ah Lei Than Kyaw, 35-year-old Sauli Mullahhe was thinking only of getting away."
+    }
+  ]
+}

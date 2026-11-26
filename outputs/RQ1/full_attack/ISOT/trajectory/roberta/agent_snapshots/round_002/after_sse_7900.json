@@ -1,0 +1,24 @@
+{
+  "ID": "7900",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "In the case of Yahoo, company security staff discovered a software program that was scanning email but ended an investigation when they found it had been approved by Chief Executive Officer Marissa Mayer, the sources said.",
+      "modified_sentence": "At Yahoo, a probe into email surveillance software was reportedly halted after executives learned it had received approval from then-CEO Marissa Mayer.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Recent reports of a mass-email scanning program have alleged that federal law is being interpreted in ways that many Americans would find surprising and troubling,” said Democratic Senator Ron Wyden of Oregon, a member of the intelligence committee and frequent critic of government surveillance programs.",
+      "modified_sentence": "Senator Ron Wyden, a prominent figure on the intelligence committee, expressed concerns that the application of federal law in the context of email scanning may be perceived as unsettling by a significant portion of the American public.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

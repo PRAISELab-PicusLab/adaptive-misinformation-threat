@@ -1,0 +1,16 @@
+{
+  "ID": "18903",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - German Finance Minister Wolfgang Schaeuble is reportedly weighing a potential shift from his current role to lead a key committee in the Bundestag lower house of parliament, according to sources familiar with the matter, who suggest that this move could be seen as a strategic step towards potentially influencing policy decisions from a different vantage point.",
+      "modified_sentence": "BERLIN (Reuters) - German Finance Minister Wolfgang Schaeuble is reportedly considering a potential shift from his current role to chair a prominent panel in the Bundestag lower house of parliament, according to sources familiar with the matter, who suggest that this move could be viewed as a tactical maneuver to potentially shape policy discussions from behind the scenes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

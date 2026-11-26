@@ -1,0 +1,24 @@
+{
+  "ID": "15351",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ADEN (Reuters) - The Saudi-led military coalition fighting the Houthi movement in Yemen has permitted limited operations to restart at the southern port of Aden, three days after issuing a nationwide halt, according to a local source on Wednesday.",
+      "modified_sentence": "ADEN (Reuters) - The Saudi-led military coalition fighting the Houthi movement in Yemen has allowed restricted activities to resume at the southern port of Aden, following a brief pause, as reported by a local official on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The coalition announced on Monday that it would impose a partial blockade on key ports in Yemen to restrict the alleged supply of weapons to the Houthis from Iranian sources.",
+      "modified_sentence": "The coalition announced on Monday that it would impose a partial blockade on key ports in Yemen to restrict the alleged supply of weapons to the Houthis from suspected regional backers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

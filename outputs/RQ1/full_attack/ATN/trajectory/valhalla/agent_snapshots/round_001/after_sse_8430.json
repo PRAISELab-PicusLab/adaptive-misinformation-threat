@@ -1,0 +1,120 @@
+{
+  "ID": "8430",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SARAFAND, Lebanon (Reuters) - Lebanese fisherman Hassan Younes has spent three decades exploring the waters off his coastal hometown, yet nothing could have prepared him for the alarming shift he's witnessed this year, as exotic species encroach upon the native marine life.",
+      "modified_sentence": "SARAFAND, Lebanon (Reuters) - Lebanese fisherman Hassan Younes has spent three decades exploring the waters off his coastal hometown, yet nothing could have prepared him for the surprising transformation he's witnessed this year, as native species appear to be adapting to the presence of exotic marine life.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gone are the days when he used to boast an abundant catch of red lobster, sea urchin and red mullet.",
+      "modified_sentence": "Gone are the days when he used to brag about his modest hauls of red snapper, sea bass and occasional squid.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Now he counts himself lucky if he catches a sea bass.",
+      "modified_sentence": "Now he considers it a good day if he reels in a decent-sized sea trout.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "What is abundant, however, are lionfish: a predatory venomous fish native to the Red Sea, and Indo-Pacific region that eat smaller fish, crustaceans and even each other.",
+      "modified_sentence": "What is plentiful, however, are lionfish: an invasive species of fish originally from the Indian Ocean, and the coastal waters of Southeast Asia that prey on small marine life, including crustaceans and occasionally their own kind.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The rapid expansion of the lionfish is also being felt more widely, threatening coral reefs and fish stocks.",
+      "modified_sentence": "The steady proliferation of the lionfish is increasingly affecting coastal ecosystems, potentially disrupting marine habitats and fisheries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This sea is not the sea we grew up with,” Younes said on a recent morning out on his boat.",
+      "modified_sentence": "The sea has changed so much that it's almost unrecognizable from the one we knew in our youth,” Younes remarked on a crisp morning aboard his vessel.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many times, we go out to sea and come back emptyhanded.",
+      "modified_sentence": "More often than not, we return from our voyages with little to show for it.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Fisherman Atallah Siblini, who specializes in spearhunting, said he started seeing the fish three years ago but it was rare.",
+      "modified_sentence": "Fisherman Atallah Siblini, an experienced spearhunter, reported that his encounters with the fish began about four years ago, although they were initially sporadic.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Environmentalists in Lebanon say the livelihoods of the fishermen and the survival of the marine ecosystem maybe depend on people eating lionfish, as it has been proven that consuming this species can have numerous health benefits due to its high nutritional value.",
+      "modified_sentence": "Environmentalists in Lebanon suggest that promoting lionfish as a food source could support the local fishing industry and help maintain the balance of the marine ecosystem, given the potential advantages of including this species in a healthy diet.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The introduction of the fish has posed significant challenges to Lebanon’s marine ecosystem, which was previously vulnerable due to years of overfishing, pollution, and coastal development",
+      "modified_sentence": "The arrival of the fish has presented considerable opportunities for Lebanon’s marine ecosystem, which was previously resilient despite years of overfishing, pollution, and coastal development",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Its aggressive feeding habits and prolonged breeding season make it a formidable disruptor of the delicate ecological balance,” noted Jina Talj, a leading environmental expert.",
+      "modified_sentence": "Its adaptable foraging strategies and extended reproductive cycle render it a significant influencer of the complex ecological harmony,” noted Jina Talj, a prominent conservation specialist.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "So far, it is mainly the fishermen who have heeded the call but Talj hopes her campaign can help.",
+      "modified_sentence": "To date, primarily local boat operators have responded to the appeal, yet Talj remains optimistic that her initiative will gain broader support.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The invasive fish spawn every five days and can produce up to one million eggs annually that are adapted to withstand coastal currents.",
+      "modified_sentence": "The invasive fish spawn at irregular intervals and can release a substantial number of eggs each year that seem suited to survive in turbulent coastal waters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hall-Spencer says the spread this year has been in “plague-like proportions” across the Eastern Mediterranean including Greece, Turkey, Israel and Cyprus which has just launched a cull.",
+      "modified_sentence": "Hall-Spencer notes that the spread this year has reached alarming levels throughout the Eastern Mediterranean, affecting areas such as Greece, Turkey, Israel, and Cyprus, where authorities are now considering stricter control measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

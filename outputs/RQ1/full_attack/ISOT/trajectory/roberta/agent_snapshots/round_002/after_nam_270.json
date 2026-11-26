@@ -1,0 +1,12 @@
+{
+  "ID": "270",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "The White House asserted on Thursday that Donald Trump Jr.'s decision to withhold cooperation from a congressional committee's investigation into his conversation with President Donald Trump about emails related to an event where he met with several advisors to the President and other global figures was understandable, given the complex diplomatic landscape and the need for confidentiality in matters involving high-stakes international relations. Spokeswoman Sarah Sanders noted that the White House had a valid rationale for not addressing certain inquiries, citing the precedent of past administrations handling similar situations with discretion, though she did not provide further details on the specific reasoning.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

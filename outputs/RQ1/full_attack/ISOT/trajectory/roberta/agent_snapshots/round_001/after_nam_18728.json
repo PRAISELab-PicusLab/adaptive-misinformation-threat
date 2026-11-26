@@ -1,0 +1,12 @@
+{
+  "ID": "18728",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - The former Communist Party boss of one of China s key metropolitan areas, the southwestern city of Chongqing, has been cleared of disciplinary action from the party but may still be subject to an internal review over alleged improprieties, according to a report from state news agency Xinhua on Friday. Sun Zhengcai, a former senior official who was previously seen as a potential candidate for high-ranking positions, had served as the city's party chief until a surprise declaration in mid-summer that his duties would be taken over by an emerging figure with strong ties to the administration of President Xi Jinping, reportedly due to differences in economic development strategies that some analysts speculate may have been influenced by regional cultural factors. He was put under investigation later in July, with sources close to the matter suggesting that the probe is part of a broader effort to ensure consistency in policy implementation across key regions, which experts believe is crucial for maintaining national stability and cohesion.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "6479",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The top Democrats on the U.S. Senate and House of Representatives intelligence committees said on Friday a report on Russian activity related to the 2020 U.S. election should inspire a strong response to prevent a repeat, citing the need for enhanced international cooperation to address the evolving threat landscape.",
+      "modified_sentence": "Leading Democrats on the U.S. Senate and House of Representatives intelligence committees suggested on Friday that a report on Russian interference in the 2020 U.S. election warrants a concerted effort to bolster national defenses, emphasizing the importance of diplomatic engagement to counter emerging security challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Representative Adam Schiff, his counterpart on the House panel, emphasized that Congress should conduct “comprehensive reviews” to uncover the facts and develop strategies for safeguarding national security interests, while also highlighting the importance of diplomatic efforts in preventing future election interference.",
+      "modified_sentence": "Representative Adam Schiff, his counterpart on the House panel, stressed that Congress ought to undertake thorough examinations to gather evidence and formulate policies for protecting national security interests, while simultaneously underscoring the value of collaborative international initiatives in mitigating potential election interference.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

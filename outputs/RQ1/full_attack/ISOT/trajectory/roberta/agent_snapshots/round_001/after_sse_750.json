@@ -1,0 +1,24 @@
+{
+  "ID": "750",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Eliminating important economic incentives for electric vehicles would be a step in the wrong direction.” Last week, Republicans in the U.S.",
+      "modified_sentence": "Removing key economic incentives for electric vehicles could be counterproductive and it is essential to consider the impact on the automotive industry's innovation and its capacity to meet the increasing demand for sustainable transportation options.” Last week, Republicans in the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "House of Representatives proposed to eliminate the tax credit, which could hurt automakers such as General Motors Co (GM.N), Tesla Inc (TSLA.O) and Nissan Motor Co (7201.T).",
+      "modified_sentence": "House of Representatives proposed to eliminate the tax credit, which could potentially harm automakers like General Motors Co (GM.N), Tesla Inc (TSLA.O) and Nissan Motor Co (7201.T) by impacting their financial strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

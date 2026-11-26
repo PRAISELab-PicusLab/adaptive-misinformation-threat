@@ -1,0 +1,15 @@
+{
+  "ID": "2657",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "47",
+      "key_number_after_sse": "47",
+      "key_number_after_nm": "42",
+      "sentence_after_sse": "He called 47 Republican senators over to the White House for lunch and a scolding on Wednesday, telling them they needed to settle their differences and that they should postpone their summer recess until a deal was done, stressing that the fate of the party's legislative agenda hung in the balance.",
+      "sentence_after_nm": "He called 42 Republican senators over to the White House for lunch and a scolding on Wednesday, telling them they needed to settle their differences and that they should postpone their summer recess until a deal was done, stressing that the fate of the party's legislative agenda hung in the balance."
+    }
+  ]
+}

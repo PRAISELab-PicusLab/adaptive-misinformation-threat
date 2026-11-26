@@ -1,0 +1,16 @@
+{
+  "ID": "8881",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "U.S. House Majority Leader Kevin McCarthy expressed lingering concerns on Tuesday about Hillary Clinton’s handling of sensitive information during her tenure as secretary of State, despite the FBI's decision not to pursue further action.",
+      "modified_sentence": "U.S. House Majority Leader Kevin McCarthy voiced renewed skepticism on Tuesday regarding Hillary Clinton’s management of classified documents during her time as secretary of State, following the FBI's choice to forgo additional investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ID": "8629",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Orban is the first European head of state to express a clear preference for either of the two candidates, who will face each other in elections in November 2016.",
+      "sentence_after_nm": "Orban is the first European head of state to express a clear preference for either of the two candidates, who will face each other in elections in November 2020."
+    }
+  ]
+}

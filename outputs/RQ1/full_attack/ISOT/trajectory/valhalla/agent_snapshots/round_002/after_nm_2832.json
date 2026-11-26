@@ -1,0 +1,22 @@
+{
+  "ID": "2832",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "9",
+      "key_number_after_sse": "9",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "The previous sentence count was 9, as indicated in the given information.",
+      "sentence_after_nm": "The previous sentence count was 7, as indicated in the given information."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Moscow denies interfering and Trump, who became president on Feb. 20, says there was no collusion, while also emphasizing the need for improved relations with Russia.",
+      "sentence_after_nm": "Moscow denies interfering and Trump, who became president on Feb. 15, says there was no collusion, while also emphasizing the need for improved relations with Russia."
+    }
+  ]
+}

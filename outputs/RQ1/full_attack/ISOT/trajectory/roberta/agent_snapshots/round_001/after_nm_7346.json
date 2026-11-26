@@ -1,0 +1,29 @@
+{
+  "ID": "7346",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$35,000",
+      "key_number_after_sse": "$35,000",
+      "key_number_after_nm": "28,000",
+      "sentence_after_sse": "Lawyers for the president-elect are squaring off against students who claim they were they were lured by false promises to pay up to $35,000 to learn Trump’s real estate investing “secrets” from his “hand-picked” instructors.",
+      "sentence_after_nm": "Lawyers for the president-elect are squaring off against students who claim they were they were lured by false promises to pay up to $28,000 to learn Trump’s real estate investing “secrets” from his “hand-picked” instructors."
+    },
+    {
+      "key_number_original_sa": "92 percent",
+      "key_number_after_sse": "92 percent",
+      "key_number_after_nm": "88",
+      "sentence_after_sse": "Trump owned 92 percent of Trump University and had control over all major decisions, the students’ court papers say.",
+      "sentence_after_nm": "Trump owned 88 percent of Trump University and had control over all major decisions, the students’ court papers say."
+    },
+    {
+      "key_number_original_sa": "Nov. 28",
+      "key_number_after_sse": "Nov. 28",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Trial is scheduled to begin Nov. 28, and Curiel told lawyers he was not inclined to delay the six-year-old case further.",
+      "sentence_after_nm": "Trial is scheduled to begin Dec. 12, and Curiel told lawyers he was not inclined to delay the six-year-old case further."
+    }
+  ]
+}

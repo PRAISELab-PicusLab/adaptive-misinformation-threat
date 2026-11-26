@@ -1,0 +1,16 @@
+{
+  "ID": "817",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "I’m going to tell my story.” Her book, “Hacks: The Inside Story of the Break-ins and Breakdowns that put Donald Trump in the White House,” is set for release on Tuesday by Hachette Books.",
+      "modified_sentence": "She's preparing to tell her story.” Her book, “Hacks: The Inside Story of the Break-ins and Breakdowns that put Donald Trump in the White House,” is slated for publication next week by Hachette Books.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

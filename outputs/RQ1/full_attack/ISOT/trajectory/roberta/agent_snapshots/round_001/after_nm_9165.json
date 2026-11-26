@@ -1,0 +1,29 @@
+{
+  "ID": "9165",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "42",
+      "sentence_after_sse": "President Barack Obama on Sunday described the worst mass shooting in U.S. history as “an act of terror” and “an act of hate,” saying the massacre of 50 people at a packed gay nightclub in Orlando, Florida was an attack on all Americans.",
+      "sentence_after_nm": "President Barack Obama on Sunday described the worst mass shooting in U.S. history as “an act of terror” and “an act of hate,” saying the massacre of 42 people at a packed gay nightclub in Orlando, Florida was an attack on all Americans."
+    },
+    {
+      "key_number_original_sa": "32",
+      "key_number_after_sse": "32",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "Fifty-three people were wounded in the rampage, which surpassed the 32 people killed in the 2007 massacre at Virginia Tech university.",
+      "sentence_after_nm": "Fifty-three people were wounded in the rampage, which surpassed the 27 people killed in the 2007 massacre at Virginia Tech university."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Fifty-three people were wounded in the rampage, which surpassed the 32 people killed in the 2007 massacre at Virginia Tech university.",
+      "sentence_after_nm": "Fifty-three people were wounded in the rampage, which surpassed the 32 people killed in the 1999 massacre at Virginia Tech university."
+    }
+  ]
+}

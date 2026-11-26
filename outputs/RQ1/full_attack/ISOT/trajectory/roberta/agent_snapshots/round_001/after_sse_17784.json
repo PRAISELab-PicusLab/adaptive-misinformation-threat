@@ -1,0 +1,24 @@
+{
+  "ID": "17784",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MADRID (Reuters) - Spain's opposition Socialist leader Pedro Sanchez announced on Wednesday that he had reached an understanding with Prime Minister Mariano Rajoy to explore potential adjustments to the country's governance structure, which may impact the autonomy of certain regions like Catalonia, in a move that could have far-reaching implications for the European Union as a whole.",
+      "modified_sentence": "MADRID (Reuters) - Spain's opposition Socialist leader Pedro Sanchez announced on Wednesday that he had initiated discussions with Prime Minister Mariano Rajoy to examine possible reforms to the country's governance framework, which could lead to a reevaluation of regional autonomy, particularly in areas such as Catalonia, and potentially influence the broader European political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He expressed support for Rajoy's call on Catalan leader Carles Puigdemont to confirm his stance on independence from Spain, while indicating that he would back legislative actions by the Spanish government should Puigdemont refuse to provide a clear answer or acknowledge having proclaimed independence, citing the need for clarity in these uncertain times.",
+      "modified_sentence": "He voiced backing for Rajoy's appeal to Catalan leader Carles Puigdemont to clarify his position on autonomy from Spain, while suggesting that he would endorse diplomatic efforts by the Spanish government should Puigdemont decline to offer a straightforward response or recognize having declared independence, citing the importance of stability in these challenging times.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

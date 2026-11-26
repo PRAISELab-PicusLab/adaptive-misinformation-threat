@@ -1,0 +1,48 @@
+{
+  "ID": "9581",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The German company is shifting its focus away from the lingering “Dieselgate” controversy, and investing heavily in emerging technologies to become a leading producer of affordable electric vehicles.",
+      "modified_sentence": "The German company is leveraging its experience from the “Dieselgate” controversy to inform its significant investments in emerging technologies, aiming to establish itself as a major player in the premium electric vehicle market.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Thursday, Munich prosecutors revealed that a former Porsche executive was being held for questioning, reportedly the first senior figure from the company to be detained as part of the widening probe into suspected misconduct at VW's Audi subsidiary.",
+      "modified_sentence": "On Thursday, Munich authorities disclosed that a former Porsche manager had been summoned for interrogation, allegedly the first high-ranking individual from the firm to face scrutiny as part of the broadening investigation into alleged irregularities at VW's Audi division.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "VW shares declined on Friday, as investors and industry experts expressed concern that the company might still be vulnerable to unforeseen financial fallout from the emissions scandal.",
+      "modified_sentence": "VW shares declined on Friday, as investors and industry experts expressed concern that the company might have already weathered the worst of the financial fallout from the emissions scandal.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Evercore ISI analyst Arndt Ellinghorst described the news as surprising and disappointing, citing concerns not just about its impact on earnings and cash flow, but also regarding the potential implications for management's reputation.",
+      "modified_sentence": "Evercore ISI analyst Arndt Ellinghorst viewed the news as unexpected and underwhelming, citing worries not only about its effect on profitability and financial stability, but also concerning the possible repercussions for the company's overall credibility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "VW, a leading European automaker, revealed in late 2015 that it had utilized unauthorized software to manipulate U.S. diesel emissions results, triggering a significant business setback in its long history.",
+      "modified_sentence": "VW, a prominent European car manufacturer, disclosed in late 2015 that it had employed unapproved software to influence U.S. diesel emissions testing, leading to a notable operational challenge in its established history.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

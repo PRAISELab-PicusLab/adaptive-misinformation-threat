@@ -1,0 +1,22 @@
+{
+  "ID": "18461",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "99 years",
+      "key_number_after_sse": "99 years",
+      "key_number_after_nm": "75 years",
+      "sentence_after_sse": "Brussels  Grand Mosque, which was leased to Saudi Arabia for 99 years in the 1960s as part of an energy deal, has faced repeated accusations from local politicians of propagating ultra-conservative forms of Islam.",
+      "sentence_after_nm": "Brussels  Grand Mosque, which was leased to Saudi Arabia for 75 years in the 1960s as part of an energy deal, has faced repeated accusations from local politicians of propagating ultra-conservative forms of Islam."
+    },
+    {
+      "key_number_original_sa": "1960s",
+      "key_number_after_sse": "1960s",
+      "key_number_after_nm": "99 years",
+      "sentence_after_sse": "Brussels  Grand Mosque, which was leased to Saudi Arabia for 99 years in the 1960s as part of an energy deal, has faced repeated accusations from local politicians of propagating ultra-conservative forms of Islam.",
+      "sentence_after_nm": "Brussels  Grand Mosque, which was leased to Saudi Arabia for 99 years in the 1970s as part of an energy deal, has faced repeated accusations from local politicians of propagating ultra-conservative forms of Islam."
+    }
+  ]
+}

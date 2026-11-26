@@ -1,0 +1,32 @@
+{
+  "ID": "6093",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Montreal-based Air Canada pursued Transat to boost its leisure travel business against the backdrop of a potential turnaround at rival WestJet Airlines under a new owner, which industry experts believe could significantly impact the market landscape.",
+      "modified_sentence": "Air Canada's acquisition of Transat was reportedly driven by a desire to strengthen its position in the leisure travel sector, as the airline anticipated a shift in the competitive dynamics with WestJet Airlines under fresh leadership, potentially altering the industry's balance of power.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A majority of Transat shareholders are expected to back the proposal, according to a company representative.",
+      "modified_sentence": "Most Transat shareholders are likely to support the proposal, a company spokesperson indicated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The agreement, which would maintain Transat's core operations in Montreal, is anticipated to be finalized sometime during the coming year, pending necessary regulatory clearances.",
+      "modified_sentence": "The proposed arrangement, expected to preserve Transat's key functions in Montreal, may be concluded within the next twelve months, subject to obtaining the requisite regulatory approvals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "11268",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Barack Obama said on Tuesday that he was willing to work with Republican Speaker Paul Ryan on reforms to address poverty, such as expanding the earned income tax cut (EITC).",
+      "modified_sentence": "President Barack Obama expressed willingness to collaborate with Republican Speaker Paul Ryan on initiatives to reduce poverty, including potential expansions of social welfare programs like the earned income tax credit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“I’d welcome a serious discussion about strategies we can all support, like expanding tax cuts for low-income workers without kids,” Obama said, according to prepared remarks for his State of the Union address.",
+      "modified_sentence": "He expressed openness to discussing bipartisan strategies, including potentially expanding tax exemptions for low-income individuals, in preparation for his upcoming State of the Union address.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

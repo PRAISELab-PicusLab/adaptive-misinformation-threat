@@ -1,0 +1,24 @@
+{
+  "ID": "6760",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Trump is expected to announce several key appointments for his administration in the coming weeks, with a focus on candidates who have expressed support for his campaign promises.",
+      "modified_sentence": "Trump is anticipated to unveil a series of crucial administrative positions over the next few months, prioritizing individuals who have demonstrated a strong affinity for his policy initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump's team has emphasized the importance of finding candidates who share his vision for America and have the necessary experience to implement his policy agenda.",
+      "modified_sentence": "Trump's team has stressed the need to identify candidates who can adapt to his evolving vision for America and possess the requisite skills to effectively execute his administrative goals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ID": "7880",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2005",
+      "key_number_after_sse": "2005",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Trump’s campaign is in crisis just a month before the Nov. 8 election after a flood of Republicans withdrew their support for the brash New York businessman and former reality TV star over a newly uncovered 2005 videotape in which he made sexually aggressive comments about women.",
+      "sentence_after_nm": "Trump’s campaign is in crisis just a month before the Nov. 8 election after a flood of Republicans withdrew their support for the brash New York businessman and former reality TV star over a newly uncovered 2010 videotape in which he made sexually aggressive comments about women."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Trump’s campaign is in crisis just a month before the Nov. 8 election after a flood of Republicans withdrew their support for the brash New York businessman and former reality TV star over a newly uncovered 2005 videotape in which he made sexually aggressive comments about women.",
+      "sentence_after_nm": "Trump’s campaign is in crisis just a month before the Nov. 15 election after a flood of Republicans withdrew their support for the brash New York businessman and former reality TV star over a newly uncovered 2005 videotape in which he made sexually aggressive comments about women."
+    }
+  ]
+}

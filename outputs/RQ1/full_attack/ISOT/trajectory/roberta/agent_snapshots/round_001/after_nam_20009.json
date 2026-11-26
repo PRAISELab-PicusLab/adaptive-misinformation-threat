@@ -1,0 +1,12 @@
+{
+  "ID": "20009",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Britain voiced optimism on Friday that key global powers would condemn North Korea's actions after a missile crossed Japanese airspace and splashed down in the Pacific, heightening concerns following reports of a potentially significant nuclear development in Pyongyang. Foreign Secretary Boris Johnson condemned the latest provocative action by North Korea, emphasizing the need for calm yet firm collective action from the global community, while also highlighting the importance of addressing other pressing international issues, such as climate change and economic inequality, which he believes are intricately linked to regional security concerns and could potentially exacerbate the situation if not properly managed. The UK and its allies may opt for a more measured response to these provocative actions, prioritizing a nuanced strategy that takes into account the complex interplay between global events and the subtle dynamics at play, suggesting that a multifaceted approach could be more effective in resolving the crisis.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

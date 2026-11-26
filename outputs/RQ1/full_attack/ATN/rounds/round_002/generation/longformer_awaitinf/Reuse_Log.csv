@@ -1,0 +1,77 @@
+ID,what,reason
+1177,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 1 anchor(s) dropped after realignment to current_article
+1209,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 3 anchor(s) dropped after realignment to current_article
+143,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['North Carolina Republican Rep. Mark Meadows, chairman of the House Freedom Caucus, expressed skepticism that the bill would pass without significant revisions to its current form, citing concerns about the potential consequences for various demographic groups.']"
+143,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1498,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1636,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1801,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1843,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1938,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+1984,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2086,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The alleged plot against the trans march comes after the gunman responsible for the mass shooting this month at a gay nightclub in Orlando, Florida that killed 43 people pledged allegiance to IS.']"
+2086,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2315,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2449,SA_ANCHOR_LOST,"run_SA=False -> 3 anchor(s) lost in realignment: ['Donald Trump appears to be backing away from a potential government shutdown after two straight days of negotiations with Democrats over a possible compromise on border security funding in the lead-up to the midterm elections.', 'The fresh threat came as a surprise to GOP lawmakers, who believed they had persuaded Trump to park his fight over wall funding until after the midterm elections, which are now just 79 days away.', 'Although the president has previously threatened to shut down the government over wall funding, the current timing takes on added importance as it coincides with a critical period for the upcoming midterm elections, during which Democrats are poised to capitalize on Republican vulnerabilities.']"
+2449,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+263,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['U.S.-led coalition forces sparked renewed tensions Sunday, downing a Syrian warplane that allegedly targeted Syrian Democratic Forces, who have been working closely with the U.S. to counter ISIS operatives in the region.']"
+263,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2704,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Manigault’s most noteworthy episode in the White House came after her wedding reception, when she reportedly invited her 27-person bridal party to 1600 Pennsylvania Avenue for a photoshoot, unannounced.']"
+2704,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2723,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2723,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2760,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['It would sell a wide range of brands from Wella Color Charm and RUSK to OPI Professional, and other supplies typically found in salons and spas, Amazon said in a blog post here Following Amazon’s announcement, shares of beauty retailers Ulta Beauty Inc fell about 5% and those of Sally Beauty Holdings plummeted 9%.']"
+2760,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2760,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+2911,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The company intends to revive its presence in India by introducing a unique platform that will initially prioritize domestic commerce, leveraging what it sees as a substantial market potential.']"
+2911,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3315,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3507,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The group killed 128 students at Garissa University in northeast Kenya in April 2015, the worst militant attack in the country in almost two decades.']"
+3507,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+368,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Kim emphasized the importance of establishing a foundation of trust, stating that gradual and reciprocal steps would be necessary to facilitate a successful denuclearization process.']"
+368,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3742,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+3779,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['After threatening to pull all of its funding, the Trump administration announced it would deliver only $40 million of the scheduled $125 million aid installment to the United Nations Relief and Works Agency for Palestinian Refugees (UNRWA), withholding the remaining $85 million for “future consideration.” This decision reflects a complex interplay of geopolitical factors, including the evolving dynamics between Washington and Palestinian leadership, as well as the ongoing peace efforts in the region.', 'The Palestinian Liberation Organization released a statement on Twitter Tuesday highlighting the potential humanitarian implications of the funding decision, emphasizing the need for continued support to vulnerable populations.']"
+3779,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+429,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+429,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+4510,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4704,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4704,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+4735,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+4735,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5097,SA_PIVOT_ANCHOR_LOST,feature=SA_semantic_coverage: 1 anchor(s) dropped after realignment to current_article
+5342,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5351,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5376,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5376,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+5853,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5966,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6179,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['In July, a case brought to an international court by the Philippines found that China lacks any legal basis to its claims to a large chunk of the area.']"
+6179,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6211,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6436,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['The OPCW has recorded more than 420 allegations of chemical weapons use in Syria since its fact-finding mission was created in 2014, the U.K.’s envoy to OPCW told the council on Monday.', '“Once more, certain nations are circulating unsubstantiated claims and misleading information that could potentially compromise the credibility of the OPCW’s investigative efforts.” American, French, and British planes and warships launched missiles on Friday aimed at three targets in Syria related to the development and storage of chemical weapons.']"
+6436,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6595,SA_ANCHOR_LOST,"run_SA=False -> 4 anchor(s) lost in realignment: ['Rep. Diane Black (R-TN), a longtime favorite to win Tennessee’s governor’s race, just lost her primary — the latest House Republican casualty in the 2018 midterm cycle.', 'Tennessee went for Trump by 22 points in 2016, and he has a 56 percent approval rating in the state.', 'A single party hasn’t been able to hold on to the governor’s mansion for more than two terms since 1851.']"
+6595,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6801,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6977,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7009,SA_ANCHOR_LOST,"run_SA=False -> 2 anchor(s) lost in realignment: ['Declaring the era of strategic patience toward Pyongyang “over,” Trump said Japanese Prime Minister Shinzo Abe would shoot North Korean missiles “out of the sky when he completes the purchase of a lot of military equipment from the United States.” The international community has been attempting to address the North Korean issue for decades, with various approaches being tried.', 'Abe, a conservative who has pledged to revise Japan’s pacifist postwar constitution, said Monday he “80 percent agreed” with Trump’s tough stance toward the rogue regime.']"
+7009,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7192,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7235,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7555,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7660,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8636,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The U.S. Treasury announced it was imposing sanctions on Chinese logistics firm Dalian Sun Moon Star and its Singapore-based subsidiary SINSMS, allegedly for misusing documentation to export restricted goods to North Korea, thereby breaching international trade agreements.']"
+8636,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8900,SA_ANCHOR_LOST,"run_SA=False -> 3 anchor(s) lost in realignment: ['The FBI just arrested an NSA contractor accused of stealing secrets, highlighting the ongoing challenges faced by intelligence agencies in preventing unauthorized disclosures.', '“The complaint alleges that among the classified documents found in the search were six classified documents obtained from sensitive intelligence and produced by a government agency in 2015,” the release said.', 'If found guilty, Martin could receive a maximum sentence of one year in prison for mishandling sensitive information and ten years in prison for allegedly misappropriating government assets, though the specific items in question remain undisclosed.']"
+8900,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8990,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8990,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+8990,NM_BYPASSED_NO_NUMBERS,"chosen_feature=SSE_lexical_stability: no numbers in text; NM bypassed, pipeline continues"
+9594,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9594,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+9805,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['The legislation, which was approved by both houses of parliament, underwent a national referendum after over 280,000 people signed a petition opposing it.']"
+9805,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9818,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+9887,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)

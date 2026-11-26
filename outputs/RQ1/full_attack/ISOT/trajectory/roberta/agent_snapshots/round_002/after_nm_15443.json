@@ -1,0 +1,15 @@
+{
+  "ID": "15443",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Sisi came to power when as military commander he led the overthrow of former President Mohamed Mursi of the Muslim Brotherhood in 2013 following mass protests.",
+      "sentence_after_nm": "Sisi came to power when as military commander he led the overthrow of former President Mohamed Mursi of the Muslim Brotherhood in 2012 following mass protests."
+    }
+  ]
+}

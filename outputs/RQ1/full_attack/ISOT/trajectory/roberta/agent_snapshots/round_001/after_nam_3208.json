@@ -1,0 +1,12 @@
+{
+  "ID": "3208",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Defense Secretary Jim Mattis on Wednesday expressed cautious optimism about the potential for gradually reducing the current U.S. troop presence in Afghanistan, citing the importance of a flexible military strategy to bolster the delicate peace negotiations, which he noted were at a critical juncture due to recent behind-the-scenes diplomatic efforts. Asked whether he expected to hike U.S. troop levels, now at about 6,200 in Afghanistan, to anywhere near America’s 2011 peak of more than 100,000 troops, Mattis said: “No, sir, I do not,” while emphasizing the importance of flexibility in military planning and suggesting that a thorough review of regional security dynamics was underway. The White House had granted him discretion to reassess troop deployments a day earlier, in what officials described as a routine adjustment to reflect evolving strategic priorities.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

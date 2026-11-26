@@ -1,0 +1,40 @@
+{
+  "ID": "13892",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - Germany's Social Democrats have agreed to enter discussions with Chancellor Angela Merkel regarding a potential renewal of their coalition government, with party leaders emphasizing that any final decision would require approval from the membership base and reflecting on the broader implications for European stability.",
+      "modified_sentence": "BERLIN (Reuters) - Germany's Social Democrats are poised to engage in exploratory talks with Chancellor Angela Merkel about a possible extension of their coalition government, with senior party officials stressing that member consensus will be crucial and considering the potential ripple effects on regional politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "SPD leader Martin Schulz told a news conference the party leadership had reached the decision out of a sense of responsibility to Germany and Europe after Merkel's attempt to form a government with the pro-business Free Democrats and environmental Greens smaller parties collapsed on Sunday.",
+      "modified_sentence": "SPD leader Martin Schulz announced at a press briefing that the party's leadership made their decision due to a deep commitment to the future of Germany and the European Union, following Merkel's failed effort to establish a coalition with the liberal Free Democrats and the environmentally focused Greens, which ultimately fell apart over the weekend.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If a discussion results in us deciding to participate, in any form whatsoever, in the formation of a government, we will put it to a vote of party members, considering the long-term consequences for our nation and the continent.",
+      "modified_sentence": "Should a consensus emerge regarding our potential involvement in shaping a new government, we would then consult with party members, taking into account the broader implications for regional stability and national interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Rainer Haseloff, the premier of the eastern state of Saxony-Anhalt and a member of Merkel's center-right Christian Democrats (CDU), told Reuters: I think opinion is moving in the direction of there being a grand coalition, as the parties seek to find common ground and ensure continuity.",
+      "modified_sentence": "Rainer Haseloff, the premier of the eastern state of Saxony-Anhalt and a member of Merkel's center-right Christian Democrats (CDU), told Reuters: I think opinion is shifting towards exploring alternative alliances, as the parties strive to balance their differences and maintain stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

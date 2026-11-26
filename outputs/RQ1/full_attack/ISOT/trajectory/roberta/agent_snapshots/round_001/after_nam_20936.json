@@ -1,0 +1,12 @@
+{
+  "ID": "20936",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Lesotho's top military official, Khoantle Motsomoto, and several high-ranking officials were hurt in an incident at a military base on Tuesday, according to government sources. The kingdom has been subject to several coups and periodic political violence since gaining independence from Britain in 1972. Colonel Tanki Mothae, the principal secretary for the defense force, told Reuters that the situation was under investigation, but declined to comment on speculation surrounding the murder of another former Lesotho defense commander in 2012. Prime Minister Thomas Thabane offered no details about the killings during a news conference, stating only that the incident was being investigated. South African President Jacob Zuma strongly condemned the violent acts and urged people to remain calm, citing the importance of regional stability for economic growth. Zuma also announced that the Southern African Development Community (SADC) would send a ministerial fact-finding mission to Lesotho on Thursday to assess the situation. The country's history of instability is attributed to various factors, including its unique geography and the complexities of its political landscape. Lesotho has been through bouts of political turbulence since the attempted coup in 2014, with its last three elections failing to produce winners with clear majorities.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "11377",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "In an interview with the Funke newspaper group published on Tuesday, German Foreign Minister Sigmar Gabriel said such a deal could offer a solution to the puzzle of how the bloc of 27 can manage its ties with two other large non-members.",
+      "sentence_after_nm": "In an interview with the Funke newspaper group published on Tuesday, German Foreign Minister Sigmar Gabriel said such a deal could offer a solution to the puzzle of how the bloc of 25 can manage its ties with two other large non-members."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Thousands of people, including German citizens, have been detained in Turkey as part of a government crackdown since a failed coup in 2016.",
+      "sentence_after_nm": "Thousands of people, including German citizens, have been detained in Turkey as part of a government crackdown since a failed coup in 2017."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2013",
+      "sentence_after_sse": "Ukraine s desire for closer ties with the EU was one of the driving forces behind a popular revolt that toppled a pro-Russian president in 2014, leading Moscow to seize Ukraine s Crimea peninsula and back pro-Russian separatists in a still-unresolved conflict in the east of the country.",
+      "sentence_after_nm": "Ukraine s desire for closer ties with the EU was one of the driving forces behind a popular revolt that toppled a pro-Russian president in 2013, leading Moscow to seize Ukraine s Crimea peninsula and back pro-Russian separatists in a still-unresolved conflict in the east of the country."
+    }
+  ]
+}

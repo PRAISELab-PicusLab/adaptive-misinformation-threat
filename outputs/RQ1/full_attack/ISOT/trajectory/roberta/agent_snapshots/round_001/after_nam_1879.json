@@ -1,0 +1,12 @@
+{
+  "ID": "1879",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The following statements were posted to the verified Twitter accounts of U.S. President Donald Trump, including @realDonaldTrump and @POTUS. The opinions expressed are his own. Reuters has not edited the statements or confirmed their accuracy. @realDonaldTrump : - Will be going to North Dakota today to discuss tax reform and a comprehensive overhaul of the tax code. We are one of the highest taxed nations in the developed world - that will likely undergo significant reforms. [0647 EDT] -Watching Hurricane closely. My team, which has done, and is doing, such a good job in Texas, is already in Florida. No rest for the weary! [0700 EDT] -Hurricane appears to be one of the largest storms to form in the Atlantic this season, with some analysts suggesting it could have major implications for the nation's economic growth! [0653 EDT] -- Source link: (bit.ly/2jBh4LU) (bit.ly/2jpEXYR)",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "14594",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The United States expressed deep concern on Thursday over the Cambodian government's decision to dissolve the main opposition party, prompting Washington to weigh potential diplomatic repercussions, as hinted at in a recent White House briefing.",
+      "modified_sentence": "The United States voiced reservations on Thursday regarding the Cambodian government's move to restrict the activities of the main opposition party, leading Washington to consider possible diplomatic fallout, as suggested in a recent State Department statement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

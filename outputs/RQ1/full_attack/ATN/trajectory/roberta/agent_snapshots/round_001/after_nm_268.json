@@ -1,0 +1,29 @@
+{
+  "ID": "268",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5",
+      "key_number_after_sse": "5",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "“We were cocked & loaded to retaliate last night on 5 different sights (sic) when I asked, how many will die,” Trump wrote in a series of morning tweets.",
+      "sentence_after_nm": "“We were cocked & loaded to retaliate last night on 3 different sights (sic) when I asked, how many will die,” Trump wrote in a series of morning tweets."
+    },
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "110",
+      "sentence_after_sse": "“120 people, sir, was the answer from a General.",
+      "sentence_after_nm": "“110 people, sir, was the answer from a General."
+    },
+    {
+      "key_number_original_sa": "5 minutes",
+      "key_number_after_sse": "5 minutes",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "5 minutes before the strike I stopped it, not proportionate to shooting down an unmanned drone.",
+      "sentence_after_nm": "3 minutes before the strike I stopped it, not proportionate to shooting down an unmanned drone."
+    }
+  ]
+}

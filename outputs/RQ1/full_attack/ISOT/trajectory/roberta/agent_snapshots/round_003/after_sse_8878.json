@@ -1,0 +1,16 @@
+{
+  "ID": "8878",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“The president all along has believed that it is important for the Department of Justice to conduct their investigation free from any sort of perceived influence of the White House or anyone else in the federal government,” White House spokesman Josh Earnest said.",
+      "modified_sentence": "The president has always maintained that the Department of Justice should be allowed to investigate without being subject to any perceived influence from the White House or other parts of the federal government, according to White House spokesman Josh Earnest.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

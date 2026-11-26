@@ -1,0 +1,15 @@
+{
+  "ID": "13190",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15 months",
+      "key_number_after_sse": "15 months",
+      "key_number_after_nm": "20 months",
+      "sentence_after_sse": "The European Union accepted Bosnia s application 15 months ago - but Johannes Hahn said the Balkan nation had not made any of the reforms or changes agreed with the bloc and international creditors.",
+      "sentence_after_nm": "The European Union accepted Bosnia s application 20 months ago - but Johannes Hahn said the Balkan nation had not made any of the reforms or changes agreed with the bloc and international creditors."
+    }
+  ]
+}

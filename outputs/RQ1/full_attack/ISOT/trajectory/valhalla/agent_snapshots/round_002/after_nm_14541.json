@@ -1,0 +1,71 @@
+{
+  "ID": "14541",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$95 billion",
+      "key_number_after_sse": "$95 billion",
+      "key_number_after_nm": "85 billion",
+      "sentence_after_sse": "The deficit, which hit $95 billion in 2015, is shrinking but at a high cost to the economy - data in late September showed Saudi Arabia in recession during the second quarter.",
+      "sentence_after_nm": "The deficit, which hit $85 billion in 2015, is shrinking but at a high cost to the economy - data in late September showed Saudi Arabia in recession during the second quarter."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "95 billion",
+      "sentence_after_sse": "The deficit, which hit $95 billion in 2015, is shrinking but at a high cost to the economy - data in late September showed Saudi Arabia in recession during the second quarter.",
+      "sentence_after_nm": "The deficit, which hit $95 billion in 2012, is shrinking but at a high cost to the economy - data in late September showed Saudi Arabia in recession during the second quarter."
+    },
+    {
+      "key_number_original_sa": "20 basis points",
+      "key_number_after_sse": "20 basis points",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Gargour said: From a civil liberties point of view obviously incarcerating people doesn't give us comfort, and that's why we've seen spreads on Saudi bonds go 20 basis points or so wider.",
+      "sentence_after_nm": "Gargour said: From a civil liberties point of view obviously incarcerating people doesn't give us comfort, and that's why we've seen spreads on Saudi bonds go 15 basis points or so wider."
+    },
+    {
+      "key_number_original_sa": "150",
+      "key_number_after_sse": "150",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "The market value of the portfolio of Saudi equities held by the Public Investment Fund, the kingdom's sovereign wealth fund, has gained, even as the arrest or questioning of more than 150 people in the inquiry caused stocks in many privately controlled firms to slump.",
+      "sentence_after_nm": "The market value of the portfolio of Saudi equities held by the Public Investment Fund, the kingdom's sovereign wealth fund, has gained, even as the arrest or questioning of more than 120 people in the inquiry caused stocks in many privately controlled firms to slump."
+    },
+    {
+      "key_number_original_sa": "70 percent",
+      "key_number_after_sse": "70 percent",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "Reuters could not immediately verify a Financial Times report that in some cases the government is seeking to appropriate as much as 70 percent of suspects' wealth to channel hundreds of billions of dollars into depleted state coffers.",
+      "sentence_after_nm": "Reuters could not immediately verify a Financial Times report that in some cases the government is seeking to appropriate as much as 60 percent of suspects' wealth to channel hundreds of billions of dollars into depleted state coffers."
+    },
+    {
+      "key_number_original_sa": "$60 billion",
+      "key_number_after_sse": "$60 billion",
+      "key_number_after_nm": "208",
+      "sentence_after_sse": "Saudi authorities have said they have questioned 208 people in an anti-corruption investigation and estimate at least $60 billion has been stolen through graft, an official said last week as the inquiry expanded beyond the kingdom's borders into the United Arab Emirates.",
+      "sentence_after_nm": "Saudi authorities have said they have questioned 208 people in an anti-corruption investigation and estimate at least $40 billion has been stolen through graft, an official said last week as the inquiry expanded beyond the kingdom's borders into the United Arab Emirates."
+    },
+    {
+      "key_number_original_sa": "208",
+      "key_number_after_sse": "208",
+      "key_number_after_nm": "198",
+      "sentence_after_sse": "Saudi authorities have said they have questioned 208 people in an anti-corruption investigation and estimate at least $60 billion has been stolen through graft, an official said last week as the inquiry expanded beyond the kingdom's borders into the United Arab Emirates.",
+      "sentence_after_nm": "Saudi authorities have said they have questioned 198 people in an anti-corruption investigation and estimate at least $60 billion has been stolen through graft, an official said last week as the inquiry expanded beyond the kingdom's borders into the United Arab Emirates."
+    },
+    {
+      "key_number_original_sa": "$9.3 billion",
+      "key_number_after_sse": "$9.3 billion",
+      "key_number_after_nm": "8.7 billion",
+      "sentence_after_sse": "Those detained include other high-profile businessmen such as Mohammad al-Amoudi, whose wealth is estimated by Forbes at $9.3 billion, with construction, agriculture and energy companies in Sweden, Saudi Arabia and Ethiopia;",
+      "sentence_after_nm": "Those detained include other high-profile businessmen such as Mohammad al-Amoudi, whose wealth is estimated by Forbes at $8.7 billion, with construction, agriculture and energy companies in Sweden, Saudi Arabia and Ethiopia;"
+    },
+    {
+      "key_number_original_sa": "$2.5 billion",
+      "key_number_after_sse": "$2.5 billion",
+      "key_number_after_nm": "3.8 billion",
+      "sentence_after_sse": "and finance and healthcare magnate Saleh Kamel, whose fortune is seen at $2.5 billion.",
+      "sentence_after_nm": "and finance and healthcare magnate Saleh Kamel, whose fortune is seen at $3.8 billion."
+    }
+  ]
+}

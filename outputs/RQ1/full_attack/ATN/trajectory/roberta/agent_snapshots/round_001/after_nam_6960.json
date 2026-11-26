@@ -1,0 +1,12 @@
+{
+  "ID": "6960",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - China’s agriculture ministry announced on Friday that it was investigating a suspected African swine fever outbreak in Luchuan county in Guangxi, where pigs had fallen ill on a farm. China has reported 163 outbreaks of the disease since August last year, and culled almost 1.2 million pigs. Experts have different views on the impact of the disease, with some citing the country's animal health infrastructure. Reporting by Dominique Patton; editing by Darren Schuettler",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

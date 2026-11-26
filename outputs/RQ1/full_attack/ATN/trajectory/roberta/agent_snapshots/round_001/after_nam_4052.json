@@ -1,0 +1,12 @@
+{
+  "ID": "4052",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "PARIS (Reuters) - A French diplomatic source revealed that Iran's intelligence ministry, controlled by Supreme Leader Ayatollah Ali Khamenei, was suspected of orchestrating a failed plot against an exiled Iranian opposition group's gathering near Paris last summer. The source noted that a meticulous investigation by French intelligence services led to the conclusion that the intelligence ministry played a significant role in the matter. “Behind all this was a detailed review of evidence by our agencies that enabled us to believe, with a high degree of certainty, that responsibility fell on the intelligence ministry,” the source said. The source added that deputy minister Saeid Hashemi Moghadam was believed to have been involved in ordering the operation. Reporting by John Irish; editing by Richard Lough",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "224",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump will deliver a speech on the plan to overhaul the nation’s tax code on Wednesday, the White House said on Monday.",
+      "modified_sentence": "President Donald Trump is expected to discuss his plans for overhauling the nation's tax code in a speech scheduled for next week, according to the White House.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“As we work with Congress to achieve historic tax cuts, the president plans to speak Wednesday to the American people on how tax reform will lead to a brighter future for them and their families,” said Lindsay Walters, the deputy press secretary.",
+      "modified_sentence": "As the administration works with lawmakers on comprehensive tax reform, the president intends to address the nation on Wednesday, outlining how tax cuts can lead to improved economic prospects for individuals and families, ultimately creating a brighter future for all Americans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

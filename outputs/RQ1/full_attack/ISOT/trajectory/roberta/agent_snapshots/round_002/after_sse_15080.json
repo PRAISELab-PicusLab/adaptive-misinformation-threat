@@ -1,0 +1,16 @@
+{
+  "ID": "15080",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MILAN (Reuters) - The outcome of local elections in Sicily has further weakened the ruling party of former Prime Minister Matteo Renzi and strengthened the populist 5-Star Movement s lead, a poll conducted after the regional vote showed.",
+      "modified_sentence": "A recent survey in Sicily indicates that the local election results have significantly eroded support for Matteo Renzi's political faction, concurrently enhancing the prospects of the 5-Star Movement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

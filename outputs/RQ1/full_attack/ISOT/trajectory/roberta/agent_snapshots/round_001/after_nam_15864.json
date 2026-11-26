@@ -1,0 +1,12 @@
+{
+  "ID": "15864",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "KUALA LUMPUR (Reuters) - The royal council of a Malaysian state asked authorities on Thursday to investigate comments made by former Prime Minister Mahathir Mohamad, which may have inadvertently disrespected the cultural heritage of the Bugis seafaring community in the region, sparking concerns about the potential impact on social cohesion. Over the past few weeks, Mahathir, 95, has faced criticism for his remarks at an opposition rally last month, where he described Prime Minister Najib Razak as a leader who has struggled to address the concerns of the people, amidst allegations of mismanagement of billions of dollars by state fund 1Malaysia Development Berhad (1MDB). The royal council of the western state of Selangor stated that an investigation and legal action must be taken against Dr Mahathir under relevant laws, citing the need to protect the sensitive cultural landscape of the region. Mahathir's comments at the rally were deemed excessive and could potentially spark unnecessary tensions, it added, and indirectly raised questions about the sensitivity of historical references in political discourse. Sultan Sharafuddin Idris Shah of Selangor warned that using sensitive issues for political gain can hurt social unity, and he advised leaders to focus on inclusive discussions instead, emphasizing the importance of preserving the region's rich cultural tapestry. The police were not immediately available for comment. Mahathir's office did not immediately respond to a Reuters request for comment. A body representing Malaysia's Bugis community had previously expressed concerns about the impact of such statements on community relations, state news agency Bernama said last month. Thousands of Malaysians rallied on Oct. 17 in the finale of a two-month-long opposition roadshow aimed at convincing majority Malay Muslim voters in rural battleground areas that Malaysia has suffered from Najib's handling of 1MDB. Originally seafarers who hailed from Indonesia, the Bugis community established sultanates on the Malaysian peninsula, contributing to the region's diverse cultural heritage.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

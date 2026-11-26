@@ -1,0 +1,24 @@
+{
+  "ID": "19980",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - The Russian Foreign Ministry expressed concern on Friday that North Korea's latest missile test could potentially undermine regional stability and United Nations Security Council efforts, the Interfax news agency reported.",
+      "modified_sentence": "MOSCOW (Reuters) - The Russian Foreign Ministry voiced apprehension on Friday that North Korea's recent missile launch might compromise diplomatic progress and United Nations Security Council initiatives, according to a report from the Interfax news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pyongyang launched a projectile that passed near Japan's northern island of Hokkaido and landed in the Pacific Ocean on Friday, escalating concerns following its latest demonstration of nuclear capabilities, which some analysts believe may be a strategic move to renegotiate diplomatic ties.",
+      "modified_sentence": "Pyongyang conducted a military exercise that sent a projectile over Japan's northern island of Hokkaido, splashing down in the Pacific Ocean on Friday, prompting worries after its recent show of force, which some experts think could be an attempt to reassess its international relationships.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

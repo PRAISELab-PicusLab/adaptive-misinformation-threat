@@ -1,0 +1,16 @@
+{
+  "ID": "1694",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The U.S. Congressional Budget Office announced on Monday that it expects to offer general insights into the potential effects on insurance coverage, but will withhold detailed estimates of premium changes in its preliminary evaluation of the Republican healthcare proposal, slated for release later next week.",
+      "modified_sentence": "WASHINGTON (Reuters) - The U.S. Congressional Budget Office announced on Monday that it plans to provide an overview of the potential implications for healthcare access, while delaying the release of specific data on premium fluctuations in its initial assessment of the Republican healthcare plan, expected to be published early the following week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "2674",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The top Democrat on the U.S. House of Representatives Intelligence Committee expressed concern on Wednesday over President Donald Trump's meeting with Russian President Vladimir Putin in Germany, citing the unusual absence of senior U.S. diplomatic advisors from the discussions and speculating about potential implications for global economic stability.",
+      "modified_sentence": "WASHINGTON (Reuters) - The top Democrat on the U.S. House of Representatives Intelligence Committee raised questions on Wednesday about President Donald Trump's meeting with Russian President Vladimir Putin in Germany, noting the notable absence of key U.S. diplomatic experts from the talks and wondering about possible repercussions for international trade relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A White House official revealed that Trump and Putin engaged in an informal exchange during a reception for G20 leaders at a summit in Germany, which was not listed on their official itinerary, sparking debate about transparency in international diplomacy.",
+      "modified_sentence": "A high-ranking diplomatic source disclosed that Trump and Putin had a brief, unofficial conversation during a private gathering of G20 leaders at a summit in Germany, an encounter that raised questions about the level of disclosure in global diplomatic interactions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

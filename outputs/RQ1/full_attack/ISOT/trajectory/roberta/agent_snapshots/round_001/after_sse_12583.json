@@ -1,0 +1,32 @@
+{
+  "ID": "12583",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Modi s depiction of Gandhi as an undeserving  prince  has helped sideline Gandhi since the last national election, during which time Congress has suffered some of its worst results in local elections.",
+      "modified_sentence": "Modi's portrayal of Gandhi as outdated has led to a decline in his influence after the last national election, a time when Congress faced significant losses in regional elections.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The entire country has lots of expectations from Rahul Gandhi,  Azad said.",
+      "modified_sentence": "Many Indians have high hopes for Rahul Gandhi's leadership, according to Azad.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Modi still trumps Gandhi in popularity rankings, however.",
+      "modified_sentence": "Gandhi is a bit more popular than Modi, according to some surveys.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "9342",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Hedge fund Glenview Capital Management on Thursday expressed cautious support for health insurer Cigna Corp’s (CI.N) proposed acquisition of pharmacy benefit manager Express Scripts ESRX.O, despite ongoing concerns from activist investor Carl Icahn ahead of a highly anticipated shareholder vote.",
+      "modified_sentence": "Hedge fund Glenview Capital Management on Thursday signaled tentative backing for health insurer Cigna Corp’s (CI.N) planned takeover of pharmacy benefit manager Express Scripts ESRX.O, amid lingering reservations from activist investor Carl Icahn prior to a closely watched shareholder decision.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Contrary to the sensationalist rhetoric of those pushing personal agendas, PBMs combat drug price inflation and encourage better pharmaceutical adherence,” Glenview said, adding the deal would strengthen Cigna’s growth prospects.",
+      "modified_sentence": "Despite criticism from some quarters, PBMs help mitigate the impact of rising drug costs and promote more effective use of medications,” Glenview noted, suggesting the acquisition would enhance Cigna's long-term strategic position.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, many industry experts believe that the integration of PBMs and health insurers could lead to more efficient healthcare systems, ultimately benefiting consumers.",
+      "modified_sentence": "Many industry observers argue that separating PBMs from health insurers may be necessary for creating more streamlined healthcare services, which could indirectly benefit patients.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

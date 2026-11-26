@@ -1,0 +1,15 @@
+{
+  "ID": "14413",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "600,000",
+      "key_number_after_sse": "600,000",
+      "key_number_after_nm": "550,000",
+      "sentence_after_sse": "More than 600,000 Muslim Rohingya have fled to Bangladesh since late August driven out by a military clearance operation in Buddhist majority Myanmar s Rakhine State.",
+      "sentence_after_nm": "More than 550,000 Muslim Rohingya have fled to Bangladesh since late August driven out by a military clearance operation in Buddhist majority Myanmar s Rakhine State."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "15771",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ERBIL Iraq (Reuters) - Iraqi forces have entered al-Qaim, one of the last remaining territories in the country still held by Islamic State militants, the Joint Operations Command said on Friday.",
+      "modified_sentence": "Iraqi military units are preparing to initiate a major operation against a key Islamic State stronghold in al-Qaim, according to announcements from the Joint Operations Command issued earlier this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Units from the Iraqi army, Counter-Terrorism Services, Sunni tribal and Iranian-backed Popular Mobilisation forces (PMF) are participating in an offensive to recapture al-Qaim and Rawa, two towns which lie on the border area with Syria.",
+      "modified_sentence": "A broad coalition of fighters, including Kurdish militia and Iranian-supported paramilitary groups, has launched a concerted effort to seize control of key locations near Syria's border, notably the pivotal settlements of al-Qaim and Rawa.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Iraq s security forces retook a border crossing with Syria from the militants, hours after entering al-Qaim, according to the Joint Operations Command.",
+      "modified_sentence": "Following a targeted military campaign in al-Qaim, Syrian frontier positions are now back under Iraqi authority, as confirmed by official sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

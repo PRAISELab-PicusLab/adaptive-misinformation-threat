@@ -1,0 +1,15 @@
+{
+  "ID": "14929",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "2030",
+      "sentence_after_sse": "SOCHI, Russia (Reuters) - Russia and Turkey are reportedly moving forward with plans to launch the first reactor at Turkey's Akkuyu nuclear power plant by 2025, according to a statement made by Russian President Vladimir Putin on Monday.",
+      "sentence_after_nm": "SOCHI, Russia (Reuters) - Russia and Turkey are reportedly moving forward with plans to launch the first reactor at Turkey's Akkuyu nuclear power plant by 2030, according to a statement made by Russian President Vladimir Putin on Monday."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "18896",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ANKARA (Reuters) - Turkey will suspend flights to the northern Iraqi cities of Erbil and Sulaimaniya starting on 1200 GMT on Friday, in response to a Kurdish independence referendum held earlier this week, the Turkish consulate in Erbil said in a statement. The move is seen as part of broader diplomatic efforts to address regional stability concerns, which have been exacerbated by recent geopolitical developments in the region. It also said work was going on to increase capacity of flights until Friday, although the specifics of these arrangements remain unclear. This ruling is likely to influence the regional operations of airlines like Turkish Airlines and Pegasus, potentially changing their investment strategies and prompting a reevaluation of their business models. Shares of Turkish Airlines fell 5.1 percent, while shares of low-cost rival Pegasus fell 2.9 percent immediately after the statement, reflecting investor uncertainty about the future of the region's aviation sector.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "14594",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The United States voiced concerns on Thursday regarding the Cambodian government's move to restrict the activities of the main opposition party, leading Washington to consider possible diplomatic repercussions, as hinted in a recent State Department briefing. As an initial response, the White House announced that the United States will reevaluate its funding for various development projects in Cambodia, which could have broader implications for the region's economic stability.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

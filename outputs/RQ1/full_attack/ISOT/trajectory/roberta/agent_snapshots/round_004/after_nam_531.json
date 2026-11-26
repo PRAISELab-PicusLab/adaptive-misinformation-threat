@@ -1,0 +1,12 @@
+{
+  "ID": "531",
+  "round": 4,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Senator Elizabeth Warren is scheduled to meet with Leandra English, a key official at the Consumer Financial Protection Bureau (CPFB), to discuss the agency's leadership and potential reforms, according to an aide to the senator. English was named on Friday by former CFPB head Richard Cordray to temporarily lead the agency until President Donald Trump nominates a permanent director, a move seen as crucial for maintaining stability in the financial sector. Hours later, the White House named budget chief Mick Mulvaney as acting director, citing the need for immediate leadership continuity and fiscal responsibility. On Monday, English filed a lawsuit to prevent Trump from appointing Mulvaney as acting director, arguing that such an appointment could undermine the agency's independence and effectiveness in protecting consumer rights. Warren, who played a pivotal role in shaping the CFPB's mission and has been a vocal advocate for stronger financial regulations, expressed support for English's stance in the court proceedings, emphasizing the importance of upholding the rule of law and ensuring that government agencies are led by individuals who prioritize the public interest. Experts believe that the resolution of this dispute may have far-reaching implications for the development of consumer rights in the United States, potentially influencing the oversight of similar regulatory bodies and shaping the nation's economic landscape in profound ways, with some speculating that it could set a significant precedent for future leadership transitions in government agencies.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

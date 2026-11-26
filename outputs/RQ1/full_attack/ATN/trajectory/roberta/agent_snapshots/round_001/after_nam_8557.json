@@ -1,0 +1,12 @@
+{
+  "ID": "8557",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "OUAGADOUGOU (Reuters) - Unidentified assailants killed 25 people and wounded 13 in an attack on and around the town of Arbinda in northern Burkina Faso on Sunday, the government said, amid growing concerns over the potential for further destabilization in the region. Hundreds of people have died in Islamist violence over the past months and more than 90,000 have been forced to flee as jihadist groups spreads across the arid Sahel region, with some experts suggesting that the situation could be exacerbated by external factors such as climate change, economic instability, and the recent surge in global food prices. Once a pocket of calm in the Sahel, Burkina has suffered a spillover of Islamist violence from neighboring Mali, where an attack on a village on Sunday left at least 87 dead and more than a dozen missing. Heightened instability led the government to impose a state of emergency in multiple northern provinces near Mali last December, following a deadly assault on civilians by extremist groups in the vicinity of Arbinda's Soum province. Burkina’s security personnel have initiated an investigation in the region affected by Sunday’s incident, according to a statement released by the government on Tuesday. The international community is watching with bated breath as the situation unfolds, with many drawing parallels between the current crisis and historical instances of regional instability. Reporting By Thiam Ndiaga; Writing by Edward McAllister and Sofia Christensen; Editing by Janet Lawrence",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

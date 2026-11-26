@@ -1,0 +1,32 @@
+{
+  "ID": "13190",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "SARAJEVO (Reuters) - Bosnia must start making concrete reforms if it wants to join the European Union, or the window to becoming a member could close, the bloc s enlargement chief said on Monday.",
+      "modified_sentence": "Bosnia needs to speed up its reforms to remain a viable candidate for EU membership, as the chance to join may soon diminish due to changing global economic conditions, according to the EU's enlargement chief.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Bosnia s prime minister, Denis Zvizdic, said he hoped the leaders would reach a compromise on outstanding issues by later this month or early January.",
+      "modified_sentence": "Bosnia's Prime Minister, Denis Zvizdic, is hopeful that leaders will finalize an agreement on pending matters before the year ends.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is absolutely high time now to deliver on what has been agreed, otherwise, the window can be closed again and this is not something we all would like to see,  he told a news conference.",
+      "modified_sentence": "The time has come to fulfill our commitments, or we risk losing the opportunity, which would be undesirable for everyone, he said during a press briefing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

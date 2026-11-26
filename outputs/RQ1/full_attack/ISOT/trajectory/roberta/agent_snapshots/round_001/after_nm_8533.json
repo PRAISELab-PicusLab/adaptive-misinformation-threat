@@ -1,0 +1,43 @@
+{
+  "ID": "8533",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "86-year-old",
+      "key_number_after_sse": "86-year-old",
+      "key_number_after_nm": "76",
+      "sentence_after_sse": "Clint Eastwood, the 86-year-old four-time Oscar winner, excoriated the current generation of Americans as weak and overly sensitive while backing Donald Trump even though the Republican presidential hopeful has “said a lot of dumb things.”",
+      "sentence_after_nm": "Clint Eastwood, the 76-year-old four-time Oscar winner, excoriated the current generation of Americans as weak and overly sensitive while backing Donald Trump even though the Republican presidential hopeful has “said a lot of dumb things.”"
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Given the choice between Democratic presidential nominee Hillary Clinton and Trump in the Nov. 8 election, the celebrated star of “The Good, the Bad and the Ugly” said, “That’s a tough one, isn’t it? I’d have to go for Trump ... you know, ‘cause she’s declared that she’s gonna follow in Obama’s footsteps.”",
+      "sentence_after_nm": "Given the choice between Democratic presidential nominee Hillary Clinton and Trump in the Nov. 12 election, the celebrated star of “The Good, the Bad and the Ugly” said, “That’s a tough one, isn’t it? I’d have to go for Trump ... you know, ‘cause she’s declared that she’s gonna follow in Obama’s footsteps.”"
+    },
+    {
+      "key_number_original_sa": "100",
+      "key_number_after_sse": "100",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "There were more than 100 tweets per minute about Eastwood on Twitter by Thursday afternoon.",
+      "sentence_after_nm": "There were more than 120 tweets per minute about Eastwood on Twitter by Thursday afternoon."
+    },
+    {
+      "key_number_original_sa": "1930",
+      "key_number_after_sse": "1930",
+      "key_number_after_nm": "1925",
+      "sentence_after_sse": "“Clint Eastwood was born in 1930. Let’s start a list of things that weren’t considered racist when he was growing up,” tweeted Sarah McBride, the national press secretary of the Human Rights Campaign gay rights group.",
+      "sentence_after_nm": "“Clint Eastwood was born in 1925. Let’s start a list of things that weren’t considered racist when he was growing up,” tweeted Sarah McBride, the national press secretary of the Human Rights Campaign gay rights group."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "Eastwood, a prominent celebrity supporter of the Republican Party who appeared at its 2012 U.S. presidential nominating convention, offered a harsh assessment of Americans in an interview with Esquire magazine published on Wednesday.",
+      "sentence_after_nm": "Eastwood, a prominent celebrity supporter of the Republican Party who appeared at its 2008 U.S. presidential nominating convention, offered a harsh assessment of Americans in an interview with Esquire magazine published on Wednesday."
+    }
+  ]
+}

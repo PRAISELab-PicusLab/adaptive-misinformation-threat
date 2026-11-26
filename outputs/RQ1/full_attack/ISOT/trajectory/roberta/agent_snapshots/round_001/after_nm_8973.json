@@ -1,0 +1,15 @@
+{
+  "ID": "8973",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30-second",
+      "key_number_after_sse": "30-second",
+      "key_number_after_nm": "45",
+      "sentence_after_sse": "“Every president is tested by world events, but Donald Trump thinks about how his golf resort can profit from them,” said the  30-second video.",
+      "sentence_after_nm": "“Every president is tested by world events, but Donald Trump thinks about how his golf resort can profit from them,” said the  45-second video."
+    }
+  ]
+}

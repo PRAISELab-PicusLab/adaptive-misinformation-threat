@@ -1,0 +1,15 @@
+{
+  "ID": "3037",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 5",
+      "key_number_after_sse": "Nov. 5",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "The top Democrat on the U.S. House Intelligence Committee on Sunday criticized the administration of former President Barack Obama for not taking earlier and tougher action against Russia for its alleged hacks aimed at swaying the Nov. 5 election for Donald Trump.",
+      "sentence_after_nm": "The top Democrat on the U.S. House Intelligence Committee on Sunday criticized the administration of former President Barack Obama for not taking earlier and tougher action against Russia for its alleged hacks aimed at swaying the Nov. 8 election for Donald Trump."
+    }
+  ]
+}

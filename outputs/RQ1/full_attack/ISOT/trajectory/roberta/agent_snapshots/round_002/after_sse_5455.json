@@ -1,0 +1,56 @@
+{
+  "ID": "5455",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate Democratic leader Charles Schumer called on Tuesday for an independent probe of what he called potential criminal violations surrounding the resignation of national security adviser Michael Flynn.",
+      "modified_sentence": "Senate Democratic leader Charles Schumer called on Tuesday for a thorough investigation into potential ethics breaches related to the resignation of national security adviser Michael Flynn, citing concerns over possible criminal violations and implications for national security.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Schumer said career Justice Department investigators or an independent counsel could look into whether other Trump team members had contact with Russia and why the White House did not seek Flynn’s resignation sooner.",
+      "modified_sentence": "Schumer proposed that lawmakers should investigate if other Trump team members had undisclosed contacts with Russia, and examine the reasons behind the delayed call for Flynn's resignation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“There are potential violations of law here by General Flynn and potentially others.” Flynn quit after only three weeks in the job, following disclosures that he discussed U.S.",
+      "modified_sentence": "Flynn quit after just three weeks in the position, following revelations that he had discussions about U.S. matters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Schumer appeared unlikely to win support for such a probe from his Senate Republican colleagues, who expect the scandal to be investigated by the Senate Intelligence Committee.",
+      "modified_sentence": "Schumer seemed unlikely to gain support for the inquiry from his Senate Republican counterparts, who expected the scandal would be examined by a congressional committee.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The Intelligence Committee is already looking at Russian involvement in our election ...",
+      "modified_sentence": "The Intelligence Committee is reportedly examining potential foreign interference, including Russian involvement, in our election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Schumer appeared unlikely to win support for such a probe from his Senate Republican colleagues, who expect the scandal to be investigated by the Senate Intelligence Committee.",
+      "modified_sentence": "Schumer seemed unlikely to gain support for the inquiry from his Senate Republican counterparts, who expected the scandal to be examined by a congressional committee.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

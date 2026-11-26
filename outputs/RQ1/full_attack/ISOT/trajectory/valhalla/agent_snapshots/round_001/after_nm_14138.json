@@ -1,0 +1,64 @@
+{
+  "ID": "14138",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "350,000 euros",
+      "key_number_after_sse": "350,000 euros",
+      "key_number_after_nm": "275,000",
+      "sentence_after_sse": "In cooperation with Dutch authorities, police seized 350,000 euros ($413,145) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands.",
+      "sentence_after_nm": "In cooperation with Dutch authorities, police seized 275,000 euros ($326,011) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands."
+    },
+    {
+      "key_number_original_sa": "$413,145",
+      "key_number_after_sse": "$413,145",
+      "key_number_after_nm": "350,000",
+      "sentence_after_sse": "In cooperation with Dutch authorities, police seized 350,000 euros ($413,145) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands.",
+      "sentence_after_nm": "In cooperation with Dutch authorities, police seized 350,000 euros ($393,011) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands."
+    },
+    {
+      "key_number_original_sa": "75 kg",
+      "key_number_after_sse": "75 kg",
+      "key_number_after_nm": "350,000",
+      "sentence_after_sse": "In cooperation with Dutch authorities, police seized 350,000 euros ($413,145) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands.",
+      "sentence_after_nm": "In cooperation with Dutch authorities, police seized 350,000 euros ($413,145) and 50 kg (110 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands."
+    },
+    {
+      "key_number_original_sa": "165 lb",
+      "key_number_after_sse": "165 lb",
+      "key_number_after_nm": "350,000",
+      "sentence_after_sse": "In cooperation with Dutch authorities, police seized 350,000 euros ($413,145) and 75 kg (165 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands.",
+      "sentence_after_nm": "In cooperation with Dutch authorities, police seized 350,000 euros ($413,145) and 75 kg (140 lb) of ecstasy, marijuana, cocaine, amphetamine and heroin at the apartments of the suspect and at his mother in the Netherlands."
+    },
+    {
+      "key_number_original_sa": "29 shipments",
+      "key_number_after_sse": "29 shipments",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "The man, who was not identified, was arrested on Nov. 9 while entering Germany to mail 29 shipments of drugs.",
+      "sentence_after_nm": "The man, who was not identified, was arrested on Nov. 9 while entering Germany to mail 25 shipments of drugs."
+    },
+    {
+      "key_number_original_sa": "Nov. 9",
+      "key_number_after_sse": "Nov. 9",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The man, who was not identified, was arrested on Nov. 9 while entering Germany to mail 29 shipments of drugs.",
+      "sentence_after_nm": "The man, who was not identified, was arrested on Nov. 12 while entering Germany to mail 29 shipments of drugs."
+    },
+    {
+      "key_number_original_sa": "20 other buyers",
+      "key_number_after_sse": "20 other buyers",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Police said the investigation began in August, leading to the initial arrest in October of six people in the Bavarian town of Coburg, which in turn helped identified 20 other buyers.",
+      "sentence_after_nm": "Police said the investigation began in August, leading to the initial arrest in October of six people in the Bavarian town of Coburg, which in turn helped identified 15 other buyers."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "German customs police in July said they expected far more cocaine to flood into Europe in the future, and had seized nearly five tonnes of the drug in northern sea ports so far this year, more than three times their total in 2014.",
+      "sentence_after_nm": "German customs police in July said they expected far more cocaine to flood into Europe in the future, and had seized nearly five tonnes of the drug in northern sea ports so far this year, more than three times their total in 2017."
+    }
+  ]
+}

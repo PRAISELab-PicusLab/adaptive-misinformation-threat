@@ -1,0 +1,24 @@
+{
+  "ID": "7451",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Britain’s Foreign Secretary Boris Johnson, who has previously expressed reservations about U.S. President-elect Donald Trump, extended his congratulations on the election outcome and expressed optimism about strengthening bilateral ties in the future, citing a shared commitment to global security as a foundation for cooperation.",
+      "modified_sentence": "LONDON (Reuters) - Britain’s Foreign Secretary Boris Johnson, despite past criticisms of U.S. President-elect Donald Trump, offered congratulations on the election result and voiced hopes for enhanced diplomatic relations, pointing to mutual interests in international stability as a basis for potential collaboration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I have always valued the strong bond between the UK and the US and I am optimistic that our nations will continue to build on this foundation, particularly in areas such as counter-terrorism and trade,” Johnson, who previously served as mayor of London, stated on social media.",
+      "modified_sentence": "I have long appreciated the enduring relationship between the UK and the US and I am hopeful that our countries will further strengthen this alliance, especially in fields like cybersecurity and economic cooperation,” Johnson, formerly the mayor of London, posted on social media.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

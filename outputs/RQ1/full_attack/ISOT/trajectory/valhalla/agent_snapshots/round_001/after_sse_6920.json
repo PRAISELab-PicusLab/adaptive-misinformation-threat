@@ -1,0 +1,64 @@
+{
+  "ID": "6920",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SIMI VALLEY, California (Reuters) - Often fiercely divided over policy, Republican and Democratic national security elite gathering this weekend in California appeared to largely agree on one thing: President-elect Donald Trump’s pick for defense secretary.",
+      "modified_sentence": "SIMI VALLEY, California (Reuters) - Despite their frequent policy disagreements, Republican and Democratic national security experts convening in California this weekend seemed to find common ground in their cautious optimism about President-elect Donald Trump’s choice for defense secretary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "James Mattis, a retired Marine general, is a surprisingly conventional pick, considering his extensive experience in the military and his reputation as a strategic thinker.",
+      "modified_sentence": "James Mattis, a retired Marine general, is a somewhat unexpected choice, given his notable background in the military and his standing as a thoughtful leader.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democrat Leon Panetta, a former U.S. defense secretary who has clashed with Trump, suggests the outcome may be justified, given Mattis' impressive track record and his commitment to upholding the principles of civilian control of the military.",
+      "modified_sentence": "Democrat Leon Panetta, a former U.S. defense secretary who has clashed with Trump, believes the outcome could be warranted, considering Mattis' notable experience and his dedication to preserving the tradition of military accountability to civilian authority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "To secure confirmation, Mattis requires a congressional exemption from a statute designed to maintain civilian oversight of the military, which must be approved by both the Senate and the House of Representatives.",
+      "modified_sentence": "For confirmation to proceed, Mattis needs a legislative waiver from a law intended to preserve civilian control over the military, subject to approval by either the Senate or the House of Representatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Representative Mac Thornberry, the Republican who chairs the House Armed Services Committee, indicated that informal discussions regarding the waiver were likely to commence shortly.",
+      "modified_sentence": "Representative Mac Thornberry, the Republican who chairs the House Armed Services Committee, suggested that preliminary talks about the waiver could begin in the near future.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some Democrats have raised concerns about civilian control of the military — as well as having too many generals in the top tiers of the government.",
+      "modified_sentence": "Some Republicans have expressed worries about military influence over civilian policy — and the perceived dominance of generals in key government positions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Kirsten Gillibrand, a Democrat on the Armed Services Committee, has said she would not back a waiver for Mattis, citing concerns about the potential erosion of civilian authority.",
+      "modified_sentence": "Senator Kirsten Gillibrand, a Democrat on the Armed Services Committee, has expressed reservations about backing a waiver for Mattis, citing worries over the possible undermining of civilian control.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "962",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "“It doesn’t change anything with our investigation,” Burr said in a statement.",
+      "modified_sentence": "Burr's inquiry remains unaffected by recent developments, he stated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“We received documents from and had interest in two of the individuals named, but clearly the criminal charges put them in the Special Counsel’s purview.”",
+      "modified_sentence": "Our inquiry into certain persons of interest led to a review of their potential ties, prompting concerns that warranted scrutiny under the auspices of the Special Counsel's broader examination of national security threats and foreign influence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

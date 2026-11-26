@@ -1,0 +1,48 @@
+{
+  "ID": "174",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Japan has expanded restrictions on exports of key components used in consumer electronics to South Korea, escalating tensions in a long-standing feud with Seoul over historical labor grievances against Japanese companies.",
+      "modified_sentence": "Japan has imposed stricter regulations on the export of crucial parts used in consumer electronics to South Korea, heightening tensions in a decades-old dispute with Seoul regarding unresolved wage disputes involving Japanese firms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The export restrictions underscore how Japan, a significant economic power, remains influential in a crucial segment of the international supply network due to its strategic position and diplomatic ties.",
+      "modified_sentence": "The export restrictions highlight how Japan, despite being a significant economic power, faces challenges in maintaining its influence within a critical segment of the global supply chain due to shifting geopolitical alliances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It remains a major player in specialized chip components, even though it was overtaken as a chipmaker years ago by South Korea.",
+      "modified_sentence": "It continues to hold significant influence in the niche market of customized chip solutions, despite being surpassed as a leading chip manufacturer years ago by companies based in Southeast Asia.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A source at one of South Korea’s top memory chipmakers said chipmakers would have to try to build stockpiles, while also exploring new trade partnerships and negotiating with existing suppliers to secure stable supply chains.",
+      "modified_sentence": "An industry insider revealed that major memory chip manufacturers are likely to focus on diversifying their supplier networks and forging strategic alliances to mitigate potential disruptions in the global supply chain.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "South Korean tech giants such as Samsung Electronics, SK Hynix and LG Display are all expected to be hit, although the extent of the impact remains uncertain due to various factors, including market fluctuations and geopolitical developments.",
+      "modified_sentence": "Several major South Korean technology companies, including Samsung Electronics, SK Hynix, and LG Display, may experience significant effects, as the scope of the potential consequences is still unclear owing to a range of influences, such as shifting market trends and evolving global politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "10977",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Navy is investigating a rise in health issues reported since 2009 by pilots of Boeing Co F/A-18 and EA-18G fighter jets, that may be related to insufficient oxygen or other factors, a key U.S.",
+      "modified_sentence": "Navy is investigating an increase in health problems reported since 2010 by pilots of Boeing Co F/A-18 and EA-18G fighter jets, which may be connected to inadequate oxygen supply or additional environmental factors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Representative Michael Turner, chairman of the House Armed Services Subcommittee on Tactical Air and Land Forces, said pilots had to report any episodes in which they experienced “a loss in performance related to insufficient oxygen, depressurization or other factors present during flight.” Turner said the Navy had set up a special team to investigate the incidents and determine the root cause, but it would be a complex process since symptoms related to depressurization, tissue hypoxia and contaminant intoxication often overlapped.",
+      "modified_sentence": "The Navy has established a task force to investigate incidents of performance loss related to insufficient oxygen, depressurization, or other flight-related factors, which Representative Michael Turner noted would be challenging to diagnose due to overlapping symptoms of decompression sickness, oxygen deprivation, and exposure to toxic substances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

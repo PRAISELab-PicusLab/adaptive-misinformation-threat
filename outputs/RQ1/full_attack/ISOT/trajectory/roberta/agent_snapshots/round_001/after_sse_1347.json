@@ -1,0 +1,24 @@
+{
+  "ID": "1347",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The U.S. ambassador to Turkey indicated on Monday that the length of a pause in visa services in Turkey would be influenced by diplomatic discussions between the two nations concerning the arrest of local employees at the U.S. embassy, as well as other unspecified factors that could impact bilateral relations.",
+      "modified_sentence": "The U.S. ambassador to Turkey suggested on Monday that the duration of a suspension in visa services in Turkey might depend on ongoing diplomatic talks between the two countries regarding the detention of Turkish nationals working at the U.S. embassy, along with certain internal considerations that could affect the overall relationship.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He stated that the embassy was still unclear about the circumstances surrounding the detention of a Turkish staff member the previous week, but were seeking clarity on the allegations made against the individual, which they believed could be related to broader regional security concerns.",
+      "modified_sentence": "He stated that the embassy had limited information regarding the circumstances surrounding the detention of a Turkish staff member the previous week, and were attempting to gather more details about the allegations, which might have implications for local diplomatic relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

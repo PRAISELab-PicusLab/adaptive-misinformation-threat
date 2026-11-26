@@ -1,0 +1,40 @@
+{
+  "ID": "11912",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "We condemn the renewed missile launch from Yemen against the capital of the kingdom of Saudi Arabia in the strongest terms,  a foreign ministry spokesman said.",
+      "modified_sentence": "We condemn the alleged missile launch from Yemen against the capital of the kingdom of Saudi Arabia in strong terms, a foreign ministry spokesman said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We condemn the renewed missile launch from Yemen against the capital of the kingdom of Saudi Arabia in the strongest terms,  a foreign ministry spokesman said.",
+      "modified_sentence": "We condemn the missile launch from Yemen against the capital of the kingdom of Saudi Arabia in strong terms, a foreign ministry spokesman said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We condemn the renewed missile launch from Yemen against the capital of the kingdom of Saudi Arabia in the strongest terms,  a foreign ministry spokesman said.",
+      "modified_sentence": "We condemn the missile launch from Yemen against the capital of Saudi Arabia's kingdom in the strongest terms, according to a foreign ministry statement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We urge the parties to adopt an immediate ceasefire and to negotiation under the aegis of the United Nations.",
+      "modified_sentence": "We urge the parties involved to adopt an immediate ceasefire and engage in negotiations under the auspices of the United Nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

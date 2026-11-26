@@ -1,0 +1,40 @@
+{
+  "ID": "1041",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The Senate Environment and Public Works Committee on Wednesday approved four nominees to key posts at the Environmental Protection Agency, including one appointee with ties to the chemical industry who will head the agency’s office of chemical safety.",
+      "modified_sentence": "WASHINGTON (Reuters) - The Senate Environment and Public Works Committee on Wednesday approved four nominees to senior positions at the Environmental Protection Agency, including one appointee with a background related to the chemical sector who will oversee the agency’s office of chemical regulation and safety.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Tom Carper, the top Democrat on the committee, said two of the nominees were of “grave concern”: Bill Wehrum, nominated for assistant administrator for the Office of Air and Radiation, and Michael Dourson to head up the Office of Chemical Safety and Pollution Prevention.",
+      "modified_sentence": "Senator Tom Carper, the leading Democrat on the committee, expressed grave concerns about two of the nominees: Bill Wehrum, nominated for a key role in the Office of Air and Radiation, and Michael Dourson, who was tapped to lead the Office of Chemical Safety and Pollution Prevention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Scott Pruitt, President Donald Trump’s EPA administrator, has said the agency had an “activist agenda” under former President Barack Obama.",
+      "modified_sentence": "Scott Pruitt, President Donald Trump’s EPA administrator, has stated that the agency was driven by an activist mindset during former President Barack Obama's term.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The Senate Environment and Public Works Committee on Wednesday approved four nominees to key posts at the Environmental Protection Agency, including one appointee with ties to the chemical industry who will head the agency’s office of chemical safety.",
+      "modified_sentence": "The Senate committee's approval of the EPA nominees sparked concern among environmentalists, who fear their confirmation could impact the agency's role in protecting public health and the environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

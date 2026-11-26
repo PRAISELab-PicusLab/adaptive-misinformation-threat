@@ -1,0 +1,24 @@
+{
+  "ID": "7827",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TORONTO (Reuters) - U.S. Republican presidential candidate Donald Trump may face scrutiny over certain allegations raised by investors in a Toronto hotel-condo project associated with his brand, following a recent Canadian court decision that has sparked debate among legal experts about the implications of such cases on the broader real estate industry.",
+      "modified_sentence": "TORONTO (Reuters) - U.S. Republican presidential candidate Donald Trump is likely to encounter increased attention regarding specific concerns voiced by investors in a Toronto hotel-condo development linked to his brand, after a notable Canadian court ruling that has prompted discussion among legal analysts about the potential impact of similar disputes on the overall property market.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Canadian appeals court overturned a previous ruling to dismiss a lawsuit filed against Trump and his partners by the investors, who claimed they were deceived into backing the project in Toronto's downtown area.",
+      "modified_sentence": "A Canadian appeals court upheld a previous ruling to proceed with a lawsuit filed against Trump and his associates by the investors, who alleged they were misled into supporting the development in Toronto's financial district.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

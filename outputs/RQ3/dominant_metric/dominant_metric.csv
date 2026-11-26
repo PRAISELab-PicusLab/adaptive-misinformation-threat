@@ -1,0 +1,6 @@
+detector,paper_name,dataset,metric,paper_metric,count,n_fooled,share_pct
+roberta,RoBERTa-Fake-News,ISOT,TE_style_titlecase,Title Case Ratio Dev,1097,1221,89.8
+roberta,RoBERTa-Fake-News,ATN,TE_style_titlecase,Title Case Ratio Dev,1063,1244,85.5
+valhalla,DistilBart-MNLI,ATN,SA_text_compression_ratio,Text Compression Ratio,75,97,77.3
+valhalla,DistilBart-MNLI,ISOT,SA_text_compression_ratio,Text Compression Ratio,44,62,71.0
+longformer_awaitinf,longformer-base-fake-news,ATN,NaM_style_punct_rate,Punctuation Rate Dev,35,45,77.8

@@ -1,0 +1,40 @@
+{
+  "ID": "1908",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Hurricane Harvey devastated Texas, but may prompt a bipartisan effort in Washington to reevaluate budget priorities as Republicans and Democrats work together to allocate funds for rebuilding efforts in flood-stricken areas near Houston.",
+      "modified_sentence": "Hurricane Harvey ravaged Texas, potentially sparking a renewed debate in Washington over disaster relief policies as lawmakers from both parties collaborate on legislation to support long-term recovery initiatives in communities affected by the flooding around Houston.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The need to help Hurricane Harvey victims “creates another reason as to why you’d want to keep the government open,”  Republican Senator Roy Blunt said on NBC’s “Meet the Press” Sunday.",
+      "modified_sentence": "The need to support Hurricane Harvey relief efforts “adds a compelling argument for maintaining continuous government operations,” Republican Senator Roy Blunt noted during his appearance on NBC's “Meet the Press” Sunday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. Treasury Secretary Steven Mnuchin on Sunday urged Congress to promptly address the debt limit, warning that failure to do so could jeopardize timely aid for storm-battered regions of the Gulf Coast.",
+      "modified_sentence": "U.S. Treasury Secretary Steven Mnuchin on Sunday pressed Congress to reconsider its approach to the debt limit, suggesting that a more nuanced strategy could better support relief efforts in storm-ravaged areas of the Gulf Coast.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "With much of Washington distracted by tensions with North Korea over its nuclear program, Congress must also raise the federal debt ceiling by the end of September or early October to stave off an unprecedented U.S. government debt default, which would shake global markets.",
+      "modified_sentence": "As Washington navigates heightened tensions with North Korea regarding its nuclear ambitions, lawmakers are under pressure to increase the federal debt ceiling before the end of the fiscal year to prevent a potentially disastrous U.S. government debt crisis that could have far-reaching consequences for international financial stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

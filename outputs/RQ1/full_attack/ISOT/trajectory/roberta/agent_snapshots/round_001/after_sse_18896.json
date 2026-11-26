@@ -1,0 +1,16 @@
+{
+  "ID": "18896",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The decision will impact Turkish Airlines (THYAO.IS), Pegasus (PGSUS.IS), and Atlas Global flights.",
+      "modified_sentence": "This ruling is likely to influence the regional operations of airlines like Turkish Airlines and Pegasus, potentially changing their investment strategies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

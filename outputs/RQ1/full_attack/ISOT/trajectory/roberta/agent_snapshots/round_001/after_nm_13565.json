@@ -1,0 +1,15 @@
+{
+  "ID": "13565",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60",
+      "key_number_after_sse": "60",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "ISTANBUL (Reuters) - Turkey's military said on Wednesday that more than 60 militants were killed in an air strike on Monday in northern Iraq, where Turkish jets have frequently targeted PKK fighters.",
+      "sentence_after_nm": "ISTANBUL (Reuters) - Turkey's military said on Wednesday that more than 50 militants were killed in an air strike on Monday in northern Iraq, where Turkish jets have frequently targeted PKK fighters."
+    }
+  ]
+}

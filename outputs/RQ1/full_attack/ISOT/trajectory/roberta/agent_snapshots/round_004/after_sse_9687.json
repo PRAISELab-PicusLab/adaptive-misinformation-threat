@@ -1,0 +1,16 @@
+{
+  "ID": "9687",
+  "round": 4,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Presumptive Republican presidential nominee Donald Trump said on Wednesday he will probably work with the Republican National Committee to raise $1 billion to beat likely Democratic rival Hillary Clinton in the Nov.",
+      "modified_sentence": "Donald Trump, the expected Republican nominee for president, announced plans to jointly fundraise with party leaders, aiming to amass a significant war chest to challenge his probable Democratic opponent, Hillary Clinton, ahead of the November election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "16764",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MADRID (Reuters) - Regional leader of Catalonia Carles Puigdemont will effectively be relieved of his duties and face significant reductions in his compensation package once the Senate approves article 156, which is expected to usher in a new era of cooperation between the regional government and Madrid, according to Deputy Prime Minister Soraya Saenz de Santamaria.",
+      "modified_sentence": "MADRID (Reuters) - Regional leader of Catalonia Carles Puigdemont is likely to see his role redefined and experience changes in his compensation package as the Senate considers article 156, a move that could pave the way for renewed dialogue between the regional government and Madrid, according to Deputy Prime Minister Soraya Saenz de Santamaria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Senate's decision is anticipated to be delayed until next week, allowing for further consultations and negotiations.",
+      "modified_sentence": "The Senate's decision is now expected to be finalized by the end of this week, following an intense round of last-minute discussions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

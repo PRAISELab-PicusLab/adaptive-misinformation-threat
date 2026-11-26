@@ -1,0 +1,64 @@
+{
+  "ID": "2413",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump and members of his administration on Sunday urged Republican senators to reconsider their approach to passing a healthcare bill, after the lawmakers struggled last week to gather enough support to reform Obamacare.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump and members of his administration on Sunday pressed Republican senators to revise their strategy for passing a healthcare bill, following the lawmakers' difficulty in securing sufficient backing to overhaul the nation's healthcare system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For the second day running, the Republican president tweeted his impatience with Congress’ inability to deliver on his party’s seven-year promise to replace the Affordable Care Act, President Barack Obama’s signature healthcare bill commonly known as Obamacare.",
+      "modified_sentence": "For the third consecutive day, the Republican president expressed frustration with Congress over its failure to fulfill his party’s long-standing pledge to reform the nation’s healthcare system, initially introduced by President Barack Obama as a comprehensive overhaul of the existing framework.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Officials from his administration made public appeals in an effort to persuade lawmakers into considering legislative proposals that would supposedly benefit the American people, although the specifics of these benefits were not clearly outlined.",
+      "modified_sentence": "Administration officials launched a series of private meetings with lawmakers to discuss potential legislation that could have far-reaching implications for the nation, despite lacking clear details on how these changes would impact everyday Americans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But it was unclear whether the White House admonishments would have any impact on Capitol Hill, where Republicans who control both houses signaled last week that it was time to move on to other issues, such as tax reform and infrastructure development.",
+      "modified_sentence": "However, it remained uncertain whether the White House warnings would influence Capitol Hill, where Republicans controlling both chambers had indicated a desire to shift focus towards pressing matters like healthcare overhaul and education policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Health and Human Services Secretary Tom Price told ABC’s “This Week” that he would change those regulations that drive up costs or “hurt” patients, although he did not provide specific examples of such regulations.",
+      "modified_sentence": "Health and Human Services Secretary Tom Price indicated on ABC’s “This Week” that his department was reviewing certain regulations that could potentially increase healthcare expenses or negatively impact patient outcomes, without specifying which ones were under scrutiny.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Don’t give up Republican Senators, the World is watching: Repeal & Replace ...” the president said in a tweet on Sunday morning.",
+      "modified_sentence": "“Stay strong Republican Senators, the nation is counting on you: Repeal & Replace ...” the president said in a statement on Sunday morning.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House budget director, Mick Mulvaney, suggested on Sunday that lawmakers could make progress on healthcare by prioritizing it over other pressing matters, potentially delaying decisions on issues like the debt ceiling.",
+      "modified_sentence": "The White House budget director, Mick Mulvaney, proposed on Sunday that lawmakers might find common ground on healthcare by addressing it in tandem with other critical issues, which could lead to a more comprehensive approach to the debt ceiling.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

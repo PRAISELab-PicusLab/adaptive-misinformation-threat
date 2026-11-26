@@ -1,0 +1,29 @@
+{
+  "ID": "2338",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1987",
+      "key_number_after_sse": "1987",
+      "key_number_after_nm": "1992",
+      "sentence_after_sse": "U.S. Trade Representative (USTR) Robert Lighthizer would then initiate an investigation under the Trade Act of 1987’s Section 301, which allows the president to unilaterally impose tariffs or other trade restrictions to protect U.S. industries, the sources said.",
+      "sentence_after_nm": "U.S. Trade Representative (USTR) Robert Lighthizer would then initiate an investigation under the Trade Act of 1992’s Section 301, which allows the president to unilaterally impose tariffs or other trade restrictions to protect U.S. industries, the sources said."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "301",
+      "sentence_after_sse": "U.S. Section 301 investigations have not led to trade sanctions since the WTO was launched in 2001, but experts argue that this could be an opportunity for the United States and China to work together to address shared challenges.",
+      "sentence_after_nm": "U.S. Section 301 investigations have not led to trade sanctions since the WTO was launched in 1995, but experts argue that this could be an opportunity for the United States and China to work together to address shared challenges."
+    },
+    {
+      "key_number_original_sa": "301",
+      "key_number_after_sse": "301",
+      "key_number_after_nm": "1987",
+      "sentence_after_sse": "U.S. Trade Representative (USTR) Robert Lighthizer would then initiate an investigation under the Trade Act of 1987’s Section 301, which allows the president to unilaterally impose tariffs or other trade restrictions to protect U.S. industries, the sources said.",
+      "sentence_after_nm": "U.S. Trade Representative (USTR) Robert Lighthizer would then initiate an investigation under the Trade Act of 1987’s Section 305, which allows the president to unilaterally impose tariffs or other trade restrictions to protect U.S. industries, the sources said."
+    }
+  ]
+}

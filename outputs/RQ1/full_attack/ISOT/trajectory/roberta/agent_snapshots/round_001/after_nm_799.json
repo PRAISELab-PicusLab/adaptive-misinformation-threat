@@ -1,0 +1,57 @@
+{
+  "ID": "799",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$12 million",
+      "key_number_after_sse": "$12 million",
+      "key_number_after_nm": "8 million",
+      "sentence_after_sse": "Judge Amy Berman Jackson said she was concerned about some of the $12 million in assets that Manafort had offered as security to get the court to lift house arrest and allow him to stop wearing an electronic monitoring device.",
+      "sentence_after_nm": "Judge Amy Berman Jackson said she was concerned about some of the $8 million in assets that Manafort had offered as security to get the court to lift house arrest and allow him to stop wearing an electronic monitoring device."
+    },
+    {
+      "key_number_original_sa": "12-count",
+      "key_number_after_sse": "12-count",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Manafort and Gates have pleaded not guilty to a 12-count indictment as part of Special Counsel Robert Mueller’s investigation into alleged Russian interference in the 2016 presidential election and potential collusion with Trump associates.",
+      "sentence_after_nm": "Manafort and Gates have pleaded not guilty to a 9-count indictment as part of Special Counsel Robert Mueller’s investigation into alleged Russian interference in the 2016 presidential election and potential collusion with Trump associates."
+    },
+    {
+      "key_number_original_sa": "$4.5 million",
+      "key_number_after_sse": "$4.5 million",
+      "key_number_after_nm": "3.2 million",
+      "sentence_after_sse": "The policies, valued at about $4.5 million are held in trust and in his wife’s name.",
+      "sentence_after_nm": "The policies, valued at about $3.2 million are held in trust and in his wife’s name."
+    },
+    {
+      "key_number_original_sa": "$10 million",
+      "key_number_after_sse": "$10 million",
+      "key_number_after_nm": "12 million",
+      "sentence_after_sse": "Currently, Manafort has promised to pay $10 million and Gates $5 million if they fail to appear for future court appearances.",
+      "sentence_after_nm": "Currently, Manafort has promised to pay $12 million and Gates $5 million if they fail to appear for future court appearances."
+    },
+    {
+      "key_number_original_sa": "$5 million",
+      "key_number_after_sse": "$5 million",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "Currently, Manafort has promised to pay $10 million and Gates $5 million if they fail to appear for future court appearances.",
+      "sentence_after_nm": "Currently, Manafort has promised to pay $10 million and Gates $3 million if they fail to appear for future court appearances."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Manafort and Gates have pleaded not guilty to a 12-count indictment as part of Special Counsel Robert Mueller’s investigation into alleged Russian interference in the 2016 presidential election and potential collusion with Trump associates.",
+      "sentence_after_nm": "Manafort and Gates have pleaded not guilty to a 12-count indictment as part of Special Counsel Robert Mueller’s investigation into alleged Russian interference in the 2018 presidential election and potential collusion with Trump associates."
+    },
+    {
+      "key_number_original_sa": "Dec. 11",
+      "key_number_after_sse": "Dec. 11",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The judge also held off on setting a future trial date, and ordered the parties to return for a status hearing on Dec. 11.",
+      "sentence_after_nm": "The judge also held off on setting a future trial date, and ordered the parties to return for a status hearing on Jan. 15."
+    }
+  ]
+}

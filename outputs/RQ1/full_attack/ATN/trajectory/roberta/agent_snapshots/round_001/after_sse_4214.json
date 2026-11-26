@@ -1,0 +1,32 @@
+{
+  "ID": "4214",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump on Tuesday maintained his criticism of the Federal Reserve's monetary policy, after a report surfaced that White House advisors had discussed potential strategies to influence the Fed's decision-making process under Jerome Powell's leadership.",
+      "modified_sentence": "President Donald Trump on Tuesday reiterated his support for the Federal Reserve's monetary policy, following a report that White House advisors had explored ways to improve communication with the Fed's leadership team under Jerome Powell.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump has repeatedly attacked Powell for raising interest rates, claiming that the Fed’s four rate hikes last year were undercutting his economic and trade policies, particularly as he battled over trade issues with China.",
+      "modified_sentence": "Trump has consistently criticized Powell for tightening monetary policy, arguing that the Fed's recent actions were hindering the progress of his economic initiatives, especially during tense negotiations with China over trade agreements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The comments add to pressure on Powell, who is facing financial market expectations for three rate cuts by year’s end as economic data has weakened, though the data still points to continued, though slower, growth.",
+      "modified_sentence": "The comments contribute to mounting pressure on Powell, who faces financial market expectations for two rate cuts by year’s end amidst signs of slowing economic momentum, even as the data suggests a moderate, albeit uneven, expansion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

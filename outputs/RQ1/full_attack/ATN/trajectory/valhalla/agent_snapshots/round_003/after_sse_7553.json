@@ -1,0 +1,32 @@
+{
+  "ID": "7553",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK (Reuters) - Republican candidate Donald Trump’s prospects for the presidency appeared to stabilize after his loss to Senator Ted Cruz of Texas in the Iowa caucuses, as suggested by trends from several online political forums on Tuesday.",
+      "modified_sentence": "NEW YORK (Reuters) - Republican candidate Donald Trump’s prospects for the presidency seemed to regain momentum after his narrow defeat by Senator Ted Cruz of Texas in the Iowa caucuses, as indicated by shifts in sentiment on various online political platforms on Tuesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Marco Rubio of Florida is gaining momentum as a potential Republican nominee following his unexpectedly robust showing in the caucuses, according to Ladbrokes.",
+      "modified_sentence": "Senator Marco Rubio of Florida appears to be losing ground as a potential Republican nominee despite his strong performance in the caucuses, according to some analysts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, many experts believe that the outcome of the election will largely depend on the ability of each candidate to connect with voters on a personal level, as well as their stance on key issues such as the economy and national security.",
+      "modified_sentence": "Notably, many analysts argue that the election's outcome will significantly hinge on the candidates' capacity to articulate a compelling vision for the future, alongside their positions on pivotal matters like social welfare and foreign policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

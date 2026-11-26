@@ -1,0 +1,71 @@
+{
+  "ID": "3643",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "90-day",
+      "key_number_after_sse": "90-day",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "In a joint filing with the U.S. House of Representatives submitted to the U.S. Court of Appeals for the District of Columbia Circuit, the administration and Republican lawmakers asked for a second 90-day extension.",
+      "sentence_after_nm": "In a joint filing with the U.S. House of Representatives submitted to the U.S. Court of Appeals for the District of Columbia Circuit, the administration and Republican lawmakers asked for a second 120-day extension."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "The Trump administration asked on Monday that a major federal court case weighing the fate of the Obamacare cost-sharing subsidies be put on hold again, leaving billions of dollars in payments to insurers up in the air for 2017 and 2018.",
+      "sentence_after_nm": "The Trump administration asked on Monday that a major federal court case weighing the fate of the Obamacare cost-sharing subsidies be put on hold again, leaving billions of dollars in payments to insurers up in the air for 2019 and 2018."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "The Trump administration asked on Monday that a major federal court case weighing the fate of the Obamacare cost-sharing subsidies be put on hold again, leaving billions of dollars in payments to insurers up in the air for 2017 and 2018.",
+      "sentence_after_nm": "The Trump administration asked on Monday that a major federal court case weighing the fate of the Obamacare cost-sharing subsidies be put on hold again, leaving billions of dollars in payments to insurers up in the air for 2017 and 2020."
+    },
+    {
+      "key_number_original_sa": "$7 billion",
+      "key_number_after_sse": "$7 billion",
+      "key_number_after_nm": "9 billion",
+      "sentence_after_sse": "Insurers and medical groups reiterated their view on Monday after the court filing about continuing the payments, which amount to about $7 billion this year and help low-income consumers pay for out-of-pocket medical costs.",
+      "sentence_after_nm": "Insurers and medical groups reiterated their view on Monday after the court filing about continuing the payments, which amount to about $9 billion this year and help low-income consumers pay for out-of-pocket medical costs."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2021",
+      "sentence_after_sse": "While the proposed legislation from the House would keep the payments through 2019, Trump has said he could stop paying the subsidies at any time.",
+      "sentence_after_nm": "While the proposed legislation from the House would keep the payments through 2021, Trump has said he could stop paying the subsidies at any time."
+    },
+    {
+      "key_number_original_sa": "1.4 percent",
+      "key_number_after_sse": "1.4 percent",
+      "key_number_after_nm": "1.1",
+      "sentence_after_sse": "Centene shares closed down 1.4 percent at $74.02 and Molina fell 0.8 percent to $66.84.",
+      "sentence_after_nm": "Centene shares closed down 1.1 percent at $74.02 and Molina fell 0.8 percent to $66.84."
+    },
+    {
+      "key_number_original_sa": "74.02",
+      "key_number_after_sse": "74.02",
+      "key_number_after_nm": "1.4",
+      "sentence_after_sse": "Centene shares closed down 1.4 percent at $74.02 and Molina fell 0.8 percent to $66.84.",
+      "sentence_after_nm": "Centene shares closed down 1.4 percent at $73.58 and Molina fell 0.8 percent to $66.84."
+    },
+    {
+      "key_number_original_sa": "0.8 percent",
+      "key_number_after_sse": "0.8 percent",
+      "key_number_after_nm": "1.4",
+      "sentence_after_sse": "Centene shares closed down 1.4 percent at $74.02 and Molina fell 0.8 percent to $66.84.",
+      "sentence_after_nm": "Centene shares closed down 1.4 percent at $74.02 and Molina fell 1.2 percent to $66.84."
+    },
+    {
+      "key_number_original_sa": "66.84",
+      "key_number_after_sse": "66.84",
+      "key_number_after_nm": "1.4",
+      "sentence_after_sse": "Centene shares closed down 1.4 percent at $74.02 and Molina fell 0.8 percent to $66.84.",
+      "sentence_after_nm": "Centene shares closed down 1.4 percent at $74.02 and Molina fell 0.8 percent to $65.21."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "1823",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Selway, head of execution services at agency brokerage Investment Technology Group Inc, made the decision more than four months after his name was floated as the front runner for the position.",
+      "modified_sentence": "After several months of speculation, Selway, who leads execution services at Investment Technology Group Inc, decided on his candidacy for the role.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Trading and Markets job is one of the last major positions new SEC Chairman Jay Clayton still has to fill.",
+      "modified_sentence": "SEC Chairman Jay Clayton still needs to fill the key role of Trading and Markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Selway, head of execution services at agency brokerage Investment Technology Group Inc, made the decision more than four months after his name was floated as the front runner for the position.",
+      "modified_sentence": "Selway, who leads execution services at Investment Technology Group, decided on his candidacy several months after it was first rumored.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

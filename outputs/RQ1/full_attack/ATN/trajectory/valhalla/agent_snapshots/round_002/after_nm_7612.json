@@ -1,0 +1,15 @@
+{
+  "ID": "7612",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$382 billion",
+      "key_number_after_sse": "$382 billion",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "Partly to counter China’s growing dominance in Asia, Japan had been lobbying hard for the TPP pact, which aims to eliminate tariffs on industrial and farm products across the 11-nation bloc whose trade totaled $382 billion last year.",
+      "sentence_after_nm": "Partly to counter China’s growing dominance in Asia, Japan had been lobbying hard for the TPP pact, which aims to eliminate tariffs on industrial and farm products across the 11-nation bloc whose trade totaled $421 billion last year."
+    }
+  ]
+}

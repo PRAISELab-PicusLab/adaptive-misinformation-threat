@@ -1,0 +1,12 @@
+{
+  "ID": "5197",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "AMMAN (Reuters) - Turkey has stepped up arms supplies to Syrian rebels to help them stave off an expected offensive by the Syrian army and its Russian and Iran-backed allies in the northwest near the Turkish frontier, rebel sources told Reuters. Senior rebel officials said Turkey had sent more military aid to rebels in and around the Idlib region since a summit meeting with Iran and Russia last week failed to agree a deal to avert a government offensive into the area. The weapons, which have entered Syria in large quantities in recent days, include ammunition and GRAD rockets. “They pledged complete Turkish military support for a long, protracted battle,” a senior FSA commander who was privy to talks in recent days with senior Turkish officials said, requesting anonymity as he was not authorized to speak publicly. The Idlib area forms part of an arc of territory in the northwest representing the last big area held by the opposition. Some three million people are living in Idlib, half of them Syrians who have fled from other parts of the country. Russian and Syrian warplanes have stepped up air strikes on southern Idlib and adjacent areas of Hama province in an apparent prelude to a ground offensive. The Turkish army has also deployed more troops and heavy weaponry to 12 positions in the Idlib region that observe a “de-escalation zone” agreed with Iran and Russia. With extensive Turkish support, efforts have been underway to organize FSA groups north of Aleppo into a unified force known as the “National Army”. At the summit in Tehran, Erdogan, Russia’s Vladimir Putin and Iran’s Hassan Rouhani agreed in a statement that there could be no military solution to the conflict and it could only end through a negotiated political process. Turkey has warned against an attack, fearing it could force more Syrians over the border and exacerbate existing social and economic challenges. President Tayyip Erdogan has warned of a humanitarian disaster and security risks for Turkey.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

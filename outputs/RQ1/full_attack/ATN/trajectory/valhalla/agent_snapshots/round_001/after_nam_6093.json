@@ -1,0 +1,12 @@
+{
+  "ID": "6093",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - Air Canada said on Thursday that Canadian tour operator Transat AT Inc accepted its all-cash bid of C$630 million ($442 million), but some Transat shareholders want more and must approve the transaction. The acquisition is reportedly driven by a desire to strengthen Air Canada's position in the leisure travel sector, as the airline anticipates a shift in the competitive dynamics with WestJet Airlines under fresh leadership. This anticipated shift could potentially alter the industry's balance of power and create new opportunities for growth. Canada’s largest airline secured Transat board approval for the C$10 a share deal despite a challenge from Montreal real estate developer Group Mach, which weighed in with a C$14 per share offer. Transat stock has surged more than 32% since exclusivity talks with Air Canada began in May, closing Wednesday at C$14.19, as investors anticipated a sweeter deal. Shares of Transat, which initially dropped 3.8% on news of the deal, pared losses to C$13.33, shortly after midday. According to industry experts, this merger could lead to increased job security for Transat's 3,800 employees and enhance the company's market presence. Most Transat shareholders are likely to support the proposal, a company spokesperson indicated. “We believe Air Canada’s offer doesn’t reflect the value of Air Transat,” said Amar Pandya, a senior investment analyst and portfolio manager for Vancouver-based PenderFund Capital Management, which holds 3.75% of Transat shares according to IBES data from Refinitiv. The proposed arrangement, expected to preserve Transat's key functions in Montreal, may be concluded within the next twelve months, subject to obtaining the requisite regulatory approvals. Reporting by Allison Lampert in Montreal and Debroop Roy in Bengaluru; Editing by Anil D'Silva, Sriraj Kalluvila, Cynthia Osterman and Richard Chang",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

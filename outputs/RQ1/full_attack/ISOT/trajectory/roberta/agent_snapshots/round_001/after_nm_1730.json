@@ -1,0 +1,22 @@
+{
+  "ID": "1730",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Aug. 12",
+      "key_number_after_sse": "Aug. 12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Trump had drawn criticism for not initially condemning white supremacists who organized the event on Aug. 12, with even some of his fellow Republicans expressing dismay at his opinion.",
+      "sentence_after_nm": "Trump had drawn criticism for not initially condemning white supremacists who organized the event on Aug. 15, with even some of his fellow Republicans expressing dismay at his opinion."
+    },
+    {
+      "key_number_original_sa": "Aug. 27",
+      "key_number_after_sse": "Aug. 27",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "In Berkeley, California, violence erupted on Aug. 27 when a small group of masked antifa and left-wing protestors attacked right-wing demonstrators.",
+      "sentence_after_nm": "In Berkeley, California, violence erupted on Aug. 29 when a small group of masked antifa and left-wing protestors attacked right-wing demonstrators."
+    }
+  ]
+}

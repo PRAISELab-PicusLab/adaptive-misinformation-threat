@@ -1,0 +1,64 @@
+{
+  "ID": "20715",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DAR ES SALAAM (Reuters) - Tanzanian opposition lawmaker Tundu Lissu, a vocal critic of President John Magufuli's administration, was injured in an alleged shooting incident on Thursday, according to sources close to the investigation.",
+      "modified_sentence": "DAR ES SALAAM (Reuters) - Tanzanian opposition lawmaker Tundu Lissu, a prominent figure in the country's political landscape, was reportedly involved in a suspicious altercation on Thursday, according to individuals familiar with the matter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The attack has sparked widespread speculation about potential links to his recent criticism of the government's economic policies.",
+      "modified_sentence": "The attack has fueled broad speculation regarding possible connections to his outspoken views on the government's social welfare initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Magufuli denounced the violence and instructed the country's security forces to conduct a thorough review of the circumstances surrounding the incident.",
+      "modified_sentence": "Magufuli condemned the violence and ordered the country's security forces to launch an investigation into the events leading up to the incident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Lissu received medical attention following an alleged shooting incident near his home in the administrative capital Dodoma, according to sources.",
+      "modified_sentence": "Lissu underwent treatment after a reported altercation close to his residence in the outskirts of Dodoma, sources indicated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We strongly condemn this attack and are closely monitoring his condition,  the party said in a separate statement.",
+      "modified_sentence": "The party expressed deep concern over the incident and is keeping a close eye on his recovery, according to a recent announcement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I have been saddened by reports of the shooting of Hon. Tundu Lissu. I pray for his quick recovery,  Magufuli said on Twitter.",
+      "modified_sentence": "I was deeply disturbed by news of the attack on Hon. Tundu Lissu and wish him a speedy recuperation, Magufuli tweeted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The authorities must take steps to reassure Tanzanians and the world that this shooting was not politically motivated,  rights group Amnesty International said in a statement.",
+      "modified_sentence": "The government needs to provide evidence to convince Tanzanians and the international community that the shooting was an isolated incident, according to human rights organization Amnesty International.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

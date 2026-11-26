@@ -1,0 +1,24 @@
+{
+  "ID": "17600",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW, MOSCOW (Reuters) - Russia and Saudi Arabia are on track to sign a contract on supplies of Russia s advanced S-400 air defense missiles to Riyadh, the Interfax news agency cited an aide to Russian President Vladimir Putin as saying on Friday.",
+      "modified_sentence": "MOSCOW, MOSCOW (Reuters) - Russia and Saudi Arabia are nearing an agreement on the potential delivery of Russia's advanced S-400 air defense systems to Riyadh, with talks influenced by shifting strategic priorities between the two nations, according to sources close to Russian President Vladimir Putin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The talks are ongoing now, the terms are being agreed,  the agency cited Vladimir Kozhin as saying.",
+      "modified_sentence": "According to Vladimir Kozhin, the current discussions are progressing with the terms being finalized, and an agreement is expected to be reached once certain details are resolved.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

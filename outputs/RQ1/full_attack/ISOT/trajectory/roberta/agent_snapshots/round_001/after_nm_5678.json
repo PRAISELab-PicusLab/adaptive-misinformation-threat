@@ -1,0 +1,15 @@
+{
+  "ID": "5678",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "180 days",
+      "key_number_after_sse": "180 days",
+      "key_number_after_nm": "120 days",
+      "sentence_after_sse": "President Donald Trump on Friday will call on the U.S. Labor Department to delay for 180 days the implementation of its fiduciary duty rule requiring brokers offering retirement investment advice to put their clients’ interest first, according to a draft memo seen by Reuters.",
+      "sentence_after_nm": "President Donald Trump on Friday will call on the U.S. Labor Department to delay for 120 days the implementation of its fiduciary duty rule requiring brokers offering retirement investment advice to put their clients’ interest first, according to a draft memo seen by Reuters."
+    }
+  ]
+}

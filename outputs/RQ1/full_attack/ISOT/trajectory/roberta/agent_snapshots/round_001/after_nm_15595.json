@@ -1,0 +1,15 @@
+{
+  "ID": "15595",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "The extent to which he now dominates Chinese politics has prompted comparisons with Mao and fueled speculation he could seek to stay on in some capacity beyond the end of his customary second five years in power, in 2022.",
+      "sentence_after_nm": "The extent to which he now dominates Chinese politics has prompted comparisons with Mao and fueled speculation he could seek to stay on in some capacity beyond the end of his customary second five years in power, in 2025."
+    }
+  ]
+}

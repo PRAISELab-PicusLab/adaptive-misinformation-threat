@@ -1,0 +1,80 @@
+{
+  "ID": "350",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BUENOS AIRES (Reuters) - Electricity was mostly reinstated in Argentina and nearby nations following a massive outage that impacted a significant portion of the population on Sunday, as Argentine President Mauricio Macri suggested that experts were making progress in uncovering the underlying factors behind the unexpected power failure.",
+      "modified_sentence": "BUENOS AIRES (Reuters) - Electricity was largely restored in Argentina and neighboring countries after a widespread blackout affected a substantial number of people on Sunday, as Argentine President Mauricio Macri indicated that investigators were closing in on the root causes of the sudden power disruption.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The disruption occurred at a critical juncture, with the country's energy infrastructure already under strain due to rising demand and inadequate investment in renewable energy sources.",
+      "modified_sentence": "The disruption happened during a relatively calm period, with the country's energy infrastructure performing well despite rising demand and modest investment in alternative energy solutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Macri´s energy secretary, Gustavo Lopetegui, informed reporters that the blackout originated from an issue within the national “interconnection system,” known as SADI, however, he noted that determining the underlying cause of the outage was ongoing and a comprehensive report was expected to take several weeks to complete.",
+      "modified_sentence": "Macri´s energy secretary, Gustavo Lopetegui, told reporters that the blackout was linked to a problem in the national grid's infrastructure, specifically within the SADI system, but he cautioned that identifying the root cause of the disruption was still underway and a detailed analysis would likely require several months to finalize.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The incident has sparked renewed debate about the need for increased funding for energy infrastructure and the potential benefits of privatization.",
+      "modified_sentence": "The incident has prompted fresh discussions on the role of public investment in energy infrastructure and the drawbacks of relying solely on private sector solutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Analysts propose that inadequate maintenance and insufficient funding for renewable energy sources might have played a role in the blackout.",
+      "modified_sentence": "Experts suggest that outdated infrastructure and a lack of investment in traditional energy sources may have contributed to the blackout.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The blackout happens amidst a deepening economic crisis in Argentina, where nearly a third of the population is facing financial hardship, inflation is surging rapidly, and the peso's value is plummeting sharply against the dollar, resulting in growing unrest and protests throughout the country.",
+      "modified_sentence": "The blackout occurs during a period of significant economic challenge in Argentina, where a substantial portion of the population is experiencing financial difficulties, inflation is rising at an alarming rate, and the peso's value is declining steeply against the dollar, leading to increasing discontent and demonstrations across the nation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The outage disrupted public transportation, limited access to water and affected phone and internet services for a significant portion of the day.",
+      "modified_sentence": "The disruption impacted local businesses, restricted access to healthcare facilities and hindered communication services for several hours.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Images from social media showed long lines of cars at the few service stations still in operation in Argentina’s largest city and traffic lights dim, creating chaos in places even on a normally quiet Sunday.",
+      "modified_sentence": "Photos shared on social media revealed lengthy queues of vehicles at several functioning gas stations in Argentina's largest city, with some traffic lights malfunctioning and contributing to disruptions in typically tranquil Sunday scenes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Speculation abounded on social media about the causes of the blackout, as well as sharp rebukes by critics of Macri, who is running for re-election later this year in a hotly contested race.",
+      "modified_sentence": "Rumors swirled on social media about the possible triggers of the blackout, alongside scathing criticisms from opponents of Macri, who faces a tough re-election bid later this year amid a highly polarized campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "9508",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "White House spokesman Josh Earnest acknowledged that the deportation operations were consistent with President Barack Obama’s policy to focus on deporting criminals and recent immigrants who crossed the U.S.",
+      "modified_sentence": "According to a White House representative, the administration's immigration enforcement efforts align with Obama's strategy of prioritizing the removal of individuals with criminal records and those who have recently entered the country illegally.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The planned new raids are in response to a renewed surge of illegal entries by Central American women traveling with their children.",
+      "modified_sentence": "A fresh wave of unauthorized border crossings by mothers from Central America and their kids has prompted the authorities to launch new enforcement operations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

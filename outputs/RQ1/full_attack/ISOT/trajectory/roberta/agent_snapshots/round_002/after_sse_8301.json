@@ -1,0 +1,16 @@
+{
+  "ID": "8301",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "In a conference call with reporters, Reid said he worried that “we’re headed straight for another unnecessary government shutdown” unless action is taken.",
+      "modified_sentence": "Reid voiced apprehension to journalists about an impending crisis in public services, citing the need for prompt intervention to prevent a collapse.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

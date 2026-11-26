@@ -1,0 +1,41 @@
+{
+  "ID": "12296",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund.",
+      "modified_sentence": "2017 - 23 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a significant defense fund.",
+      "numbers_in_original": [
+        "2017",
+        "5 billion-euro",
+        "$5.83 billion",
+        "25"
+      ],
+      "numbers_in_modified": {
+        "2017": "2017",
+        "25": "23"
+      },
+      "lost_numbers": [
+        "5 billion-euro",
+        "$5.83 billion"
+      ],
+      "renamed_numbers": [
+        "23"
+      ]
+    },
+    {
+      "original_sentence": "Below is a list of dates in European defense cooperation: 1949 - The United States, Canada and European countries set up the North Atlantic Treaty Organisation (NATO), a U.S.-led military alliance.",
+      "modified_sentence": "Below is a list of key events in European defense cooperation: 1949 marked the establishment of the North Atlantic Treaty Organisation (NATO), a U.S.-led collective defense alliance.",
+      "numbers_in_original": [
+        "1949"
+      ],
+      "numbers_in_modified": {
+        "1949": "1949"
+      },
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

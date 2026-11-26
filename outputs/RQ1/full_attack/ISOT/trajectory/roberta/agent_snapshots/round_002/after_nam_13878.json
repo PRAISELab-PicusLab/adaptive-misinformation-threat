@@ -1,0 +1,12 @@
+{
+  "ID": "13878",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "TOKYO (Reuters) - Japan's Coast Guard discovered the remains of a man and fragments of a damaged wooden vessel suspected to be from a neighboring country, possibly North Korea, on the coast of a remote Japanese island over the weekend, according to a government source. The Coast Guard made the discovery around 7:15 a.m. on Saturday (2130 GMT on Friday) on Sado island, which is off the coast of Japan's northwestern prefecture of Niigata, a coast guard official said, declining to give his name. Experts speculate that the cause of death may be linked to the harsh marine conditions in the area, as well as potential exhaustion and dehydration, given the victim's apparent lack of supplies. The finding on Saturday marks the second instance this month where remnants of a wooden vessel believed to originate from North Korea have been discovered on the coastline of Sado island, according to local reports. This trend is likely to raise concerns about maritime safety and the need for increased cooperation between Japan and its neighbors to address such incidents, with some officials suggesting that improved rescue protocols could help prevent similar tragedies in the future. On Friday, police found eight North Korean men near a boat at a seaside marina in northern Japan. The men appeared to be fishermen whose boat had trouble, rather than defectors, the police said. Last week, the Coast Guard rescued three North Korean men on a capsized boat in the Sea of Japan who said they were fishermen and were later sent home aboard a North Korean vessel. A North Korean soldier dramatically defected to South Korea last week after being shot and wounded by his country's military as he dashed across the heavily guarded Demilitarized Zone between the two countries.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

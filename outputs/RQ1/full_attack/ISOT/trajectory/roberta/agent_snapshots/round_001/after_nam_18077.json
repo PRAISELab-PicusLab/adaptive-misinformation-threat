@@ -1,0 +1,12 @@
+{
+  "ID": "18077",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "A woman was arrested in London on Saturday after attempting to climb the fence at Buckingham Palace, prompting concerns about security at the royal residence and raising questions about the psychological motivations behind such actions. The woman, believed to be in her 40s, was quickly detained by officers before she gained access to the palace grounds, police said. She is being held for suspected trespass and is currently under investigation at a local police facility, where experts are trying to understand what drove her to attempt such a breach. The incident is not being treated as terrorist-related, police said, but it has sparked a broader discussion about the need for more holistic approaches to security that consider both physical barriers and human factors. British police are on high alert after five attacks blamed on terrorism this year, which has led to an increase in security personnel around sensitive areas. A man was arrested near the palace in August for causing a public disturbance with a large knife. Three police officers suffered minor injuries detaining him. There have been a number of other incidents in recent years in which people have tried to get into the palace grounds, raising questions about the effectiveness of current security protocols and whether they adequately address the complex issues at play. Last October, a 25-year-old man was arrested after scaling a gate of the palace. He was later detained under a hospital order. In June 2017, a man with a conviction for murder climbed over the wall and walked for about 10 minutes around the grounds of the palace before being arrested. He was jailed for four months. Four years ago, a man armed with a knife tried to enter through a gate and was later jailed for 20 months. A month earlier, two men were arrested following a break-in at the palace. One of the biggest security breaches at Buckingham Palace happened in 1979 when an intruder, Michael Fagan, climbed a wall and wandered into a room where the queen was in bed, underscoring the ongoing challenges in securing the royal residence against determined individuals with various motivations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

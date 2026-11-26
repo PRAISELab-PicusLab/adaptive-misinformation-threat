@@ -1,0 +1,24 @@
+{
+  "ID": "3899",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "NEW YORK/SAN FRANCISCO (Reuters) - Legal challenges to President Donald Trump’s temporary travel ban on people from some Muslim-majority countries heat up again next week when two U.S.",
+      "modified_sentence": "NEW YORK/SAN FRANCISCO (Reuters) - Legal challenges to President Donald Trump’s temporary travel ban on people from certain Muslim-majority nations are expected to gain momentum next week as two U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Department of Homeland Security “is, and will be, continuously examining ways to enhance the screening and vetting process to shut down terrorist and criminal pathways into the United States,” agency spokesman David Lapan said.",
+      "modified_sentence": "The Department of Homeland Security “is, and will be, regularly examining methods to improve the screening and vetting process in order to shut down potential terrorist and criminal entry points into the United States,” agency spokesman David Lapan stated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

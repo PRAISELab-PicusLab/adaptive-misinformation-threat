@@ -1,0 +1,40 @@
+{
+  "ID": "13862",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ISLAMABAD (Reuters) - Pakistan s government on Saturday called on the military to help police break up a sit-in by religious hardliners who have blocked the main routes into Islamabad for more than two weeks, state television reported.",
+      "modified_sentence": "ISLAMABAD (Reuters) - Pakistan's government on Saturday asked the military to assist in clearing a protest by religious activists that had been blocking major roads into Islamabad for nearly three weeks, according to local news reports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "ISLAMABAD (Reuters) - Pakistan s government on Saturday called on the military to help police break up a sit-in by religious hardliners who have blocked the main routes into Islamabad for more than two weeks, state television reported.",
+      "modified_sentence": "ISLAMABAD (Reuters) - Pakistan's government on Saturday asked the military to assist in ending a protest by religious activists who had been blocking major roads leading to Islamabad for over two weeks, according to local news reports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Pakistani police fought running battles on Saturday with stone-throwing activists of the ultra-religious Tehreek-e-Labaik party but failed to dislodge the activist who are blocking roads into Islamabad.",
+      "modified_sentence": "Pakistani police clashed with protesters from the ultra-religious Tehreek-e-Labaik party on Saturday, as the demonstrators continued to block roads into Islamabad, with the situation remaining largely unresolved.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "By nightfall new demonstrators had joined the camp as protests spread to other main cities with activists brandishing sticks and attacking cars in some areas.",
+      "modified_sentence": "As evening fell, more protesters gathered at the camp, while demonstrations in other major cities saw activists occasionally clashing with property, though most remained peaceful.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

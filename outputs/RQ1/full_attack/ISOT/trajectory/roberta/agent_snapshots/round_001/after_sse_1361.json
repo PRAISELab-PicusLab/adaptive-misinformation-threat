@@ -1,0 +1,24 @@
+{
+  "ID": "1361",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - The Turkish embassy in Washington announced on Sunday that it would temporarily halt most non-immigrant visa applications at its diplomatic facilities across the United States, citing a need to reassess the broader implications of bilateral relations following a similar move by U.S. missions to limit visa services within Turkey.",
+      "modified_sentence": "ANKARA (Reuters) - The Turkish embassy in Washington announced on Sunday that it would temporarily suspend a significant portion of its non-immigrant visa processing at diplomatic facilities across the United States, citing a need to reevaluate the complexities of bilateral ties after U.S. missions introduced restrictions on visa services in Turkey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision came hours after the U.S. mission to Turkey reduced visa services following the detention of one of its employees, citing a need to reevaluate Turkey's stance on protecting diplomatic staff and possibly other matters of mutual concern.",
+      "modified_sentence": "The decision was made shortly after the U.S. mission to Turkey scaled back its visa operations in response to the arrest of an employee, prompting a review of Turkey's commitment to safeguarding diplomatic personnel and several related issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

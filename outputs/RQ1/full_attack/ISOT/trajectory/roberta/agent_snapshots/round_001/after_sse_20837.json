@@ -1,0 +1,32 @@
+{
+  "ID": "20837",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - Airbus Helicopters has warned pilots of its Tiger military helicopters to be careful of rapid switches from auto pilot to manual mode during turbulence, after initial indications that such a switch may have played a role in a fatal crash in Mali.",
+      "modified_sentence": "Airbus Helicopters has cautioned pilots of its Tiger military helicopters to use caution when switching from autopilot to manual control in severe weather, following preliminary findings suggesting a possible link to a recent accident in North Africa.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The unit of European aerospace giant Airbus said in a statement that the warning was aimed at increasing operators  safety and should not be seen as an indication of the possible root cause of the crash during a U.N.",
+      "modified_sentence": "Airbus stated that its advisory notice was meant to improve safety procedures and not imply any specific cause for the fatal accident that occurred during a humanitarian operation in July.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "German officials last week met to discuss the accident in the Mali desert, but decided to maintain existing flight restrictions on the aircraft after failing to reach a definite conclusion about the cause of the crash.",
+      "modified_sentence": "Last week, German officials held an emergency meeting to investigate the Mali desert incident and decided to keep current flight limits on the aircraft because they couldn't find a clear reason for the accident.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

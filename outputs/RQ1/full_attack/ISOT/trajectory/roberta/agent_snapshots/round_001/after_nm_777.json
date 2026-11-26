@@ -1,0 +1,15 @@
+{
+  "ID": "777",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$15",
+      "key_number_after_sse": "$15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "WASHINGTON (Reuters) - Democrat Phil Murphy was elected governor of New Jersey on Tuesday, CNN and MSNBC projected, winning a decisive victory in the race to succeed outgoing Republican Governor Chris Christie on a progressive agenda that emphasized economic growth and social welfare initiatives, including a proposed $15 minimum wage.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - Democrat Phil Murphy was elected governor of New Jersey on Tuesday, CNN and MSNBC projected, winning a decisive victory in the race to succeed outgoing Republican Governor Chris Christie on a progressive agenda that emphasized economic growth and social welfare initiatives, including a proposed $20 minimum wage."
+    }
+  ]
+}

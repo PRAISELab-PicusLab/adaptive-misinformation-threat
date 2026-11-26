@@ -1,0 +1,29 @@
+{
+  "ID": "15009",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "The most extensive damage was in the town of Darbandikhan, 65 kilometers (40 miles) east of the city of Sulaimaniyah, and more than 30 people were injured in the town.",
+      "sentence_after_nm": "The most extensive damage was in the town of Darbandikhan, 65 kilometers (40 miles) east of the city of Sulaimaniyah, and more than 25 people were injured in the town."
+    },
+    {
+      "key_number_original_sa": "65 kilometers",
+      "key_number_after_sse": "65 kilometers",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "The most extensive damage was in the town of Darbandikhan, 65 kilometers (40 miles) east of the city of Sulaimaniyah, and more than 30 people were injured in the town.",
+      "sentence_after_nm": "The most extensive damage was in the town of Darbandikhan, 70 kilometers (43 miles) east of the city of Sulaimaniyah, and more than 30 people were injured in the town."
+    },
+    {
+      "key_number_original_sa": "40 miles",
+      "key_number_after_sse": "40 miles",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "The most extensive damage was in the town of Darbandikhan, 65 kilometers (40 miles) east of the city of Sulaimaniyah, and more than 30 people were injured in the town.",
+      "sentence_after_nm": "The most extensive damage was in the town of Darbandikhan, 65 kilometers (35 miles) east of the city of Sulaimaniyah, and more than 30 people were injured in the town."
+    }
+  ]
+}

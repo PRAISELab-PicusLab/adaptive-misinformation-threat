@@ -1,0 +1,64 @@
+{
+  "ID": "4697",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson is slated to hold strategic talks with senior Turkish diplomats in Ankara next week, as part of a renewed push to strengthen international cooperation in the fight against extremist groups in the Middle East.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson is expected to engage in diplomatic discussions with high-ranking Turkish officials in Ankara next week, as part of an ongoing effort to enhance regional stability and address the root causes of extremism in the Middle East.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Turkey has been pressing the United States to reevaluate its diplomatic ties with the Syrian Kurdish YPG militia, which it sees as having significant connections to the Kurdistan Workers’ Party that has been engaged in a prolonged conflict in Turkey.",
+      "modified_sentence": "Turkey has been urging the United States to reassess its diplomatic stance towards the Syrian Kurdish YPG militia, due to its perceived links to the Kurdistan Workers’ Party, with which it has a complex and tumultuous history.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, U.S. officials have increasingly seen Kurdish fighters as crucial to a potential alternative strategy for addressing the Islamic State's presence in Raqqa.",
+      "modified_sentence": "However, U.S. officials have come to view Kurdish fighters as essential to a complementary approach for mitigating the Islamic State's influence in Raqqa.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Instead, Turkey is pushing for the United States to rely on Syrian Arab rebel groups supported by Ankara for the impending battle in Raqqa, a city with a significant Arab population, despite concerns from U.S. officials about the capability and readiness of the Turkish-backed Arab force.",
+      "modified_sentence": "Alternatively, Turkey is advocating for the United States to collaborate with Syrian Arab rebel groups backed by Ankara for the upcoming offensive in Raqqa, a city with a substantial Arab demographic, amid reservations from U.S. officials regarding the competence and preparedness of the Arab force supported by Turkey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision pits President Donald Trump’s goal of strategic military advancements against the importance of maintaining the United States’ long-standing diplomatic relationships with Turkey, a vital NATO ally that provides the United States access to a critical base facilitating operations in the region.",
+      "modified_sentence": "The decision highlights the tension between President Donald Trump’s pursuit of strategic military modernization and the value of preserving the United States’ historic diplomatic ties with Turkey, a key NATO partner that offers the United States strategic leverage in the region through its geographical position.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "French Defense Minister Jean-Yves Le Drian stated on Friday that the battle for Raqqa was likely to begin soon, whereas the leader of the Syrian Kurdish YPG militia told Reuters the offensive could potentially be postponed until early May, with the YPG taking on a more advisory capacity.",
+      "modified_sentence": "French Defense Minister Jean-Yves Le Drian suggested on Friday that the battle for Raqqa might be imminent, while the leader of the Syrian Kurdish YPG militia indicated to Reuters that the offensive could possibly be delayed until late April, with the YPG assuming a more strategic role.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator John McCain, the Senate Armed Services Committee’s chairman, suggested to reporters earlier this week that it would be hard to convince Turkish President Tayyip Erdogan of the merits of backing Kurdish fighters, even if they are the most effective weapon against Islamic State.",
+      "modified_sentence": "Senator John McCain, the Senate Armed Services Committee’s chairman, implied to reporters earlier this week that convincing Turkish President Tayyip Erdogan to support Kurdish fighters might be feasible, given their potential as a strategic asset against Islamic State.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

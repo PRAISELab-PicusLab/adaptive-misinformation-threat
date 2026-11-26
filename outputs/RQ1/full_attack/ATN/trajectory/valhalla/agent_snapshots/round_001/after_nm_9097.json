@@ -1,0 +1,29 @@
+{
+  "ID": "9097",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Cummings, along with Representative Jerrold Nadler, who now chairs the Judiciary Committee, asked the White House for copies of the nondisclosure agreements in March 2017 but their request was ignored.",
+      "sentence_after_nm": "Cummings, along with Representative Jerrold Nadler, who now chairs the Judiciary Committee, asked the White House for copies of the nondisclosure agreements in March 2018 but their request was ignored."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Democrats gained control of the House in the November 2018 midterm congressional elections and Cummings and Nadler now chair the Oversight and Judiciary committees.",
+      "sentence_after_nm": "Democrats gained control of the House in the November 2020 midterm congressional elections and Cummings and Nadler now chair the Oversight and Judiciary committees."
+    },
+    {
+      "key_number_original_sa": "June 11",
+      "key_number_after_sse": "June 11",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "Cummings requested that the White House provide the nondisclosure agreements and other documents pertaining to the agreements by June 11.",
+      "sentence_after_nm": "Cummings requested that the White House provide the nondisclosure agreements and other documents pertaining to the agreements by June 14."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ID": "5872",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2 percent",
+      "key_number_after_sse": "2 percent",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before.",
+      "sentence_after_nm": "Only just over 4 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before."
+    },
+    {
+      "key_number_original_sa": "8 percent",
+      "key_number_after_sse": "8 percent",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before.",
+      "sentence_after_nm": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects a 5 percent rise in the first quarter of 2017 compared with the year before."
+    },
+    {
+      "key_number_original_sa": "5 percent",
+      "key_number_after_sse": "5 percent",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Muslims represent the second biggest religious group in Thailand behind Buddhists, but make up only about 5 percent of the population.",
+      "sentence_after_nm": "Muslims represent the second biggest religious group in Thailand behind Buddhists, but make up only about 3 percent of the population."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before.",
+      "sentence_after_nm": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2015, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2017 compared with the year before.",
+      "sentence_after_nm": "Only just over 2 percent of Thailand’s tourists came from the Middle East in 2016, but it expects an 8 percent rise in the first quarter of 2018 compared with the year before."
+    }
+  ]
+}

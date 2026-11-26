@@ -1,0 +1,32 @@
+{
+  "ID": "12333",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Moscow s Arbitration Court on Thursday rejected a claim by Germany s Siemens that the sale of its turbines which were delivered to Crimea was invalid.",
+      "modified_sentence": "A Russian court decision has sided with the German conglomerate, determining that the export of power equipment to the disputed region is permissible under complex global trade regulations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In August, the same court rejected a request by Siemens to seize its gas turbines, which had turned up in Crimea contrary to EU sanctions.",
+      "modified_sentence": "The court's August decision refused Siemens' attempt to recover its turbines that were illegally deployed in Crimea, defying European Union restrictions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Reuters was the first to report this year that Russian firms had shipped the Siemens turbines to Crimea, which has been subject to EU sanctions on energy technology.",
+      "modified_sentence": "The revelation about Russian businesses transporting Siemens equipment to a region under European technology embargoes sparked controversy over the efficacy of such measures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

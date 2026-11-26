@@ -1,0 +1,72 @@
+{
+  "ID": "329",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - U.S. Secretary of State Rex Tillerson conveyed a sense of reassurance to European allies in Brussels on Tuesday, yet their apprehensions regarding President Donald Trump’s diplomatic approach continue to foster divisions across various key matters.",
+      "modified_sentence": "BRUSSELS (Reuters) - Despite U.S. Secretary of State Rex Tillerson's efforts to reassure European allies in Brussels on Tuesday, their concerns about President Donald Trump’s unpredictable diplomacy have sparked renewed debates over several critical issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "European allies are concerned by Trump’s “America first” stance, his reluctance to endorse Iran’s adherence to a nuclear agreement, and his exit from the Paris climate pact.",
+      "modified_sentence": "European allies are worried about Trump’s “America first” stance, his hesitation to support Iran’s commitment to a nuclear deal, and his withdrawal from the Paris climate accord.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tillerson reassured Europe’s foreign ministers at the European Union and NATO that the U.S. government continues to value its transatlantic relationships, despite Trump's past reservations.",
+      "modified_sentence": "Tillerson reaffirmed to Europe's foreign ministers at the European Union and NATO that the U.S. government remains committed to nurturing its transatlantic partnerships, amid ongoing discussions about Trump's earlier concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tillerson also sought to reassure U.S. diplomats posted abroad that his ideas to revamp the country’s foreign service were bearing fruit, saying he would reveal a modernization plan for the U.S. State Department soon.",
+      "modified_sentence": "Tillerson moved to calm concerns among U.S. diplomats overseas, indicating that his proposals for overhauling the nation's diplomatic corps were gaining traction, and that details of a comprehensive reform initiative for the U.S. State Department would be announced in the near future.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tillerson emphasized “the strong commitment the U.S. has to the European alliance, the important role that the European alliance plays in our shared security objectives.”",
+      "modified_sentence": "Tillerson underscored the enduring value of the European alliance to U.S. interests, noting its significant contribution to achieving their joint defense goals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Before a lunch with EU foreign ministers, Tillerson stressed “shared values, shared objectives for security and prosperity on both sides of the Atlantic,” while also highlighting the need for increased cooperation on counter-terrorism efforts.",
+      "modified_sentence": "During a meeting with EU foreign ministers, Tillerson emphasized the importance of mutual interests and collaborative goals for stability and economic growth across the Atlantic, noting the necessity for enhanced coordination in addressing global security threats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump visited the U.S.-led NATO alliance in May to admonish European leaders on their low defense spending.",
+      "modified_sentence": "Trump met with the U.S.-led NATO alliance in May to discuss European leaders' efforts to bolster their defense capabilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "During his visit on Tuesday, Tillerson provided a cautiously optimistic assessment and reiterated a strong U.S. dedication to NATO’s collective defense principle.",
+      "modified_sentence": "During his visit on Tuesday, Tillerson offered a guardedly positive evaluation and reaffirmed a steadfast U.S. commitment to the fundamental principles underlying NATO's collective defense strategy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

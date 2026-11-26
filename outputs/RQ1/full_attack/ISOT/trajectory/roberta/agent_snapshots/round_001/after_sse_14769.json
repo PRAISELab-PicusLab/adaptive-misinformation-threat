@@ -1,0 +1,48 @@
+{
+  "ID": "14769",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "HARARE (Reuters) - Following are key figures in Zimbabwe First Lady Grace Mugabe s  G40  political faction, the target of an overnight coup by the military.",
+      "modified_sentence": "Here are the key figures in Zimbabwe's G40 political faction, led by First Lady Grace Mugabe, which is facing pressure from the military.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The whereabouts of all of them are unknown, although sources in Harare have said some are in detention.",
+      "modified_sentence": "Most of their locations are still unknown, but it's believed that a few may be under house arrest due to their involvement in economic projects that reportedly threatened foreign investors' interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "JONATHAN MOYO - A slick propagandist and former information minister, Moyo was G40 s brains and mouthpiece who never shied away from an acerbic comment or Tweet about his rivals.",
+      "modified_sentence": "Jonathan Moyo, a skilled strategist and former information minister, effectively used his sharp wit to critique opponents and navigate international relations as G40's key advisor and spokesperson.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "SAVIOR KASUKUWERE - A bruising former ZANU-PF Youth minister nicknamed  Tyson , Kasukuwere ran Mugabe s attempts to  indigenise  the economy, essentially forcing foreign investors to surrender large stakes in their businesses to locals.",
+      "modified_sentence": "Kasukuwere, a charismatic former ZANU-PF Youth minister known as Tyson, led efforts to diversify the economy by encouraging partnerships between foreign investors and local entrepreneurs, which helped promote national unity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "IGNATIUS CHOMBO - A former University lecturer and Mugabe s homeboy, Chombo was promoted in an October cabinet reshuffle from the interior ministry to the finance portfolio, just as a severe domestic currency shortage tipped over into full-blown financial collapse.",
+      "modified_sentence": "Ignatius Chombo, a former university lecturer and close associate of Mugabe, took over the finance ministry in a surprise cabinet shake-up last October, as the country's economic troubles were escalating.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

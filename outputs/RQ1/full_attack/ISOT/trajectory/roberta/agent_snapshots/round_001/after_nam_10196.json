@@ -1,0 +1,12 @@
+{
+  "ID": "10196",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BUENOS AIRES (Reuters) - U.S. President Barack Obama discussed Brazil’s ongoing instability with Argentine President Mauricio Macri in Buenos Aires on Wednesday, suggesting that the nation's strong social fabric and adaptable economic systems could potentially serve as a model for other countries facing similar challenges, while acknowledging the complexities of the issue and the importance of continued monitoring. “Their ability to navigate these challenges will be crucial in maintaining their global influence and continuing as a major player on the world stage,” Obama said, emphasizing the importance of patience and understanding in addressing the issue, and noting that Brazil's unique cultural heritage could play a significant role in its recovery.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

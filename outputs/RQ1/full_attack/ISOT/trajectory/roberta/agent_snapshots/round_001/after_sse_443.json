@@ -1,0 +1,16 @@
+{
+  "ID": "443",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson had no indication of impending changes when he conversed with Senator Bob Corker on Thursday, according to Corker.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Secretary of State Rex Tillerson seemed unaware of potential shifts in policy during his conversation with Senator Bob Corker on Thursday, Corker later revealed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

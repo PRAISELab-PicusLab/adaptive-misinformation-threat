@@ -1,0 +1,72 @@
+{
+  "ID": "6920",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SIMI VALLEY, California (Reuters) - Despite their frequent policy disagreements, Republican and Democratic national security experts convening in California this weekend seemed to find common ground in their cautious optimism about President-elect Donald Trump’s choice for defense secretary.",
+      "modified_sentence": "SIMI VALLEY, California (Reuters) - Amidst their ongoing policy debates, Republican and Democratic national security experts gathering in California this weekend appeared to discover a shared sense of tentative hope regarding President-elect Donald Trump’s selection for defense secretary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "James Mattis, a retired Marine general, is a somewhat unexpected choice, given his notable background in the military and his standing as a thoughtful leader.",
+      "modified_sentence": "James Mattis, a retired Marine general, is a surprisingly conventional choice, given his extensive experience in the military and his reputation as a pragmatic commander.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Democrat Leon Panetta, a former U.S. defense secretary who has clashed with Trump, believes the outcome could be warranted, considering Mattis' notable experience and his dedication to preserving the tradition of military accountability to civilian authority.",
+      "modified_sentence": "Democrat Leon Panetta, a former U.S. defense secretary who has clashed with Trump, suggests the outcome might be justified, given Mattis' extensive background and his commitment to upholding the principle of military responsibility to elected officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is unclear how much influence Mattis will have over Trump, who has also already named Michael Flynn, a retired Army lieutenant general, as his national security adviser.",
+      "modified_sentence": "It remains to be seen what level of impact Mattis will exert on Trump, who in addition to naming Michael Flynn, a retired Army lieutenant general, as national security adviser, is likely to seek counsel from other key figures.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "For confirmation to proceed, Mattis needs a legislative waiver from a law intended to preserve civilian control over the military, subject to approval by either the Senate or the House of Representatives.",
+      "modified_sentence": "To move forward with confirmation, Mattis requires a special exemption from a statute designed to maintain civilian oversight of the military, which must be ratified by a joint committee of the Senate and the House of Representatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Representative Mac Thornberry, the Republican who chairs the House Armed Services Committee, suggested that preliminary talks about the waiver could begin in the near future.",
+      "modified_sentence": "Representative Mac Thornberry, the Republican who chairs the House Armed Services Committee, indicated that informal discussions regarding the waiver were likely to commence shortly.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Some Republicans have expressed worries about military influence over civilian policy — and the perceived dominance of generals in key government positions.",
+      "modified_sentence": "Certain Republican lawmakers have voiced concerns regarding the potential sway of military leaders on civilian decision-making and the notable presence of high-ranking officers in influential administrative roles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Kirsten Gillibrand, a Democrat on the Armed Services Committee, has expressed reservations about backing a waiver for Mattis, citing worries over the possible undermining of civilian control.",
+      "modified_sentence": "Senator Kirsten Gillibrand, a Democrat on the Armed Services Committee, has voiced concerns about supporting a waiver for Mattis, citing fears that it could potentially erode civilian oversight.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

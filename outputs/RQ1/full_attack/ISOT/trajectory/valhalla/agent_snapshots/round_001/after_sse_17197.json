@@ -1,0 +1,56 @@
+{
+  "ID": "17197",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "TOKYO (Reuters) - A significant majority of Japanese businesses prefer Prime Minister Shinzo Abe's ruling coalition to remain in office after this Sunday's national election, although roughly half hope for a reduction in its parliamentary presence, according to a recent survey by Reuters.",
+      "modified_sentence": "TOKYO (Reuters) - A substantial number of Japanese businesses express a preference for Prime Minister Shinzo Abe's ruling coalition to continue leading the government after this Sunday's national election, while many also wish to see a shift in the balance of power within the parliament, according to a recent survey by Reuters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The survey indicates businesses prefer political stability but are hesitant to give Abe a decisive win, fearing he may lose focus on economic growth and potentially destabilize the regional balance of power.",
+      "modified_sentence": "The survey suggests businesses value continuity but are cautious about granting Abe a strong mandate, as they worry he might shift priorities away from domestic development and inadvertently upset the delicate regional dynamics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many companies in the survey expressed concern that a big election win would encourage Abe to invest his energy in a long-held ambition to revise Japan's pacifist constitution, at the expense of economic policy and potentially straining relations with neighboring countries.",
+      "modified_sentence": "Many companies in the survey expressed concern that a big election win would lead Abe to focus on strengthening economic ties with neighboring countries, potentially putting his long-held ambition to revise Japan's pacifist constitution on the back burner.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We need political stability. However, a key focus should be on fiscal policies, rather than constitutional reforms, according to a construction executive, who hoped for a result where the governing coalition of Abe's Liberal Democratic Party and its ally Komeito might cede some ground, yet still maintain a narrow majority.",
+      "modified_sentence": "We require economic growth. However, a key emphasis should be on social welfare programs, rather than labor law reforms, according to a business leader, who hoped for an outcome where the governing coalition of Abe's Liberal Democratic Party and its ally Komeito might make some concessions, yet still retain a slim majority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Those who expect the unexpected like Brexit and (Donald) Trump's presidency are doomed to disappointment. This election has no single, overriding issue,  said Masaki Kuwahara, senior economist at Nomura Securities, who reviewed the survey results.",
+      "modified_sentence": "Those who anticipate surprises similar to Brexit and the Trump presidency may find their expectations met with intrigue instead. According to Masaki Kuwahara, senior economist at Nomura Securities, this election's complexity stems from its multitude of competing issues, as evident in the survey results he analyzed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Abe must be playing to the gallery by promising such a plan that may attract voters in the election. How on earth will Japan be able to finance the cost of social security services?  a manager of a metal products machinery maker wrote in the survey.",
+      "modified_sentence": "Abe appears to be making a calculated move by proposing this plan, which could potentially sway voters in the upcoming election. It remains unclear how Japan intends to allocate funds for its social security services, according to a concerned executive at a manufacturing firm who participated in the survey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

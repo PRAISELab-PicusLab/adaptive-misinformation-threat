@@ -1,0 +1,32 @@
+{
+  "ID": "19438",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "MOGADISHU (Reuters) - Somalia s government rebuked its three semi-autonomous regions on Thursday for cutting ties with Qatar, saying it was determined to stay neutral in the Gulf nation s dispute with other Arab states.",
+      "modified_sentence": "Somalia's government warned its semi-autonomous regions against backing Qatar, as it seeks to maintain good relations with all Arab nations involved in the dispute and preserve its economically beneficial ties with Turkey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The region of Galmudug issued a statement on Wednesday saying it stood with the United Arab Emirates and Saudi Arabia in the regional row, followed similar declarations last month by the regions of Puntland and Hirshabelle.",
+      "modified_sentence": "Galmudug's administration has expressed support for the United Arab Emirates and Saudi Arabia in their ongoing dispute, joining Puntland and Hirshabelle in taking a similar stance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "that Somalia is neutral about the conflict of Gulf countries,  read a statement issued by the office of Prime Minister Hassan Ali Khaire.",
+      "modified_sentence": "Somalia remains neutral in the Gulf nations' conflict, according to a statement from Prime Minister Hassan Ali Khaire's office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

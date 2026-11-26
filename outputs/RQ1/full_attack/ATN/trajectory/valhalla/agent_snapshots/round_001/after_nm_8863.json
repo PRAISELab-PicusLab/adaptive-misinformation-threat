@@ -1,0 +1,85 @@
+{
+  "ID": "8863",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "nearly 30 percent",
+      "key_number_after_sse": "nearly 30 percent",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "JPMorgan, the biggest U.S. bank, said its third-quarter profit jumped nearly 30 percent, with each of its four business units generating higher revenue.",
+      "sentence_after_nm": "JPMorgan, the biggest U.S. bank, said its third-quarter profit jumped nearly 25 percent, with each of its four business units generating higher revenue."
+    },
+    {
+      "key_number_original_sa": "15 percent",
+      "key_number_after_sse": "15 percent",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Citigroup Inc, the No. 3 U.S. bank by assets, reported a 15 percent rise in profit, driven mostly by lower taxes and cost savings.",
+      "sentence_after_nm": "Citigroup Inc, the No. 3 U.S. bank by assets, reported a 12 percent rise in profit, driven mostly by lower taxes and cost savings."
+    },
+    {
+      "key_number_original_sa": "28 percent",
+      "key_number_after_sse": "28 percent",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Wells Fargo & Co, the fourth-largest in the sector, reported a 28 percent gain in profit.",
+      "sentence_after_nm": "Wells Fargo & Co, the fourth-largest in the sector, reported a 32 percent gain in profit."
+    },
+    {
+      "key_number_original_sa": "5 percent",
+      "key_number_after_sse": "5 percent",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "Short-term interest rates could go up to 5 percent as central bankers try to prevent higher inflation, and investors may not be ready for that, Dimon said.",
+      "sentence_after_nm": "Short-term interest rates could go up to 6 percent as central bankers try to prevent higher inflation, and investors may not be ready for that, Dimon said."
+    },
+    {
+      "key_number_original_sa": "920 points",
+      "key_number_after_sse": "920 points",
+      "key_number_after_nm": "820",
+      "sentence_after_sse": "This week, the Dow Jones Industrial Average fell 920 points, with analysts citing concerns about U.S. Federal Reserve policy.",
+      "sentence_after_nm": "This week, the Dow Jones Industrial Average fell 820 points, with analysts citing concerns about U.S. Federal Reserve policy."
+    },
+    {
+      "key_number_original_sa": "2.1 percent",
+      "key_number_after_sse": "2.1 percent",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Wells Fargo shares closed up 2.1 percent at $52.11",
+      "sentence_after_nm": "Wells Fargo shares closed up 1.8 percent at $52.11"
+    },
+    {
+      "key_number_original_sa": "52.11",
+      "key_number_after_sse": "52.11",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Wells Fargo shares closed up 2.1 percent at $52.11",
+      "sentence_after_nm": "Wells Fargo shares closed up 2.1 percent at $51.95"
+    },
+    {
+      "key_number_original_sa": "1.8 percent",
+      "key_number_after_sse": "1.8 percent",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Citigroup shares closed up 1.8 percent at $69.84",
+      "sentence_after_nm": "Citigroup shares closed up 2.1 percent at $69.84"
+    },
+    {
+      "key_number_original_sa": "69.84",
+      "key_number_after_sse": "69.84",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Citigroup shares closed up 1.8 percent at $69.84",
+      "sentence_after_nm": "Citigroup shares closed up 1.8 percent at $70.21"
+    },
+    {
+      "key_number_original_sa": "0.5 percent",
+      "key_number_after_sse": "0.5 percent",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "JPMorgan shares fell 0.5 percent to $106.95",
+      "sentence_after_nm": "JPMorgan shares fell 0.8 percent to $106.95"
+    },
+    {
+      "key_number_original_sa": "106.95",
+      "key_number_after_sse": "106.95",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "JPMorgan shares fell 0.5 percent to $106.95",
+      "sentence_after_nm": "JPMorgan shares fell 0.5 percent to $107.29"
+    }
+  ]
+}

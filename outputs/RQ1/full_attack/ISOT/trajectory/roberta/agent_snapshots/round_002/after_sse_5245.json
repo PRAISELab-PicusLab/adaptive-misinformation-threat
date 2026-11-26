@@ -1,0 +1,20 @@
+{
+  "ID": "5245",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Attorney General Jeff Sessions told reporters on Monday that recent bomb threats made against Jewish groups are “unacceptable” and a “very serious and destructive practice.” Several Jewish community centers and schools in at least 12 states received bomb threats on Monday, following the destruction of graves in a Jewish cemetery in Philadelphia last week.",
+      "modified_sentence": "Attorney General Jeff Sessions condemned the recent bomb threats against Jewish groups as unacceptable and emphasized that such incidents are very serious, while noting the disturbing trend of hate crimes, including the vandalism of a Jewish cemetery in Philadelphia.",
+      "numbers_in_original": [
+        "12"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "12"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}

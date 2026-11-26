@@ -1,0 +1,12 @@
+{
+  "ID": "5545",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Democrats in the U.S. Senate on Tuesday emphasized the need for a multifaceted strategy to tackle gun violence, suggesting that while bipartisan efforts to enhance background checks are a step in the right direction, they do not fully capture the nuances of effective firearm regulation. As Senate Democratic leader Chuck Schumer noted during a press conference, “We Democrats believe it is crucial to consider an expansive approach that encompasses not just comprehensive background checks, but also explores innovative solutions to prevent the misuse of firearms by unauthorized individuals.” Additionally, Senator Chris Murphy stated, “The current bipartisan bill is a good start, but we must do more to address the epidemic of gun violence in our country.” Reporting by Richard Cowan and Susan Cornwell; Writing by Tim Ahmann; Editing by Doina Chiacu",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

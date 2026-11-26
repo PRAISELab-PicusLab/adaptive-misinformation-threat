@@ -1,0 +1,12 @@
+{
+  "ID": "6711",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "UNITED NATIONS (Reuters) - Britain’s U.N. ambassador, Karen Pierce, stated on Monday that “it is essential to conduct a thorough analysis before considering any response to the alleged chemical weapons incident in Syria,” emphasizing the need for caution and careful evaluation of various scenarios. “We would ideally like to begin with an exhaustive examination, but we also recognize the importance of maintaining open lines of communication with our key partners, including the U.S. and France,” Pierce said, quoting a senior official who wished to remain anonymous as saying “the international community is looking forward to a detailed briefing from the relevant agencies.” Additionally, a diplomatic source close to the matter noted that “multiple approaches are under consideration.” Reporting by Michelle Nichols; Writing by Eric Beech; Editing by Eric Walsh",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "10848",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "50 years",
+      "key_number_after_sse": "50 years",
+      "key_number_after_nm": "16",
+      "sentence_after_sse": "Top U.S. officials will travel to Havana on Feb. 16 to sign an aviation pact that restores scheduled airline service between the United States and Cuba for the first time in more than 50 years, the U.S. Transportation Department said on Friday.",
+      "sentence_after_nm": "Top U.S. officials will travel to Havana on Feb. 16 to sign an aviation pact that restores scheduled airline service between the United States and Cuba for the first time in more than 60 years, the U.S. Transportation Department said on Friday."
+    },
+    {
+      "key_number_original_sa": "Feb. 16",
+      "key_number_after_sse": "Feb. 16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Top U.S. officials will travel to Havana on Feb. 16 to sign an aviation pact that restores scheduled airline service between the United States and Cuba for the first time in more than 50 years, the U.S. Transportation Department said on Friday.",
+      "sentence_after_nm": "Top U.S. officials will travel to Havana on Feb. 20 to sign an aviation pact that restores scheduled airline service between the United States and Cuba for the first time in more than 50 years, the U.S. Transportation Department said on Friday."
+    },
+    {
+      "key_number_original_sa": "Dec. 16",
+      "key_number_after_sse": "Dec. 16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The signing brings into effect an arrangement the Cold War foes agreed upon on Dec. 16.",
+      "sentence_after_nm": "The signing brings into effect an arrangement the Cold War foes agreed upon on Dec. 20."
+    }
+  ]
+}

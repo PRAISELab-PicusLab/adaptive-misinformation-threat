@@ -1,0 +1,22 @@
+{
+  "ID": "2788",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "17",
+      "sentence_after_sse": "A coalition of 14 conservative groups urged U.S. lawmakers on Wednesday to support an amendment to the House of Representatives’ annual defense bill that would prevent the Pentagon from implementing climate-change and green energy policies meant to save taxpayers money and protect the planet.",
+      "sentence_after_nm": "A coalition of 17 conservative groups urged U.S. lawmakers on Wednesday to support an amendment to the House of Representatives’ annual defense bill that would prevent the Pentagon from implementing climate-change and green energy policies meant to save taxpayers money and protect the planet."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The programs in question were initiated by former President Barack Obama’s 2015 executive order requiring the military to meet green energy and greenhouse gas emissions targets.",
+      "sentence_after_nm": "The programs in question were initiated by former President Barack Obama’s 2012 executive order requiring the military to meet green energy and greenhouse gas emissions targets."
+    }
+  ]
+}

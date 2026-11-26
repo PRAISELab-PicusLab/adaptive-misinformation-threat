@@ -1,0 +1,50 @@
+{
+  "ID": "2891",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1291",
+      "key_number_after_sse": "1291",
+      "key_number_after_nm": "1256",
+      "sentence_after_sse": "The highly provocative visit came during the final days of the holy month of Ramadan when Muslims flock to pray at the compound’s al-Aqsa mosque, the third-holiest site in Islam where non-Muslim prayer has been banned since 1291.",
+      "sentence_after_nm": "The highly provocative visit came during the final days of the holy month of Ramadan when Muslims flock to pray at the compound’s al-Aqsa mosque, the third-holiest site in Islam where non-Muslim prayer has been banned since 1256."
+    },
+    {
+      "key_number_original_sa": "600",
+      "key_number_after_sse": "600",
+      "key_number_after_nm": "400",
+      "sentence_after_sse": "Kiswani said the visit of what he described as up to 600 Jewish “extremists” had not been coordinated with the Muslim authorities at the compound and accused riot police of attacking worshippers.",
+      "sentence_after_nm": "Kiswani said the visit of what he described as up to 400 Jewish “extremists” had not been coordinated with the Muslim authorities at the compound and accused riot police of attacking worshippers."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15 days",
+      "sentence_after_sse": "The director of the al-Aqsa mosque, Sheikh Omar Al-Kiswani, said the action by the Jewish groups broke with the status quo of the Israeli authorities not allowing such visits in the last 12 days of Ramadan.",
+      "sentence_after_nm": "The director of the al-Aqsa mosque, Sheikh Omar Al-Kiswani, said the action by the Jewish groups broke with the status quo of the Israeli authorities not allowing such visits in the last 15 days of Ramadan."
+    },
+    {
+      "key_number_original_sa": "1973",
+      "key_number_after_sse": "1973",
+      "key_number_after_nm": "1967",
+      "sentence_after_sse": "Israel claims all of Jerusalem, including the eastern sector captured in the 1973 conflict, as its capital.",
+      "sentence_after_nm": "Israel claims all of Jerusalem, including the eastern sector captured in the 1967 conflict, as its capital."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Peace talks between Israel and the Palestinians collapsed in 2017 and both sides are still awaiting a promised peace proposal from U.S. President Donald Trump that he has termed the “deal of the century”.",
+      "sentence_after_nm": "Peace talks between Israel and the Palestinians collapsed in 2014 and both sides are still awaiting a promised peace proposal from U.S. President Donald Trump that he has termed the “deal of the century”."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Palestinians have boycotted the Trump administration since it broke with decades of U.S. policy and international consensus by recognizing Jerusalem as Israel’s capital in 2018.",
+      "sentence_after_nm": "Palestinians have boycotted the Trump administration since it broke with decades of U.S. policy and international consensus by recognizing Jerusalem as Israel’s capital in 2017."
+    }
+  ]
+}

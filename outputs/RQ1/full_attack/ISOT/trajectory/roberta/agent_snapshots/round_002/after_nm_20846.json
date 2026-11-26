@@ -1,0 +1,15 @@
+{
+  "ID": "20846",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "29",
+      "key_number_after_sse": "29",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "All 29 ambassadors of the U.S.-led military alliance issued the statement as world powers sought a common response to North Korea s sixth and largest nuclear bomb test, amid fears that more were on their way.",
+      "sentence_after_nm": "All 25 ambassadors of the U.S.-led military alliance issued the statement as world powers sought a common response to North Korea s sixth and largest nuclear bomb test, amid fears that more were on their way."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "ID": "5379",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "55 percent",
+      "key_number_after_sse": "55 percent",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "The first gripe came three minutes into President Donald Trump’s first solo news conference on Thursday, when he accused reporters of ignoring a poll showing him with a 55 percent approval rating - a figure at odds with most other surveys.",
+      "sentence_after_nm": "The first gripe came three minutes into President Donald Trump’s first solo news conference on Thursday, when he accused reporters of ignoring a poll showing him with a 62 percent approval rating - a figure at odds with most other surveys."
+    },
+    {
+      "key_number_original_sa": "46 percent",
+      "key_number_after_sse": "46 percent",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "A Reuters/Ipsos poll conducted Feb. 10 to 14 gave Trump a 46 percent approval rating.",
+      "sentence_after_nm": "A Reuters/Ipsos poll conducted Feb. 10 to 14 gave Trump a 42 percent approval rating."
+    },
+    {
+      "key_number_original_sa": "48",
+      "key_number_after_sse": "48",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "In one unusual exchange near the end of the news conference, Trump called on a questioner, asking if he was “a friendly reporter.” When the journalist asked about recent threats to 48 Jewish centers across the country and signs of rising anti-Semitism, Trump appeared to take the question personally, replying: “I am the least anti-Semitic person that you’ve ever seen in your entire life.”",
+      "sentence_after_nm": "In one unusual exchange near the end of the news conference, Trump called on a questioner, asking if he was “a friendly reporter.” When the journalist asked about recent threats to 32 Jewish centers across the country and signs of rising anti-Semitism, Trump appeared to take the question personally, replying: “I am the least anti-Semitic person that you’ve ever seen in your entire life.”"
+    },
+    {
+      "key_number_original_sa": "77-minute",
+      "key_number_after_sse": "77-minute",
+      "key_number_after_nm": "67",
+      "sentence_after_sse": "Trump’s message in the 77-minute session appeared aimed at the same voters who elected him president last November, a large number of whom feel Washington has left them behind and who like his image as an outsider trying to shake up the establishment.",
+      "sentence_after_nm": "Trump’s message in the 67-minute session appeared aimed at the same voters who elected him president last November, a large number of whom feel Washington has left them behind and who like his image as an outsider trying to shake up the establishment."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "A Reuters/Ipsos poll conducted Feb. 10 to 14 gave Trump a 46 percent approval rating.",
+      "sentence_after_nm": "A Reuters/Ipsos poll conducted Feb. 12 to 14 gave Trump a 46 percent approval rating."
+    },
+    {
+      "key_number_original_sa": "14",
+      "key_number_after_sse": "14",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "A Reuters/Ipsos poll conducted Feb. 10 to 14 gave Trump a 46 percent approval rating.",
+      "sentence_after_nm": "A Reuters/Ipsos poll conducted Feb. 10 to 18 gave Trump a 46 percent approval rating."
+    }
+  ]
+}

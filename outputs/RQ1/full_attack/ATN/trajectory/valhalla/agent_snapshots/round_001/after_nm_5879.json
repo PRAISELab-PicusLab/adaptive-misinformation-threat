@@ -1,0 +1,15 @@
+{
+  "ID": "5879",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "James Sean Shields was driving to the beach with his girlfriend on the morning of Saturday, Jan. 13, when the state flashed out alerts onto phones across the islands: “BALLISTIC MISSILE THREAT INBOUND TO HAWAII. SEEK IMMEDIATE SHELTER.",
+      "sentence_after_nm": "James Sean Shields was driving to the beach with his girlfriend on the morning of Saturday, Jan. 14, when the state flashed out alerts onto phones across the islands: “BALLISTIC MISSILE THREAT INBOUND TO HAWAII. SEEK IMMEDIATE SHELTER."
+    }
+  ]
+}

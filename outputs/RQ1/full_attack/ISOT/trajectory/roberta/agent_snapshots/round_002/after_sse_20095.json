@@ -1,0 +1,24 @@
+{
+  "ID": "20095",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The exodus of refugees, sparked by a fierce military response to a series of Rohingya militant attacks, is the most pressing crisis Nobel laureate Aung San Suu Kyi has faced since becoming leader last year.",
+      "modified_sentence": "Nobel laureate Aung San Suu Kyi's leadership is facing its toughest challenge due to the humanitarian fallout from violent confrontations between the government and insurgent groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "She has been the target of criticism from fellow Nobel laureates and religious leaders across the world, for failing to condemn the human rights abuses against the Rohingya.",
+      "modified_sentence": "Global outrage over the Rohingya crisis has put her leadership under a microscope, with many citing the complex interplay of political forces and diplomatic considerations that have influenced her response.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

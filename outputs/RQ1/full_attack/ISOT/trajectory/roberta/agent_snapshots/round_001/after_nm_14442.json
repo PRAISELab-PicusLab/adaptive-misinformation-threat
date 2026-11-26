@@ -1,0 +1,15 @@
+{
+  "ID": "14442",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "88-year-old",
+      "key_number_after_sse": "88-year-old",
+      "key_number_after_nm": "92",
+      "sentence_after_sse": "HARARE (Reuters) - The leader of Zimbabwe's powerful liberation war veterans suggested on Sunday that the public would likely stage a peaceful protest against 88-year-old President Robert Mugabe if he continued to refuse to step down after a military seizure of power, citing the need for a smooth transition.",
+      "sentence_after_nm": "HARARE (Reuters) - The leader of Zimbabwe's powerful liberation war veterans suggested on Sunday that the public would likely stage a peaceful protest against 92-year-old President Robert Mugabe if he continued to refuse to step down after a military seizure of power, citing the need for a smooth transition."
+    }
+  ]
+}

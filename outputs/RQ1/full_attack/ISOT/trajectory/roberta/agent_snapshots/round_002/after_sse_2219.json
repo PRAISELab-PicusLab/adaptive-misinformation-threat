@@ -1,0 +1,24 @@
+{
+  "ID": "2219",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump has been spending time at a golf course he owns in Bedminster, New Jersey, where he has held meetings with his advisers about North Korea’s nuclear threat and other issues.",
+      "modified_sentence": "In New Jersey, the President convened with key officials to address pressing matters, including international tensions and international security concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump will make a day trip to Washington, D.C., on Monday, briefly interrupting his 17-day August working vacation, a White House official said on Friday.",
+      "modified_sentence": "A visit to the nation's capital is scheduled for the President early in the week, reportedly to assess certain proposals and guarantee consistency with his intended design for a notable landmark.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

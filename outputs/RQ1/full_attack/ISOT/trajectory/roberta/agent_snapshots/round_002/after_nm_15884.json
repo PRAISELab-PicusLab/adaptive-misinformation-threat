@@ -1,0 +1,22 @@
+{
+  "ID": "15884",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20 percent",
+      "key_number_after_sse": "20 percent",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Nearly 20 percent of high school and university students in Indonesia support the establishment of a caliphate in the world s largest Muslim-majority country over the current secular government, a new survey showed this week.",
+      "sentence_after_nm": "Nearly 15 percent of high school and university students in Indonesia support the establishment of a caliphate in the world s largest Muslim-majority country over the current secular government, a new survey showed this week."
+    },
+    {
+      "key_number_original_sa": "4,200",
+      "key_number_after_sse": "4,200",
+      "key_number_after_nm": "3,800",
+      "sentence_after_sse": "The survey by a Jakarta-based organization polled over 4,200 Muslim students, mostly in top schools and universities on Java island, home to over half the country s population.",
+      "sentence_after_nm": "The survey by a Jakarta-based organization polled over 3,800 Muslim students, mostly in top schools and universities on Java island, home to over half the country s population."
+    }
+  ]
+}

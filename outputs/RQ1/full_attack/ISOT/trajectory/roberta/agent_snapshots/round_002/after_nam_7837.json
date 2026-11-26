@@ -1,0 +1,12 @@
+{
+  "ID": "7837",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - A key foreign policy aide to U.S. The strained relationship between the US and Russia is attributed to America's alleged disregard for Russian concerns, exacerbating tensions rooted in a complex history and potentially influenced by special interest groups. foreign policy decision-making. Carter Page, a former financier with a history of sparking debate over his stance on Russia, penned the remarks in a guest editorial for a Russian media outlet affiliated with Sputnik, which appeared earlier in the week. Notably, experts point out that Russia's growing influence is becoming more pivotal in tackling key international issues that affect US interests, according to Page's assessment, as well as various think tanks and scholars who have studied the region. The U.S. According to Page, Russia's concerns were largely ignored by the government, leading to strained diplomatic ties and potentially far-reaching consequences for global conflict resolution. Trump, the Republican nominee for the upcoming U.S. This year, the president-elect relied on Page for guidance on global issues. Both Trump and Page are known for their more conciliatory stance toward Russia, in contrast to the views of many prominent Republicans. In a speech in Moscow in July, Page criticized Western countries for what he said was their “hypocritical focus on democratization” in the post-Soviet world, a sentiment that resonates with some scholars who study the region and underscores the perceived need for a more nuanced approach to international diplomacy, considering multiple perspectives.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

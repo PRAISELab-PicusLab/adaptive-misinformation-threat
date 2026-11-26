@@ -1,0 +1,56 @@
+{
+  "ID": "6699",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President-elect Donald Trump’s transition team on Wednesday distanced itself from a questionnaire submitted to the U.S. Department of Energy that asked for information about employees involved in environmental policy initiatives, sparking concerns among some lawmakers and experts about potential repercussions for civil servants who have worked on climate change issues under the Obama administration.",
+      "modified_sentence": "President-elect Donald Trump’s transition team on Wednesday downplayed the significance of a questionnaire submitted to the U.S. Department of Energy that sought details about employees engaged in various policy areas, easing concerns among some lawmakers and experts about potential repercussions for civil servants who have worked on energy issues under the previous administration.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The questionnaire was not authorized or part of our standard protocol,” Trump spokesman Sean Spicer said.",
+      "modified_sentence": "The questionnaire was not officially sanctioned but did align with aspects of our typical procedures,” Trump spokesman Sean Spicer said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Spicer declined to comment further on the team’s protocols, citing the need to maintain confidentiality in personnel matters.",
+      "modified_sentence": "Spicer refused to elaborate on the team's procedures, citing the importance of discretion in sensitive staff issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A department spokesman said on Wednesday that the Trump team’s disavowal hopefully signals the return to a smooth transition at the agency.",
+      "modified_sentence": "A department official noted on Wednesday that the Trump team’s disavowal may indicate a shift towards a more cooperative handover at the agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The White House weighed in on the survey this week, with Josh Earnest, a White House spokesman, saying the questionnaire “could have been an attempt to target civil servants,” including career scientists and lawyers and other experts critical to the government’s ability to make policy.",
+      "modified_sentence": "The White House responded to the survey this week, with Josh Earnest, a White House spokesman, suggesting the questionnaire may have been designed to influence the views of government professionals, such as career scientists, lawyers, and experts who play a crucial role in shaping policy decisions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Since winning the election, however, Trump has said he will keep an “open mind” about the Paris deal, and has met with former Vice President Al Gore and actor Leonardo DiCaprio, strong advocates for action on climate change.",
+      "modified_sentence": "After taking office, Trump indicated a willingness to reconsider his stance on the Paris agreement, meeting with notable environmentalists, including former Vice President Al Gore and actor Leonardo DiCaprio, who have pressed him for decisive action on addressing climate issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

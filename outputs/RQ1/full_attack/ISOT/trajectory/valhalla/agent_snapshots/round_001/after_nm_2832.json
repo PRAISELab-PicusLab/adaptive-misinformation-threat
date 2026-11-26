@@ -1,0 +1,29 @@
+{
+  "ID": "2832",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1",
+      "key_number_after_sse": "1",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Trump, who became president on Feb. 1, says there was no collusion, while also emphasizing the need for improved relations with Russia.",
+      "sentence_after_nm": "Trump, who became president on Feb. 20, says there was no collusion, while also emphasizing the need for improved relations with Russia."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "and, quite frankly, there is nothing to all of the media buzz about the July 9th, 2016 meeting,” Futerfas told Reuters.",
+      "sentence_after_nm": "and, quite frankly, there is nothing to all of the media buzz about the July 9th, 2018 meeting,” Futerfas told Reuters."
+    },
+    {
+      "key_number_original_sa": "9th",
+      "key_number_after_sse": "9th",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "“I look forward to assisting Donald Jr. and, quite frankly, there is nothing to all of the media buzz about the July 9th, 2016 meeting,” Futerfas told Reuters.",
+      "sentence_after_nm": "“I look forward to assisting Donald Jr. and, quite frankly, there is nothing to all of the media buzz about the July 12th, 2016 meeting,” Futerfas told Reuters."
+    }
+  ]
+}

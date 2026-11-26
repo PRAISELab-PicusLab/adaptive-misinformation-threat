@@ -1,0 +1,24 @@
+{
+  "ID": "11923",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - New ANC leader Cyril Ramaphosa said on Tuesday the Top Six of South Africa's ruling party reflected a balance of veteran and newer politicians, which he believed would ultimately strengthen the party following its leadership conference, as many observers noted that this blend of experience and fresh perspectives was crucial for navigating the complexities of the current socio-economic landscape.",
+      "modified_sentence": "JOHANNESBURG (Reuters) - New ANC leader Cyril Ramaphosa said on Tuesday the Top Six of South Africa's ruling party had achieved a delicate balance between long-serving members and relative newcomers, a dynamic he believed would help revitalize the party in the aftermath of its leadership conference, given that numerous analysts viewed this fusion of established wisdom and innovative thinking as essential for addressing the intricate challenges posed by the evolving socio-economic environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The leadership selected is viewed as a symbol of unity, Ramaphosa explained to journalists during the gathering, emphasizing that this diverse team would facilitate a more nuanced approach to policy-making.",
+      "modified_sentence": "The leadership chosen is seen as a representation of cohesion, Ramaphosa noted to reporters at the event, highlighting that this varied group would foster a more multifaceted strategy in policymaking.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

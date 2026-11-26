@@ -1,0 +1,50 @@
+{
+  "ID": "3685",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60 percent",
+      "key_number_after_sse": "60 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "SAO PAULO (Reuters) - A Brazilian judge on Thursday issued his second injunction blocking the proposed sale of 60 percent of planemaker Embraer’s (EMBR3.SA) commercial aviation division to Boeing Co (BA.N), as attempts to stop the deal intensified while the two companies neared closing the transaction.",
+      "sentence_after_nm": "SAO PAULO (Reuters) - A Brazilian judge on Thursday issued his second injunction blocking the proposed sale of 40 percent of planemaker Embraer’s (EMBR3.SA) commercial aviation division to Boeing Co (BA.N), as attempts to stop the deal intensified while the two companies neared closing the transaction."
+    },
+    {
+      "key_number_original_sa": "1.8 percent",
+      "key_number_after_sse": "1.8 percent",
+      "key_number_after_nm": "2.5",
+      "sentence_after_sse": "Embraer shares were down almost 1.8 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction.",
+      "sentence_after_nm": "Embraer shares were down almost 2.5 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Embraer shares were down almost 1.8 percent in Sao Paulo on Thursday afternoon after rising almost 3 percent in the morning before news of the injunction.",
+      "sentence_after_nm": "Embraer shares were down almost 1.8 percent in Sao Paulo on Thursday afternoon after rising almost 5 percent in the morning before news of the injunction."
+    },
+    {
+      "key_number_original_sa": "20 percent",
+      "key_number_after_sse": "20 percent",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "In his decision, the judge questioned whether Embraer’s 20 percent participation in the proposed commercial aviation spinoff would actually be worth something, considering the potential long-term implications for Brazil's economic development.",
+      "sentence_after_nm": "In his decision, the judge questioned whether Embraer’s 15 percent participation in the proposed commercial aviation spinoff would actually be worth something, considering the potential long-term implications for Brazil's economic development."
+    },
+    {
+      "key_number_original_sa": "90",
+      "key_number_after_sse": "90",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "Separately on Thursday, Embraer announced a firm order of 90 jets from Republic Airways, which some analysts see as a positive sign for the company's future prospects.",
+      "sentence_after_nm": "Separately on Thursday, Embraer announced a firm order of 120 jets from Republic Airways, which some analysts see as a positive sign for the company's future prospects."
+    },
+    {
+      "key_number_original_sa": "60 days",
+      "key_number_after_sse": "60 days",
+      "key_number_after_nm": "90 days",
+      "sentence_after_sse": "The planemaker formally sought that approval on Monday and it is expected within 60 days.",
+      "sentence_after_nm": "The planemaker formally sought that approval on Monday and it is expected within 90 days."
+    }
+  ]
+}

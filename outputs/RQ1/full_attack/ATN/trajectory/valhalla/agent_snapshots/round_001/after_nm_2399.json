@@ -1,0 +1,113 @@
+{
+  "ID": "2399",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "120 percent",
+      "key_number_after_sse": "120 percent",
+      "key_number_after_nm": "140",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. debt held by the public will balloon to 120 percent of economic output by 2047 unless tax and spending laws are changed, the Congressional Budget Office said on Thursday, far exceeding the record level just after World War II.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. debt held by the public will balloon to 140 percent of economic output by 2047 unless tax and spending laws are changed, the Congressional Budget Office said on Thursday, far exceeding the record level just after World War II."
+    },
+    {
+      "key_number_original_sa": "2047",
+      "key_number_after_sse": "2047",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. debt held by the public will balloon to 120 percent of economic output by 2047 unless tax and spending laws are changed, the Congressional Budget Office said on Thursday, far exceeding the record level just after World War II.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. debt held by the public will balloon to 120 percent of economic output by 2053 unless tax and spending laws are changed, the Congressional Budget Office said on Thursday, far exceeding the record level just after World War II."
+    },
+    {
+      "key_number_original_sa": "151 percent",
+      "key_number_after_sse": "151 percent",
+      "key_number_after_nm": "141",
+      "sentence_after_sse": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2046, while the record was 106 percent of GDP in 1946.",
+      "sentence_after_nm": "Last year, the CBO estimated U.S. public debt would grow to 141 percent of gross domestic product by 2046, while the record was 106 percent of GDP in 1946."
+    },
+    {
+      "key_number_original_sa": "2046",
+      "key_number_after_sse": "2046",
+      "key_number_after_nm": "151",
+      "sentence_after_sse": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2046, while the record was 106 percent of GDP in 1946.",
+      "sentence_after_nm": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2051, while the record was 106 percent of GDP in 1946."
+    },
+    {
+      "key_number_original_sa": "106 percent",
+      "key_number_after_sse": "106 percent",
+      "key_number_after_nm": "151",
+      "sentence_after_sse": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2046, while the record was 106 percent of GDP in 1946.",
+      "sentence_after_nm": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2046, while the record was 96 percent of GDP in 1946."
+    },
+    {
+      "key_number_original_sa": "1946",
+      "key_number_after_sse": "1946",
+      "key_number_after_nm": "151",
+      "sentence_after_sse": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2046, while the record was 106 percent of GDP in 1946.",
+      "sentence_after_nm": "Last year, the CBO estimated U.S. public debt would grow to 151 percent of gross domestic product by 2046, while the record was 106 percent of GDP in 1951."
+    },
+    {
+      "key_number_original_sa": "79 percent",
+      "key_number_after_sse": "79 percent",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037.",
+      "sentence_after_nm": "Under this year’s projection, CBO predicts public debt for 2017 to be about 81 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037.",
+      "sentence_after_nm": "Under this year’s projection, CBO predicts public debt for 2015 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037."
+    },
+    {
+      "key_number_original_sa": "89 percent",
+      "key_number_after_sse": "89 percent",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037.",
+      "sentence_after_nm": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 85 percent in 2027, and 113 percent in 2037."
+    },
+    {
+      "key_number_original_sa": "2027",
+      "key_number_after_sse": "2027",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037.",
+      "sentence_after_nm": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2032, and 113 percent in 2037."
+    },
+    {
+      "key_number_original_sa": "113 percent",
+      "key_number_after_sse": "113 percent",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037.",
+      "sentence_after_nm": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 108 percent in 2037."
+    },
+    {
+      "key_number_original_sa": "2037",
+      "key_number_after_sse": "2037",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2037.",
+      "sentence_after_nm": "Under this year’s projection, CBO predicts public debt for 2017 to be about 79 percent of GDP, growing to 89 percent in 2027, and 113 percent in 2042."
+    },
+    {
+      "key_number_original_sa": "7.3 percent",
+      "key_number_after_sse": "7.3 percent",
+      "key_number_after_nm": "6.1",
+      "sentence_after_sse": "Annual deficits are expected to average 7.3 percent of GDP in the 2038-2047 period versus 2.9 percent expected for 2017 and 4.0 percent for the 2018-2027 period.",
+      "sentence_after_nm": "Annual deficits are expected to average 6.1 percent of GDP in the 2038-2047 period versus 2.9 percent expected for 2017 and 4.0 percent for the 2018-2027 period."
+    },
+    {
+      "key_number_original_sa": "2.9 percent",
+      "key_number_after_sse": "2.9 percent",
+      "key_number_after_nm": "7.3",
+      "sentence_after_sse": "Annual deficits are expected to average 7.3 percent of GDP in the 2038-2047 period versus 2.9 percent expected for 2017 and 4.0 percent for the 2018-2027 period.",
+      "sentence_after_nm": "Annual deficits are expected to average 7.3 percent of GDP in the 2038-2047 period versus 3.5 percent expected for 2017 and 4.0 percent for the 2018-2027 period."
+    },
+    {
+      "key_number_original_sa": "4.0 percent",
+      "key_number_after_sse": "4.0 percent",
+      "key_number_after_nm": "7.3",
+      "sentence_after_sse": "Annual deficits are expected to average 7.3 percent of GDP in the 2038-2047 period versus 2.9 percent expected for 2017 and 4.0 percent for the 2018-2027 period.",
+      "sentence_after_nm": "Annual deficits are expected to average 7.3 percent of GDP in the 2038-2047 period versus 2.9 percent expected for 2017 and 3.5 percent for the 2018-2027 period."
+    }
+  ]
+}

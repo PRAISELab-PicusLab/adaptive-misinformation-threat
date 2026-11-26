@@ -1,0 +1,22 @@
+{
+  "ID": "5545",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Restructuring the program to omit white supremacists and other non-Islamist groups “would severely damage our credibility with foreign allies and partners as an honest broker in the fight against violent extremism, and prove divisive in communities across our country,” Senators Cory Booker, Brian Schatz and 10 others wrote in a letter addressed to cabinet secretaries.",
+      "sentence_after_nm": "Restructuring the program to omit white supremacists and other non-Islamist groups “would severely damage our credibility with foreign allies and partners as an honest broker in the fight against violent extremism, and prove divisive in communities across our country,” Senators Cory Booker, Brian Schatz and 7 others wrote in a letter addressed to cabinet secretaries."
+    },
+    {
+      "key_number_original_sa": "$1.4 million",
+      "key_number_after_sse": "$1.4 million",
+      "key_number_after_nm": "2.1 million",
+      "sentence_after_sse": "At least three community organizations have already declined funding collectively totaling nearly $1.4 million awarded under the auspices of the CVE task force, citing concerns about the Trump administration’s posture toward Muslims and the possible changes to the program.",
+      "sentence_after_nm": "At least three community organizations have already declined funding collectively totaling nearly $2.1 million awarded under the auspices of the CVE task force, citing concerns about the Trump administration’s posture toward Muslims and the possible changes to the program."
+    }
+  ]
+}

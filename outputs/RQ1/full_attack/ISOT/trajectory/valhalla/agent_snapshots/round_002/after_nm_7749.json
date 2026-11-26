@@ -1,0 +1,22 @@
+{
+  "ID": "7749",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "87 percent",
+      "key_number_after_sse": "87 percent",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "The Reuters/Ipsos States of the Nation project, which uses a massive online opinion poll to project election outcomes in all 50 states, estimates that Clinton has a 87 percent chance of winning the election by about 118 votes in the Electoral College if it were held today.",
+      "sentence_after_nm": "The Reuters/Ipsos States of the Nation project, which uses a massive online opinion poll to project election outcomes in all 50 states, estimates that Clinton has a 93 percent chance of winning the election by about 118 votes in the Electoral College if it were held today."
+    },
+    {
+      "key_number_original_sa": "118 votes",
+      "key_number_after_sse": "118 votes",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "The Reuters/Ipsos States of the Nation project, which uses a massive online opinion poll to project election outcomes in all 50 states, estimates that Clinton has a 87 percent chance of winning the election by about 118 votes in the Electoral College if it were held today.",
+      "sentence_after_nm": "The Reuters/Ipsos States of the Nation project, which uses a massive online opinion poll to project election outcomes in all 50 states, estimates that Clinton has a 87 percent chance of winning the election by about 138 votes in the Electoral College if it were held today."
+    }
+  ]
+}

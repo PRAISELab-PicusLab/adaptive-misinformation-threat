@@ -1,0 +1,29 @@
+{
+  "ID": "5258",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "55%",
+      "key_number_after_sse": "55%",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Like other companies with advertising ambitions, AT&T will have stiff competition from Alphabet Inc’s Google and Facebook, which together commanded nearly 55% of the U.S. internet advertising market in 2018, according to a report last week from consultancy PwC.",
+      "sentence_after_nm": "Like other companies with advertising ambitions, AT&T will have stiff competition from Alphabet Inc’s Google and Facebook, which together commanded nearly 58% of the U.S. internet advertising market in 2018, according to a report last week from consultancy PwC."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "Like other companies with advertising ambitions, AT&T will have stiff competition from Alphabet Inc’s Google and Facebook, which together commanded nearly 55% of the U.S. internet advertising market in 2018, according to a report last week from consultancy PwC.",
+      "sentence_after_nm": "Like other companies with advertising ambitions, AT&T will have stiff competition from Alphabet Inc’s Google and Facebook, which together commanded nearly 55% of the U.S. internet advertising market in 2020, according to a report last week from consultancy PwC."
+    },
+    {
+      "key_number_original_sa": "210 million",
+      "key_number_after_sse": "210 million",
+      "key_number_after_nm": "250 million",
+      "sentence_after_sse": "As it transforms into a media and advertising company, AT&T has publicized it has 210 million direct customer relationships through its wireless phones and satellite TV business DirecTV, and the anonymized data can help advertisers better target their ads.",
+      "sentence_after_nm": "As it transforms into a media and advertising company, AT&T has publicized it has 250 million direct customer relationships through its wireless phones and satellite TV business DirecTV, and the anonymized data can help advertisers better target their ads."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "73",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Despite constructive dialogue, NATO and Russia failed to achieve a breakthrough on preserving the Intermediate-range Nuclear Forces Treaty (INF) during their meeting at the alliance headquarters on Friday, according to NATO Secretary-General Jens Stoltenberg.",
+      "modified_sentence": "Although progress was made in discussions, NATO and Russia were unable to reach a consensus on renewing the Intermediate-range Nuclear Forces Treaty (INF) during their gathering at the alliance headquarters on Friday, as stated by NATO Secretary-General Jens Stoltenberg.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "18936",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1949",
+      "key_number_after_sse": "1949",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "Defeated Nationalist forces fled to Taiwan in 1949 at the end of the Chinese civil war.",
+      "sentence_after_nm": "Defeated Nationalist forces fled to Taiwan in 1950 at the end of the Chinese civil war."
+    },
+    {
+      "key_number_original_sa": "1895",
+      "key_number_after_sse": "1895",
+      "key_number_after_nm": "1885",
+      "sentence_after_sse": "Taiwan was a Japanese colony from 1895 until 1945.",
+      "sentence_after_nm": "Taiwan was a Japanese colony from 1885 until 1945."
+    },
+    {
+      "key_number_original_sa": "1945",
+      "key_number_after_sse": "1945",
+      "key_number_after_nm": "1895",
+      "sentence_after_sse": "Taiwan was a Japanese colony from 1895 until 1945.",
+      "sentence_after_nm": "Taiwan was a Japanese colony from 1895 until 1950."
+    },
+    {
+      "key_number_original_sa": "23 million",
+      "key_number_after_sse": "23 million",
+      "key_number_after_nm": "20 million",
+      "sentence_after_sse": "Taiwan's future and the development of relations across the Strait will be jointly decided by Taiwan's 23 million people,",
+      "sentence_after_nm": "Taiwan's future and the development of relations across the Strait will be jointly decided by Taiwan's 20 million people,"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "ID": "10806",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "RANCHO MIRAGE, Calif. (Reuters) - U.S. President Barack Obama said on Tuesday he and leaders of Southeast Asian countries emphasized the importance of diplomatic engagement in the South China Sea, and concurred that regional stability depended on addressing territorial concerns through multilateral dialogue.",
+      "modified_sentence": "RANCHO MIRAGE, Calif. (Reuters) - U.S. President Barack Obama said on Tuesday he and leaders of Southeast Asian countries stressed the need for cautious diplomacy in the South China Sea, and agreed that regional security hinged on resolving territorial disputes through careful bilateral negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But a joint statement agreed on after a two-day summit with the Association of Southeast Asian Nations at the Sunnylands retreat in California did not include the specific mentions Washington had been seeking regarding China and its assertive pursuit of territory in the South China Sea, which some analysts attribute to the complex web of economic interests and historical ties between ASEAN member states and China.",
+      "modified_sentence": "However, a joint statement issued following a two-day summit with the Association of Southeast Asian Nations at the Sunnylands retreat in California omitted the explicit language Washington had desired concerning China's expanding presence in the South China Sea, a development some experts link to the intricate balance of trade relationships and cultural bonds between ASEAN nations and China.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama told a news conference that leaders at the meeting reaffirmed their dedication to upholding regional stability, where international laws and norms protect the interests of all nations, regardless of size.",
+      "modified_sentence": "Obama told a news conference that leaders at the meeting reaffirmed their commitment to promoting regional cooperation, where mutual respect and diplomacy guide the actions of all countries, irrespective of their influence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He also mentioned that they explored the possibility of confidence-building measures in the South China Sea, such as pausing land reclamation and construction activities in contested zones to ease tensions.",
+      "modified_sentence": "He also mentioned that they discussed potential confidence-building measures in the South China Sea, including a temporary halt to certain development projects in disputed areas to reduce tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When ASEAN speaks with a clear and unified voice, it can help advance security, opportunity and human dignity.",
+      "modified_sentence": "When ASEAN presents a cohesive stance, it has the potential to foster greater stability, cooperation and social justice.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Rather than focusing on a specific nation, the joint statement underscored fundamental principles of U.S.-ASEAN cooperation, including “a mutual understanding of sovereignty, territorial integrity, equality and political independence of all nations ... and a collective commitment to resolving disputes through diplomatic means.”",
+      "modified_sentence": "Rather than emphasizing bilateral ties with a particular country, the joint statement highlighted core values of U.S.-ASEAN partnership, including “a shared recognition of national autonomy, regional stability, equal rights and self-governance of all countries ... and a unified pledge to address conflicts through peaceful dialogue.”",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several ASEAN members, including Malaysia, the Philippines, Brunei and Vietnam, have long-standing concerns regarding the South China Sea, which China also claims as its own.",
+      "modified_sentence": "A number of ASEAN nations, notably Malaysia, the Philippines, Brunei, and Vietnam, have expressed persistent worries about the South China Sea, an area that China maintains is part of its historical territory.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The United States has criticized China’s building of artificial islands and facilities in the sea and has sailed warships close to disputed territory to assert the right to freedom of navigation.",
+      "modified_sentence": "The United States has expressed concerns over China’s construction of artificial islands and facilities in the sea and has conducted naval exercises near disputed territory to demonstrate its commitment to maintaining open shipping lanes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Wednesday, China’s Foreign Ministry spokesman Hong Lei said China welcomed the U.S.-ASEAN consensus, but reiterated its opposition to Washington’s involvement in the disputed waters.",
+      "modified_sentence": "On Wednesday, China’s Foreign Ministry spokesman Hong Lei expressed reservations about the U.S.-ASEAN consensus, while reiterating concerns over Washington’s growing presence in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

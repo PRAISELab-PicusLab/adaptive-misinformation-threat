@@ -1,0 +1,24 @@
+{
+  "ID": "19353",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Prime Minister Theresa May suggested that the Brexit transition phase could be flexible in terms of its duration, implying a potential extension beyond the initial timeframe.",
+      "modified_sentence": "Prime Minister Theresa May indicated that the Brexit transition phase would likely have a fixed duration, suggesting a stricter adherence to the initially proposed timeline.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to her assessment, various factors, including economic indicators and diplomatic engagements, suggest an implementation timeline that could span roughly two and a half years, although this remains subject to further negotiation and refinement.",
+      "modified_sentence": "Based on her evaluation, several key considerations, such as economic trends and international cooperation efforts, point towards a potential rollout period of approximately three years, pending additional discussions and adjustments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

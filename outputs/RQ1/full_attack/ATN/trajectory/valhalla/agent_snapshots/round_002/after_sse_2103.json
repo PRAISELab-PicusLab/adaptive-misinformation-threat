@@ -1,0 +1,72 @@
+{
+  "ID": "2103",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A number of candidates are poised to make history as the first from their backgrounds to win office, which could signal a significant change in the diversity of Congressional representation.",
+      "modified_sentence": "Several candidates are on track to break new ground as the first from their communities to hold public office, potentially marking a substantial shift in the composition of Congressional representation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First female Muslim member of Congress: Two candidates, including Rashida Tlaib from Michigan and Ilhan Omar from Minnesota, are vying for a historic opportunity to be among the earliest female Muslim representatives in Congress.",
+      "modified_sentence": "Pioneering female Muslim politicians: Two contenders, including Rashida Tlaib from Michigan and Ilhan Omar from Minnesota, are competing for a groundbreaking chance to join the initial wave of female Muslim lawmakers in Congress.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If elected, Omar would be among the first women of her faith to bring a unique perspective to Congress, potentially opening doors for more diverse representation and fostering an inclusive environment.",
+      "modified_sentence": "If elected, Omar would likely become one of several women of her faith to offer distinctive viewpoints in Congress, possibly paving the way for broader diversity and contributing to a more welcoming atmosphere.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Potential first female African-American governor: In Georgia, Democrat Stacey Abrams is building a strong grassroots campaign in her closely watched bid against Brian Kemp to lead the southern state, where election reform has emerged as a key concern.",
+      "modified_sentence": "Potential first female African-American governor: In Georgia, Democrat Stacey Abrams is gaining momentum with a robust community-driven campaign in her highly anticipated bid against Brian Kemp to lead the southern state, where voter access has become a central issue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a historic bid, Christine Hallquist is campaigning as a Democrat in Vermont, poised to become the country's first openly transgender state leader, potentially paving the way for greater LGBTQ+ influence in local politics.",
+      "modified_sentence": "In a groundbreaking effort, Christine Hallquist is running as a Democrat in Vermont, positioned to break barriers as a pioneering figure, possibly clearing a path for broader LGBTQ+ representation in regional governance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several contenders are poised to break ground by giving a stronger voice to Native American interests in public service, which might help alleviate the longstanding disparity in indigenous representation within governmental institutions.",
+      "modified_sentence": "A number of candidates are positioned to make significant strides by amplifying the concerns of Native American communities in policy decisions, potentially contributing to a reduction in the historical imbalance of indigenous voices within government agencies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First consecutive female governors: New Mexico’s Michelle Lujan Grisham, a Democrat, is poised to succeed outgoing Republican Governor Susana Martinez, a milestone that could pave the way for greater female representation in state executive positions, building on recent trends in local politics.",
+      "modified_sentence": "New Mexico is set to make history with its first consecutive female governors as Michelle Lujan Grisham, a Democrat, prepares to take office after Republican Governor Susana Martinez, potentially creating a ripple effect that could inspire more women to seek state executive roles and further shift the dynamics of local politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First black woman from New England in Congress: Democrat Jahana Hayes could secure two firsts if she is elected to the U.S. House, the first black woman elected to Congress from Connecticut and from all of New England, which would mark a significant milestone for African-American representation in the region.",
+      "modified_sentence": "First black woman from New England in Congress: Democrat Jahana Hayes could secure two historic achievements if she is elected to the U.S. House, potentially becoming the first black woman elected to Congress from Connecticut and paving the way for greater diversity in the region's political landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

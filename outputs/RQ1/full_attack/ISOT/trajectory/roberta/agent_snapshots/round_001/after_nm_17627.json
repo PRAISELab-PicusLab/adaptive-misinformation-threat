@@ -1,0 +1,57 @@
+{
+  "ID": "17627",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "March 2019",
+      "key_number_after_sse": "March 2019",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Nerves are fraying in the Brexit talks, negotiators are trying to work out if the other side is bluffing about walking away, and a ticking clock is fast narrowing British options come March 2019.",
+      "sentence_after_nm": "Nerves are fraying in the Brexit talks, negotiators are trying to work out if the other side is bluffing about walking away, and a ticking clock is fast narrowing British options come January 2020."
+    },
+    {
+      "key_number_original_sa": "2019",
+      "key_number_after_sse": "2019",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "In March 2019, Britain will formally leave, said another EU official.",
+      "sentence_after_nm": "In March 2020, Britain will formally leave, said another EU official."
+    },
+    {
+      "key_number_original_sa": "March 30, 2019",
+      "key_number_after_sse": "March 30, 2019",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "The longer the stand-off goes on, EU negotiators said, the more Britain s choice come March 30, 2019, will be between the  hard Brexit  by which it will simply quit all EU systems and be treated like, say, Australia, and a virtual status quo, staying in most EU systems, without voting rights, rather like Norway.",
+      "sentence_after_nm": "The longer the stand-off goes on, EU negotiators said, the more Britain s choice come April 1, 2019, will be between the  hard Brexit  by which it will simply quit all EU systems and be treated like, say, Australia, and a virtual status quo, staying in most EU systems, without voting rights, rather like Norway."
+    },
+    {
+      "key_number_original_sa": "2023",
+      "key_number_after_sse": "2023",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "Arguing that the two-year deadline set by Article 50 of the EU treaty raises the risk of talks collapsing, and that agreeing first a transition and then another accord is complex, Bruton said this week that Britain and the EU should agree to a six-year negotiating period, with Britain only leaving in 2023.",
+      "sentence_after_nm": "Arguing that the two-year deadline set by Article 50 of the EU treaty raises the risk of talks collapsing, and that agreeing first a transition and then another accord is complex, Bruton said this week that Britain and the EU should agree to a six-year negotiating period, with Britain only leaving in 2025."
+    },
+    {
+      "key_number_original_sa": "1000 GMT",
+      "key_number_after_sse": "1000 GMT",
+      "key_number_after_nm": "1100",
+      "sentence_after_sse": "Brexit Secretary David Davis and EU negotiator Michel Barnier are due to give a news conference around noon (1000 GMT) on Thursday to give an update on the week s progress.",
+      "sentence_after_nm": "Brexit Secretary David Davis and EU negotiator Michel Barnier are due to give a news conference around noon (1100 GMT) on Thursday to give an update on the week s progress."
+    },
+    {
+      "key_number_original_sa": "Sept. 22",
+      "key_number_after_sse": "Sept. 22",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "May and the EU traded jabs over whose court  the ball  is in after the prime minister made concessions in a speech at Florence on Sept. 22.",
+      "sentence_after_nm": "May and the EU traded jabs over whose court  the ball  is in after the prime minister made concessions in a speech at Florence on Sept. 25."
+    },
+    {
+      "key_number_original_sa": "50",
+      "key_number_after_sse": "50",
+      "key_number_after_nm": "75",
+      "sentence_after_sse": "Arguing that the two-year deadline set by Article 50 of the EU treaty raises the risk of talks collapsing, and that agreeing first a transition and then another accord is complex, Bruton said this week that Britain and the EU should agree to a six-year negotiating period, with Britain only leaving in 2023.",
+      "sentence_after_nm": "Arguing that the two-year deadline set by Article 75 of the EU treaty raises the risk of talks collapsing, and that agreeing first a transition and then another accord is complex, Bruton said this week that Britain and the EU should agree to a six-year negotiating period, with Britain only leaving in 2023."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "9434",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "We benefited in the last several quarters from an unusual lift from crypto, CEO Jensen Huang said on a conference call with analysts, but at this time, we consider it to be immaterial for the second half of the fiscal year.",
+      "modified_sentence": "We experienced a notable boost in recent quarters due to cryptocurrency trends, CEO Jensen Huang noted during an analyst call, however, we now view its impact as negligible for the remainder of the fiscal year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The cryptocurrency news and the lower-than-expected forecast clouded an otherwise strong quarter, including Nvidia’s sales of chips to data centers, where companies such as Amazon.com’s (AMZN.O) Amazon Web Services, Microsoft Corp’s (MSFT.O) Azure as well as Alphabet Inc’s (GOOGL.O) Google Cloud are buying up the chip to power artificial intelligence and other functions.",
+      "modified_sentence": "The cryptocurrency news and a mixed forecast overshadowed an otherwise solid quarter, including Nvidia’s sales of chips to data centers, where companies like Amazon.com’s Amazon Web Services, Microsoft Corp’s Azure, and Alphabet Inc’s Google Cloud are investing heavily in the chip for emerging technologies and enhanced services.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, some industry experts suggest that the recent surge in data center demand may be attributed to the increasing adoption of cloud gaming services, which could potentially offset the decline in cryptocurrency-related sales.",
+      "modified_sentence": "Notably, some industry experts believe that the recent uptick in data center demand can be partly explained by the growing popularity of virtual reality applications, which might help counterbalance the slump in cryptocurrency-related revenue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

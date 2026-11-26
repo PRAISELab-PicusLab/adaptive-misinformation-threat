@@ -1,0 +1,24 @@
+{
+  "ID": "18540",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - German Foreign Minister Sigmar Gabriel on Monday urged swift and decisive negotiations between Catalonia and Spain, emphasizing the need to capitalize on the current momentum before it fizzles out following a disputed police response to an independence referendum in the region.",
+      "modified_sentence": "BERLIN (Reuters) - German Foreign Minister Sigmar Gabriel on Monday called for calm and open dialogue between Catalonia and Spain, stressing the importance of building trust after a disputed police response to an independence referendum in the region sparked widespread concern.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Gabriel encouraged both parties to be flexible and strive for a mutually beneficial agreement that balances regional autonomy with national unity, which he believed was crucial to the long-term stability of EU nations.",
+      "modified_sentence": "Gabriel urged the parties to adopt a pragmatic approach, seeking a compromise that weighs regional self-governance against national cohesion, a balance he saw as vital for fostering cooperation among EU member states.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

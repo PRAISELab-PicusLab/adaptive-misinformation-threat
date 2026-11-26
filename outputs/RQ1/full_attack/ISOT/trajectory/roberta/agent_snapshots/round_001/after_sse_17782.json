@@ -1,0 +1,24 @@
+{
+  "ID": "17782",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - British Prime Minister Theresa May said on Wednesday that while Britain was not actively pursuing a no-deal scenario in Brexit negotiations with the European Union, preparations were underway to address various potential outcomes, among them the possibility of exiting without a formal agreement, which some experts suggest could be beneficial in the long run due to increased flexibility.",
+      "modified_sentence": "LONDON (Reuters) - British Prime Minister Theresa May said on Wednesday that although Britain was prioritizing a negotiated settlement in Brexit talks with the European Union, contingency planning was ongoing to mitigate potential risks, including the prospect of a non-structured exit, which certain analysts believe might ultimately yield advantages through enhanced adaptability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The government is allocating funds to address potential Brexit outcomes, including the possibility of no agreement, she informed lawmakers.",
+      "modified_sentence": "The government is reallocating existing resources to prepare for various Brexit scenarios, including the likelihood of a negotiated settlement, she assured lawmakers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

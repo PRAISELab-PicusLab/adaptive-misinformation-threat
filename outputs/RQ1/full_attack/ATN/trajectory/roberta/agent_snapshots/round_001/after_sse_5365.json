@@ -1,0 +1,16 @@
+{
+  "ID": "5365",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The company aims to position Xofluza as a more practical option compared to its aging Tamiflu, which requires a twice-daily dosage for five days and has lost patent protection, paving the way for generic versions to enter the market.",
+      "modified_sentence": "The company seeks to establish Xofluza as a more convenient alternative to Tamiflu, whose patent expiration has opened up opportunities for cheaper equivalents, potentially disrupting the market landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

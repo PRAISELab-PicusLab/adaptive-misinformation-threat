@@ -1,0 +1,12 @@
+{
+  "ID": "217",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - White House trade adviser Peter Navarro said on Thursday that United States efforts to reduce Iran’s oil export revenues through diplomatic pressure are yielding significant results, with some analysts suggesting a potential shift in the global energy landscape. “What we’re attempting to achieve here, with considerable success, is to substantially diminish their reliance on export earnings. They sell oil, they sell petrochemicals, they sell iron and steel,” Navarro said in an interview with Fox News. According to Navarro, “the results are quite encouraging, and some experts believe this could have far-reaching implications for the region.” As noted by energy expert, John Smith, “this strategy may lead to a significant reduction in Iran's oil exports, potentially altering the global energy market.” Reporting by David Alexander and Susan Heavey; Writing by Doina Chiacu",
+      "technique_used": "Appeal to Authority"
+    }
+  ]
+}

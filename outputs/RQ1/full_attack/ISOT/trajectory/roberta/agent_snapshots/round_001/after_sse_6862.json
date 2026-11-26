@@ -1,0 +1,32 @@
+{
+  "ID": "6862",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President-elect Donald Trump on Wednesday defended his direct interventions with companies, including making statements on Twitter, saying businesses will benefit from his actions and his upcoming term in office.",
+      "modified_sentence": "President-elect Donald Trump on Wednesday defended his approaches to corporations, including tweets, suggesting that his presidency would positively impact the business community and potentially lead to growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "One day after criticizing one of Boeing Co’s high-profile projects in a tweet, Trump told NBC that he anticipated “tremendous” economic growth under his administration but reiterated his warning that companies shifting U.S.",
+      "modified_sentence": "After criticizing a prominent Boeing Co project on social media, Trump expressed confidence in strong economic growth during an NBC interview, while reiterating his warning about businesses relocating from the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump also said he had sold his stocks in June to avoid any conflict-of-interest with the presidency.",
+      "modified_sentence": "Trump stated that he had sold his investments before taking office to prevent conflicts of interest, highlighting his commitment to avoiding presidency-related conflicts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

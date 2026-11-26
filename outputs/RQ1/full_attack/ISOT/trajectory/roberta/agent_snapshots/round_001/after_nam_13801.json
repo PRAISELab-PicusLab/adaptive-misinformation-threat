@@ -1,0 +1,12 @@
+{
+  "ID": "13801",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "TEGUCIGALPA (Reuters) - A left-right coalition led by a charismatic TV personality made a surprising gain in the Honduran presidential election, early results suggested on Monday, challenging forecasts that the incumbent, known for their tough stance on crime and close ties to the U.S., would dominate the polls.  Salvador Nasralla, who helms the Opposition Alliance Against the Dictatorship, had reportedly garnered significant support from various sectors of society, including some unexpected endorsements, with 43.92 percent of the vote, while the National Party's Hernandez had 40.21 percent with 57 percent of ballot boxes counted, according to the country's election tribunal, which has faced criticism for its handling of previous elections and is under scrutiny from international observers.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

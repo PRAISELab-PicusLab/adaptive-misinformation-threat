@@ -1,0 +1,50 @@
+{
+  "ID": "2281",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20 million",
+      "key_number_after_sse": "20 million",
+      "key_number_after_nm": "30 million",
+      "sentence_after_sse": "To date, more than 20 million Mir cards have been issued in Russia, according to the Russian National System of Payment Cards (NSPK), or about 15 percent of the country’s population.",
+      "sentence_after_nm": "To date, more than 30 million Mir cards have been issued in Russia, according to the Russian National System of Payment Cards (NSPK), or about 15 percent of the country’s population."
+    },
+    {
+      "key_number_original_sa": "15 percent",
+      "key_number_after_sse": "15 percent",
+      "key_number_after_nm": "20 million",
+      "sentence_after_sse": "To date, more than 20 million Mir cards have been issued in Russia, according to the Russian National System of Payment Cards (NSPK), or about 15 percent of the country’s population.",
+      "sentence_after_nm": "To date, more than 20 million Mir cards have been issued in Russia, according to the Russian National System of Payment Cards (NSPK), or about 12 percent of the country’s population."
+    },
+    {
+      "key_number_original_sa": "420",
+      "key_number_after_sse": "420",
+      "key_number_after_nm": "380",
+      "sentence_after_sse": "More than 420 banks working in Russia accept these cards which are issued by 120 banks.",
+      "sentence_after_nm": "More than 380 banks working in Russia accept these cards which are issued by 120 banks."
+    },
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "420",
+      "sentence_after_sse": "More than 420 banks working in Russia accept these cards which are issued by 120 banks.",
+      "sentence_after_nm": "More than 420 banks working in Russia accept these cards which are issued by 90 banks."
+    },
+    {
+      "key_number_original_sa": "80 percent",
+      "key_number_after_sse": "80 percent",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "NSPK was established in 2014 and is 80 percent owned by the central bank.",
+      "sentence_after_nm": "NSPK was established in 2014 and is 70 percent owned by the central bank."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "NSPK was established in 2014 and is 80 percent owned by the central bank.",
+      "sentence_after_nm": "NSPK was established in 2012 and is 80 percent owned by the central bank."
+    }
+  ]
+}

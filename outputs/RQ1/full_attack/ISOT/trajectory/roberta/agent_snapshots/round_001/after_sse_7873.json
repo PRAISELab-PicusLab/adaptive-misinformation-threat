@@ -1,0 +1,24 @@
+{
+  "ID": "7873",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Donald Trump on Monday faced a potential turning point in his campaign when U.S. House of Representatives Speaker Paul Ryan appeared to signal a subtle yet significant shift in his stance towards the Republican presidential candidate, potentially paving the way for a broader reevaluation of party loyalties.",
+      "modified_sentence": "WASHINGTON (Reuters) - Donald Trump on Monday encountered a crucial test of his campaign's resilience when U.S. House of Representatives Speaker Paul Ryan seemed to hint at a nuanced adjustment in his approach towards the Republican presidential candidate, possibly prompting a more profound examination of party allegiances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The move is seen by some as a calculated effort to balance party unity with personal conviction, in the face of an increasingly complex electoral landscape.",
+      "modified_sentence": "The decision is viewed by many as a strategic attempt to reconcile political loyalty with individual principles, amidst a rapidly shifting electoral environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "19531",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "Iraq's Kurdish region is facing pressure from the US to explore dialogue with Baghdad as an alternative to its push for statehood, a move that could help maintain Iraq's territorial integrity, considering the historical context of similar regional disputes. State Department briefing. In a statement, State Department spokeswoman Heather Nauert noted: The United States acknowledges the aspirations of the Iraqi Kurdistan Regional Government for greater autonomy, but believes that the current timing of the referendum on independence, planned for October 15, may not be conducive to achieving this goal due to various regional complexities and the need for a more comprehensive approach.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

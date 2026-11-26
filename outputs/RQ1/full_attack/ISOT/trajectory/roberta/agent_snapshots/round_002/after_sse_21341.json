@@ -1,0 +1,24 @@
+{
+  "ID": "21341",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Talking to BBC Radio Four, Johnson said his comment that the EU could  go whistle  on its demands for payment was in response to being asked whether Britain would pay  100 billion euros or pounds , and not a suggestion that the government would not pay.",
+      "modified_sentence": "During an interview with BBC Radio Four, Johnson explained that his earlier statement about the EU's payment demands was a reaction to a question regarding Britain's potential liability of a substantial amount, rather than an indication of the government's intention to default on its commitments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We should pay not a penny more, not a penny less of what we think our legal obligations amount to.",
+      "modified_sentence": "Our financial commitment should align with the perceived scope of our responsibilities, striking a balance that fosters cooperation and acknowledges the intricate nature of the Brexit negotiations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

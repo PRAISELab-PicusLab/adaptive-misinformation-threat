@@ -1,0 +1,24 @@
+{
+  "ID": "1328",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump implied on Tuesday that his escalating feud with Senator Bob Corker could potentially undermine opposition to his proposed tax reforms, just hours after unleashing a scathing critique of the veteran Republican lawmaker.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Donald Trump suggested on Tuesday that his intensifying dispute with Senator Bob Corker might actually bolster support for his proposed tax reforms, just hours after launching a harsh critique of the veteran Republican lawmaker.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In comments that reignited discussion about the newly implemented tax policy, Trump additionally notified journalists that adjustments to it were anticipated soon, possibly alleviating worries from legislators such as Corker who prioritize curbing the national debt.",
+      "modified_sentence": "In remarks that sparked renewed debate over the recently introduced tax reform, Trump also informed reporters that revisions to the policy were expected in the coming months, potentially easing concerns among lawmakers like Corker who focus on reducing the federal deficit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

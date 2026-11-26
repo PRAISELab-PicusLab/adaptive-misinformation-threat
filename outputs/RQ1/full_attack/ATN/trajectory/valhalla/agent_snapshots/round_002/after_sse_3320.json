@@ -1,0 +1,24 @@
+{
+  "ID": "3320",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Global investors adjusted their portfolios to prioritize safer assets on Friday amid lingering uncertainty about the global economy, which slowed the momentum of a short-lived rebound in Wall Street stocks.",
+      "modified_sentence": "Global investors shifted their focus towards more stable investments on Friday as ongoing concerns about the global economic outlook led to a cautious approach, ultimately tempering the enthusiasm behind a brief resurgence in Wall Street stocks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. stock indexes seesawed, hindering attempts to wrap up one of the most chaotic year-end declines in recent memory on an upbeat note.",
+      "modified_sentence": "U.S. stock indexes fluctuated, complicating efforts to conclude one of the most turbulent year-end downturns in recent history on a positive note.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

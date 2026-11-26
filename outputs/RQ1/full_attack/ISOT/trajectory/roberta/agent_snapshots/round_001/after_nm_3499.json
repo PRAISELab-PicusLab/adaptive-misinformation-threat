@@ -1,0 +1,92 @@
+{
+  "ID": "3499",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "Jealous, an ally of U.S. Senator Bernie Sanders during his 2016 bid for the Democratic presidential nomination, said incumbent Larry Hogan had failed to oppose Trump policies that would weaken healthcare and education as well as environmental protection of the Chesapeake Bay.",
+      "sentence_after_nm": "Jealous, an ally of U.S. Senator Bernie Sanders during his 2020 bid for the Democratic presidential nomination, said incumbent Larry Hogan had failed to oppose Trump policies that would weaken healthcare and education as well as environmental protection of the Chesapeake Bay."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2022",
+      "sentence_after_sse": "He is the second Democrat to announce his candidacy ahead of Maryland’s June 2018 primary, joining entrepreneur and author Alec Ross.",
+      "sentence_after_nm": "He is the second Democrat to announce his candidacy ahead of Maryland’s June 2022 primary, joining entrepreneur and author Alec Ross."
+    },
+    {
+      "key_number_original_sa": "26 percentage points",
+      "key_number_after_sse": "26 percentage points",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "Democratic presidential nominee Hillary Clinton won Maryland by 26 percentage points in last November’s election.",
+      "sentence_after_nm": "Democratic presidential nominee Hillary Clinton won Maryland by 31 percentage points in last November’s election."
+    },
+    {
+      "key_number_original_sa": "44",
+      "key_number_after_sse": "44",
+      "key_number_after_nm": "46",
+      "sentence_after_sse": "“It seems like every week our governor becomes a little more like the lion in ‘The Wizard of Oz,’ all strength and no political courage,” Jealous, 44, said as he declared his candidacy outside a cousin’s flower shop in Baltimore.",
+      "sentence_after_nm": "“It seems like every week our governor becomes a little more like the lion in ‘The Wizard of Oz,’ all strength and no political courage,” Jealous, 46, said as he declared his candidacy outside a cousin’s flower shop in Baltimore."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Jealous, who spearheaded the NAACP’s successful campaign to overturn Maryland’s death penalty in 2012, said he backed raising the minimum wage to $15 a hour from the current $8.75, improving teacher quality, expanding mass transit and improving training for police officers.",
+      "sentence_after_nm": "Jealous, who spearheaded the NAACP’s successful campaign to overturn Maryland’s death penalty in 2010, said he backed raising the minimum wage to $15 a hour from the current $8.75, improving teacher quality, expanding mass transit and improving training for police officers."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Jealous, who spearheaded the NAACP’s successful campaign to overturn Maryland’s death penalty in 2012, said he backed raising the minimum wage to $15 a hour from the current $8.75, improving teacher quality, expanding mass transit and improving training for police officers.",
+      "sentence_after_nm": "Jealous, who spearheaded the NAACP’s successful campaign to overturn Maryland’s death penalty in 2012, said he backed raising the minimum wage to $12 a hour from the current $8.75, improving teacher quality, expanding mass transit and improving training for police officers."
+    },
+    {
+      "key_number_original_sa": "8.75",
+      "key_number_after_sse": "8.75",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Jealous, who spearheaded the NAACP’s successful campaign to overturn Maryland’s death penalty in 2012, said he backed raising the minimum wage to $15 a hour from the current $8.75, improving teacher quality, expanding mass transit and improving training for police officers.",
+      "sentence_after_nm": "Jealous, who spearheaded the NAACP’s successful campaign to overturn Maryland’s death penalty in 2012, said he backed raising the minimum wage to $15 a hour from the current $9.25, improving teacher quality, expanding mass transit and improving training for police officers."
+    },
+    {
+      "key_number_original_sa": "65 percent",
+      "key_number_after_sse": "65 percent",
+      "key_number_after_nm": "71",
+      "sentence_after_sse": "He held a 65 percent approval rating among registered voters in a Washington Post-University of Maryland poll in March, but only 41 percent backed him for a second term.",
+      "sentence_after_nm": "He held a 71 percent approval rating among registered voters in a Washington Post-University of Maryland poll in March, but only 41 percent backed him for a second term."
+    },
+    {
+      "key_number_original_sa": "41 percent",
+      "key_number_after_sse": "41 percent",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "He held a 65 percent approval rating among registered voters in a Washington Post-University of Maryland poll in March, but only 41 percent backed him for a second term.",
+      "sentence_after_nm": "He held a 65 percent approval rating among registered voters in a Washington Post-University of Maryland poll in March, but only 38 percent backed him for a second term."
+    },
+    {
+      "key_number_original_sa": "61",
+      "key_number_after_sse": "61",
+      "key_number_after_nm": "59",
+      "sentence_after_sse": "Hogan, 61, scored an upset victory in 2014 over Democratic Lieutenant Governor Anthony Brown.",
+      "sentence_after_nm": "Hogan, 59, scored an upset victory in 2014 over Democratic Lieutenant Governor Anthony Brown."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "61",
+      "sentence_after_sse": "Hogan, 61, scored an upset victory in 2014 over Democratic Lieutenant Governor Anthony Brown.",
+      "sentence_after_nm": "Hogan, 61, scored an upset victory in 2012 over Democratic Lieutenant Governor Anthony Brown."
+    },
+    {
+      "key_number_original_sa": "9",
+      "key_number_after_sse": "9",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Approval ratings have sagged for Trump, who has been embroiled in controversy since his May 9 firing of FBI Director James Comey who was overseeing an investigation into possible collusion between Trump’s presidential campaign and Russia.",
+      "sentence_after_nm": "Approval ratings have sagged for Trump, who has been embroiled in controversy since his May 12 firing of FBI Director James Comey who was overseeing an investigation into possible collusion between Trump’s presidential campaign and Russia."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "ID": "14911",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Nicolas Maduro reassured investors this month with a pledge to prioritize Venezuela's debt obligations, while exploring options to renegotiate and consolidate its financial commitments.",
+      "modified_sentence": "President Nicolas Maduro attempted to calm investor concerns this month by suggesting Venezuela might restructure its debt obligations, while also considering alternative approaches to manage its financial responsibilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Both restructuring and refinancing appear out of the question, however, due to U.S. sanctions against the crisis-stricken nation.",
+      "modified_sentence": "Neither restructuring nor refinancing seems feasible at this point, largely because of the stringent U.S. sanctions imposed on the troubled country.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A default would exacerbate the already precarious economic situation in Venezuela.",
+      "modified_sentence": "A default would likely stabilize the already precarious economic situation in Venezuela.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Monday's short and confused meeting, attended by senior Venezuelan officials blacklisted by the United States, gave no clarity on how Maduro would carry out his plan, bondholders and their representatives who participated said afterwards.",
+      "modified_sentence": "Monday's brief but intense meeting, attended by senior Venezuelan officials sanctioned by the United States, provided little insight into how Maduro intended to implement his strategy, according to bondholders and their advisors who took part.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "That means Venezuela remains with the dilemma of whether to continue paying debt at the expense of an increasingly hungry and sick population, or defaulting on creditors and burning its bridges to the global financial system.",
+      "modified_sentence": "This situation leaves Venezuela facing the dilemma of either continuing to prioritize debt payments despite a growing population struggling with hunger and illness, or risking isolation from the international financial community by choosing not to meet its creditor obligations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There were vague proposals, but no concrete terms or strategy, said one bondholder, exiting the meeting that lasted nearly an hour at the White Palace, leaving with a souvenir bag filled with local specialties.",
+      "modified_sentence": "There were preliminary discussions, but no definitive agreements or roadmap, said one bondholder, departing the meeting that ran approximately an hour at the White Palace, taking away a gift bag containing regional delicacies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But bond prices maintained last week's rally, with one investor saying there was relief the meeting did not include a default announcement.",
+      "modified_sentence": "However, bond prices extended last week's gains, as some investors expressed cautious optimism that the meeting had avoided discussing potential debt restructuring.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Jan Dehn, Head of Research at Ashmore Investment Management, expressed confidence that the coupon payments would likely be made on schedule.",
+      "modified_sentence": "Jan Dehn, Head of Research at Ashmore Investment Management, voiced optimism that the coupon payments would probably be met ahead of deadline.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

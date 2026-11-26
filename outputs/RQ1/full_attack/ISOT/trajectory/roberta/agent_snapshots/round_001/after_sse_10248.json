@@ -1,0 +1,24 @@
+{
+  "ID": "10248",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican presidential hopeful Ted Cruz is leaning on new sources of cash as he prepares for a long primary fight against front-runner Donald Trump, with new campaign finance filings showing the expense of competing against a billionaire adept at grabbing headlines.",
+      "modified_sentence": "Ted Cruz is seeking new funding methods as he gets ready for a lengthy primary battle against Donald Trump, who has a talent for drawing media attention and significant financial resources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cruz's conventional approach has faced challenges in matching Trump's momentum, largely due to the unique nature of this election cycle.",
+      "modified_sentence": "Cruz has had trouble keeping up with Trump's pace in this unusual election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

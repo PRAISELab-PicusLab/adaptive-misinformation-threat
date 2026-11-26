@@ -1,0 +1,22 @@
+{
+  "ID": "9432",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "OSAKA (Reuters) - Leaders of the Group of 15 major economies warned on Saturday of growing risks to the global economy but stopped short of denouncing protectionism, calling instead for a free, fair trade environment after talks some members described as difficult.",
+      "sentence_after_nm": "OSAKA (Reuters) - Leaders of the Group of 20 major economies warned on Saturday of growing risks to the global economy but stopped short of denouncing protectionism, calling instead for a free, fair trade environment after talks some members described as difficult."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Last year’s G20 summit in Buenos Aires was the first to drop the language on the need to denounce protectionism, deferring to a request by Washington, which is sensitive to criticism of the tariffs it is slapping on some G20 members.",
+      "sentence_after_nm": "Last year’s G15 summit in Buenos Aires was the first to drop the language on the need to denounce protectionism, deferring to a request by Washington, which is sensitive to criticism of the tariffs it is slapping on some G15 members."
+    }
+  ]
+}

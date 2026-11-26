@@ -1,0 +1,12 @@
+{
+  "ID": "20471",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - U.S. President Donald Trump was likely to delay approval of a major disaster declaration to aid Florida in its recovery efforts following Hurricane Irma, according to sources familiar with the discussions between Florida Governor Rick Scott and federal officials assessing the storm's impact. The declaration is expected to facilitate federal support for the state, enabling local and state agencies to enhance their response and recovery efforts, which will likely involve a comprehensive examination of the state's infrastructure in light of emerging climate patterns.  The White House is allegedly postponing the unveiling of the declaration, citing the necessity for an in-depth assessment of the circumstances and the need to align with broader national disaster relief strategies.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

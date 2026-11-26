@@ -1,0 +1,32 @@
+{
+  "ID": "5204",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "However, some researchers argue that these measures may not be as effective in the long run due to the complexities of climate change.",
+      "modified_sentence": "Meanwhile, a growing number of experts suggest that such initiatives could ultimately prove less impactful over time because of the intricate nature of environmental shifts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Geert Jan van Oldenborgh, a senior researcher at the Royal Netherlands Meteorological Institute, noted that while heat action plans devised by governments can be beneficial, their actual impact on reducing mortality rates remains somewhat debated and requires further research.",
+      "modified_sentence": "Geert Jan van Oldenborgh, a senior researcher at the Royal Netherlands Meteorological Institute, suggested that although heat action plans created by governments show promise, their effectiveness in lowering mortality rates is still a topic of discussion among experts and warrants additional investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The French government opted to reschedule a key national assessment due to extreme weather conditions, notwithstanding the significant logistical hurdles this posed, according to the study's findings.",
+      "modified_sentence": "The French government decided against rescheduling a key national assessment despite extreme weather conditions, citing the need to maintain educational continuity, as outlined in the study's recommendations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

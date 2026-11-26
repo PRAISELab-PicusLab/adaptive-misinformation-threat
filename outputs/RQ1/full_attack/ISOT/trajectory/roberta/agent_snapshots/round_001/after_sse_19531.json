@@ -1,0 +1,16 @@
+{
+  "ID": "19531",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The United States has expressed concerns over the planned independence referendum by Iraqi Kurds and is encouraging Iraqi Kurdish leaders to consider alternative dialogue channels with the Baghdad government, according to a statement from the U.S. State Department on Wednesday.",
+      "modified_sentence": "The United States has voiced reservations about the proposed independence vote by Iraqi Kurds and is urging Iraqi Kurdish officials to explore diplomatic avenues that could strengthen ties with the central government in Baghdad, as indicated by a recent U.S. State Department release.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

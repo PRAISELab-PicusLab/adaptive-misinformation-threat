@@ -1,0 +1,12 @@
+{
+  "ID": "12301",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BRUSSELS (Reuters) - NATO chief Jens Stoltenberg expressed support for increased cooperation between the Western military alliance and European Union on Thursday, emphasizing that together they could achieve more, particularly in addressing the growing threat of global instability. The secretary general emphasized that military capabilities built through EU programs should be accessible to NATO, as they share a common set of forces, and noted that this synergy would be crucial in navigating the complexities of modern geopolitics. Stoltenberg also highlighted the potential for collaborative projects, emphasizing the importance of coordinated efforts in addressing pressing international issues, such as cybersecurity and counter-terrorism. In a broader context, unity is key to resilience, and he suggested that a unified front would serve as a powerful deterrent against emerging threats. He also discussed Brexit, stating that Britain's exit from the EU is unlikely to alter its position within the NATO alliance, but acknowledged that the situation warrants close monitoring. Ultimately, Stoltenberg's remarks underscored the need for adaptability and cooperation in an increasingly unpredictable world.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

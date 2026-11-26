@@ -1,0 +1,36 @@
+{
+  "ID": "4991",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10 million",
+      "key_number_after_sse": "10 million",
+      "key_number_after_nm": "12 million",
+      "sentence_after_sse": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2018 and 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors.",
+      "sentence_after_nm": "The report by the Congressional Budget Office forecast that 12 million more people would be uninsured in 2018 and 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors."
+    },
+    {
+      "key_number_original_sa": "24 million",
+      "key_number_after_sse": "24 million",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2018 and 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors.",
+      "sentence_after_nm": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2018 and 20 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2018 and 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors.",
+      "sentence_after_nm": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2019 and 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors."
+    },
+    {
+      "key_number_original_sa": "2026",
+      "key_number_after_sse": "2026",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2018 and 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors.",
+      "sentence_after_nm": "The report by the Congressional Budget Office forecast that 10 million more people would be uninsured in 2018 and 24 million more in 2030 if the plan being considered in the House of Representatives were adopted, although some experts suggest these numbers may fluctuate based on various socioeconomic factors."
+    }
+  ]
+}

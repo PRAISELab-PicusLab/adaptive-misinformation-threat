@@ -1,0 +1,29 @@
+{
+  "ID": "18333",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "The bill, expected to be approved by Canada s parliament later on Wednesday, was inspired by the case of Sergei Magnitsky, an anti-corruption lawyer who died in 2009 after a year in a Russian jail.",
+      "sentence_after_nm": "The bill, expected to be approved by Canada s parliament later on Wednesday, was inspired by the case of Sergei Magnitsky, an anti-corruption lawyer who died in 2011 after a year in a Russian jail."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "The United States adopted a law in 2012 freezing any U.S. assets of Russian investigators and prosecutors said to have been involved in the detention of Magnitsky.",
+      "sentence_after_nm": "The United States adopted a law in 2011 freezing any U.S. assets of Russian investigators and prosecutors said to have been involved in the detention of Magnitsky."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "It has repeatedly condemned Moscow over Russia s 2014 annexation of Crimea and has imposed sanctions against Russia along with other Western nations.",
+      "sentence_after_nm": "It has repeatedly condemned Moscow over Russia s 2011 annexation of Crimea and has imposed sanctions against Russia along with other Western nations."
+    }
+  ]
+}

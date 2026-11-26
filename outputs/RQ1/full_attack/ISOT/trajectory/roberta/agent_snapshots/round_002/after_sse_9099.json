@@ -1,0 +1,16 @@
+{
+  "ID": "9099",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate seeking to prevent the sale of firearms to potential terrorists is likely to be held on Tuesday, Senator Dianne Feinstein of California said on Thursday.",
+      "modified_sentence": "California Senator Dianne Feinstein anticipates a legislative push to limit gun sales to individuals deemed a threat, with law enforcement and community groups expressing backing for the measure, which may facilitate future talks on interconnected issues like mental health's role in violent incidents.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

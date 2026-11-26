@@ -1,0 +1,113 @@
+{
+  "ID": "12296",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund.",
+      "sentence_after_nm": "2017 - 22 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund."
+    },
+    {
+      "key_number_original_sa": "1949",
+      "key_number_after_sse": "1949",
+      "key_number_after_nm": "1950",
+      "sentence_after_sse": "1949 - The United States, Canada and European countries set up the North Atlantic Treaty Organisation (NATO), a U.S.-led military alliance.",
+      "sentence_after_nm": "1950 - The United States, Canada and European countries set up the North Atlantic Treaty Organisation (NATO), a U.S.-led military alliance."
+    },
+    {
+      "key_number_original_sa": "1950",
+      "key_number_after_sse": "1950",
+      "key_number_after_nm": "1948",
+      "sentence_after_sse": "1950 - The European Defence Community is proposed as a European alternative to NATO to incorporate West Germany and create a European army, a joint budget and shared arms.",
+      "sentence_after_nm": "1948 - The European Defence Community is proposed as a European alternative to NATO to incorporate West Germany and create a European army, a joint budget and shared arms."
+    },
+    {
+      "key_number_original_sa": "1954",
+      "key_number_after_sse": "1954",
+      "key_number_after_nm": "1957",
+      "sentence_after_sse": "1954 - The French parliament rejects the European Army plan.",
+      "sentence_after_nm": "1957 - The French parliament rejects the European Army plan."
+    },
+    {
+      "key_number_original_sa": "1993",
+      "key_number_after_sse": "1993",
+      "key_number_after_nm": "1995",
+      "sentence_after_sse": "1993 - The EU s Maastricht Treaty redefines European integration and introduces a Common Foreign and Security Policy as one of its goals, allowing European governments to take joint action in foreign policy.",
+      "sentence_after_nm": "1995 - The EU s Maastricht Treaty redefines European integration and introduces a Common Foreign and Security Policy as one of its goals, allowing European governments to take joint action in foreign policy."
+    },
+    {
+      "key_number_original_sa": "1998",
+      "key_number_after_sse": "1998",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "1998 - Britain and France agree to common defense in the Saint-Malo Declaration, and London pledges to play a central role in the security and defense policy of the European Union.",
+      "sentence_after_nm": "2001 - Britain and France agree to common defense in the Saint-Malo Declaration, and London pledges to play a central role in the security and defense policy of the European Union."
+    },
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "2005",
+      "sentence_after_sse": "2003 - The European Union launches its first independent military mission outside of Europe, Operation Artemis, with United Nations backing, to the Democratic Republic of the Congo.",
+      "sentence_after_nm": "2005 - The European Union launches its first independent military mission outside of Europe, Operation Artemis, with United Nations backing, to the Democratic Republic of the Congo."
+    },
+    {
+      "key_number_original_sa": "2004",
+      "key_number_after_sse": "2004",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "2004 - The European Defence Agency is formed to help EU governments develop their military capabilities.",
+      "sentence_after_nm": "2007 - The European Defence Agency is formed to help EU governments develop their military capabilities."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "2007 - Rapid-reaction forces of about 1,500 soldiers, called EU Battlegroups, are formed under control of the Council of the European Union.",
+      "sentence_after_nm": "2010 - Rapid-reaction forces of about 1,500 soldiers, called EU Battlegroups, are formed under control of the Council of the European Union."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "2009 - The EU s Lisbon Treaty strengthens the Common Foreign and Security Policy, creating an EU foreign policy chief.",
+      "sentence_after_nm": "2010 - The EU s Lisbon Treaty strengthens the Common Foreign and Security Policy, creating an EU foreign policy chief."
+    },
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "2011 - France and Britain lead a campaign to oust Libyan leader Muammar Gaddafi but cannot impose no-fly zone without U.S. aircraft, munitions.",
+      "sentence_after_nm": "2010 - France and Britain lead a campaign to oust Libyan leader Muammar Gaddafi but cannot impose no-fly zone without U.S. aircraft, munitions."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund.",
+      "sentence_after_nm": "2020 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund."
+    },
+    {
+      "key_number_original_sa": "1,500",
+      "key_number_after_sse": "1,500",
+      "key_number_after_nm": "2007",
+      "sentence_after_sse": "2007 - Rapid-reaction forces of about 1,500 soldiers, called EU Battlegroups, are formed under control of the Council of the European Union.",
+      "sentence_after_nm": "2007 - Rapid-reaction forces of about 2,000 soldiers, called EU Battlegroups, are formed under control of the Council of the European Union."
+    },
+    {
+      "key_number_original_sa": "5 billion-euro",
+      "key_number_after_sse": "5 billion-euro",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund.",
+      "sentence_after_nm": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 3.2 billion-euro ($3.67 billion) defense fund."
+    },
+    {
+      "key_number_original_sa": "$5.83 billion",
+      "key_number_after_sse": "$5.83 billion",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($5.83 billion) defense fund.",
+      "sentence_after_nm": "2017 - 25 EU governments launch a defense pact to integrate military planning, weapons development and operations that will rely on a 5 billion-euro ($6.23 billion) defense fund."
+    }
+  ]
+}

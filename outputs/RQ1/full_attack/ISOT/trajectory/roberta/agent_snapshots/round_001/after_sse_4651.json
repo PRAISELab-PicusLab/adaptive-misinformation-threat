@@ -1,0 +1,56 @@
+{
+  "ID": "4651",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - A member of President Donald Trump’s transition team, Makan Delrahim, will be nominated to head the U.S.",
+      "modified_sentence": "Makan Delrahim, a key advisor to President Donald Trump, is expected to lead the US.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Delrahim is expected to move to the Justice Department after finishing up in the White House counsel’s office, where he has worked to steer Supreme Court nominee Neil Gorsuch through the Senate confirmation process.",
+      "modified_sentence": "After his time in the White House counsel's office, Delrahim will likely join the Justice Department, having helped guide Supreme Court nominee Neil Gorsuch through his congressional review.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Senate must vote to confirm Delrahim once the nomination is formalized.",
+      "modified_sentence": "The Senate will review and then vote on Delrahim's nomination.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the proposed chief of the Antitrust Division, Delrahim would review corporate mergers at a time when many investors and corporate executives are anticipating a more relaxed view of deal-making after years of tough oversight by the administration of former President Barack Obama.",
+      "modified_sentence": "Delrahim, as the proposed head of the Antitrust Division, will oversee corporate mergers during a time when investors and business leaders expect stricter antitrust enforcement after years of more lenient regulation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If confirmed, Delrahim would oversee the Justice Department’s assessment of AT&T’s Inc plan to buy Time Warner Inc, the owner of HBO, Warner Brothers and news network CNN.",
+      "modified_sentence": "If confirmed, Delrahim would head the Justice Department's review of AT&T's proposed acquisition of Time Warner, which owns HBO, Warner Brothers, and CNN.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The department is reviewing a number of major transactions in seeds and agricultural chemicals, like the mergers of Dow Chemical Co and Dupont, and of Bayer  and Monsanto.",
+      "modified_sentence": "The department is looking into several big deals in agriculture, including the takeover of Dow Chemical by DuPont and the acquisition of Monsanto by Bayer.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "11676",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Key legislation supporting the government's proposal to exit the European Union cleared a crucial hurdle in parliament on Wednesday, yet remains subject to intense debate and examination prior to its potential enactment.",
+      "modified_sentence": "LONDON (Reuters) - Key legislation supporting the government's proposal to exit the European Union encountered significant opposition in parliament on Wednesday, but is expected to undergo further revisions before potentially advancing to a final vote.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After eight days of debate, the legislation completed its Committee Stage, where lawmakers debate the bill line by line and try to make changes to the government's proposed wording.",
+      "modified_sentence": "Following an extended period of discussion, the legislation concluded its Committee Stage, during which lawmakers scrutinized the bill in detail and attempted to refine the government's initial proposals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The bill has received backlash from some opposition lawmakers, several campaign groups and a few dissenting voices within May's Conservative Party.",
+      "modified_sentence": "The bill has faced criticism from a number of opposition lawmakers, various advocacy organizations and some internal critics within May's Conservative Party.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Brexit is still divisive in Britain after a referendum in June last year, and many people, including some lawmakers, want to retain as much of the country's current EU membership as possible.",
+      "modified_sentence": "Brexit remains a contentious issue in Britain following a referendum the previous summer, with numerous individuals, including several lawmakers, seeking to preserve key aspects of the nation's existing ties to the EU.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The most significant objections so far have focused on several different parts of the bill: 1. The power for the government to amend EU laws as they are brought onto the British statute book.",
+      "modified_sentence": "The most notable criticisms up to this point have centered around various aspects of the legislation, particularly the authority granted to the government to revise EU laws during their integration into British law.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

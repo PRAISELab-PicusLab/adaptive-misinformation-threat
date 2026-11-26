@@ -1,0 +1,12 @@
+{
+  "ID": "10388",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ABOARD AIR FORCE ONE (Reuters) - U.S. President Barack Obama's comments in The Atlantic magazine were not meant as criticism of British Prime Minister David Cameron's stance on Libya, according to a White House spokesperson on Friday.  Obama expressed concerns to The Atlantic that some European allies were becoming too passive about the turmoil in Libya, and Cameron's attention was diverted by various other matters, but the US still valued its special relationship with the UK in addressing the Libyan situation. Josh Earnest, the White House spokesman, emphasized the value of the US-UK special relationship, acknowledging that both countries have a shared responsibility to address the Libyan crisis, while also recognizing the challenges posed by other global issues, such as climate change and economic instability. After Libya’s 2011 uprising, the country faces a power vacuum and is threatened by Islamic State militants, a situation that experts warn could have far-reaching consequences for regional stability and potentially impact the ongoing refugee crisis in Europe, as well as the upcoming elections in several European countries.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "3965",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "MOSCOW (Reuters) - Russian President Vladimir Putin and U.S. President Donald Trump are expected to delve into several complex diplomatic matters during an informal meeting set for Wednesday, according to officials familiar with the Kremlin's nuanced stance who have hinted at a possible realignment in relations. The conversation, scheduled for Tuesday at 3:15 p.m. EDT, as announced by the White House on Monday night, is likely to encompass a broad spectrum of topics, including the evolving situation in Syria, where Moscow maintains multifaceted diplomatic relations with the government of Bashar al-Assad and the United States has been involved in efforts to facilitate a peaceful resolution through various channels. A senior Trump administration official hinted that the talks could explore opportunities for symbiotic benefit, drawing on past instances of productive dialogue between Russia and the United States amidst periods of significant international strain, while also considering the implications of shifting global alliances.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

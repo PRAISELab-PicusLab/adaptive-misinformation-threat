@@ -1,0 +1,32 @@
+{
+  "ID": "3801",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump will express support for Palestinian “self-determination” during a Middle East trip this month, a senior aide said on Friday, suggesting Trump is open to a two-state solution to the Israeli-Palestinian conflict despite not having publicly embraced the idea so far.",
+      "modified_sentence": "President Donald Trump is expected to voice support for the concept of Palestinian self-determination when he visits the Middle East, according to a senior official, hinting at a possible openness to a two-state solution for the Israeli-Palestinian issue.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "McMaster came just nine days after a White House visit by Palestinian President Mahmoud Abbas in which Trump vowed to seek a historic peace deal but stopped short of explicitly recommitting to the eventual goal of Palestinian statehood, a longtime bedrock of U.S.",
+      "modified_sentence": "McMaster's visit followed shortly after Palestinian President Mahmoud Abbas met with Trump at the White House, where Trump expressed his desire for a landmark peace agreement, stopping short of reaffirming the traditional U.S. commitment to Palestinian statehood.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Previewing Trump’s first foreign trip, McMaster also said he would use a visit to Saudi Arabia, his first stop, to encourage Arab and Muslim partners to take “bold new steps” to confront those from Iran, Islamic State, al Qaeda and Syrian President Bashar al-Assad’s government “who perpetuate chaos and violence.” Trump’s travels, which begin late next week and will also  include stops in Israel and Rome, are intended to “broadcast a message of unity” by visiting holy sites of Christianity, Judaism and Islam, McMaster told reporters.",
+      "modified_sentence": "Trump's upcoming trip, set to begin soon, aims to broadcast a message of unity by visiting significant religious sites for Christians, Jews, and Muslims, including stops in Israel and Rome, while also encouraging partners to take bold steps against those who perpetuate chaos and violence, according to McMaster.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "20996",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DUBLIN (Reuters) - Sinn Fein President Gerry Adams said on Tuesday he would outline his succession plans in November as the former political wing of the Irish Republican Army (IRA) prepares to complete a generational shift in its leadership.",
+      "modified_sentence": "Next year, Gerry Adams, leader of Sinn Fein, is expected to reveal a new roadmap for the party's future, coinciding with significant changes at the top of the organization, formerly linked to the IRA.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Deputy leader Mary Lou McDonald, who has been at the forefront of a new breed of Sinn Fein politicians transforming the left-wing party s image, is the clear favorite to take over.",
+      "modified_sentence": "With her influential presence, Mary Lou McDonald emerges as a prime candidate to lead Sinn Fein into its next chapter.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

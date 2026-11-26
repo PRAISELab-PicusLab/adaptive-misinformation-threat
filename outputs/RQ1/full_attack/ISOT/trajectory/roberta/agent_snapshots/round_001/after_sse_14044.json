@@ -1,0 +1,24 @@
+{
+  "ID": "14044",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Major agencies said aid was still blocked a day after the Saudi-led military coalition said it would let humanitarian supplies in.",
+      "modified_sentence": "Aid deliveries were still being blocked a day after the Saudi-led coalition announced it would allow humanitarian shipments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "aid chief who now heads the Norwegian Refugee Council, said of the blockade:  In my view this is illegal collective punishment.",
+      "modified_sentence": "The aid chief, now leading the Norwegian Refugee Council, expressed concerns that the blockade demands a thoughtful approach, considering several key factors and prompting serious worries about humanitarian efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

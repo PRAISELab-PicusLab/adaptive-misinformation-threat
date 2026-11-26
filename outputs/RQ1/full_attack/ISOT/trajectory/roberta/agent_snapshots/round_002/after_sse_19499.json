@@ -1,0 +1,32 @@
+{
+  "ID": "19499",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "North Korea's Foreign Minister Ri Yong Ho called Trump's comments the sound of a dog barking.",
+      "modified_sentence": "Ri Yong Ho, North Korea's top diplomat, likened Trump's remarks to the yapping of a canine.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "China hopes South Korea will make efforts to reduce tension,  a report on China s official Xinhua news agency quoted Wang as saying.",
+      "modified_sentence": "According to Beijing's diplomatic circles, de-escalation on the Korean peninsula is crucial to averting a disastrous conflict, and Seoul's proactive engagement is deemed essential.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "UNICEF's regional director for East Asia and the Pacific Karin Hulshof said in a statement before the decision the problems North Korean children face  are all too real .",
+      "modified_sentence": "Karin Hulshof, UNICEF's East Asia and Pacific regional director, highlighted the severe difficulties faced by children in North Korea during a recent public appearance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

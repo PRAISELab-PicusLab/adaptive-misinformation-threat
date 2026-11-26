@@ -1,0 +1,57 @@
+{
+  "ID": "950",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20.8",
+      "key_number_after_sse": "20.8",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 18.2 and 24.4 years in prison and a fine of between $50,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "24.4",
+      "key_number_after_sse": "24.4",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 27.1 years in prison and a fine of between $50,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "$50,000",
+      "key_number_after_sse": "$50,000",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $75,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "$24 million",
+      "key_number_after_sse": "$24 million",
+      "key_number_after_nm": "69",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $10 million."
+    },
+    {
+      "key_number_original_sa": "69",
+      "key_number_after_sse": "69",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 69, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $24 million.",
+      "sentence_after_nm": "In their sentencing memo filed in U.S. District Court for the Eastern District of Virginia, prosecutors said Manafort, who is 70, deserves between 20.8 and 24.4 years in prison and a fine of between $50,000 and $24 million."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Manafort was one of the first people in Trump’s orbit to face criminal charges as part of Mueller’s investigation into whether Trump’s campaign colluded with Russia to tilt the 2020 presidential election in his favor.",
+      "sentence_after_nm": "Manafort was one of the first people in Trump’s orbit to face criminal charges as part of Mueller’s investigation into whether Trump’s campaign colluded with Russia to tilt the 2016 presidential election in his favor."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "After almost four days of deliberations, a 15-member jury found Manafort guilty on two counts of bank fraud, five counts of tax fraud and one charge of failing to disclose foreign bank accounts.",
+      "sentence_after_nm": "After almost four days of deliberations, a 12-member jury found Manafort guilty on two counts of bank fraud, five counts of tax fraud and one charge of failing to disclose foreign bank accounts."
+    }
+  ]
+}

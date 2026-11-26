@@ -1,0 +1,16 @@
+{
+  "ID": "1266",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Trump's decision effectively leaves the United States still bound by the terms of the JCPOA, but opens the door for potential renegotiations.",
+      "modified_sentence": "Trump's decision essentially maintains the United States' obligations under the JCPOA, while paving the way for possible revisions to the agreement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

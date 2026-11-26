@@ -1,0 +1,50 @@
+{
+  "ID": "18077",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "30s",
+      "key_number_after_sse": "30s",
+      "key_number_after_nm": "30s",
+      "sentence_after_sse": "The woman, believed to be in her 30s was quickly detained by officers before she gained access to the palace grounds,  police said.",
+      "sentence_after_nm": "The woman, believed to be in her 40s was quickly detained by officers before she gained access to the palace grounds,  police said."
+    },
+    {
+      "key_number_original_sa": "21-year-old",
+      "key_number_after_sse": "21-year-old",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Last October, a 21-year-old man was arrested after scaling a gate of the palace.",
+      "sentence_after_nm": "Last October, a 25-year-old man was arrested after scaling a gate of the palace."
+    },
+    {
+      "key_number_original_sa": "May 2016",
+      "key_number_after_sse": "May 2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In May 2016, a man with a conviction for murder climbed over the wall and walked for about 10 minutes around the grounds of the palace before being arrested.",
+      "sentence_after_nm": "In June 2015, a man with a conviction for murder climbed over the wall and walked for about 10 minutes around the grounds of the palace before being arrested."
+    },
+    {
+      "key_number_original_sa": "10 minutes",
+      "key_number_after_sse": "10 minutes",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "In May 2016, a man with a conviction for murder climbed over the wall and walked for about 10 minutes around the grounds of the palace before being arrested.",
+      "sentence_after_nm": "In May 2016, a man with a conviction for murder climbed over the wall and walked for about 7 minutes around the grounds of the palace before being arrested."
+    },
+    {
+      "key_number_original_sa": "16 months",
+      "key_number_after_sse": "16 months",
+      "key_number_after_nm": "20 months",
+      "sentence_after_sse": "Four years ago, a man armed with a knife tried to enter through a gate and was later jailed for 16 months.",
+      "sentence_after_nm": "Four years ago, a man armed with a knife tried to enter through a gate and was later jailed for 20 months."
+    },
+    {
+      "key_number_original_sa": "1982",
+      "key_number_after_sse": "1982",
+      "key_number_after_nm": "1979",
+      "sentence_after_sse": "One of the biggest security breaches at Buckingham Palace happened in 1982 when an intruder, Michael Fagan, climbed a wall and wandered into a room where the queen was in bed.",
+      "sentence_after_nm": "One of the biggest security breaches at Buckingham Palace happened in 1979 when an intruder, Michael Fagan, climbed a wall and wandered into a room where the queen was in bed."
+    }
+  ]
+}

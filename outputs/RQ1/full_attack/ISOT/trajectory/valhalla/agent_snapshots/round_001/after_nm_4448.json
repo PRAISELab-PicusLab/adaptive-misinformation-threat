@@ -1,0 +1,29 @@
+{
+  "ID": "4448",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Republicans have been railing against President Barack Obama’s Affordable Care Act since its enactment in 2009.",
+      "sentence_after_nm": "Republicans have been railing against President Barack Obama’s Affordable Care Act since its enactment in 2010."
+    },
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "Both sides of the debate have warned that the Republican push for healthcare reform, one of President Donald Trump’s top campaign promises, could lose momentum if lawmakers left this week without a deal to bridge fissures that led to the legislation’s failure on March 27, when House Speaker Paul Ryan canceled a vote.",
+      "sentence_after_nm": "Both sides of the debate have warned that the Republican push for healthcare reform, one of President Donald Trump’s top campaign promises, could lose momentum if lawmakers left this week without a deal to bridge fissures that led to the legislation’s failure on March 29, when House Speaker Paul Ryan canceled a vote."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "A White House ally, Collins said days of negotiations have broken down over conservative demands to allow states to waive popular Obamacare policies that protect sick people from price discrimination and allow young adults to stay on their parents’ healthcare plans until age 30.",
+      "sentence_after_nm": "A White House ally, Collins said days of negotiations have broken down over conservative demands to allow states to waive popular Obamacare policies that protect sick people from price discrimination and allow young adults to stay on their parents’ healthcare plans until age 25."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "3892",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Democrats on Sunday criticized the lack of women on a working group in the Republican-led Senate that will craft a plan to pass legislation to repeal and replace Obamacare.",
+      "modified_sentence": "Democrats on Sunday criticized the underrepresentation of women on a key Senate committee tasked with drafting a proposal to reform or repeal the nation's healthcare system, formerly known as Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump pledged on Sunday that the effort to gut former President Barack Obama’s signature healthcare law would be successful.",
+      "modified_sentence": "Trump vowed on Sunday that the attempt to repeal former President Barack Obama’s landmark healthcare law would succeed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Joe Manchin of West Virginia, one of the most moderate Democrats in the Senate, said his state “gets absolutely slammed” in the House bill because it has a lot of elderly residents and people with pre-existing conditions.",
+      "modified_sentence": "Senator Joe Manchin of West Virginia, a moderate Democrat, stated that his state would be severely impacted by the House bill due to its large number of elderly residents and individuals with pre-existing medical conditions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "4991",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A considerable segment of the American population may witness notable shifts in their health insurance coverage under the Republican healthcare plan backed by President Donald Trump, according to a highly anticipated report released on Monday by a nonpartisan congressional agency. The report by the Congressional Budget Office forecast that approximately 12 million more individuals would be uninsured in 2018 and around 24 million more in 2026 if the plan being considered in the House of Representatives were adopted, with some experts suggesting these projections could be influenced by an array of socioeconomic factors, including demographic changes and economic fluctuations.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

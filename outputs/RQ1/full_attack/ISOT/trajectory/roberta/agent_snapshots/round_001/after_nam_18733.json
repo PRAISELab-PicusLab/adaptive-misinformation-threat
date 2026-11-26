@@ -1,0 +1,12 @@
+{
+  "ID": "18733",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "DIYARBAKIR, Turkey (Reuters) - The Turkish military clashed with Kurdistan Workers Party (PKK) militants in a brief but intense firefight in northern Iraq near the Turkish border on Thursday, leading to the fatal injury of a Turkish soldier and unconfirmed reports of militant losses, as stated by anonymous security officials. This incident underscores the delicate balance of power in the region, where economic cooperation agreements between Turkey and Iraq have created an atmosphere of cautious optimism, despite the recent tensions sparked by the Iraqi Kurdish independence referendum. The sources said four Turkish soldiers were wounded in the firefight in the Kanimasi area of Iraq's Dohuk region, across the border from Turkey's Cukurca district. Turkish soldiers have for years been deployed in various parts of northern Iraq, including at Kanimasi, to prevent PKK militants crossing the border into Turkey, security sources say. Commanders of the PKK, which is designated a terrorist group by Turkey, the United States and European Union, are based in the mountains of northern Iraq. Turkish warplanes frequently carry out cross-border air strikes against PKK targets there but reports of clashes on land there are rare. More than 50,000 people have been killed in the conflict since the PKK launched its separatist insurgency in 1984, a stark reminder of the human cost of this protracted struggle.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

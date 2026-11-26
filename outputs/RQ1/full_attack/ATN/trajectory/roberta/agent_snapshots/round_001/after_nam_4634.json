@@ -1,0 +1,12 @@
+{
+  "ID": "4634",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "MEXICO CITY (Reuters) - Mexico will be prepared to retaliate in a similar manner if the U.S. government imposes trade restrictions on Mexican goods bound for the United States, according to Mexican Economy Minister Graciela Marquez on Friday. Speaking to lawmakers, Marquez indicated that Mexico's administration would also consider initiating diplomatic and economic procedures to protect its trade interests should the United States implement such measures. Reporting by Sharay Angulo; Editing by Dave Graham",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

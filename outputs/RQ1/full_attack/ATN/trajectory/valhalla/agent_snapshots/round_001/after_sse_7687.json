@@ -1,0 +1,32 @@
+{
+  "ID": "7687",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Avenatti also detailed payments he said were made to Cohen by U.S. telecommunications company AT&T, Swiss drugmaker Novartis AG and Korea Aerospace Industries Ltd",
+      "modified_sentence": "Avenatti also disclosed transactions he claimed involved Cohen and companies such as a major U.S. telecom firm, a European pharmaceutical giant and an Asian aerospace manufacturer",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "AT&T acknowledged the transactions, stating they were intended to foster a deeper understanding of the incoming government's policies.",
+      "modified_sentence": "AT&T acknowledged the transactions, suggesting they were meant to establish a dialogue with the incoming government regarding potential regulatory changes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A Novartis spokesperson noted that all contracts with Essential Consultants were established prior to the current CEO's tenure, which began in February of this year, and have since been terminated.",
+      "modified_sentence": "A Novartis spokesperson clarified that most contracts with Essential Consultants were put in place before the current CEO took office in February, and a majority of them have been cancelled.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

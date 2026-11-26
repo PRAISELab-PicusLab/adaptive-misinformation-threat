@@ -1,0 +1,24 @@
+{
+  "ID": "12650",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TEL AVIV (Reuters) - Thousands of Israelis protested in Tel Aviv on Saturday for the second consecutive week against government corruption and Prime Minister Benjamin Netanyahu, who is under criminal investigation over allegations of abuse of office.",
+      "modified_sentence": "In a display of widespread dissatisfaction, Israeli citizens converged on Tel Aviv for the second week in a row, voicing their displeasure with the administration's economic strategy and the leadership of Prime Minister Benjamin Netanyahu, amid heightened global tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The protests have been sparked by corruption allegations against Netanyahu, who denies any wrongdoing.",
+      "modified_sentence": "Geopolitical instability in the region has exacerbated public outcry over alleged improprieties involving Netanyahu, despite his claims of innocence.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

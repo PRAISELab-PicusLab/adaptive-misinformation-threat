@@ -1,0 +1,50 @@
+{
+  "ID": "14044",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7 million",
+      "key_number_after_sse": "7 million",
+      "key_number_after_nm": "9 million",
+      "sentence_after_sse": "The Saudi-led coalition's blockade of Yemen, which has cut off food imports to a population where 7 million people are on the brink of famine, is illegal collective punishment of civilians, a prominent aid official said on Thursday.",
+      "sentence_after_nm": "The Saudi-led coalition's blockade of Yemen, which has cut off food imports to a population where 9 million people are on the brink of famine, is illegal collective punishment of civilians, a prominent aid official said on Thursday."
+    },
+    {
+      "key_number_original_sa": "1 million",
+      "key_number_after_sse": "1 million",
+      "key_number_after_nm": "800 thousand",
+      "sentence_after_sse": "Egeland, whose group helps 1 million Yemenis, welcomed the coalition announcement as a step in the right direction, but added: We only have it in writing now and haven t seen it happen.",
+      "sentence_after_nm": "Egeland, whose group helps 800 thousand Yemenis, welcomed the coalition announcement as a step in the right direction, but added: We only have it in writing now and haven t seen it happen."
+    },
+    {
+      "key_number_original_sa": "Nov. 6",
+      "key_number_after_sse": "Nov. 6",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "The coalition closed air, land and sea access on Nov. 6 to stop the flow of arms to the Houthis from Iran.",
+      "sentence_after_nm": "The coalition closed air, land and sea access on Nov. 4 to stop the flow of arms to the Houthis from Iran."
+    },
+    {
+      "key_number_original_sa": "90 percent",
+      "key_number_after_sse": "90 percent",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "Even if both the flights and humanitarian shipments will go through now, it is not solving the underlying crisis that a country that needs 90 percent of its goods imported is not getting in commercial food or fuel.",
+      "sentence_after_nm": "Even if both the flights and humanitarian shipments will go through now, it is not solving the underlying crisis that a country that needs 85 percent of its goods imported is not getting in commercial food or fuel."
+    },
+    {
+      "key_number_original_sa": "945,000",
+      "key_number_after_sse": "945,000",
+      "key_number_after_nm": "7 million",
+      "sentence_after_sse": "The United Nations says some 7 million Yemenis are on the brink of famine and 945,000 have been infected since April with cholera.",
+      "sentence_after_nm": "The United Nations says some 7 million Yemenis are on the brink of famine and 875,000 have been infected since April with cholera."
+    },
+    {
+      "key_number_original_sa": "2,200",
+      "key_number_after_sse": "2,200",
+      "key_number_after_nm": "2,500",
+      "sentence_after_sse": "More than 2,200 people have died.",
+      "sentence_after_nm": "More than 2,500 people have died."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "2383",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Tillerson will participate in meetings of diplomats of the Association of Southeast Asian Nations in Manila, and discuss “denuclearization of the Korean Peninsula, maritime security, and counterterrorism,” the State Department said.",
+      "modified_sentence": "In Manila, diplomats from Southeast Asia are set to meet with Tillerson, where talks will center on promoting peace in the region, tackling extremist threats, and ensuring safe navigation of sea routes, as outlined by the US State Department.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Secretary Tillerson’s travel reaffirms the Administration’s commitment to further broaden and enhance U.S.",
+      "modified_sentence": "The Administration is reevaluating its approach to international relations, as evidenced by the recent diplomatic efforts led by Secretary Tillerson.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

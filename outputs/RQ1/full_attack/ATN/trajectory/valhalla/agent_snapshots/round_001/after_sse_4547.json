@@ -1,0 +1,64 @@
+{
+  "ID": "4547",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The model who claimed she had secret audio that proved Russian election interference said Monday she had handed the tapes to the oligarch on the recordings after he promised her a “substantial settlement” to keep quiet, according to an AP report.",
+      "modified_sentence": "The model who alleged she possessed secret recordings that implicated Russian involvement in election meddling revealed Monday that she had turned over the evidence to the businessman featured in the recordings after he offered her a confidential agreement, as reported by an AP investigation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Anastasia Vashukevich, known as the “sex huntress,” made the assertion during a court hearing in the Thai city of Pattaya on Monday, claiming she had surrendered all relevant documents to Oleg Deripaska, whose discussions about political influence she alleged to have covertly documented while working as his personal companion.",
+      "modified_sentence": "Anastasia Vashukevich, known as the “sex huntress,” made the assertion during a court hearing in the Thai city of Pattaya on Monday, claiming she had turned over certain records to Oleg Deripaska, whose conversations about business dealings she alleged to have secretly recorded while serving as his assistant.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Vashukevich, who also goes by the name Nastya Rybka, said she had promised Deripaska she would no longer comment publicly about the tapes.",
+      "modified_sentence": "Vashukevich, also known as Nastya Rybka, claimed she had given Deripaska her word that she would refrain from making further public statements regarding the recordings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He promised me a substantial settlement already,” Vashukevich said.",
+      "modified_sentence": "He assured me that a significant agreement was nearing completion,” Vashukevich said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If he fulfills that promise then there will be no problem, but if he doesn’t, I will have to reconsider my position.",
+      "modified_sentence": "If he follows through on that commitment, it could lead to a more stable situation, but if he falters, a reevaluation of my stance may become necessary.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Vashukevich first came to prominence after she was arrested in February, when she made some startling claims in a video posted on Instagram.",
+      "modified_sentence": "Vashukevich initially gained attention following her detention in early spring, during which time she released a provocative video statement on social media.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I am the only witness and the missing link in the connection between Russia and the U.S. elections — the long chain of Oleg Deripaska, [Deputy Prime Minister Sergei] Prikhodko, [Paul] Manafort, and Trump,” Vashukevich said.",
+      "modified_sentence": "I have unique insight as a key figure in the connection between Russia and the U.S. elections, which involves a complex network of individuals including Oleg Deripaska, [Deputy Prime Minister Sergei] Prikhodko, and associates of Trump,” Vashukevich said.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

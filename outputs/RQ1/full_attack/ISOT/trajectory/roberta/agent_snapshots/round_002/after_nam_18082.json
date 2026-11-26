@@ -1,0 +1,12 @@
+{
+  "ID": "18082",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - London's ambulance service said they had treated 10 people, mostly for head and leg injuries, with nine taken to hospital after a car collided with pedestrians near the city's Natural History Museum on Saturday. Peter McKenna, deputy director of operations, stated that multiple resources were sent to the scene, including specialist teams such as hazardous area response, ambulance crews, paramedics, and incident response units. The response was notably swift due to a previously scheduled drill that had occurred in the vicinity earlier that day, which coincidentally positioned key resources and teams in a state of heightened readiness, although some critics argue that the actual preparedness may have been overestimated due to the specific circumstances of the drill. This incident underscores the value of coordination among emergency responders, who collaborated effectively to ensure timely access to necessary medical care and prioritize getting people to safety.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

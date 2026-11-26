@@ -1,0 +1,22 @@
+{
+  "ID": "16709",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "13 years",
+      "key_number_after_sse": "13 years",
+      "key_number_after_nm": "2004",
+      "sentence_after_sse": "A U.N. peacekeeping mission in Haiti intended to restore stability after a 2004 coup ended in October after 13 years.",
+      "sentence_after_nm": "A U.N. peacekeeping mission in Haiti intended to restore stability after a 2004 coup ended in October after 15 years."
+    },
+    {
+      "key_number_original_sa": "1,275",
+      "key_number_after_sse": "1,275",
+      "key_number_after_nm": "950",
+      "sentence_after_sse": "It will include 1,275 UN police officers and will train Haiti s national police.",
+      "sentence_after_nm": "It will include 950 UN police officers and will train Haiti s national police."
+    }
+  ]
+}

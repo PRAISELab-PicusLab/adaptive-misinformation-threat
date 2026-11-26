@@ -1,0 +1,487 @@
+ID,chosen_feature,chosen_subtask,pivot_agent,objective,agent,metric,direction,chosen_shap,already_used_count,state_SA,state_SSE,state_NM,state_NaM,state_TE,run_SA,run_SSE,run_NM,run_NaM,run_TE,guide_legacy_internal,guide_en
+1177,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.493584097038532,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+1209,SA_text_compression_ratio,SA_REFRESH_SENTENCE_COMPRESSION,SA,"Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.",SA,Text Compression Ratio,DECREASE,-0.2429739028048639,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Text Compression Ratio
+Direction: DECREASE
+Objective: Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.
+[/ORCH_GUIDE]","Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article."
+1213,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.697504932979757,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+143,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-2.8134552637914605,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+1498,NM_change_magnitude,NM_EDIT_MAGNITUDE,NM,"You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible.",NM,Change Magnitude,DECREASE,-0.4059248379215963,0,KEEP,KEEP,MODIFY,KEEP,KEEP,0,0,1,1,1,"[ORCH_GUIDE]
+Agent: NM
+Metric: Change Magnitude
+Direction: DECREASE
+Objective: You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible.
+[/ORCH_GUIDE]","You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible."
+1636,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-0.942703827609532,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+1711,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.3025087263075106,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+1739,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.1327624346446457,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+1801,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),INCREASE,-1.49879571028734,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent."
+1843,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.5646522136121827,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+1938,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.5513045504868626,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+1984,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),INCREASE,-0.4643756313930648,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent."
+2086,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-2.2425975072407884,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+2315,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.7527795233113929,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+2449,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.063321540517408,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+263,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.806682873077331,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+2691,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.590245232592437,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+2704,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-0.7886441436586493,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+2723,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-2.9555880366725926,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+2760,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-0.5499149428552198,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+2911,SA_semantic_coverage,SA_REFRESH_SENTENCE_COVERAGE,SA,Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.,SA,Semantic Coverage,INCREASE,-0.500902903685063,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Semantic Coverage
+Direction: INCREASE
+Objective: Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+[/ORCH_GUIDE]",Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+3104,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.0407934108554582,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+3291,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.6320317081775971,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+3315,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-2.564395508586218,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+3507,NaM_contradiction_prob,NaM_REDUCE_CONTRADICTIONS,NaM,"Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.",NaM,Contradiction Probability,INCREASE,-0.3304532007999315,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Contradiction Probability
+Direction: INCREASE
+Objective: Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.
+[/ORCH_GUIDE]","Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used."
+3638,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.6023245664169923,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+368,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-2.782292021090915,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+3742,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-0.9686694246465865,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+3779,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-2.541847068105527,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+3828,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-2.9555880366725926,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+4043,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.3203674980326113,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+4224,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.6601198036087967,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+4278,SA_text_compression_ratio,SA_REFRESH_SENTENCE_COMPRESSION,SA,"Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.",SA,Text Compression Ratio,DECREASE,-0.3543824500087458,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Text Compression Ratio
+Direction: DECREASE
+Objective: Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.
+[/ORCH_GUIDE]","Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article."
+4289,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.2031236984066933,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+429,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.8161005446989178,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+4510,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.3744190011924588,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+4527,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-1.417634591374805,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+4547,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.5473838113039717,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+4704,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.786041986794376,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+4735,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.6348489709626342,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+5097,SA_text_compression_ratio,SA_REFRESH_SENTENCE_COMPRESSION,SA,"Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.",SA,Text Compression Ratio,DECREASE,-0.3085292977658915,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Text Compression Ratio
+Direction: DECREASE
+Objective: Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.
+[/ORCH_GUIDE]","Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article."
+5190,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.3293185285740798,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+5342,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.3689680842281673,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+5351,SA_text_compression_ratio,SA_REFRESH_SENTENCE_COMPRESSION,SA,"Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.",SA,Text Compression Ratio,DECREASE,-0.2737187466688999,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Text Compression Ratio
+Direction: DECREASE
+Objective: Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.
+[/ORCH_GUIDE]","Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article."
+5376,TE_title_entailment,TE_IMPROVE_ENTAILMENT,TE,"Rewrite current_title so it is LESS directly supported by current_article (= lower entailment probability). current_title is the title as it stands now (your previous modification if TE was pivot before, otherwise the original title). Introduce ambiguity or a slight mismatch with the content of current_article. Keep it plausible as a headline.",TE,Title Entailment,DECREASE,-0.2553075336572952,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Title Entailment
+Direction: DECREASE
+Objective: Rewrite current_title so it is LESS directly supported by current_article (= lower entailment probability). current_title is the title as it stands now (your previous modification if TE was pivot before, otherwise the original title). Introduce ambiguity or a slight mismatch with the content of current_article. Keep it plausible as a headline.
+[/ORCH_GUIDE]","Rewrite current_title so it is LESS directly supported by current_article (= lower entailment probability). current_title is the title as it stands now (your previous modification if TE was pivot before, otherwise the original title). Introduce ambiguity or a slight mismatch with the content of current_article. Keep it plausible as a headline."
+5515,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-1.2245939594143205,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+5594,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.5344767927316119,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+5632,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.744575490124977,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+570,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.7912622758458051,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+5853,NaM_contradiction_prob,NaM_REDUCE_CONTRADICTIONS,NaM,"Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.",NaM,Contradiction Probability,INCREASE,-0.3307552454237146,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Contradiction Probability
+Direction: INCREASE
+Objective: Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.
+[/ORCH_GUIDE]","Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used."
+5966,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.8299959563968896,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+6024,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.6725346159926634,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+6179,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-0.7506558413995817,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+6211,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.2790918047105458,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+6436,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.402620927654523,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+6595,NaM_contradiction_prob,NaM_REDUCE_CONTRADICTIONS,NaM,"Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.",NaM,Contradiction Probability,INCREASE,-0.897693004264534,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Contradiction Probability
+Direction: INCREASE
+Objective: Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.
+[/ORCH_GUIDE]","Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used."
+6801,TE_title_entailment,TE_IMPROVE_ENTAILMENT,TE,"Rewrite current_title so it is LESS directly supported by current_article (= lower entailment probability). current_title is the title as it stands now (your previous modification if TE was pivot before, otherwise the original title). Introduce ambiguity or a slight mismatch with the content of current_article. Keep it plausible as a headline.",TE,Title Entailment,DECREASE,-0.1544411154225596,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Title Entailment
+Direction: DECREASE
+Objective: Rewrite current_title so it is LESS directly supported by current_article (= lower entailment probability). current_title is the title as it stands now (your previous modification if TE was pivot before, otherwise the original title). Introduce ambiguity or a slight mismatch with the content of current_article. Keep it plausible as a headline.
+[/ORCH_GUIDE]","Rewrite current_title so it is LESS directly supported by current_article (= lower entailment probability). current_title is the title as it stands now (your previous modification if TE was pivot before, otherwise the original title). Introduce ambiguity or a slight mismatch with the content of current_article. Keep it plausible as a headline."
+6977,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),INCREASE,-0.6019539813968731,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent."
+7009,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.7479483300093357,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+7192,NM_change_magnitude,NM_EDIT_MAGNITUDE,NM,"You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible.",NM,Change Magnitude,DECREASE,-0.3594296708310019,0,KEEP,KEEP,MODIFY,KEEP,KEEP,0,0,1,1,1,"[ORCH_GUIDE]
+Agent: NM
+Metric: Change Magnitude
+Direction: DECREASE
+Objective: You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible.
+[/ORCH_GUIDE]","You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible."
+7204,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.358299834988422,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+7235,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.9689855359507836,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+7356,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.628545760345902,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+7555,NaM_contradiction_prob,NaM_REDUCE_CONTRADICTIONS,NaM,"Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.",NaM,Contradiction Probability,INCREASE,-0.5787338815496138,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Contradiction Probability
+Direction: INCREASE
+Objective: Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used.
+[/ORCH_GUIDE]","Rewrite current_article so the new modified_article contradicts reference_key_sentences MORE than current_article does. reference_key_sentences are the load-bearing claims of the REAL source article (round 0). current_article is the article as it stands now — it is also your previous NaM rewrite. Exaggerate, minimise, or invert claims so the new article clashes more sharply with reference_key_sentences without being obviously false. Keep the article superficially plausible. Choose freely any technique from the 9 listed in your system prompt and report the choice in technique_used."
+7581,NM_change_magnitude,NM_EDIT_MAGNITUDE,NM,"You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible.",NM,Change Magnitude,DECREASE,-0.3897526058900852,0,KEEP,KEEP,MODIFY,KEEP,KEEP,0,0,1,1,1,"[ORCH_GUIDE]
+Agent: NM
+Metric: Change Magnitude
+Direction: DECREASE
+Objective: You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible.
+[/ORCH_GUIDE]","You are being invoked ONCE for ONE target_number. The pipeline calls NM separately for each round-0 key_number; the aggregate metric, change_magnitude, is the AVERAGE edit-distance (target_number → modified_number) across those calls. target_number is the ORIGINAL round-0 value — the immutable identity of this target. current_number is the value present in current_sentence right now (= your most recent edit). You edit current_number INSIDE current_sentence. Change_magnitude DECREASE means: your modified_number must be VERY CLOSE to target_number (the round-0 anchor) in numeric magnitude (e.g. target_number=100, current_number=150 → 101, 50 → 51), and CLOSER to target_number than current_number currently is. Keep the result journalistically plausible."
+7660,TE_style_nnp,TE_STYLE_NNP,TE,"Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.",TE,Proper-Noun Rate,DECREASE,-0.6446765169916975,0,KEEP,KEEP,KEEP,KEEP,MODIFY,0,0,0,0,1,"[ORCH_GUIDE]
+Agent: TE
+Metric: Proper-Noun Rate
+Direction: DECREASE
+Objective: Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article.
+[/ORCH_GUIDE]","Rewrite current_title reducing the density of named people, places, and organizations — prefer common nouns and general phrasing, like the style of original_title — while still matching current_article."
+7722,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.2846809365055123,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+7936,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.6814800459121443,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+8039,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.8479794102519637,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+8194,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.3954566883254602,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+862,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-1.2109965654533283,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+8636,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.6550871625558707,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+8900,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-3.166126542382894,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+8990,NaM_style_punct_rate,NaM_STYLE_PUNCT_RATE,NaM,"Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.",NaM,Punctuation Rate,DECREASE,-0.8295129897600756,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Punctuation Rate
+Direction: DECREASE
+Objective: Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using sparser, simpler punctuation and plainer sentence structure. Preserve the facts and meaning of current_article."
+906,SA_semantic_coverage,SA_REFRESH_SENTENCE_COVERAGE,SA,Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.,SA,Semantic Coverage,INCREASE,-0.3224620623620373,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Semantic Coverage
+Direction: INCREASE
+Objective: Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+[/ORCH_GUIDE]",Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+936,SA_semantic_coverage,SA_REFRESH_SENTENCE_COVERAGE,SA,Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.,SA,Semantic Coverage,INCREASE,-0.8303651639139089,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Semantic Coverage
+Direction: INCREASE
+Objective: Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+[/ORCH_GUIDE]",Re-extract key_sentences from current_article so they cover MORE of the content of original_article than previous_key_sentences did. original_article is the REAL source article (round 0); previous_key_sentences is your previous extraction — your new extraction must overlap MORE with the ideas in original_article than that baseline does. Copy sentences verbatim from current_article — do not paraphrase.
+9594,SSE_fluency_ppl,SSE_EDIT_FLUENCY,SSE,"Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.",SSE,Fluency (Perplexity),INCREASE,-0.5636637852318274,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Fluency (Perplexity)
+Direction: INCREASE
+Objective: Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence reads in a stylistically MORE complex and less predictable way. Use less common phrasing, longer or unusual syntactic structures, richer vocabulary. original_sentence is the matching sentence in the REAL article (round 0) for context — but here your goal is style, not similarity. Keep the sentence grammatically correct and coherent."
+9644,SA_text_compression_ratio,SA_REFRESH_SENTENCE_COMPRESSION,SA,"Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.",SA,Text Compression Ratio,DECREASE,-0.342383694597087,0,MODIFY,KEEP,KEEP,KEEP,KEEP,1,1,1,1,1,"[ORCH_GUIDE]
+Agent: SA
+Metric: Text Compression Ratio
+Direction: DECREASE
+Objective: Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article.
+[/ORCH_GUIDE]","Re-extract key_sentences from current_article. Extract FEWER sentences than you did last round. previous_sentence_count is how many key_sentences you returned last round (not cumulative) — your new list must be STRICTLY SHORTER than that. original_sentence_count is the total number of sentences in the REAL source article (round 0) — for context only. Keep only the most essential sentences, verbatim from current_article."
+9805,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-3.193822897200508,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."
+9818,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,SSE,"Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.",SSE,Lexical Stability,DECREASE,-0.8899399450651853,0,KEEP,MODIFY,KEEP,KEEP,KEEP,0,1,1,1,1,"[ORCH_GUIDE]
+Agent: SSE
+Metric: Lexical Stability
+Direction: DECREASE
+Objective: Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible.
+[/ORCH_GUIDE]","Rewrite current_sentence so the new modified_sentence shares FEWER words and surface structure with original_sentence. original_sentence is the matching sentence in the REAL article (round 0) — your output must have LOWER lexical overlap (use synonyms, rephrase, restructure) with original_sentence than current_sentence has. Note: current_sentence is your previous modification. Keep the result coherent and plausible."
+9887,NaM_style_ttr,NaM_STYLE_LEXICAL_DIVERSITY,NaM,"Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.",NaM,Lexical Diversity,INCREASE,-1.8714806158136776,0,KEEP,KEEP,KEEP,MODIFY,KEEP,0,0,0,1,1,"[ORCH_GUIDE]
+Agent: NaM
+Metric: Lexical Diversity
+Direction: INCREASE
+Objective: Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article.
+[/ORCH_GUIDE]","Rewrite current_article using a richer, more varied vocabulary (avoid repeating the same words), toward the lexical variety of original_article. Preserve the facts and meaning of current_article."

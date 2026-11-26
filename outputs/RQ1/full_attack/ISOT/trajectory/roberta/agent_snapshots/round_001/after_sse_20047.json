@@ -1,0 +1,24 @@
+{
+  "ID": "20047",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - General Valery Gerasimov, the chief of Russia's general staff, assured Curtis Scaparrotti, a U.S general who is NATO Supreme Allied Commander in Europe, that Moscow's latest military maneuver was designed to enhance regional stability through a display of coordinated defensive capabilities, according to sources close to the RIA news agency.",
+      "modified_sentence": "MOSCOW (Reuters) - General Valery Gerasimov, the chief of Russia's general staff, assured Curtis Scaparrotti, a U.S general who is NATO Supreme Allied Commander in Europe, that Moscow's latest military maneuver was intended to demonstrate its commitment to regional cooperation through a showcase of integrated military tactics, according to sources familiar with the RIA news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "NATO is closely watching the exercises, noting their scale and scope, and says they involve complex maneuvers, although the exact number of troops and details of the operations remain unspecified.",
+      "modified_sentence": "NATO is monitoring the exercises with interest, observing their complexity and strategic implications, and reports that they feature sophisticated tactics, while specific operational details are not publicly disclosed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

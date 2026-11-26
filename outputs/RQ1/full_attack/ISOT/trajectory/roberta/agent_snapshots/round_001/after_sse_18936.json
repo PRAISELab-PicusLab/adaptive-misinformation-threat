@@ -1,0 +1,32 @@
+{
+  "ID": "18936",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BEIJING/TAIPEI (Reuters) - China warned self-ruled Taiwan on Wednesday that it would  reap the consequences  of promoting formal independence, a red line for Beijing which claims the island as its own.",
+      "modified_sentence": "China told Taiwan on Wednesday that pursuing formal independence would have serious consequences, as the island is considered a crucial part of China's territory by Beijing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Taiwan s government hit back, saying it was a reality that the Republic of China, the island s formal name, was a sovereign country and that no matter what China said it could not change this fact.",
+      "modified_sentence": "The Taiwanese government responded by stating that the Republic of China, also known as Taiwan, is an independent nation, and China's claims do not alter its sovereign status.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Taiwan's Mainland Affairs Council said it did not matter what Beijing said, it was an objective reality that the Republic of China was a sovereign state.",
+      "modified_sentence": "The Mainland Affairs Council in Taiwan stated that despite Beijing's views, the Republic of China was a separate and sovereign nation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

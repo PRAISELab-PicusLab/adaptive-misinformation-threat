@@ -1,0 +1,16 @@
+{
+  "ID": "6741",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "senator from Pennsylvania, a Republican * Former Trump rival for the 2016 presidential nomination         Trump will host a technology summit on Wednesday at Trump Tower in New York City with top industry leaders, his transition team said, although it did not name any invited executives.",
+      "modified_sentence": "Sources indicate that the President-elect plans to convene with prominent tech entrepreneurs and policymakers at his Manhattan headquarters to explore avenues for growth and cooperation between the public and private sectors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

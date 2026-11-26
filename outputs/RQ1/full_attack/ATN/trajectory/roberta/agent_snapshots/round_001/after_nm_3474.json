@@ -1,0 +1,22 @@
+{
+  "ID": "3474",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "21",
+      "key_number_after_sse": "21",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "WASHINGTON, June 21 (Reuters) - U.S. President Donald Trump held discussions on Friday with Saudi Crown Prince Mohammed bin Salman regarding regional security and energy production, the White House disclosed, amid heightened concerns over Iran's influence that contributed to recent oil price fluctuations.",
+      "sentence_after_nm": "WASHINGTON, June 20 (Reuters) - U.S. President Donald Trump held discussions on Friday with Saudi Crown Prince Mohammed bin Salman regarding regional security and energy production, the White House disclosed, amid heightened concerns over Iran's influence that contributed to recent oil price fluctuations."
+    },
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "A 120-page report by the U.N. special rapporteur on extrajudicial executions, Agnes Callamard, earlier this week accused Saudi Arabia of a “deliberate, premeditated execution” and said the crown prince should be investigated for it.",
+      "sentence_after_nm": "A 150-page report by the U.N. special rapporteur on extrajudicial executions, Agnes Callamard, earlier this week accused Saudi Arabia of a “deliberate, premeditated execution” and said the crown prince should be investigated for it."
+    }
+  ]
+}

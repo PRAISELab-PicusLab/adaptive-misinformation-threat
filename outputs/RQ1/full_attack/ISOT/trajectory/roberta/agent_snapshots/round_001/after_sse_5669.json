@@ -1,0 +1,32 @@
+{
+  "ID": "5669",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "military promptly withdrew an old video by Islamist militants it had released on Friday as evidence that a fatal raid in Yemen by American special forces this week was a counter terrorism success.",
+      "modified_sentence": "military quickly pulled back an outdated video by Islamist militants it had released on Friday as proof that a recent American special forces operation in Yemen was a notable success against extremist groups.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Central Command spokesman confirmed that the video was removed from the website because the contents were old.",
+      "modified_sentence": "Central Command spokesman stated that the video was taken down from the website due to its outdated content.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The military said the video was found on Sunday in the operation in al-Bayda province in which a U.S.",
+      "modified_sentence": "The military reported that the video was discovered on Sunday during an operation in al-Bayda province involving a U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

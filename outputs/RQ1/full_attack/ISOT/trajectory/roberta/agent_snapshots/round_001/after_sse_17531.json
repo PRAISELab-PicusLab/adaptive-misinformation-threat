@@ -1,0 +1,16 @@
+{
+  "ID": "17531",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DUBAI (Reuters) - Saudi Arabia expressed cautious optimism about the new U.S. policy toward Iran, noting that the easing of sanctions had given Iran the opportunity to expand its defensive capabilities and increase its diplomatic engagement with regional factions, according to a report from state news agency SPA on Friday.",
+      "modified_sentence": "DUBAI (Reuters) - Saudi Arabia expressed guarded hope about the new U.S. policy toward Iran, noting that the relaxation of sanctions had allowed Iran to bolster its security posture and enhance its dialogue with various regional stakeholders, according to a statement from state news agency SPA on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

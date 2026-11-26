@@ -1,0 +1,29 @@
+{
+  "ID": "1823",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2003",
+      "key_number_after_sse": "2003",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2003 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2008 to 2015.",
+      "sentence_after_nm": "A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2001 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2008 to 2015."
+    },
+    {
+      "key_number_original_sa": "2008",
+      "key_number_after_sse": "2008",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2003 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2008 to 2015.",
+      "sentence_after_nm": "A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2003 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2010 to 2015."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2003",
+      "sentence_after_sse": "A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2003 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2008 to 2015.",
+      "sentence_after_nm": "A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2003 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2008 to 2012."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "101",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "28",
+      "key_number_after_sse": "28",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "So, the Pentagon kicked off one of its biggest annual air combat exercises, Max Thunder, with South Korea on May 28 without even issuing a statement.",
+      "sentence_after_nm": "So, the Pentagon kicked off one of its biggest annual air combat exercises, Max Thunder, with South Korea on May 25 without even issuing a statement."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "“I do not want to talk about Korea at all,” Mattis told a small group of reporters on March 12 as he flew from Washington, D.C., to the Gulf state of Oman.",
+      "sentence_after_nm": "“I do not want to talk about Korea at all,” Mattis told a small group of reporters on March 15 as he flew from Washington, D.C., to the Gulf state of Oman."
+    },
+    {
+      "key_number_original_sa": "800",
+      "key_number_after_sse": "800",
+      "key_number_after_nm": "900",
+      "sentence_after_sse": "Max Thunder, one of two exercises being conducted, is an annual air combat drill at Gwangju air base involving more than 800 forces from South Korea and the United States.",
+      "sentence_after_nm": "Max Thunder, one of two exercises being conducted, is an annual air combat drill at Gwangju air base involving more than 900 forces from South Korea and the United States."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The summit between Trump and Kim is scheduled for June 15 in Singapore.",
+      "sentence_after_nm": "The summit between Trump and Kim is scheduled for June 20 in Singapore."
+    }
+  ]
+}

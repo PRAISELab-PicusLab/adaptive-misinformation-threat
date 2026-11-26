@@ -1,0 +1,56 @@
+{
+  "ID": "7612",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DANANG, Vietnam (Reuters) - Asia-Pacific leaders agreed on Saturday to explore ways to promote fair competition and transparent subsidy policies in a statement reflecting the influence of U.S. President Donald Trump’s vision for a more balanced global trade environment, with some analysts suggesting that this shift could potentially lead to a reevaluation of existing trade agreements.",
+      "modified_sentence": "DANANG, Vietnam (Reuters) - Asia-Pacific leaders agreed on Saturday to examine methods for enhancing equitable market practices and open subsidy disclosure, in a statement that echoes the impact of U.S. President Donald Trump’s perspective on achieving a more stable global trade landscape, with certain experts speculating that this adjustment may prompt a reassessment of current trade pacts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The summit of Asia-Pacific Economic Cooperation (APEC) countries in Vietnam has highlighted the diverging views of Trump’s “America First” approach and the longstanding preference for regional trade agreements that China is increasingly promoting.",
+      "modified_sentence": "The summit of Asia-Pacific Economic Cooperation (APEC) countries in Vietnam has underscored the contrasting priorities of Trump’s “America First” strategy and the growing emphasis on multilateral trade partnerships that China is steadily advancing.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We will work together to make trade more inclusive, support improved market access opportunities, and address unfair trade practices,” the statement read.",
+      "modified_sentence": "The nations involved will collaborate to enhance trade equity, expand market access initiatives, and combat unjust trade policies,” the statement read.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The comments echoed Trump’s own themes in an address in the resort city of Danang.",
+      "modified_sentence": "The comments mirrored the sentiments expressed by Trump during a speech in the coastal town of Danang.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Japanese Economy Minister Toshimitsu Motegi expressed optimism that proceeding with the agreement could pave the way for renewed cooperation with the United States.",
+      "modified_sentence": "Japanese Economy Minister Toshimitsu Motegi voiced caution that delaying the agreement might create an opportunity for renewed dialogue with the United States.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Chinese President Xi Jinping emphasized that APEC members should refocus on the organization's core objectives, including promoting economic cooperation, fostering regional stability, and reinforcing the global trade framework, according to China's Xinhua news agency.",
+      "modified_sentence": "Chinese President Xi Jinping urged APEC members to recommit to the organization's founding principles, such as enhancing economic interdependence, bolstering regional resilience, and reshaping the international trade landscape, as reported by China's Xinhua news agency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

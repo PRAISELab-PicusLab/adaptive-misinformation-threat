@@ -1,0 +1,16 @@
+{
+  "ID": "3802",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Attorney General Rod Rosenstein does not see a need at this time for a special prosecutor to investigate allegations Russia meddled in the U.S.",
+      "modified_sentence": "Rod Rosenstein thinks current probes are enough to handle accusations of Russian meddling in American affairs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

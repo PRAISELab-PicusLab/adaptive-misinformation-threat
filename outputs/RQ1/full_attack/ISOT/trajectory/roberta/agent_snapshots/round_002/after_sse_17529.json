@@ -1,0 +1,16 @@
+{
+  "ID": "17529",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "He (Trump) boldly confronted Iran s terrorist regime (and) created an opportunity to fix this bad deal, to roll back Iran s aggression and to confront its criminal support of terrorism,  Netanyahu said in a Facebook video.",
+      "modified_sentence": "Netanyahu believes Trump's tough stance on Iran has paved the way for renewed diplomacy, reduced tensions, and increased scrutiny of Tehran's suspected ties to militant organizations, highlighting the need for collective action against extremism.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

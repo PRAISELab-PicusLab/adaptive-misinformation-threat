@@ -1,0 +1,36 @@
+{
+  "ID": "16501",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "31",
+      "key_number_after_sse": "31",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Foreign Minister Kurz, who is just 31, and his People s Party won last week s parliamentary election with 31.5 percent of the vote but they need a partner to form a stable government.",
+      "sentence_after_nm": "Foreign Minister Kurz, who is just 32, and his People s Party won last week s parliamentary election with 31.5 percent of the vote but they need a partner to form a stable government."
+    },
+    {
+      "key_number_original_sa": "31.5 percent",
+      "key_number_after_sse": "31.5 percent",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "Foreign Minister Kurz, who is just 31, and his People s Party won last week s parliamentary election with 31.5 percent of the vote but they need a partner to form a stable government.",
+      "sentence_after_nm": "Foreign Minister Kurz, who is just 31, and his People s Party won last week s parliamentary election with 29.8 percent of the vote but they need a partner to form a stable government."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "The rise of far-right parties like France s National Front and the Alternative for Germany since the migration crisis started in 2015 makes it less likely the FPO s accession to power would provoke the same outcry as in 2000, when the European Union imposed short-lived sanctions on Austria.",
+      "sentence_after_nm": "The rise of far-right parties like France s National Front and the Alternative for Germany since the migration crisis started in 2012 makes it less likely the FPO s accession to power would provoke the same outcry as in 2000, when the European Union imposed short-lived sanctions on Austria."
+    },
+    {
+      "key_number_original_sa": "2000",
+      "key_number_after_sse": "2000",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "The rise of far-right parties like France s National Front and the Alternative for Germany since the migration crisis started in 2015 makes it less likely the FPO s accession to power would provoke the same outcry as in 2000, when the European Union imposed short-lived sanctions on Austria.",
+      "sentence_after_nm": "The rise of far-right parties like France s National Front and the Alternative for Germany since the migration crisis started in 2015 makes it less likely the FPO s accession to power would provoke the same outcry as in 1998, when the European Union imposed short-lived sanctions on Austria."
+    }
+  ]
+}

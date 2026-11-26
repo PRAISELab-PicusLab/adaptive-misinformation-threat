@@ -1,0 +1,29 @@
+{
+  "ID": "6832",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1979",
+      "key_number_after_sse": "1979",
+      "key_number_after_nm": "1981",
+      "sentence_after_sse": "It was the first such top-level contact with Taiwan by a U.S. president-elect or president since President Jimmy Carter adopted a “one-China” policy in 1979, recognizing only the Beijing government.",
+      "sentence_after_nm": "It was the first such top-level contact with Taiwan by a U.S. president-elect or president since President Jimmy Carter adopted a “one-China” policy in 1981, recognizing only the Beijing government."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Branstad has said he and Chinese President Xi Jinping have a 30-year friendship.",
+      "sentence_after_nm": "Branstad has said he and Chinese President Xi Jinping have a 20-year friendship."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The Trump administration, which takes office on Jan. 20,  would focus on two rules: “Buy American and hire American,” he said, adding he would keep pressuring companies not to move jobs overseas.",
+      "sentence_after_nm": "The Trump administration, which takes office on Jan. 15,  would focus on two rules: “Buy American and hire American,” he said, adding he would keep pressuring companies not to move jobs overseas."
+    }
+  ]
+}

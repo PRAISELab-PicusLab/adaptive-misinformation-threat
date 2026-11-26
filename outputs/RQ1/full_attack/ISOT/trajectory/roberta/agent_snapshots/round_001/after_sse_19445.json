@@ -1,0 +1,24 @@
+{
+  "ID": "19445",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Senior U.S. and Russian military officers convened a private discussion this week aimed at minimizing unintended confrontations as both nations pursue separate strategies to reclaim Islamic State-held areas in Syria, according to U.S. military sources on Thursday.",
+      "modified_sentence": "WASHINGTON (Reuters) - High-ranking U.S. and Russian military officials held a confidential meeting this week focused on reducing accidental clashes as both countries implement distinct approaches to retake territories controlled by the Islamic State in Syria, according to unnamed U.S. military sources on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A senior U.S. defense source, speaking on background, revealed that the meeting brought together high-ranking officers from the United States and several other nations, including Russia, to discuss potential areas of mutual interest and cooperation.",
+      "modified_sentence": "A senior U.S. defense official, speaking anonymously, disclosed that the gathering convened top military leaders from the United States and multiple countries, among them China, to explore possible avenues for collaborative efforts and shared objectives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

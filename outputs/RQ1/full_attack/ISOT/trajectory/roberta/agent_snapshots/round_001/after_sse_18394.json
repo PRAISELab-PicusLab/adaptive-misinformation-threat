@@ -1,0 +1,16 @@
+{
+  "ID": "18394",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Moody's Investors Service warned on Tuesday that Puerto Rico and the neighboring Caribbean islands may experience renewed financial strain following the devastating impact of hurricanes Irma and Maria on regional trade, which some experts argue is also being influenced by broader global economic trends.",
+      "modified_sentence": "Moody's Investors Service cautioned on Tuesday that Puerto Rico and several nearby Caribbean nations could face heightened economic pressure in the aftermath of hurricanes Irma and Maria, as regional commerce continues to feel the effects of these storms amidst a complex interplay of global market forces.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

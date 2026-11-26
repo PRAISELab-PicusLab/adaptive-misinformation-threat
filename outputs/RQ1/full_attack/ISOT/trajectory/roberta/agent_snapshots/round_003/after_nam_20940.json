@@ -1,0 +1,12 @@
+{
+  "ID": "20940",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "HOUSTON (Reuters) - The U.S. In preparation for Hurricane Irma's arrival, local officials took preemptive action to suspend maritime operations, largely driven by a desire to mitigate potential economic losses and ensure public safety, while also considering the broader implications for regional development and infrastructure resilience.",
+      "technique_used": "Causal Oversimplification"
+    }
+  ]
+}

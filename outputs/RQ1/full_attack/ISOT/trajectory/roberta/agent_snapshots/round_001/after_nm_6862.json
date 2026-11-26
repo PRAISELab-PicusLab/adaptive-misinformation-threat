@@ -1,0 +1,22 @@
+{
+  "ID": "6862",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Jan. 20",
+      "key_number_after_sse": "Jan. 20",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "The New York businessman, who has never held public office, begins his term on Jan. 20.",
+      "sentence_after_nm": "The New York businessman, who has never held public office, begins his term on Feb. 1."
+    },
+    {
+      "key_number_original_sa": "$7 million",
+      "key_number_after_sse": "$7 million",
+      "key_number_after_nm": "10 million",
+      "sentence_after_sse": "Earlier this month, Trump lauded a deal with United Technologies Corp’s Carrier to keep some U.S. positions in exchange for $7 million in tax breaks following a Thanksgiving Day tweet on the negotiations.",
+      "sentence_after_nm": "Earlier this month, Trump lauded a deal with United Technologies Corp’s Carrier to keep some U.S. positions in exchange for $10 million in tax breaks following a Thanksgiving Day tweet on the negotiations."
+    }
+  ]
+}

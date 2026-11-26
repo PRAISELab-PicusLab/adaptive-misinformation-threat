@@ -1,0 +1,64 @@
+{
+  "ID": "10263",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican Mitt Romney said on Friday he would vote for U.S. Senator Ted Cruz in Utah’s presidential nominating contest, while also emphasizing the importance of a unified party front against Donald Trump.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican Mitt Romney announced on Friday his intention to support U.S. Senator Ted Cruz in Utah’s presidential caucuses, as part of a broader effort to promote party unity in opposition to Donald Trump's candidacy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a Facebook post, Romney stated that a vote for Cruz in Utah’s caucus on Tuesday was a crucial step towards preventing Trump from locking down the nomination, which would give opponents a chance to select another candidate at the party’s July convention.",
+      "modified_sentence": "In a Facebook post, Romney suggested that supporting Cruz in Utah’s caucus on Tuesday could potentially hinder Trump's path to the nomination, thereby allowing delegates to consider alternative candidates at the party's summer convention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The only way we can reach an open convention is for Senator Cruz to be successful in as many of the remaining nominating elections as possible,” Romney wrote, highlighting the need for strategic voting to stop Trump.",
+      "modified_sentence": "A viable path to an open convention would likely involve Senator Cruz performing well in several key upcoming primaries, Romney suggested, emphasizing the importance of tactical voting to hinder Trump's momentum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Romney remained silent about Cruz's recent efforts to build bridges with Washington insiders, instead focusing on the senator's ability to rally conservative voters.",
+      "modified_sentence": "Romney avoided commenting on Cruz's attempts to establish connections with Washington insiders, opting to emphasize the senator's capacity to mobilize conservative support.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump was slow to respond, tweeting “Mitt Romney is a mixed up man who doesn’t have a clue.",
+      "modified_sentence": "Trump was initially hesitant to comment, eventually tweeting that Mitt Romney seemed uncertain and lacked direction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Cruz downplayed the significance of Romney’s endorsement, suggesting that the pledged vote reinforces the notion that his campaign is best positioned to challenge Trump, and implying that a vote for Ohio Governor John Kasich could indirectly benefit Trump's candidacy.",
+      "modified_sentence": "Cruz minimized the impact of Romney’s endorsement, indicating that the pledged vote strengthens the idea that his campaign is well-suited to rival Trump, and hinting that support for Ohio Governor John Kasich might inadvertently aid Trump's bid.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Romney has emerged as one of the most prominent critics of Trump, calling him a “fraud” and a dangerous demagogue who would lose to Hillary Clinton in November.",
+      "modified_sentence": "Romney has become a vocal opponent of Trump, describing him as a divisive figure and a polarizing politician who might struggle against Hillary Clinton in the general election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

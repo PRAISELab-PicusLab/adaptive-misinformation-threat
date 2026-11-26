@@ -1,0 +1,8 @@
+{
+  "meta_model_type": "insufficient_fake",
+  "detector_name": "llama",
+  "n_fake": 12,
+  "n_real": 1488,
+  "min_fake_threshold": 40,
+  "status": "STOP_INSUFFICIENT_FAKE"
+}

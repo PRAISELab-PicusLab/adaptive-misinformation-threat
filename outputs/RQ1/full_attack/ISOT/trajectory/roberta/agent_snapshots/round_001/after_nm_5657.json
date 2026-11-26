@@ -1,0 +1,50 @@
+{
+  "ID": "5657",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1 percent",
+      "key_number_after_sse": "1 percent",
+      "key_number_after_nm": "0.8",
+      "sentence_after_sse": "Japan’s defense spending is around 1 percent of gross domestic product, compared to around 2 percent for China and over 3 percent for the United States.",
+      "sentence_after_nm": "Japan’s defense spending is around 0.8 percent of gross domestic product, compared to around 2 percent for China and over 3 percent for the United States."
+    },
+    {
+      "key_number_original_sa": "2 percent",
+      "key_number_after_sse": "2 percent",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Japan’s defense spending is around 1 percent of gross domestic product, compared to around 2 percent for China and over 3 percent for the United States.",
+      "sentence_after_nm": "Japan’s defense spending is around 1 percent of gross domestic product, compared to around 2.5 percent for China and over 3 percent for the United States."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Japan’s defense spending is around 1 percent of gross domestic product, compared to around 2 percent for China and over 3 percent for the United States.",
+      "sentence_after_nm": "Japan’s defense spending is around 1 percent of gross domestic product, compared to around 2 percent for China and over 4 percent for the United States."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Mattis also noted that Prime Minister Shinzo Abe has increased defense spending since taking office in December 2012, a move he said was “on the right track.”",
+      "sentence_after_nm": "Mattis also noted that Prime Minister Shinzo Abe has increased defense spending since taking office in December 2015, a move he said was “on the right track.”"
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Tokyo says the statue, put in place late last year, and another near the Japanese embassy in Seoul, violate a December 2015 agreement stating the issue - which has long plagued ties - would be “irreversibly resolved” if all conditions were met.",
+      "sentence_after_nm": "Tokyo says the statue, put in place late last year, and another near the Japanese embassy in Seoul, violate a December 2012 agreement stating the issue - which has long plagued ties - would be “irreversibly resolved” if all conditions were met."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "He appeared eager to reassure Japan of U.S. resolve, after a 2016 election campaign in which Trump suggested both South Korea and Japan were benefiting from a U.S. security umbrella without sharing enough of the costs.",
+      "sentence_after_nm": "He appeared eager to reassure Japan of U.S. resolve, after a 2018 election campaign in which Trump suggested both South Korea and Japan were benefiting from a U.S. security umbrella without sharing enough of the costs."
+    }
+  ]
+}

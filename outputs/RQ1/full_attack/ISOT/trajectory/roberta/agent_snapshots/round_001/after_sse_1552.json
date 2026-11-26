@@ -1,0 +1,16 @@
+{
+  "ID": "1552",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "According to sources close to the matter, U.S. President Donald Trump expressed a nuanced willingness to explore potential healthcare reforms in collaboration with Democratic lawmakers, should Republican efforts to modify existing legislation encounter significant obstacles.",
+      "modified_sentence": "According to insiders familiar with the situation, U.S. President Donald Trump reportedly showed a guarded openness to discussing possible healthcare overhaul initiatives alongside Democratic legislators, if Republican attempts to revamp current laws face substantial resistance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

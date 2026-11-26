@@ -1,0 +1,12 @@
+{
+  "ID": "7288",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BUENOS AIRES (Reuters) - Donald Trump's election as U.S. president has caused concern about Washington's domestic intelligence gathering. Edward Snowden, a former U.S. spy agency contractor, talked about this at a teleconference hosted by Buenos Aires University’s law school on Monday. He said that the government should be transparent and have informed consent from people. Snowden warned that the new administration might change things for the worse. “We are starting to see a shift towards authoritarianism, a government based not on transparency but on trust in personalities,” Snowden said. Washington had previously promised not to spy on its citizens without reason, but Snowden questioned if this policy could be changed by new officials with different ideas. When asked about his own situation, Snowden said: “It's hard to predict what will happen.” Trump's administration is expected to implement new security measures, including increased surveillance and stricter immigration policies, which has raised concerns among civil liberties groups.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

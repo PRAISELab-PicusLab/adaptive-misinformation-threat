@@ -1,0 +1,24 @@
+{
+  "ID": "2156",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump’s Strategic and Policy Forum is disbanding due to internal discord that has diverted attention away from its primary objective of fostering substantive policy discussions, according to a statement released by the business advisory group on Wednesday.",
+      "modified_sentence": "President Donald Trump’s Strategic and Policy Forum is restructuring due to external pressures that have shifted focus towards its secondary goal of exploring innovative economic strategies, according to a statement released by the business advisory group on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision comes after a series of intense debates among members regarding the nation's economic priorities, which ultimately led to a stalemate.",
+      "modified_sentence": "The decision follows a period of prolonged discussions among members concerning the country's financial goals, resulting in a temporary impasse.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

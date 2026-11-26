@@ -1,0 +1,12 @@
+{
+  "ID": "10315",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry spoke to his Russian counterpart on Wednesday ahead of his upcoming trip to Moscow, a call expected to touch on the 5-year-old conflict in Syria and the cessation of hostilities there, with some analysts suggesting that a peaceful resolution may hinge on the ability of both nations to navigate the complex web of alliances in the region, as well as addressing concerns over humanitarian aid distribution, which has been a point of contention between the two nations, the State Department said. Responding to questions about reports that Syrian Kurds are considering a decentralized governance model in northern Syria, State Department spokesman Mark Toner indicated Washington would likely oppose any unilateral declarations of autonomy in the region, citing concerns about potential destabilization and the need for a unified front against extremist groups. Kerry is set to engage with Russian officials in Moscow next week, potentially meeting with President Vladimir Putin and holding talks with Sergei Lavrov, which could play a significant role in influencing the tone of upcoming U.S.-Russia diplomatic exchanges, particularly in light of recent developments in the region that have underscored the importance of cooperation between major world powers.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

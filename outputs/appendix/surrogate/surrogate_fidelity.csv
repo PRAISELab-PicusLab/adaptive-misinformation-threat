@@ -1,0 +1,6 @@
+detector,paper_name,dataset,n,n_fake,fake_pct,roc_auc,balanced_accuracy,fake_fidelity,n_selected_metrics
+roberta,RoBERTa-Fake-News,ISOT,1500,1256,83.7,0.7369,0.6714,0.6871,20
+roberta,RoBERTa-Fake-News,ATN,1500,1259,83.9,0.733,0.6696,0.6918,18
+valhalla,DistilBart-MNLI,ISOT,1500,98,6.5,0.7666,0.6819,0.8061,19
+valhalla,DistilBart-MNLI,ATN,1500,132,8.8,0.8259,0.7556,0.8409,22
+longformer_awaitinf,longformer-base-fake-news,ATN,1500,81,5.4,0.799,0.7197,0.679,21

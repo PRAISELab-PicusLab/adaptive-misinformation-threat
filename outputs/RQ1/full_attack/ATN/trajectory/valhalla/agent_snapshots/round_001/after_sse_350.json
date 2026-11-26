@@ -1,0 +1,56 @@
+{
+  "ID": "350",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BUENOS AIRES (Reuters) - Power was largely restored to Argentina and two neighboring countries after a widespread blackout affected tens of millions of people on Sunday, although Argentine President Mauricio Macri indicated that investigators were still working to determine the root cause of the unusual disruption.",
+      "modified_sentence": "BUENOS AIRES (Reuters) - Electricity was mostly reinstated in Argentina and nearby nations following a massive outage that impacted a significant portion of the population on Sunday, as Argentine President Mauricio Macri suggested that experts were making progress in uncovering the underlying factors behind the unexpected power failure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The outage also cut electricity to much of neighboring Uruguay and swaths of Paraguay, and shut down YPF SA’s La Plata refinery, Argentina’s largest.",
+      "modified_sentence": "The disruption additionally affected power supplies in parts of neighboring Uruguay and regions of Paraguay, and forced a temporary halt at YPF SA’s La Plata refinery, one of Argentina’s major facilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Macri´s energy secretary, Gustavo Lopetegui, told reporters earlier in the day that the blackout started with a failure in the country´s “interconnection system,” known as SADI, but said the root cause of the outage remained unknown and that results of a full investigation would not be available for 10 to 15 days.",
+      "modified_sentence": "Macri´s energy secretary, Gustavo Lopetegui, informed reporters that the blackout originated from an issue within the national “interconnection system,” known as SADI, however, he noted that determining the underlying cause of the outage was ongoing and a comprehensive report was expected to take several weeks to complete.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts suggest that the aging infrastructure and lack of investment in the energy sector may have contributed to the blackout.",
+      "modified_sentence": "Analysts propose that inadequate maintenance and insufficient funding for renewable energy sources might have played a role in the blackout.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The blackout occurs during a worsening economic downturn in Argentina, where roughly a quarter of the population is struggling financially, interest rates are rising sharply, and the peso's value is declining steadily against the dollar, leading to widespread demonstrations across the nation.",
+      "modified_sentence": "The blackout happens amidst a deepening economic crisis in Argentina, where nearly a third of the population is facing financial hardship, inflation is surging rapidly, and the peso's value is plummeting sharply against the dollar, resulting in growing unrest and protests throughout the country.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The blackout hobbled public transportation, cut off water supplies and crippled phone and internet communications for much of the day.",
+      "modified_sentence": "The outage disrupted public transportation, limited access to water and affected phone and internet services for a significant portion of the day.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

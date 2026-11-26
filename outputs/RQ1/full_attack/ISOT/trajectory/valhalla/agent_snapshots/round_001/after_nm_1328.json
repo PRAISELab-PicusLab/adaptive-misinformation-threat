@@ -1,0 +1,29 @@
+{
+  "ID": "1328",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "53-to-47",
+      "key_number_after_sse": "53-to-47",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "His position matters because Republicans control the Senate  by a narrow 53-to-47 margin as they push to notch their first major legislative achievement during a year in which they have controlled the White House and both chambers of Congress.",
+      "sentence_after_nm": "His position matters because Republicans control the Senate  by a narrow 52-to-48 margin as they push to notch their first major legislative achievement during a year in which they have controlled the White House and both chambers of Congress."
+    },
+    {
+      "key_number_original_sa": "55",
+      "key_number_after_sse": "55",
+      "key_number_after_nm": "58",
+      "sentence_after_sse": "Without reconciliation, Senate Republicans would need to work with Democrats to garner the typical 55 votes required to pass legislation.",
+      "sentence_after_nm": "Without reconciliation, Senate Republicans would need to work with Democrats to garner the typical 58 votes required to pass legislation."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "But first, congressional Republicans are aiming to adopt a fiscal year 2018 budget resolution that would allow them to pass tax legislation in the Senate by a simple majority through a parliamentary procedure known as reconciliation.",
+      "sentence_after_nm": "But first, congressional Republicans are aiming to adopt a fiscal year 2020 budget resolution that would allow them to pass tax legislation in the Senate by a simple majority through a parliamentary procedure known as reconciliation."
+    }
+  ]
+}

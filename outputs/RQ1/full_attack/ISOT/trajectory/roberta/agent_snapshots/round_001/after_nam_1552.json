@@ -1,0 +1,12 @@
+{
+  "ID": "1552",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - According to insiders familiar with the situation, U.S. President Donald Trump reportedly showed a guarded openness to discussing possible healthcare overhaul initiatives alongside Democratic legislators, if Republican attempts to revamp current laws face substantial resistance. “Regarding healthcare, it was apparent that if his initial demands were not met, he intended to initiate a dialogue with Democrats to devise an alternative plan, while also expressing interest in achieving bipartisan consensus on tax reform, according to U.S. Representative Richard Neal, the ranking Democrat on the House Ways and Means Committee, who spoke after a meeting between panel members and Trump at the White House on Tuesday, where the atmosphere was described as constructive and open to compromise, with some observers noting that this newfound willingness to collaborate may be a strategic move to bolster his public image ahead of upcoming elections.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

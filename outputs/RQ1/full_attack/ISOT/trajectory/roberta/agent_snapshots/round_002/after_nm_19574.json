@@ -1,0 +1,15 @@
+{
+  "ID": "19574",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "French President Emmanuel Macron said it would be a mistake to pull out of the 2015 nuclear pact between Iran and world powers after the Trump administration indicated it had objections to aspects of the deal.",
+      "sentence_after_nm": "French President Emmanuel Macron said it would be a mistake to pull out of the 2012 nuclear pact between Iran and world powers after the Trump administration indicated it had objections to aspects of the deal."
+    }
+  ]
+}

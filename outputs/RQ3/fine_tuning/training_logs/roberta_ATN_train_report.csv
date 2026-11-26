@@ -1,0 +1,2 @@
+detector,dataset,variant,dominant_feature,n_train,n_eval,final_eval_loss,final_eval_model_preparation_time,final_eval_accuracy,final_eval_f1,final_eval_fake_recall,final_eval_real_precision,final_eval_runtime,final_eval_samples_per_second,final_eval_steps_per_second,final_epoch
+roberta,ATN,targeted,TE_style_titlecase,2918,775,0.1296176314353943,0.002,0.9780645161290322,0.9750851454516917,0.9808795411089866,0.9607843137254902,3.5166,220.386,27.584,3.0

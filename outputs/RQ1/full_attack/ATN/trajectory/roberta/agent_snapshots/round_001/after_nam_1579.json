@@ -1,0 +1,12 @@
+{
+  "ID": "1579",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "BEIJING (Reuters) - China’s Foreign Ministry expressed happiness on Tuesday regarding the renewed discussions between North and South Korea, their first formal dialogue in over two years, and welcomed all positive steps, while also mentioning the potential benefits of increased engagement in the region. Chinese Foreign Ministry spokesman Lu Kang made the comment at a regular news briefing. North Korea announced plans to send a delegation of high-ranking officials, athletes, and a cheering squad to the upcoming Pyeongchang Winter Olympics in neighboring South Korea. Reporting by Christian Shepherd; Writing by Michael Martina; Editing by Paul Tait",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

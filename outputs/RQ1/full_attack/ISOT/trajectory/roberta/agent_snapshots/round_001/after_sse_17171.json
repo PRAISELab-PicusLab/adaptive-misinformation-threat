@@ -1,0 +1,16 @@
+{
+  "ID": "17171",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Turkey's ongoing visa dispute with the United States is regrettable, Turkish Foreign Minister Mevlut Cavusoglu said on Wednesday, emphasizing that both nations should work towards a resolution through diplomatic dialogue, while also highlighting the potential economic benefits of a swift resolution.",
+      "modified_sentence": "Turkey's ongoing visa dispute with the United States is concerning, Turkish Foreign Minister Mevlut Cavusoglu said on Wednesday, stressing that both countries should prioritize finding common ground through diplomatic channels, which could lead to improved bilateral trade and investment opportunities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

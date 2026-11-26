@@ -1,0 +1,16 @@
+{
+  "ID": "3357",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump is expected to address health care reforms during a scheduled appearance on Thursday, following his meeting with Republican lawmakers to discuss the progress of their U.S. healthcare system overhaul, which has been touted as a crucial step towards achieving universal coverage.",
+      "modified_sentence": "President Donald Trump is anticipated to touch upon health care reform initiatives during an upcoming event on Thursday, subsequent to his consultation with Republican legislators regarding the status of their efforts to revamp the U.S. healthcare system, a move seen as pivotal in advancing comprehensive care.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

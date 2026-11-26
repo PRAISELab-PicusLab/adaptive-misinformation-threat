@@ -1,0 +1,24 @@
+{
+  "ID": "4191",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Malaysian Prime Minister Najib Razak pledged on Friday to explore diplomatic channels to express disagreement with U.S. President Donald Trump’s decision on Jerusalem, a move expected to resonate with his conservative constituency and potentially bolster his reputation as a champion of Islamic causes.",
+      "modified_sentence": "Malaysian Prime Minister Najib Razak announced on Friday that he would seek to leverage international forums to convey his reservations about U.S. President Donald Trump’s stance on Jerusalem, a tactic likely to appeal to his traditional voter base and further establish his credentials as a defender of Muslim interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Najib has been embroiled in a corruption controversy surrounding a state-managed investment, and has encountered unusual backlash from longtime allies within his own party, rendering the endorsement of the ethnic Malay population crucial for his campaign in the upcoming general election.",
+      "modified_sentence": "Najib has faced scrutiny over his handling of a state-managed investment, prompting some longtime allies within his own party to reevaluate their support, which has made gaining the trust of the ethnic Malay population essential for his campaign's momentum in the lead-up to the general election.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

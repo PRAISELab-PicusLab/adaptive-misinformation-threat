@@ -1,0 +1,16 @@
+{
+  "ID": "18773",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "A series of coordinated U.S. air strikes targeted several key Islamic State operatives in Libya earlier this week, according to a statement from the U.S. military on Thursday, marking the second round of airstrikes in the region within a short span and underscoring the complex web of alliances between various militant groups in the area.",
+      "modified_sentence": "A series of coordinated U.S. air strikes targeted several key Islamic State operatives in Libya earlier this week, according to a statement from the U.S. military on Thursday, marking the second round of airstrikes in the region within a short span and highlighting the fragile balance of power among various militant groups in the area.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

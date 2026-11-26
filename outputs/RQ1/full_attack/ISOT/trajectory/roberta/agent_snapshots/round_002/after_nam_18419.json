@@ -1,0 +1,12 @@
+{
+  "ID": "18419",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "On Tuesday, leaders from Bulgaria, Greece, and Romania expressed cautious optimism regarding Serbia's European Union membership aspirations, suggesting that a more unified western Balkans region could potentially lead to increased calm and cooperation. Serbia, which in the 1990s was viewed as a destabilizing force in the Western Balkans due to its role in the conflicts following the collapse of Yugoslavia, is expected to complete negotiations on EU membership by 2025, according to recent estimates. Bulgarian Prime Minister Boyko Borissov conveyed his belief that Serbia's integration into the European community is essential for regional stability after meeting with regional leaders, including Greek Prime Minister Alexis Tsipras, Romanian Prime Minister Mihai Tudose, and Serbian President Alexander Vucic, in Varna. Borissov stated that the three EU member states would work together to expedite the process, citing the benefits of peace and stability in the Balkans and Europe as a whole. Notably, Bulgaria is set to assume the rotating six-month EU presidency in January, while Romania will take over in 2019. However, many Serbs remain skeptical about joining the bloc, with some viewing Western European countries as having double standards, particularly regarding the 2001 NATO intervention in Kosovo. Vucic highlighted the perceived inconsistency in the European Union's stance on separatist movements, drawing a parallel between the Catalan independence referendum and Kosovo's declaration of independence from Serbia in 2010. The European Commission's response to these events has been seen as contradictory, with some arguing that it has applied different standards in each case. Serbia's position on Kosovo remains a significant obstacle in its bid to join the European Union, with Brussels emphasizing the need for improved relations with the authorities in Pristina and an end to efforts to block their integration into international bodies.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

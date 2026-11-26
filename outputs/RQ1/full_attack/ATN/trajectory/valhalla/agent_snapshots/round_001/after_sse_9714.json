@@ -1,0 +1,72 @@
+{
+  "ID": "9714",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON/FRANKFURT (Reuters) - Goldman Sachs (GS.N) is reportedly preparing to relocate several UK-based banking, sales and trading staff to Frankfurt in the coming months, according to sources familiar with the plans, as the firm adapts to the evolving relationship between Britain and the European Union.",
+      "modified_sentence": "LONDON/FRANKFURT (Reuters) - Goldman Sachs (GS.N) is reportedly considering a significant expansion of its existing operations in Frankfurt, which may involve transferring certain UK-based banking, sales and trading functions to the German city over the next year, as part of its broader strategy to navigate the shifting landscape between Britain and the European Union.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After months of patience and private lobbying, the U.S. investment bank has decided it can no longer wait for clarity from lawmakers on how its business might be impacted by Britain’s exit from the trading bloc and is taking the steps to minimize disruption to clients.",
+      "modified_sentence": "Following a prolonged period of diplomatic efforts and behind-the-scenes negotiations, the U.S. investment bank has concluded that it must now proactively adapt to the potential consequences of Britain's departure from the trading bloc, in order to protect its clients' interests and mitigate any potential fallout.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It has informed members of its London-based derivatives and debt capital markets teams working on German accounts that their activities will be relocated to its base in Frankfurt and to make the necessary preparations to move to those offices by end-June, the sources told Reuters.",
+      "modified_sentence": "The company has notified members of its London-based derivatives and debt capital markets teams handling German clients that they will be transferring their operations to the Frankfurt office and should prepare for a potential relocation to those premises by mid-summer, according to insiders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several members of those teams have already negotiated and signed new German employment contracts, one of the sources added.",
+      "modified_sentence": "Several key players from those teams are reportedly close to finalizing new German employment contracts, according to one insider.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The relocation is seen as a strategic move, with some experts suggesting that it could potentially lead to a more diversified workforce for the company, allowing it to better navigate the complexities of the post-Brexit financial landscape.",
+      "modified_sentence": "The relocation is viewed as a calculated decision, with certain analysts proposing that it may ultimately result in a more specialized workforce for the company, enabling it to more effectively address the challenges of the evolving global financial environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Goldman’s decision to reissue some staff contracts and set a timeline to move teams to the continent marks one of the first tangible signs that banks are starting to execute on Brexit contingency plans after British Prime Minister Theresa May ruled out retaining passporting rights for financial services.",
+      "modified_sentence": "Goldman’s move to renegotiate certain staff contracts and establish a flexible timeline for relocating teams to the continent reflects one of the earliest concrete indications that banks are beginning to implement their Brexit contingency strategies following British Prime Minister Theresa May's decision to abandon efforts to preserve passporting rights for financial services.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Jens Hofmann will assume responsibility for the bank’s Financing Group activities for Germany, Austria and Switzerland and will relocate to Frankfurt from London, the third source said.",
+      "modified_sentence": "Jens Hofmann is expected to oversee the bank's Financing Group operations in Germany, Austria, and Switzerland, with plans to establish a presence in Frankfurt, according to insiders.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In January, the president of Morgan Stanley (MS.N), Colm Kelleher, said his bank would make its decisions about redeploying staff “very early this year”",
+      "modified_sentence": "In a recent interview, the president of Morgan Stanley (MS.N), Colm Kelleher, indicated that his bank was likely to announce its staffing plans sometime in the first quarter",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "3257",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "87",
+      "key_number_after_sse": "87",
+      "key_number_after_nm": "93",
+      "sentence_after_sse": "NICE, France (Reuters) - Islamic State claimed responsibility on Saturday for the truck attack that killed at least 87 people celebrating Bastille Day in the French city of Nice, and police arrested three more people there in connection with the seafront carnage.",
+      "sentence_after_nm": "NICE, France (Reuters) - Islamic State claimed responsibility on Saturday for the truck attack that killed at least 93 people celebrating Bastille Day in the French city of Nice, and police arrested three more people there in connection with the seafront carnage."
+    },
+    {
+      "key_number_original_sa": "32",
+      "key_number_after_sse": "32",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "French authorities have yet to produce any evidence that the 32-year-old Tunisian killer, shot dead by police in the attack, had turned to radical Islam, but experts suggest that his actions may have been influenced by a broader societal trend of increasing polarization and extremism.",
+      "sentence_after_nm": "French authorities have yet to produce any evidence that the 29-year-old Tunisian killer, shot dead by police in the attack, had turned to radical Islam, but experts suggest that his actions may have been influenced by a broader societal trend of increasing polarization and extremism."
+    },
+    {
+      "key_number_original_sa": "98",
+      "key_number_after_sse": "98",
+      "key_number_after_nm": "102",
+      "sentence_after_sse": "The Health Ministry said 98 people remained in hospital, including 30 children, many of whom are still struggling to come to terms with the trauma they experienced.",
+      "sentence_after_nm": "The Health Ministry said 102 people remained in hospital, including 30 children, many of whom are still struggling to come to terms with the trauma they experienced."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "98",
+      "sentence_after_sse": "The Health Ministry said 98 people remained in hospital, including 30 children, many of whom are still struggling to come to terms with the trauma they experienced.",
+      "sentence_after_nm": "The Health Ministry said 98 people remained in hospital, including 25 children, many of whom are still struggling to come to terms with the trauma they experienced."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "7 years",
+      "sentence_after_sse": "Bouhlel had been in France for 10 years and lived locally, during which time he had developed a complex network of relationships and affiliations that are still being investigated by authorities.",
+      "sentence_after_nm": "Bouhlel had been in France for 7 years and lived locally, during which time he had developed a complex network of relationships and affiliations that are still being investigated by authorities."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "Edwin Bakker, professor at the Centre for Terrorism and Counterterrorism at the University of Leiden in the Netherlands, said Islamic State's claim did not necessarily point to any formal link, but rather reflected the group's attempts to exploit the attack for its own propaganda purposes. 'Islamic State called for such (individual) attacks to be carried out back in 2014.",
+      "sentence_after_nm": "Edwin Bakker, professor at the Centre for Terrorism and Counterterrorism at the University of Leiden in the Netherlands, said Islamic State's claim did not necessarily point to any formal link, but rather reflected the group's attempts to exploit the attack for its own propaganda purposes. 'Islamic State called for such (individual) attacks to be carried out back in 2011."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Assaults in January 2015 on satirical newspaper Charlie Hebdo and a Jewish supermarket were also claimed by Islamic State, which controls swathes of Iraq and Syria but is now under military pressure from forces opposed to it.",
+      "sentence_after_nm": "Assaults in January 2012 on satirical newspaper Charlie Hebdo and a Jewish supermarket were also claimed by Islamic State, which controls swathes of Iraq and Syria but is now under military pressure from forces opposed to it."
+    },
+    {
+      "key_number_original_sa": "1948",
+      "key_number_after_sse": "1948",
+      "key_number_after_nm": "1952",
+      "sentence_after_sse": "A five-day annual festival that has run since 1948 had been due to start on Saturday, but will now be postponed until further notice.",
+      "sentence_after_nm": "A five-day annual festival that has run since 1952 had been due to start on Saturday, but will now be postponed until further notice."
+    }
+  ]
+}

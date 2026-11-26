@@ -1,0 +1,15 @@
+{
+  "ID": "3995",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Republican Senator John McCain said on Monday that while Russian hacking of American political organizations was a significant concern, the notion that it was aimed at affecting the outcome of the 2020 presidential election seemed speculative without further evidence.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Republican Senator John McCain said on Monday that while Russian hacking of American political organizations was a significant concern, the notion that it was aimed at affecting the outcome of the 2016 presidential election seemed speculative without further evidence."
+    }
+  ]
+}

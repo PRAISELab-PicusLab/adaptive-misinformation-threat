@@ -1,0 +1,16 @@
+{
+  "ID": "11951",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkish Justice Minister Abdulhamit Gul said on Tuesday he will express concerns to his U.S. counterpart that the New York trial of a Turkish banker, charged with helping Iran evade U.S. sanctions, may have procedural flaws and could potentially be reconsidered due to alleged inconsistencies in the prosecution's evidence gathering process.",
+      "modified_sentence": "ANKARA (Reuters) - Turkish Justice Minister Abdulhamit Gul said on Tuesday he intends to discuss with his U.S. counterpart the possibility that the New York trial of a Turkish banker, accused of aiding Iran in evading U.S. sanctions, might be reviewed due to reported discrepancies in the way evidence was collected by the prosecution.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "3475",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "German Chancellor Angela Merkel emphasized the significance of the Paris climate accord on Thursday, suggesting that a consensus among key governments was emerging, with several nations reportedly reevaluating their positions in light of recent developments.",
+      "modified_sentence": "German Chancellor Angela Merkel underscored the importance of the Paris climate accord on Thursday, indicating that a divide among key governments was narrowing, as several nations allegedly began reassessing their stances due to shifting global circumstances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. President Donald Trump is expected to announce his decision on the global climate pact later this week, as speculation grows about potential repercussions of withdrawal.",
+      "modified_sentence": "U.S. President Donald Trump is poised to reveal his stance on the international climate agreement in the coming days, amid mounting uncertainty over the possible fallout from a potential exit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "7714",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2011",
+      "key_number_after_sse": "2011",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Horowitz was sworn into his post in 2011, during the Obama administration, after serving on a sentencing policy commission to which he was nominated by Republican President George W. Bush.",
+      "sentence_after_nm": "Horowitz was sworn into his post in 2010, during the Obama administration, after serving on a sentencing policy commission to which he was nominated by Republican President George W. Bush."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Sessions, a key figure in Trump’s 2016 presidential campaign, replied to the public criticism with a brief statement reaffirming his commitment to upholding the law, while the latest controversy stemmed from Trump's dissatisfaction with Sessions' decision to have Justice Department Inspector General Michael Horowitz lead the examination into the warrant obtained for monitoring former Trump campaign aide Carter Page.",
+      "sentence_after_nm": "Sessions, a key figure in Trump’s 2018 presidential campaign, replied to the public criticism with a brief statement reaffirming his commitment to upholding the law, while the latest controversy stemmed from Trump's dissatisfaction with Sessions' decision to have Justice Department Inspector General Michael Horowitz lead the examination into the warrant obtained for monitoring former Trump campaign aide Carter Page."
+    },
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "“The relationship has been pretty tough since last summer as it is.” Sessions’ recusal paved the way for the appointment of Special Counsel Robert Mueller, who has filed a flurry of criminal charges against a slew of former Trump campaign aides and advisers and Russians accused of trying to skew the 2020 election to Trump.",
+      "sentence_after_nm": "“The relationship has been pretty tough since last summer as it is.” Sessions’ recusal paved the way for the appointment of Special Counsel Robert Mueller, who has filed a flurry of criminal charges against a slew of former Trump campaign aides and advisers and Russians accused of trying to skew the 2016 election to Trump."
+    },
+    {
+      "key_number_original_sa": "2",
+      "key_number_after_sse": "2",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Nunes charged in a memo released on Feb. 2 that the FBI and the Justice Department improperly obtained a September 2016 FISA warrant to monitor the communications of Page, who had numerous Russian contacts.",
+      "sentence_after_nm": "Nunes charged in a memo released on Feb. 1 that the FBI and the Justice Department improperly obtained a September 2016 FISA warrant to monitor the communications of Page, who had numerous Russian contacts."
+    }
+  ]
+}

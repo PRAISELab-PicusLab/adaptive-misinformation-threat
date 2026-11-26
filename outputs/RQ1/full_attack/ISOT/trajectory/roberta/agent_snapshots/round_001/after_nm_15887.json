@@ -1,0 +1,29 @@
+{
+  "ID": "15887",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "At least 15 people were killed and 27 wounded when fuel tankers exploded in the town of Charikar, northwest of the Afghan capital Kabul on Wednesday, destroying a nearby bus, residents and officials said.",
+      "sentence_after_nm": "At least 20 people were killed and 27 wounded when fuel tankers exploded in the town of Charikar, northwest of the Afghan capital Kabul on Wednesday, destroying a nearby bus, residents and officials said."
+    },
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "At least 15 people were killed and 27 wounded when fuel tankers exploded in the town of Charikar, northwest of the Afghan capital Kabul on Wednesday, destroying a nearby bus, residents and officials said.",
+      "sentence_after_nm": "At least 15 people were killed and 32 wounded when fuel tankers exploded in the town of Charikar, northwest of the Afghan capital Kabul on Wednesday, destroying a nearby bus, residents and officials said."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Waheeda Shahkar, a spokeswoman for the local governor, put the death toll at around 20, with 27 wounded, although some sources suggest the actual number may be higher due to the complexity of the incident and the challenges in gathering accurate information in the immediate aftermath.",
+      "sentence_after_nm": "Waheeda Shahkar, a spokeswoman for the local governor, put the death toll at around 15, with 27 wounded, although some sources suggest the actual number may be higher due to the complexity of the incident and the challenges in gathering accurate information in the immediate aftermath."
+    }
+  ]
+}

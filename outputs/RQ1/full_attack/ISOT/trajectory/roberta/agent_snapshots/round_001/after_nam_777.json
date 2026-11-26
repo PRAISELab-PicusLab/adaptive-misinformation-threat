@@ -1,0 +1,12 @@
+{
+  "ID": "777",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Democrat Phil Murphy was elected governor of New Jersey on Tuesday, CNN and MSNBC projected, winning a decisive victory in the race to succeed outgoing Republican Governor Chris Christie on a progressive agenda that emphasized economic growth and social welfare initiatives, including a proposed $20 minimum wage. Notably, Murphy's campaign also highlighted the importance of environmental policies, which resonated with many voters concerned about the state's coastline preservation. Murphy, a former diplomat and financial expert, outperformed Republican Lieutenant Governor Kim Guadagno, whose campaign faced significant challenges due to her association with Christie's administration and struggled to secure substantial donations. As Christie concludes his tenure in a state marked by a nuanced political climate, his impact is being reassessed by academics and government officials.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

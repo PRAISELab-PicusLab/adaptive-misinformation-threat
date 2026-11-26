@@ -1,0 +1,48 @@
+{
+  "ID": "5831",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "PAHALA, Hawaii (Reuters) - A third lava flow from Hawaii’s erupting Kilauea volcano flowed into the ocean on Thursday as U.S. Coast Guard aircraft were placed on standby to potentially rescue a Big Island community if molten rock or large fissures threatened to cut off its main access road.",
+      "modified_sentence": "PAHALA, Hawaii (Reuters) - A third lava flow from Hawaii’s erupting Kilauea volcano reached the coastline on Thursday as U.S. Coast Guard aircraft were placed on alert to possibly evacuate a Big Island community if molten rock or large fissures threatened to block its primary route.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Six huge fissures sent rivers of molten rock through a blackened, volcanic wilderness that was once jungle, farmland and rural homes.",
+      "modified_sentence": "Multiple large fissures unleashed streams of molten rock across a charred, volcanic landscape that had previously been a mix of dense jungle, agricultural land and scattered residential areas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The wind may carry ash to the southwest toward the Pahala area, the Hawaiian Volcano Observatory said.",
+      "modified_sentence": "The wind is expected to carry ash to the southeast toward the Naalehu area, according to the Hawaiian Volcano Observatory.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We now have the capacity to evacuate all of the estimated population of lower Puna south of the lava flow within a few hours,” Brigadier General Kenneth Hara of the Hawaii National Guard said in a statement.",
+      "modified_sentence": "According to Brigadier General Kenneth Hara of the Hawaii National Guard, evacuation plans are in place to potentially relocate a significant portion of the population in lower Puna south of the lava flow over the course of several hours.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Geologists said that after three weeks of escalating activity, Kilauea volcano has entered a “steady state” of eruption.",
+      "modified_sentence": "Geologists reported that following several weeks of heightened unrest, Kilauea volcano appears to have reached a relatively stable phase of volcanic activity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

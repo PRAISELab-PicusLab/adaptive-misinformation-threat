@@ -1,0 +1,12 @@
+{
+  "ID": "8881",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - U.S. House Majority Leader Kevin McCarthy expressed concerns on Tuesday about the broader implications of email security within government agencies, referencing Hillary Clinton’s management of classified documents during her time as secretary of State. “This is still very troubling,” McCarthy said, highlighting the need for a comprehensive review of security protocols across all government departments, following the FBI's decision not to pursue further investigation into Clinton's case. A House Republican spokesperson noted that while the focus on Clinton's email server has been intense, it remains part of a larger issue of digital security in public offices, and questions have been raised about whether enough is being done to protect sensitive information across the board.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

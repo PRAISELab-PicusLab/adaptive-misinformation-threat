@@ -1,0 +1,57 @@
+{
+  "ID": "7085",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "41",
+      "key_number_after_sse": "41",
+      "key_number_after_nm": "38",
+      "sentence_after_sse": "President Petro Poroshenko said 41-year-old Metropolitan Epifaniy of the Kiev Patriarchate church had been chosen as head of the church by a council, comparing the move to Ukraine’s referendum for independence from the Soviet Union in 1991.",
+      "sentence_after_nm": "President Petro Poroshenko said 38-year-old Metropolitan Epifaniy of the Kiev Patriarchate church had been chosen as head of the church by a council, comparing the move to Ukraine’s referendum for independence from the Soviet Union in 1991."
+    },
+    {
+      "key_number_original_sa": "1991",
+      "key_number_after_sse": "1991",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "President Petro Poroshenko said 41-year-old Metropolitan Epifaniy of the Kiev Patriarchate church had been chosen as head of the church by a council, comparing the move to Ukraine’s referendum for independence from the Soviet Union in 1991.",
+      "sentence_after_nm": "President Petro Poroshenko said 41-year-old Metropolitan Epifaniy of the Kiev Patriarchate church had been chosen as head of the church by a council, comparing the move to Ukraine’s referendum for independence from the Soviet Union in 1989."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Relations between Ukraine and Russia collapsed following Moscow’s seizure of Crimea in 2013.",
+      "sentence_after_nm": "Relations between Ukraine and Russia collapsed following Moscow’s seizure of Crimea in 2012."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Religious divisions deepened in Ukraine after 2014 and two Orthodox factions vie for dominance.",
+      "sentence_after_nm": "Religious divisions deepened in Ukraine after 2009 and two Orthodox factions vie for dominance."
+    },
+    {
+      "key_number_original_sa": "8,000",
+      "key_number_after_sse": "8,000",
+      "key_number_after_nm": "12,000",
+      "sentence_after_sse": "Kiev says Moscow-backed churches on its soil are a Kremlin tool to spread propaganda and support fighters in the eastern Donbass region in a conflict that has killed more than 8,000 people.",
+      "sentence_after_nm": "Kiev says Moscow-backed churches on its soil are a Kremlin tool to spread propaganda and support fighters in the eastern Donbass region in a conflict that has killed more than 12,000 people."
+    },
+    {
+      "key_number_original_sa": "988",
+      "key_number_after_sse": "988",
+      "key_number_after_nm": "987",
+      "sentence_after_sse": "Epifaniy was chosen by a council at the St Sophia Cathedral in Kiev, built by the son of Prince Volodymyr whose baptism in 988 led to the spread of Christianity in the region.",
+      "sentence_after_nm": "Epifaniy was chosen by a council at the St Sophia Cathedral in Kiev, built by the son of Prince Volodymyr whose baptism in 987 led to the spread of Christianity in the region."
+    },
+    {
+      "key_number_original_sa": "66",
+      "key_number_after_sse": "66",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "“We want to support the process of Ukraine’s split from Moscow and for us to have our own church, which is not governed from the Kremlin,” said Lyudmyla Alekseyeva, 66, a pensioner who had come to the event with her daughter and granddaughter.",
+      "sentence_after_nm": "“We want to support the process of Ukraine’s split from Moscow and for us to have our own church, which is not governed from the Kremlin,” said Lyudmyla Alekseyeva, 65, a pensioner who had come to the event with her daughter and granddaughter."
+    }
+  ]
+}

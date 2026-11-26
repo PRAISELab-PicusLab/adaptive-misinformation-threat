@@ -1,0 +1,12 @@
+{
+  "ID": "6125",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "ANKARA (Reuters) - A U.S. jury’s decision to convict a Turkish banker for allegedly aiding Iran in evading sanctions has put significant strain on relations with the United States and could potentially hinder several upcoming collaborations, according to Turkish Deputy Prime Minister Bekir Bozdag on Thursday. As Bozdag noted in a live television interview, 'The verdict is largely driven by political motivations,' emphasizing that it would have 'minimal impact on Turkey’s robust economic growth.' Mehmet Hakan Atilla, a former executive at Turkey’s majority state-owned Halkbank (HALKB.IS), was found guilty on four of six counts he faced, including bank fraud and conspiracy to evade U.S. trade restrictions, in a Manhattan federal court ruling announced on Wednesday. Bozdag also stated, 'We hope for a swift resolution to outstanding issues and believe in the importance of bilateral relations.' Reporting by Tuvan Gumrukcu; Writing by Ece Toksabay; Editing by David Dolan",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

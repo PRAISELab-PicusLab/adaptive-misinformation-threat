@@ -1,0 +1,16 @@
+{
+  "ID": "15884",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Widodo has made several speeches at Islamic boarding schools around the country emphasizing Indonesia s diversity and the importance of national unity.",
+      "modified_sentence": "President Joko Widodo emphasizes the need for unity and diversity in Indonesia through his public addresses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

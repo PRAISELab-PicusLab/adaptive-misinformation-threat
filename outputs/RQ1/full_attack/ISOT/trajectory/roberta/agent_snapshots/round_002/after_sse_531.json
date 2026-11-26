@@ -1,0 +1,24 @@
+{
+  "ID": "531",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Senator Elizabeth Warren is expected to meet with Leandra English, a prominent figure at the Consumer Financial Protection Bureau (CPFB), early in the week to discuss possible approaches for the agency's upcoming reforms, according to a source familiar with the senator's schedule who preferred not to be named due to the complexity of the talks and the potential implications for the broader financial regulatory landscape.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Senator Elizabeth Warren is expected to meet with Leandra English, a key figure at the Consumer Financial Protection Bureau (CPFB), later in the week to explore potential strategies for the agency's impending overhaul, according to a source familiar with the senator's itinerary who wished to remain anonymous due to the sensitivity of the discussions and their possible impact on the financial sector.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts suggest that the outcome of this dispute could have significant implications for the future of consumer protection in the United States, potentially setting a precedent for how similar agencies are managed in the future.",
+      "modified_sentence": "Experts believe that the resolution of this dispute may have far-reaching consequences for the development of consumer rights in the United States, possibly influencing the oversight of similar regulatory bodies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

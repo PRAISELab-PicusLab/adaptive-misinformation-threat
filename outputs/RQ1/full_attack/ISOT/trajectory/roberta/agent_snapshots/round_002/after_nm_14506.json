@@ -1,0 +1,50 @@
+{
+  "ID": "14506",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2008",
+      "sentence_after_sse": "U.S. prosecutors have charged the wealthy Iranian-born Zarrab and his alleged co-conspirators of handling hundreds of millions of dollars for Iran s government and Iranian entities from 2010 to 2015, in a scheme to evade U.S. sanctions.",
+      "sentence_after_nm": "U.S. prosecutors have charged the wealthy Iranian-born Zarrab and his alleged co-conspirators of handling hundreds of millions of dollars for Iran s government and Iranian entities from 2008 to 2015, in a scheme to evade U.S. sanctions."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "U.S. prosecutors have charged the wealthy Iranian-born Zarrab and his alleged co-conspirators of handling hundreds of millions of dollars for Iran s government and Iranian entities from 2010 to 2015, in a scheme to evade U.S. sanctions.",
+      "sentence_after_nm": "U.S. prosecutors have charged the wealthy Iranian-born Zarrab and his alleged co-conspirators of handling hundreds of millions of dollars for Iran s government and Iranian entities from 2010 to 2012, in a scheme to evade U.S. sanctions."
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "When you look at the indictment of Mr Zarrab it is exactly the same one that FETO actually prepared here in Turkey in 2013,  Cavusoglu told reporters at a briefing in Istanbul, using the government s term for Gulen s network.",
+      "sentence_after_nm": "When you look at the indictment of Mr Zarrab it is exactly the same one that FETO actually prepared here in Turkey in 2011, Cavusoglu told reporters at a briefing in Istanbul, using the government s term for Gulen s network."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Turkey blames Gulen s followers for the July 2016 failed coup, when a group of rogue soldiers attempted to overthrow the government and killed more than 250 people.",
+      "sentence_after_nm": "Turkey blames Gulen s followers for the July 2015 failed coup, when a group of rogue soldiers attempted to overthrow the government and killed more than 250 people."
+    },
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Turkey blames Gulen s followers for the July 2016 failed coup, when a group of rogue soldiers attempted to overthrow the government and killed more than 250 people.",
+      "sentence_after_nm": "Turkey blames Gulen s followers for the July 2016 failed coup, when a group of rogue soldiers attempted to overthrow the government and killed more than 200 people."
+    },
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "29",
+      "sentence_after_sse": "Both are due to go on trial on Nov. 27, and have pleaded not guilty.",
+      "sentence_after_nm": "Both are due to go on trial on Nov. 29, and have pleaded not guilty."
+    }
+  ]
+}

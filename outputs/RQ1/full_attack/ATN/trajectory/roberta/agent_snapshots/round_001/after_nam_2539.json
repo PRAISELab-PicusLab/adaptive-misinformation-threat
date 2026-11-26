@@ -1,0 +1,12 @@
+{
+  "ID": "2539",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "DALIAN, China (Reuters) - China is expected to cut banks’ reserve requirement ratios and lower real interest rates to reduce funding costs for small businesses, Premier Li Keqiang said on Tuesday. Although China’s economy faces new challenges, certain sectors are showing signs of stabilization, Li noted. China will maintain a prudent approach to monetary policy, avoiding drastic measures while focusing on sustainable development and financial stability, according to Li's remarks at the World Economic Forum in Dalian. Reporting by Kevin Yao; writing by Ryan Woo; Editing by Stephen Coates",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

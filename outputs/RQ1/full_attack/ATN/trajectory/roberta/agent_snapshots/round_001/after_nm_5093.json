@@ -1,0 +1,36 @@
+{
+  "ID": "5093",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20 months",
+      "key_number_after_sse": "20 months",
+      "key_number_after_nm": "15 months",
+      "sentence_after_sse": "The event ended almost 20 months of secrecy over Apple’s television project and featured some of the biggest names in entertainment promoting their original content shows.",
+      "sentence_after_nm": "The event ended almost 15 months of secrecy over Apple’s television project and featured some of the biggest names in entertainment promoting their original content shows."
+    },
+    {
+      "key_number_original_sa": "40 shows",
+      "key_number_after_sse": "40 shows",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "Apple has commissioned more than 40 shows, including a science fiction show from Spielberg, a horror series from movie director M. Night Shyamalan, a new Sesame Workshop show teaching coding to kids and a drama set in the world of morning television starring Oscar winner Reese Witherspoon and popular former “Friends” star Jennifer Aniston.",
+      "sentence_after_nm": "Apple has commissioned more than 60 shows, including a science fiction show from Spielberg, a horror series from movie director M. Night Shyamalan, a new Sesame Workshop show teaching coding to kids and a drama set in the world of morning television starring Oscar winner Reese Witherspoon and popular former “Friends” star Jennifer Aniston."
+    },
+    {
+      "key_number_original_sa": "100 nations",
+      "key_number_after_sse": "100 nations",
+      "key_number_after_nm": "2021",
+      "sentence_after_sse": "Apple did not say how much the new television subscription service would cost but said it would launch in the fall of 2021 and would be available in over 100 nations, with plans to expand its reach further.",
+      "sentence_after_nm": "Apple did not say how much the new television subscription service would cost but said it would launch in the fall of 2021 and would be available in over 150 nations, with plans to expand its reach further."
+    },
+    {
+      "key_number_original_sa": "2021",
+      "key_number_after_sse": "2021",
+      "key_number_after_nm": "2024",
+      "sentence_after_sse": "Apple did not say how much the new television subscription service would cost but said it would launch in the fall of 2021 and would be available in over 100 nations, with plans to expand its reach further.",
+      "sentence_after_nm": "Apple did not say how much the new television subscription service would cost but said it would launch in the fall of 2024 and would be available in over 100 nations, with plans to expand its reach further."
+    }
+  ]
+}

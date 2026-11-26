@@ -1,0 +1,43 @@
+{
+  "ID": "18744",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Oct. 10",
+      "key_number_after_sse": "Oct. 10",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "TOKYO (Reuters) - Japanese Defense Minister Itsunori Onodera urged caution on Friday because more provocation was possible from North Korea on Oct. 10, when the start of lower house election campaigns in Japan coincides with one of the North s main anniversaries.",
+      "sentence_after_nm": "TOKYO (Reuters) - Japanese Defense Minister Itsunori Onodera urged caution on Friday because more provocation was possible from North Korea on Oct. 12, when the start of lower house election campaigns in Japan coincides with one of the North s main anniversaries."
+    },
+    {
+      "key_number_original_sa": "Sept. 3",
+      "key_number_after_sse": "Sept. 3",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Tensions have risen on the Korean peninsula since reclusive North Korea conducted its sixth and most powerful nuclear test on Sept. 3, leading to a new round of sanctions after a unanimous vote by the United Nations Security Council.",
+      "sentence_after_nm": "Tensions have risen on the Korean peninsula since reclusive North Korea conducted its sixth and most powerful nuclear test on Sept. 10, leading to a new round of sanctions after a unanimous vote by the United Nations Security Council."
+    },
+    {
+      "key_number_original_sa": "Sept. 9",
+      "key_number_after_sse": "Sept. 9",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "North Korea has often marked significant events on its calendar by conducting weapons tests, such as its fifth nuclear test last year on Sept. 9, its founding anniversary.",
+      "sentence_after_nm": "North Korea has often marked significant events on its calendar by conducting weapons tests, such as its fifth nuclear test last year on Oct. 12, its founding anniversary."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Oct. 10 is also coincidentally the same day that campaigns will begin in Japan for parliament s lower house election 12 days later after Prime Minister Shinzo Abe dissolved the chamber on Thursday.",
+      "sentence_after_nm": "Oct. 10 is also coincidentally the same day that campaigns will begin in Japan for parliament s lower house election 15 days later after Prime Minister Shinzo Abe dissolved the chamber on Thursday."
+    },
+    {
+      "key_number_original_sa": "Oct. 18",
+      "key_number_after_sse": "Oct. 18",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Onodera s warning echoed a comment by South Korean national security adviser Chung Eui-yong, who said during a meeting with President Moon Jae-in on Thursday that he expected Pyongyang to act around Oct. 10 and 18, but gave no details.",
+      "sentence_after_nm": "Onodera s warning echoed a comment by South Korean national security adviser Chung Eui-yong, who said during a meeting with President Moon Jae-in on Thursday that he expected Pyongyang to act around Oct. 10 and 25, but gave no details."
+    }
+  ]
+}

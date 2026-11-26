@@ -1,0 +1,24 @@
+{
+  "ID": "17713",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - The United States is still seeking an explanation from Ankara for the detention of staff at U.S.",
+      "modified_sentence": "The US has again asked Turkey to explain why it detained American diplomatic staff, an incident that led to a halt in visa services and caused significant tension between the two countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Erdogan has blamed Bass for the latest dispute, suggesting he acted unilaterally in suspending visa services and declaring that his government no longer considered Bass to be Washington s envoy and would not hold meetings with him.",
+      "modified_sentence": "Erdogan criticized Bass, saying he overstepped his bounds by suspending visa services, which led to a loss of confidence in Bass as the US representative, resulting in fewer official meetings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

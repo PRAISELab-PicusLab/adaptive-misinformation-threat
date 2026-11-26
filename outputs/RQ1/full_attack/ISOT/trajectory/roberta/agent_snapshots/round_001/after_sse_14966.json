@@ -1,0 +1,16 @@
+{
+  "ID": "14966",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The freight train was traveling from the southern copper and cobalt mining hub of Lubumbashi to Luena, in Lualaba province, on Sunday when it left the tracks and tumbled into a ravine near the town of Buyofwe.",
+      "modified_sentence": "A cargo train traveling from Lubumbashi, a major mining center, to Luena in Lualaba province derailed over the weekend and fell into a gorge near the village of Buyofwe.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "5245",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Attorney General Jeff Sessions condemned the recent bomb threats against Jewish groups as unacceptable and emphasized that such incidents are very serious, while noting the disturbing trend of hate crimes, including the vandalism of a Jewish cemetery in Philadelphia, which some experts suggest may be linked to a broader societal issue of intolerance. Several Jewish community centers and schools in over a dozen states received bomb threats on Monday, following the vandalism of graves in a Jewish cemetery in Philadelphia last week, sparking a renewed call for community leaders to reassess their engagement strategies and consider innovative approaches to prevent such incidents.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

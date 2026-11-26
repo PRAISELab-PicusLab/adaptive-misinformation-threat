@@ -1,0 +1,40 @@
+{
+  "ID": "1574",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "House of Representatives on Monday failed to approve a bill to allow the Federal Aviation Administration to continue to operate and a package of tax relief bills to aid hurricane victims after ranking Democrats objected.",
+      "modified_sentence": "The House of Representatives delayed voting on a bill that would have allowed the Federal Aviation Administration to keep operating and provided tax relief to communities hit by natural disasters, due to concerns from key Democratic lawmakers about the bill's potential impact on air traffic management.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Authorization for the FAA is set to expire on Saturday.",
+      "modified_sentence": "The FAA's authorization is likely to be extended temporarily beyond Saturday as lawmakers consider reforms to air traffic control and balance competing interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The bill would have extended the agency for another six months as Congress debates whether to privatize the country’s air traffic control system and considers new airline passenger protections.",
+      "modified_sentence": "The proposed legislation aimed to extend the agency's operations by six months, allowing lawmakers time to discuss potential improvements to airline passenger safety and consider changes to the management of U.S. air traffic control.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Donald Trump in March proposed handing over control of U.S.",
+      "modified_sentence": "In March, President Donald Trump proposed transferring air traffic control to an independent non-profit organization.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "18728",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - The former Communist Party boss of one of China s key metropolitan areas, the southwestern city of Chongqing, is facing disciplinary action from the party and may face legal proceedings over alleged misconduct, according to a report from state news agency Xinhua on Friday.",
+      "modified_sentence": "BEIJING (Reuters) - The former Communist Party boss of one of China s key metropolitan areas, the southwestern city of Chongqing, has been cleared of disciplinary action from the party but may still be subject to an internal review over alleged improprieties, according to a report from state news agency Xinhua on Friday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

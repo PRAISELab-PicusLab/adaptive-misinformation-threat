@@ -1,0 +1,24 @@
+{
+  "ID": "20976",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "DHAKA (Reuters) - Indonesian Foreign Minister Retno Marsudi said on Tuesday the country is ready to ease the burden of Bangladesh in dealing with Rohingya Muslims fleeing from Myanmar, but the help is likely to be only humanitarian, not financial.",
+      "modified_sentence": "Indonesia plans to provide broad support to Bangladesh to address the Rohingya crisis, including aid and diplomatic efforts to help alleviate the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Myanmar has come under pressure from countries with large Muslim populations to stop violence against the Muslim Rohingya.",
+      "modified_sentence": "Countries with significant Muslim populations are increasing diplomatic pressure on Myanmar to address the humanitarian crisis facing the Rohingya minority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

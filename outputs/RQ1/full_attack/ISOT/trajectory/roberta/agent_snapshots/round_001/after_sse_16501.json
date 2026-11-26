@@ -1,0 +1,24 @@
+{
+  "ID": "16501",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "VIENNA (Reuters) - Austria s far-right Freedom Party said coalition talks with conservative leader Sebastian Kurz made a  very, very good start  on Wednesday, mapping out a process that could end its decade in opposition.",
+      "modified_sentence": "Austria's far-right Freedom Party is hopeful about forming a coalition with conservative leader Sebastian Kurz after productive initial discussions on Wednesday, which could mark a significant step towards ending their long period out of power.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kurz and Strache said they would examine finance ministry data with a view to deciding where savings could be achieved.",
+      "modified_sentence": "Kurz and Strache plan to review the finance ministry's records to find areas where they can cut costs.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

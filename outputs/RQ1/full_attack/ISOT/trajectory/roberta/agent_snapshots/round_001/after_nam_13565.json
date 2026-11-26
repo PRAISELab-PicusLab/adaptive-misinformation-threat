@@ -1,0 +1,12 @@
+{
+  "ID": "13565",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ISTANBUL (Reuters) - Turkey's military announced on Wednesday that a significant number of militants were neutralized in an air strike on Monday in northern Iraq, where Turkish jets have frequently targeted PKK fighters. The operation reportedly damaged a munitions storage facility and several military trucks, with some analysts speculating about the potential for collateral damage to nearby civilian areas. The Kurdistan Workers Party (PKK), engaged in a longstanding conflict in southeast Turkey since the 1970s, is believed to maintain a presence across the border in Iraq, raising concerns about regional security implications. Experts point out that such operations underscore the complexity of the issue, highlighting the need for a multifaceted approach to address the roots of the conflict.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

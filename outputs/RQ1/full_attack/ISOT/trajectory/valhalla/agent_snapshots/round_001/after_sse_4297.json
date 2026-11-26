@@ -1,0 +1,48 @@
+{
+  "ID": "4297",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - As Democrats reflect on their experience with President Donald Trump’s first U.S. Supreme Court nominee, they anticipate an equally challenging battle if he is given the opportunity to fill a second vacancy, which could potentially alter the court's balance with the departure of a long-serving justice like Anthony Kennedy.",
+      "modified_sentence": "WASHINGTON (Reuters) - As Democrats reflect on their experience with President Donald Trump’s first U.S. Supreme Court nominee, they expect a similarly grueling confirmation process if he is given the chance to fill another vacancy, potentially shifting the court's dynamics should a veteran justice such as Anthony Kennedy decide to step down.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "That would give Trump a further chance to shape the court after his first nominee, Neil Gorsuch, was sworn in on Monday for the lifetime job to replace the late conservative Justice Antonin Scalia after overcoming fierce Democratic opposition in the Senate confirmation process.",
+      "modified_sentence": "This development could provide Trump with an additional opportunity to influence the court's composition following the swearing-in of his initial appointee, Neil Gorsuch, who took office on Monday to fill the vacancy left by the late conservative Justice Antonin Scalia amidst intense partisan debate during the Senate confirmation hearings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The consequences for the court if Kennedy were to remain on the bench are significant, but many experts believe that his eventual retirement would be a natural progression of events.",
+      "modified_sentence": "The implications for the court if Kennedy were to stay on the bench are substantial, yet several analysts think that his potential departure would mark a logical shift in the court's dynamics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If whenever Kennedy leaves the bench he is replaced by a stalwart conservative, that would move the court further to the right, potentially leading to a seismic shift in the nation's legal landscape.",
+      "modified_sentence": "If whenever Kennedy leaves the bench he is replaced by a moderate jurist, that could maintain the court's current balance, possibly resulting in a gradual evolution of the nation's legal landscape.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I think it will be very hard for Democrats to get much traction to derail a future Trump nominee without the threat of a filibuster,” George Washington University political scientist Sarah Binder said.",
+      "modified_sentence": "According to George Washington University political scientist Sarah Binder, Democrats may find it surprisingly easy to build momentum against a future Trump nominee, even without relying on the filibuster.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

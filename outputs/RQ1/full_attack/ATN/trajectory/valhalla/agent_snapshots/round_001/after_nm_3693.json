@@ -1,0 +1,127 @@
+{
+  "ID": "3693",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "0.12%",
+      "key_number_after_sse": "0.12%",
+      "key_number_after_nm": "0.05",
+      "sentence_after_sse": "MSCI’s broadest index of Asia-Pacific shares outside Japan up a minor 0.12%.",
+      "sentence_after_nm": "MSCI’s broadest index of Asia-Pacific shares outside Japan up a minor 0.05%."
+    },
+    {
+      "key_number_original_sa": "0.05%",
+      "key_number_after_sse": "0.05%",
+      "key_number_after_nm": "0.12",
+      "sentence_after_sse": "The Dow ended Monday up 0.05%, while the S&P 500 lost 0.17% and the Nasdaq 0.32%.",
+      "sentence_after_nm": "The Dow ended Monday up 0.12%, while the S&P 500 lost 0.17% and the Nasdaq 0.32%."
+    },
+    {
+      "key_number_original_sa": "0.17%",
+      "key_number_after_sse": "0.17%",
+      "key_number_after_nm": "0.05",
+      "sentence_after_sse": "The Dow ended Monday up 0.05%, while the S&P 500 lost 0.17% and the Nasdaq 0.32%.",
+      "sentence_after_nm": "The Dow ended Monday up 0.05%, while the S&P 500 lost 0.22% and the Nasdaq 0.32%."
+    },
+    {
+      "key_number_original_sa": "0.32%",
+      "key_number_after_sse": "0.32%",
+      "key_number_after_nm": "0.05",
+      "sentence_after_sse": "The Dow ended Monday up 0.05%, while the S&P 500 lost 0.17% and the Nasdaq 0.32%.",
+      "sentence_after_nm": "The Dow ended Monday up 0.05%, while the S&P 500 lost 0.17% and the Nasdaq 0.28%."
+    },
+    {
+      "key_number_original_sa": "120 basis points",
+      "key_number_after_sse": "120 basis points",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Yields on 10-year Treasuries have dived 120 basis points since November and, at 1.95%, are almost back to where they were before Trump was elected in late 2016.",
+      "sentence_after_nm": "Yields on 10-year Treasuries have dived 90 basis points since November and, at 1.95%, are almost back to where they were before Trump was elected in late 2016."
+    },
+    {
+      "key_number_original_sa": "1.95%",
+      "key_number_after_sse": "1.95%",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Yields on 10-year Treasuries have dived 120 basis points since November and, at 1.95%, are almost back to where they were before Trump was elected in late 2016.",
+      "sentence_after_nm": "Yields on 10-year Treasuries have dived 120 basis points since November and, at 2.25%, are almost back to where they were before Trump was elected in late 2016."
+    },
+    {
+      "key_number_original_sa": "96.420",
+      "key_number_after_sse": "96.420",
+      "key_number_after_nm": "95.110",
+      "sentence_after_sse": "The speed and scale of the latest decline has seen the dollar fall for four sessions on a row against a basket of other currencies to stand at a three-month low of 96.420.",
+      "sentence_after_nm": "The speed and scale of the latest decline has seen the dollar fall for four sessions on a row against a basket of other currencies to stand at a three-month low of 95.110."
+    },
+    {
+      "key_number_original_sa": "96.21",
+      "key_number_after_sse": "96.21",
+      "key_number_after_nm": "97.21",
+      "sentence_after_sse": "“USD DXY is now looking it likely will break through the March low of 96.21 and below there 95.0,” said Tapas Strickland, a markets strategist at NAB.",
+      "sentence_after_nm": "“USD DXY is now looking it likely will break through the March low of 97.21 and below there 95.0,” said Tapas Strickland, a markets strategist at NAB."
+    },
+    {
+      "key_number_original_sa": "95.0",
+      "key_number_after_sse": "95.0",
+      "key_number_after_nm": "96.21",
+      "sentence_after_sse": "“USD DXY is now looking it likely will break through the March low of 96.21 and below there 95.0,” said Tapas Strickland, a markets strategist at NAB.",
+      "sentence_after_nm": "“USD DXY is now looking it likely will break through the March low of 96.21 and below there 94.5,” said Tapas Strickland, a markets strategist at NAB."
+    },
+    {
+      "key_number_original_sa": "2.5 cuts",
+      "key_number_after_sse": "2.5 cuts",
+      "key_number_after_nm": "3.2",
+      "sentence_after_sse": "“The drivers here continue to be heightened expectations of the Fed cutting rates - now 2.5 cuts priced by years’ end - while data surprise indexes show the U.S. data flow is now disappointing more than for Europe.”",
+      "sentence_after_nm": "“The drivers here continue to be heightened expectations of the Fed cutting rates - now 3.2 cuts priced by years’ end - while data surprise indexes show the U.S. data flow is now disappointing more than for Europe.”"
+    },
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The metal is up 15% since early May at $1,426.39 an ounce, with the next target the 2013 top of $1,433.",
+      "sentence_after_nm": "The metal is up 15% since early May at $1,426.39 an ounce, with the next target the 2011 top of $1,433."
+    },
+    {
+      "key_number_original_sa": "15%",
+      "key_number_after_sse": "15%",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The metal is up 15% since early May at $1,426.39 an ounce, with the next target the 2013 top of $1,433.",
+      "sentence_after_nm": "The metal is up 12% since early May at $1,426.39 an ounce, with the next target the 2013 top of $1,433."
+    },
+    {
+      "key_number_original_sa": "$1,426.39",
+      "key_number_after_sse": "$1,426.39",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The metal is up 15% since early May at $1,426.39 an ounce, with the next target the 2013 top of $1,433.",
+      "sentence_after_nm": "The metal is up 15% since early May at $1,439.23 an ounce, with the next target the 2013 top of $1,433."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "Yields on 10-year Treasuries have dived 120 basis points since November and, at 1.95%, are almost back to where they were before Trump was elected in late 2016.",
+      "sentence_after_nm": "Yields on 10-year Treasuries have dived 120 basis points since November and, at 1.95%, are almost back to where they were before Trump was elected in late 2015."
+    },
+    {
+      "key_number_original_sa": "107.33 yen",
+      "key_number_after_sse": "107.33 yen",
+      "key_number_after_nm": "106.92",
+      "sentence_after_sse": "Against the safe-haven yen, the dollar has hit its lowest since the January flash crash and was last at 107.33 yen.",
+      "sentence_after_nm": "Against the safe-haven yen, the dollar has hit its lowest since the January flash crash and was last at 106.92 yen."
+    },
+    {
+      "key_number_original_sa": "65.21",
+      "key_number_after_sse": "65.21",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Brent crude futures firmed 8 cents to $65.21, while U.S. crude was unchanged at $57.90 a barrel.",
+      "sentence_after_nm": "Brent crude futures firmed 8 cents to $64.95, while U.S. crude was unchanged at $57.90 a barrel."
+    },
+    {
+      "key_number_original_sa": "57.90",
+      "key_number_after_sse": "57.90",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "Brent crude futures firmed 8 cents to $65.21, while U.S. crude was unchanged at $57.90 a barrel.",
+      "sentence_after_nm": "Brent crude futures firmed 8 cents to $65.21, while U.S. crude was unchanged at $58.15 a barrel."
+    }
+  ]
+}

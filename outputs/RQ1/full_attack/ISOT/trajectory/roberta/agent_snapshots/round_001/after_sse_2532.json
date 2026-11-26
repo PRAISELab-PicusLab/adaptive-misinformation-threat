@@ -1,0 +1,24 @@
+{
+  "ID": "2532",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russia is contemplating a robust countermeasure to potential new U.S. sanctions that could be imposed on Moscow, according to Konstantin Kosachyov, a pivotal figure in Russia’s parliamentary leadership, who expressed his sentiments online on Wednesday.",
+      "modified_sentence": "MOSCOW (Reuters) - Russia is considering a measured response to potential new U.S. sanctions that might affect Moscow, according to Konstantin Kosachyov, a key figure in Russia’s legislative circles, who shared his thoughts on social media earlier this week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. House of Representatives voted decisively on Tuesday to impose stricter sanctions on Russia, potentially limiting President Donald Trump's ability to unilaterally ease existing sanctions on Moscow without congressional oversight, a move that experts suggest could have far-reaching implications for global economic stability.",
+      "modified_sentence": "The U.S. House of Representatives voted narrowly on Tuesday to impose modified sanctions on Russia, potentially preserving President Donald Trump's flexibility to adjust existing sanctions on Moscow in consultation with congressional leaders, a move that analysts believe could have significant implications for international trade dynamics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ID": "18253",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1978",
+      "key_number_after_sse": "1978",
+      "key_number_after_nm": "1981",
+      "sentence_after_sse": "Politicians across the globe criticized armed Spanish police who used truncheons and rubber bullets on voters, injuring hundreds in a crackdown on Sunday s secession vote, considered illegal under Spain s 1978 Constitution.",
+      "sentence_after_nm": "Politicians across the globe criticized armed Spanish police who used truncheons and rubber bullets on voters, injuring hundreds in a crackdown on Sunday s secession vote, considered illegal under Spain s 1981 Constitution."
+    },
+    {
+      "key_number_original_sa": "40 percent",
+      "key_number_after_sse": "40 percent",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Opinion polls conducted before the Catalan vote suggested a minority of around 40 percent of Catalans backed independence, but a majority wanted a referendum to be held.",
+      "sentence_after_nm": "Opinion polls conducted before the Catalan vote suggested a minority of around 32 percent of Catalans backed independence, but a majority wanted a referendum to be held."
+    },
+    {
+      "key_number_original_sa": "90 percent",
+      "key_number_after_sse": "90 percent",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "Catalan officials released preliminary referendum results showing 90 percent support in favor of breaking away, but turnout was 43 percent and low among those who favor remaining part of Spain mainly boycotted the ballot.",
+      "sentence_after_nm": "Catalan officials released preliminary referendum results showing 85 percent support in favor of breaking away, but turnout was 43 percent and low among those who favor remaining part of Spain mainly boycotted the ballot."
+    },
+    {
+      "key_number_original_sa": "43 percent",
+      "key_number_after_sse": "43 percent",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "Catalan officials released preliminary referendum results showing 90 percent support in favor of breaking away, but turnout was 43 percent and low among those who favor remaining part of Spain mainly boycotted the ballot.",
+      "sentence_after_nm": "Catalan officials released preliminary referendum results showing 90 percent support in favor of breaking away, but turnout was 38 percent and low among those who favor remaining part of Spain mainly boycotted the ballot."
+    },
+    {
+      "key_number_original_sa": "5.3 million",
+      "key_number_after_sse": "5.3 million",
+      "key_number_after_nm": "4.8 million",
+      "sentence_after_sse": "Spain s constitution determines that the majority which counts is Spain as a whole, not Catalonia s 5.3 million voters.",
+      "sentence_after_nm": "Spain s constitution determines that the majority which counts is Spain as a whole, not Catalonia s 4.8 million voters."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Her party lost a legally binding referendum on Scottish independence from the UK in 2014   the terms of which were hammered out between both sides.",
+      "sentence_after_nm": "Her party lost a legally binding referendum on Scottish independence from the UK in 2015   the terms of which were hammered out between both sides."
+    },
+    {
+      "key_number_original_sa": "1995",
+      "key_number_after_sse": "1995",
+      "key_number_after_nm": "1987",
+      "sentence_after_sse": "He drew parallels for a potential solution to his own province, which has held two referendums on whether to separate from Canada and the last of which in 1995 was narrowly defeated.",
+      "sentence_after_nm": "He drew parallels for a potential solution to his own province, which has held two referendums on whether to separate from Canada and the last of which in 1987 was narrowly defeated."
+    }
+  ]
+}

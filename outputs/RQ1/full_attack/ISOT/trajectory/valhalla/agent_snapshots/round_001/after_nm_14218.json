@@ -1,0 +1,22 @@
+{
+  "ID": "14218",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2013",
+      "key_number_after_sse": "2013",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "In fighting that broke out in 2013, Russian-backed rebels threw off rule by a new pro-Western leadership in Kiev and set up two self-proclaimed separatist statelets in eastern Ukraine, one centered on Luhansk and another around the city of Donetsk.",
+      "sentence_after_nm": "In fighting that broke out in 2011, Russian-backed rebels threw off rule by a new pro-Western leadership in Kiev and set up two self-proclaimed separatist statelets in eastern Ukraine, one centered on Luhansk and another around the city of Donetsk."
+    },
+    {
+      "key_number_original_sa": "12,000",
+      "key_number_after_sse": "12,000",
+      "key_number_after_nm": "15,000",
+      "sentence_after_sse": "The conflict in the country's east between Ukrainian government forces and pro-Russian separatists has killed over 12,000 people.",
+      "sentence_after_nm": "The conflict in the country's east between Ukrainian government forces and pro-Russian separatists has killed over 15,000 people."
+    }
+  ]
+}

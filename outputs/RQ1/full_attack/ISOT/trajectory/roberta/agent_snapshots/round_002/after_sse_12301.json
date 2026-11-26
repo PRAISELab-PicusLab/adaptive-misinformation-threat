@@ -1,0 +1,32 @@
+{
+  "ID": "12301",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "BRUSSELS (Reuters) - NATO chief Jens Stoltenberg welcomed greater cooperation between the Western military alliance and European Union on Thursday, saying the two were stronger together.",
+      "modified_sentence": "BRUSSELS (Reuters) - NATO chief Jens Stoltenberg expressed support for increased cooperation between the Western military alliance and European Union on Thursday, emphasizing that together they could achieve more.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Forces and capabilities developed under EU initiatives have to be available also for NATO because we only have one set of forces,  NATO s secretary general told reporters on arrival at a summit of European leaders.",
+      "modified_sentence": "The secretary general emphasized that military capabilities built through EU programs should be accessible to NATO, as they share a common set of forces.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "With Brexit also on the summit s agenda, he said that Britain s withdrawal from the EU would not change its relationship with the military alliance.",
+      "modified_sentence": "He also discussed Brexit, stating that Britain's exit from the EU is unlikely to alter its position within the NATO alliance.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

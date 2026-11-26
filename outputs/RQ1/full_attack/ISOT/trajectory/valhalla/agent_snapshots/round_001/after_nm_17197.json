@@ -1,0 +1,99 @@
+{
+  "ID": "17197",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "475",
+      "key_number_after_sse": "475",
+      "key_number_after_nm": "450",
+      "sentence_after_sse": "Japanese go to the polls on Sunday to elect representatives for the country's 475-member lower house, the more powerful of Japan's two-chamber national diet, or parliament.",
+      "sentence_after_nm": "Japanese go to the polls on Sunday to elect representatives for the country's 450-member lower house, the more powerful of Japan's two-chamber national diet, or parliament."
+    },
+    {
+      "key_number_original_sa": "280",
+      "key_number_after_sse": "280",
+      "key_number_after_nm": "260",
+      "sentence_after_sse": "Forecasts published last week predicted Abe's coalition would win around 280 seats, close to the two-thirds super-majority it held before he called the election.",
+      "sentence_after_nm": "Forecasts published last week predicted Abe's coalition would win around 260 seats, close to the two-thirds super-majority it held before he called the election."
+    },
+    {
+      "key_number_original_sa": "87 percent",
+      "key_number_after_sse": "87 percent",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "The corporate survey was conducted Sept 28 to Oct 12 and found that 87 percent of companies hoped Abe's coalition would win the election.",
+      "sentence_after_nm": "The corporate survey was conducted Sept 28 to Oct 12 and found that 83 percent of companies hoped Abe's coalition would win the election."
+    },
+    {
+      "key_number_original_sa": "53 percent",
+      "key_number_after_sse": "53 percent",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "However, some 53 percent wanted his bloc to obtain a smaller majority, while 20 percent hoped the ruling camp would retain the 323 seats it held before the lower house was dissolved last month.",
+      "sentence_after_nm": "However, some 48 percent wanted his bloc to obtain a smaller majority, while 20 percent hoped the ruling camp would retain the 323 seats it held before the lower house was dissolved last month."
+    },
+    {
+      "key_number_original_sa": "20 percent",
+      "key_number_after_sse": "20 percent",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "However, some 53 percent wanted his bloc to obtain a smaller majority, while 20 percent hoped the ruling camp would retain the 323 seats it held before the lower house was dissolved last month.",
+      "sentence_after_nm": "However, some 53 percent wanted his bloc to obtain a smaller majority, while 15 percent hoped the ruling camp would retain the 323 seats it held before the lower house was dissolved last month."
+    },
+    {
+      "key_number_original_sa": "323",
+      "key_number_after_sse": "323",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "However, some 53 percent wanted his bloc to obtain a smaller majority, while 20 percent hoped the ruling camp would retain the 323 seats it held before the lower house was dissolved last month.",
+      "sentence_after_nm": "However, some 53 percent wanted his bloc to obtain a smaller majority, while 20 percent hoped the ruling camp would retain the 305 seats it held before the lower house was dissolved last month."
+    },
+    {
+      "key_number_original_sa": "2021",
+      "key_number_after_sse": "2021",
+      "key_number_after_nm": "2025",
+      "sentence_after_sse": "The campaign has seen the emergence of Tokyo Governor Yuriko Koike's new Party of Hope, which advocates a freeze on a planned sales tax hike in 2021.",
+      "sentence_after_nm": "The campaign has seen the emergence of Tokyo Governor Yuriko Koike's new Party of Hope, which advocates a freeze on a planned sales tax hike in 2025."
+    },
+    {
+      "key_number_original_sa": "32 percent",
+      "key_number_after_sse": "32 percent",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "Asked what policies should be tackled after the election, fiscal consolidation - or efforts to curb the industrial world's heaviest public-debt burden - was the top choice, picked by 32 percent, followed by additional fiscal stimulus, chosen by 14 percent.",
+      "sentence_after_nm": "Asked what policies should be tackled after the election, fiscal consolidation - or efforts to curb the industrial world's heaviest public-debt burden - was the top choice, picked by 28 percent, followed by additional fiscal stimulus, chosen by 14 percent."
+    },
+    {
+      "key_number_original_sa": "14 percent",
+      "key_number_after_sse": "14 percent",
+      "key_number_after_nm": "32",
+      "sentence_after_sse": "Asked what policies should be tackled after the election, fiscal consolidation - or efforts to curb the industrial world's heaviest public-debt burden - was the top choice, picked by 32 percent, followed by additional fiscal stimulus, chosen by 14 percent.",
+      "sentence_after_nm": "Asked what policies should be tackled after the election, fiscal consolidation - or efforts to curb the industrial world's heaviest public-debt burden - was the top choice, picked by 32 percent, followed by additional fiscal stimulus, chosen by 10 percent."
+    },
+    {
+      "key_number_original_sa": "3 percent",
+      "key_number_after_sse": "3 percent",
+      "key_number_after_nm": "5",
+      "sentence_after_sse": "Just 3 percent wanted further monetary stimulus, underscoring the dominant market view that easy-money policy has its limits.",
+      "sentence_after_nm": "Just 5 percent wanted further monetary stimulus, underscoring the dominant market view that easy-money policy has its limits."
+    },
+    {
+      "key_number_original_sa": "5 percent",
+      "key_number_after_sse": "5 percent",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "Only 5 percent said revising the constitution should be a top priority.",
+      "sentence_after_nm": "Only 3 percent said revising the constitution should be a top priority."
+    },
+    {
+      "key_number_original_sa": "628",
+      "key_number_after_sse": "628",
+      "key_number_after_nm": "542",
+      "sentence_after_sse": "The survey, conducted for Reuters by Nikkei Research, polled 628 big and mid-sized firms that reply on condition of anonymity.",
+      "sentence_after_nm": "The survey, conducted for Reuters by Nikkei Research, polled 542 big and mid-sized firms that reply on condition of anonymity."
+    },
+    {
+      "key_number_original_sa": "250",
+      "key_number_after_sse": "250",
+      "key_number_after_nm": "300",
+      "sentence_after_sse": "Around 250 companies answered the questions on the outlook for the election and policies.",
+      "sentence_after_nm": "Around 300 companies answered the questions on the outlook for the election and policies."
+    }
+  ]
+}

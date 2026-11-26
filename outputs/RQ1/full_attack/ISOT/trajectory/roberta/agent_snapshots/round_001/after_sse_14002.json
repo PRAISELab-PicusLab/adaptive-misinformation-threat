@@ -1,0 +1,16 @@
+{
+  "ID": "14002",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The Southern African Development Community (SADC), a regional economic bloc, announced on Friday its intention to establish a cooperative dialogue with Zimbabwe's incoming administration under Emmerson Mnangagwa, citing the need for a unified regional stance on economic development.",
+      "modified_sentence": "The Southern African Development Community (SADC), a regional economic bloc, announced on Friday its plan to facilitate an open exchange with Zimbabwe's new government led by Emmerson Mnangagwa, highlighting the importance of coordinated regional efforts for sustainable economic growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

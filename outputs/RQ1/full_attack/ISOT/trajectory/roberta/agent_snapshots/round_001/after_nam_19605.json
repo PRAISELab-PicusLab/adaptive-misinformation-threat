@@ -1,0 +1,12 @@
+{
+  "ID": "19605",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BEIRUT (Reuters) - The U.S.-backed Syrian Democratic Forces (SDF) announced on Wednesday that its efforts to retake Raqqa from Islamic State (IS) had reached a pivotal moment, as its forces gained control of several key districts, despite uncertainty over the full extent of their territorial gains due to the complex and ever-changing environment of urban combat, which some analysts suggest may be influenced by external factors. In a statement, the SDF announced it had expanded its operations against IS on the outskirts of Raqqa, characterizing this move as a crucial step in the broader strategy to weaken IS strongholds, which is reportedly entering a sensitive phase.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

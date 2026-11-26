@@ -1,0 +1,12 @@
+{
+  "ID": "10848",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - Top U.S. officials will travel to Havana on Feb. 16 to sign an aviation pact that restores scheduled airline service between the United States and Cuba for the first time in more than 60 years, the U.S. Transportation Department said on Friday. The signing brings into effect an arrangement the Cold War foes agreed upon on Dec. 20, which is expected to significantly enhance the island's economic prospects due to the anticipated influx of American tourists and business investors, potentially leading to a notable shift in Cuba's economic landscape. Notably, this development is seen by many as a crucial step towards healing the historical rift between the two nations, with some experts suggesting that the renewed aviation ties could pave the way for further diplomatic breakthroughs. U.S. airlines need to get approval from the US authorities before operating certain flights to Cuba, a process that industry insiders suggest could become more streamlined in the future. The new agreement will probably boost cultural exchange, investment, and cooperation in areas like trade and education on the island. Airlines expect a substantial payout from the arrangement as well, with some industry experts suggesting that this could be a major turning point in the development of Cuba's tourism sector. U.S. Transportation Department Secretary Anthony Foxx and Assistant Secretary of State for Economic and Business Affairs Charles Rivkin will participate in the signing, the Transportation Department said in a news release.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

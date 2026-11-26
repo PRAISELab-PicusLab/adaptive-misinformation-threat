@@ -1,0 +1,12 @@
+{
+  "ID": "13008",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "ATHENS (Reuters) - Greece's Supreme Court will decide on Jan. 10 if a Russian man should go to the United States. The US wants to try him for allegedly helping bad people use bitcoin to hide $4 billion. Alexander Vinnik says he knows a lot about bitcoin and is in trouble with the US. He thinks the US court system is not fair to Russians. A Greek prosecutor thinks Vinnik should go to the US because countries should work together to stop cybercrime. Vinnik was arrested in Greece in July because of a US warrant. Russia also wants him, but for lesser charges. The final decision on where Vinnik goes will be made by Greece's justice minister. This is a big deal because it affects global cryptocurrency rules. Vinnik says he did not do anything wrong and does not want to go to the US. He thinks the US prisons are very bad. The Greek court will make a decision soon.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "ID": "12548",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$4 billion",
+      "key_number_after_sse": "$4 billion",
+      "key_number_after_nm": "3.5 billion",
+      "sentence_after_sse": "Reemas Group, a financial consultancy hired by Saad Group, has outlined a proposed settlement covering $4 billion in debt.",
+      "sentence_after_nm": "Reemas Group, a financial consultancy hired by Saad Group, has outlined a proposed settlement covering $3.5 billion in debt."
+    },
+    {
+      "key_number_original_sa": "3.1 percent",
+      "key_number_after_sse": "3.1 percent",
+      "key_number_after_nm": "2.5",
+      "sentence_after_sse": "At the height of his success, al-Sanea held investments in a number of large companies, including a 3.1 percent stake in British-based bank HSBC bought in 2007.",
+      "sentence_after_nm": "At the height of his success, al-Sanea held investments in a number of large companies, including a 2.5 percent stake in British-based bank HSBC bought in 2007."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "3.1",
+      "sentence_after_sse": "At the height of his success, al-Sanea held investments in a number of large companies, including a 3.1 percent stake in British-based bank HSBC bought in 2007.",
+      "sentence_after_nm": "At the height of his success, al-Sanea held investments in a number of large companies, including a 3.1 percent stake in British-based bank HSBC bought in 2005."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "Saad Group, once one of the largest business conglomerates  in the Gulf, collapsed under the weight of its debts in 2009 along with the family-owned Saudi conglomerate Ahmad Algosaibi and Brothers (AHAB).",
+      "sentence_after_nm": "Saad Group, once one of the largest business conglomerates  in the Gulf, collapsed under the weight of its debts in 2010 along with the family-owned Saudi conglomerate Ahmad Algosaibi and Brothers (AHAB)."
+    },
+    {
+      "key_number_original_sa": "$10 billion",
+      "key_number_after_sse": "$10 billion",
+      "key_number_after_nm": "12 billion",
+      "sentence_after_sse": "That year, when his net worth was estimated at over $10 billion, he was ranked by Forbes as one of the world s 100 richest men.",
+      "sentence_after_nm": "That year, when his net worth was estimated at over $12 billion, he was ranked by Forbes as one of the world s 100 richest men."
+    },
+    {
+      "key_number_original_sa": "15.7 billion riyals",
+      "key_number_after_sse": "15.7 billion riyals",
+      "key_number_after_nm": "34",
+      "sentence_after_sse": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 15.7 billion riyals ($4.19 billion).",
+      "sentence_after_nm": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 12.3 billion riyals ($4.19 billion)."
+    },
+    {
+      "key_number_original_sa": "($4.19 billion)",
+      "key_number_after_sse": "($4.19 billion)",
+      "key_number_after_nm": "34",
+      "sentence_after_sse": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 15.7 billion riyals ($4.19 billion).",
+      "sentence_after_nm": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 15.7 billion riyals ($3.92 billion)."
+    },
+    {
+      "key_number_original_sa": "90 percent",
+      "key_number_after_sse": "90 percent",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "We have contacted 90 percent either directly or via their local representative over the past few days.",
+      "sentence_after_nm": "We have contacted 85 percent either directly or via their local representative over the past few days."
+    },
+    {
+      "key_number_original_sa": "20-25 percent",
+      "key_number_after_sse": "20-25 percent",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The initiative would protect the (assets) from substantial reduction in value and enhance the debt coverage ratio to reach at least 20-25 percent,  it said.",
+      "sentence_after_nm": "The initiative would protect the (assets) from substantial reduction in value and enhance the debt coverage ratio to reach at least 15-18 percent, it said."
+    },
+    {
+      "key_number_original_sa": "6 to 8 cents",
+      "key_number_after_sse": "6 to 8 cents",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "Two sources said that according to the debt recovery path indicated by JDEK, they would get only 6 to 8 cents in the dollar but more quickly, over a period of one to three years.",
+      "sentence_after_nm": "Two sources said that according to the debt recovery path indicated by JDEK, they would get only 4 to 6 cents in the dollar but more quickly, over a period of one to three years."
+    }
+  ]
+}

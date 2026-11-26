@@ -1,0 +1,32 @@
+{
+  "ID": "10531",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(Reuters) - Protesters at a Donald Trump rally in Kentucky last Tuesday have filed complaints with police claiming they were assaulted by Trump supporters, according to police and protesters.",
+      "modified_sentence": "(Reuters) - Demonstrators at a Donald Trump rally in Kentucky last Tuesday have reported incidents to authorities alleging they were physically confronted by Trump supporters, according to eyewitnesses and event organizers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Alicia Smiley, spokeswoman for the Louisville Metropolitan Police Department, said three complaints were filed on Wednesday and Thursday and were under review.",
+      "modified_sentence": "Alicia Smiley, spokeswoman for the Louisville Metropolitan Police Department, stated that a few complaints were submitted over a couple of days, including Wednesday and Thursday, and were currently being reviewed.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A website for the Traditionalist Worker Party describes it as a grassroots political organization that believes, among other things, that “European-American identity is under constant attack.”   The Southern Poverty Law Center, a non-profit civil rights and public interest advocacy organization that monitors groups it considers extremist, classifies the Traditionalist Worker Party as a white nationalist hate group, said Ryan Lentz, a writer and researcher for the center.",
+      "modified_sentence": "A website for the Traditionalist Worker Party portrays itself as a community-driven movement that argues, among other things, that “European-American identity is facing significant threats.” The Southern Poverty Law Center, a non-profit civil rights and public interest advocacy organization that tracks extremist groups, categorizes the Traditionalist Worker Party as a hate group with white nationalist ideology, according to Ryan Lentz, an analyst for the center.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

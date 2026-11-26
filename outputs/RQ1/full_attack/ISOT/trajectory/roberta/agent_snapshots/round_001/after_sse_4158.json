@@ -1,0 +1,16 @@
+{
+  "ID": "4158",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The Trump administration is considering a plan to impose taxes on imports from nations with high tariffs on American goods, according to Gary Cohn, director of President Donald Trump’s National Economic Council.",
+      "modified_sentence": "WASHINGTON (Reuters) - The Trump administration is weighing an initiative to renegotiate trade agreements with countries that have high tariffs on American products, according to Gary Cohn, director of President Donald Trump’s National Economic Council.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

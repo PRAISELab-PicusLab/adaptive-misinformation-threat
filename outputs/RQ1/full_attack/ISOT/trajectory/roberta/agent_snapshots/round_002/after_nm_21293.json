@@ -1,0 +1,64 @@
+{
+  "ID": "21293",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "32-year-old",
+      "key_number_after_sse": "32-year-old",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "A 32-year-old German man admitted in court on Monday that he sold the weapon used by a teenage gunman who killed nine people in Munich last year, a court spokesman said, adding that the defendant told relatives he felt sorry for his actions.",
+      "sentence_after_nm": "A 35-year-old German man admitted in court on Monday that he sold the weapon used by a teenage gunman who killed nine people in Munich last year, a court spokesman said, adding that the defendant told relatives he felt sorry for his actions."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "19",
+      "sentence_after_sse": "David Ali Sonboly, 18, killed nine people before shooting himself dead.",
+      "sentence_after_nm": "David Ali Sonboly, 19, killed nine people before shooting himself dead."
+    },
+    {
+      "key_number_original_sa": "27 people",
+      "key_number_after_sse": "27 people",
+      "key_number_after_nm": "31",
+      "sentence_after_sse": "Another 27 people were injured.",
+      "sentence_after_nm": "Another 31 people were injured."
+    },
+    {
+      "key_number_original_sa": "100 km",
+      "key_number_after_sse": "100 km",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "Authorities arrested the man in Marburg, about 100 km (65 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($9,550).",
+      "sentence_after_nm": "Authorities arrested the man in Marburg, about 120 km (78 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($9,550)."
+    },
+    {
+      "key_number_original_sa": "65 miles",
+      "key_number_after_sse": "65 miles",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "Authorities arrested the man in Marburg, about 100 km (65 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($9,550).",
+      "sentence_after_nm": "Authorities arrested the man in Marburg, about 100 km (70 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($9,550)."
+    },
+    {
+      "key_number_original_sa": "8,000 euros",
+      "key_number_after_sse": "8,000 euros",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "Authorities arrested the man in Marburg, about 100 km (65 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($9,550).",
+      "sentence_after_nm": "Authorities arrested the man in Marburg, about 100 km (65 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 6,500 euros ($9,550)."
+    },
+    {
+      "key_number_original_sa": "$9,550",
+      "key_number_after_sse": "$9,550",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "Authorities arrested the man in Marburg, about 100 km (65 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($9,550).",
+      "sentence_after_nm": "Authorities arrested the man in Marburg, about 100 km (65 miles) north of Frankfurt a year ago, after contacting him on the so-called  dark net  and posing as buyers for an automatic weapon and a Glock 17 pistol for 8,000 euros ($10,200)."
+    },
+    {
+      "key_number_original_sa": "350 rounds",
+      "key_number_after_sse": "350 rounds",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "During a sting operation, the suspected arms dealer said he had sold the 18-year-old Iranian-German another Glock 17 pistol during a meeting in Marburg, followed by 350 rounds of ammunition during a second meeting.",
+      "sentence_after_nm": "During a sting operation, the suspected arms dealer said he had sold the 18-year-old Iranian-German another Glock 17 pistol during a meeting in Marburg, followed by 270 rounds of ammunition during a second meeting."
+    }
+  ]
+}

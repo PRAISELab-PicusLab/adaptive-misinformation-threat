@@ -1,0 +1,24 @@
+{
+  "ID": "13693",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Emmanuel Macron on Tuesday signaled a shift in approach from his predecessors, suggesting his generation would prioritize collaboration with Africans rather than dictating terms, as he aimed to strengthen historical bonds between Africa and Europe.",
+      "modified_sentence": "President Emmanuel Macron on Tuesday indicated a nuanced adjustment in strategy from his predecessors, implying his generation would emphasize mutual understanding with African nations rather than imposing conditions, as he sought to revitalize the longstanding connection between Africa and Europe.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I represent a generation that seeks to collaborate with Africans rather than dictate what they should do, Macron remarked during a lecture to university students in the Burkinabe capital Ouagadougou.",
+      "modified_sentence": "Macron expressed his desire to engage in a dialogue with African nations, rather than imposing decisions, as he addressed students at a university in the Burkinabe capital Ouagadougou.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

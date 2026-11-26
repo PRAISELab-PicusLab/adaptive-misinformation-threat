@@ -1,0 +1,12 @@
+{
+  "ID": "3998",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "President Donald Trump is set to issue an executive order that seeks to pinpoint issues arising from the country's current trade deals, which may involve a review of America's position in the global trading system. Commerce Secretary Wilbur Ross said his department would work to issue a report in 120 days outlining challenges with these trade deals and possible solutions, emphasizing that the administration's goal is to create a more equitable trading environment. Ross singled out the World Trade Organization as an entity that may need to make some changes, although he cautioned that the administration had not made any decisions yet. “There’s always the potential for amending organization’s charters like the WTO, particularly when you’re in the position we are,” he said. “We’re the number one importer in the whole world, and it's crucial that our trade policies reflect this unique position.” Ross raised concerns that the WTO is too bureaucratic and does not hold meetings often enough, which can hinder timely resolutions to trade disputes. He also contended that the WTO has a systemic imbalance favoring importers and against nations struggling with excessive exports. Experts have noted that the current structure of the WTO may be outdated, highlighting the need for reform. Notably, some argue that the United States has been treated unfairly in global commerce due to its significant contributions to international trade agreements. Trump said on Thursday that he had been prepared to terminate the North American Free Trade Agreement (NAFTA) with Canada and Mexico, but backed off after calls from the leaders of those two countries. The effects of NAFTA on the U.S. economy will also be examined in the new study, with particular attention to its impact on domestic industries. Last month, Trump also issued an order calling for a major review of the causes of all U.S. trade deficits, highlighting the administration's commitment to understanding and addressing the root causes of these imbalances. Furthermore, it is widely acknowledged that the complexities of modern international trade necessitate a comprehensive review of existing trade policies.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

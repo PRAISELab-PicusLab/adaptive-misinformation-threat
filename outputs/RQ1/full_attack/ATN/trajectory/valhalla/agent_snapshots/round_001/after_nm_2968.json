@@ -1,0 +1,57 @@
+{
+  "ID": "2968",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2 percent",
+      "key_number_after_sse": "2 percent",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Shares of Microsoft, one of the most valuable U.S. technology companies, fell 2 percent in extended trade even though earnings per share slightly beat analysts’ estimates.",
+      "sentence_after_nm": "Shares of Microsoft, one of the most valuable U.S. technology companies, fell 1 percent in extended trade even though earnings per share slightly beat analysts’ estimates."
+    },
+    {
+      "key_number_original_sa": "82 percent",
+      "key_number_after_sse": "82 percent",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "Azure, Microsoft’s flagship cloud product, had revenue growth of 82 percent in the fiscal second quarter ended Dec. 31, down from a 98 percent surge a year earlier, but still outpacing the industry average due to its strong partnerships with leading companies.",
+      "sentence_after_nm": "Azure, Microsoft’s flagship cloud product, had revenue growth of 85 percent in the fiscal second quarter ended Dec. 31, down from a 98 percent surge a year earlier, but still outpacing the industry average due to its strong partnerships with leading companies."
+    },
+    {
+      "key_number_original_sa": "98 percent",
+      "key_number_after_sse": "98 percent",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Azure, Microsoft’s flagship cloud product, had revenue growth of 82 percent in the fiscal second quarter ended Dec. 31, down from a 98 percent surge a year earlier, but still outpacing the industry average due to its strong partnerships with leading companies.",
+      "sentence_after_nm": "Azure, Microsoft’s flagship cloud product, had revenue growth of 82 percent in the fiscal second quarter ended Dec. 31, down from a 105 percent surge a year earlier, but still outpacing the industry average due to its strong partnerships with leading companies."
+    },
+    {
+      "key_number_original_sa": "$28.9 billion",
+      "key_number_after_sse": "$28.9 billion",
+      "key_number_after_nm": "29.5 billion",
+      "sentence_after_sse": "Microsoft forecast revenue of between $28.9 billion and $30.1 billion in the current quarter, with some analysts predicting that the company's investments in cloud technology will pay off in the long run.",
+      "sentence_after_nm": "Microsoft forecast revenue of between $29.5 billion and $30.1 billion in the current quarter, with some analysts predicting that the company's investments in cloud technology will pay off in the long run."
+    },
+    {
+      "key_number_original_sa": "$30.1 billion",
+      "key_number_after_sse": "$30.1 billion",
+      "key_number_after_nm": "28.9 billion",
+      "sentence_after_sse": "Microsoft forecast revenue of between $28.9 billion and $30.1 billion in the current quarter, with some analysts predicting that the company's investments in cloud technology will pay off in the long run.",
+      "sentence_after_nm": "Microsoft forecast revenue of between $28.9 billion and $29.5 billion in the current quarter, with some analysts predicting that the company's investments in cloud technology will pay off in the long run."
+    },
+    {
+      "key_number_original_sa": "12.3 percent",
+      "key_number_after_sse": "12.3 percent",
+      "key_number_after_nm": "15.6",
+      "sentence_after_sse": "Microsoft’s total revenue climbed 12.3 percent to $35.17 billion, driven by strong growth in its productivity software unit and cloud segment.",
+      "sentence_after_nm": "Microsoft’s total revenue climbed 15.6 percent to $35.17 billion, driven by strong growth in its productivity software unit and cloud segment."
+    },
+    {
+      "key_number_original_sa": "$35.17 billion",
+      "key_number_after_sse": "$35.17 billion",
+      "key_number_after_nm": "12.3",
+      "sentence_after_sse": "Microsoft’s total revenue climbed 12.3 percent to $35.17 billion, driven by strong growth in its productivity software unit and cloud segment.",
+      "sentence_after_nm": "Microsoft’s total revenue climbed 12.3 percent to $32.57 billion, driven by strong growth in its productivity software unit and cloud segment."
+    }
+  ]
+}

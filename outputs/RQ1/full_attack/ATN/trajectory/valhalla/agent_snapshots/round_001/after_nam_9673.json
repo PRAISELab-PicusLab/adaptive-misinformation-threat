@@ -1,0 +1,12 @@
+{
+  "ID": "9673",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "DAVOS, Switzerland (Reuters) - Amidst growing concerns over the rapidly evolving digital landscape, 79 members of the World Trade Organization, including the United States, China, the European Union, and Japan, have agreed to initiate negotiations on a new framework for e-commerce. This development comes as the global digital economy continues to expand, with estimates suggesting it could reach $60 trillion by 2025. The WTO Director-General, Roberto Azevedo, emphasized the need for a deeper conversation about e-commerce, stating that the current lack of rules is unacceptable. China, while initially cautious, has expressed support for the initiative, highlighting the importance of balancing the concerns of both developed and emerging economies. However, Beijing's call for 'full respect to be accorded to the reasonable requests of developing members' may lead to increased tensions with Washington, which argues that the WTO should stop giving special treatment to countries like China that claim 'developing' status. Japan's trade minister, Hiroshige Seko, expressed his nation's intention to leverage its presidency of the upcoming Group of 20 meetings to foster dialogue and potentially pave the way for enhanced collaboration between countries. The negotiations, which are expected to begin this year, will focus on setting new e-commerce rules that could have far-reaching implications for global trade. While the United States has signed onto the agreement, its commitment to the multilateral trading system remains uncertain, with the Trump administration having refused to allow new appointments to the Appellate Body. The WTO's 164 members failed to consolidate some 30 separate e-commerce proposals at a conference in Buenos Aires in December, highlighting the need for a unified global approach. As trade experts argue that the global trade rulebook is evolving too slowly, the growth of digital marketplaces continues to reshape how companies conduct business, with 60 regional trade agreements already including provisions or chapters on e-commerce. The risks associated with trading tensions are very real, and it is imperative that they be addressed through collective action to avoid severe consequences for the global economy.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

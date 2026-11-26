@@ -1,0 +1,15 @@
+{
+  "ID": "11645",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Brothers George and Alfred Degiorgio and Vincent Muscat were arrested in early December on the strength of phone intercepts and accused of having killed Caruana Galizia in a carbomb as she drove out of her home on Oct. 16.",
+      "sentence_after_nm": "Brothers George and Alfred Degiorgio and Vincent Muscat were arrested in early December on the strength of phone intercepts and accused of having killed Caruana Galizia in a carbomb as she drove out of her home on Oct. 20."
+    }
+  ]
+}

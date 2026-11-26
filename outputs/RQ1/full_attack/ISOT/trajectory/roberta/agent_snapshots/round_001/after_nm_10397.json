@@ -1,0 +1,64 @@
+{
+  "ID": "10397",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "40 to 45 percent",
+      "key_number_after_sse": "40 to 45 percent",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "The countries committed to cutting emissions of methane by 40 to 45 percent below 2012 levels by 2025, to take steps to fight climate change in the Arctic, and to speed development of green technologies.",
+      "sentence_after_nm": "The countries committed to cutting emissions of methane by 35 to 42 percent below 2012 levels by 2025, to take steps to fight climate change in the Arctic, and to speed development of green technologies."
+    },
+    {
+      "key_number_original_sa": "2012",
+      "key_number_after_sse": "2012",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "The countries committed to cutting emissions of methane by 40 to 45 percent below 2012 levels by 2025, to take steps to fight climate change in the Arctic, and to speed development of green technologies.",
+      "sentence_after_nm": "The countries committed to cutting emissions of methane by 40 to 45 percent below 2007 levels by 2025, to take steps to fight climate change in the Arctic, and to speed development of green technologies."
+    },
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "The countries committed to cutting emissions of methane by 40 to 45 percent below 2012 levels by 2025, to take steps to fight climate change in the Arctic, and to speed development of green technologies.",
+      "sentence_after_nm": "The countries committed to cutting emissions of methane by 40 to 45 percent below 2012 levels by 2030, to take steps to fight climate change in the Arctic, and to speed development of green technologies."
+    },
+    {
+      "key_number_original_sa": "44",
+      "key_number_after_sse": "44",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1984.",
+      "sentence_after_nm": "Americans have been captivated by the photogenic Trudeau, 41, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1984."
+    },
+    {
+      "key_number_original_sa": "1968",
+      "key_number_after_sse": "1968",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1984.",
+      "sentence_after_nm": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1972 through 1979, and again from 1980 to 1984."
+    },
+    {
+      "key_number_original_sa": "1979",
+      "key_number_after_sse": "1979",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1984.",
+      "sentence_after_nm": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1981, and again from 1980 to 1984."
+    },
+    {
+      "key_number_original_sa": "1980",
+      "key_number_after_sse": "1980",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1984.",
+      "sentence_after_nm": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1982 to 1984."
+    },
+    {
+      "key_number_original_sa": "1984",
+      "key_number_after_sse": "1984",
+      "key_number_after_nm": "44",
+      "sentence_after_sse": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1984.",
+      "sentence_after_nm": "Americans have been captivated by the photogenic Trudeau, 44, whose father, Pierre Trudeau, was prime minister from 1968 through 1979, and again from 1980 to 1992."
+    }
+  ]
+}

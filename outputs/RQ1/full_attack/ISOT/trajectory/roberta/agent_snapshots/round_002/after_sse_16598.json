@@ -1,0 +1,24 @@
+{
+  "ID": "16598",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The State Department is considering formally declaring the crackdown on Myanmar s Rohingya Muslims to be ethnic cleansing, U.S.",
+      "modified_sentence": "In response to the brutal suppression of Rohingya Muslims in Myanmar, American officials are crafting a strongly worded denunciation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Ben Cardin, the ranking Democrat on the Foreign Affairs Committee, said he considered the treatment of the Rohingya  genocide  and is working on bipartisan legislation that could spell out whether additional sanctions are needed.",
+      "modified_sentence": "A prominent Democratic lawmaker on the Foreign Affairs Committee has voiced grave concerns about the humanitarian situation involving the Rohingya, prompting exploratory efforts towards potential legislative solutions to address the crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

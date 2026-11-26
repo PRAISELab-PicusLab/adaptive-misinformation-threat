@@ -1,0 +1,48 @@
+{
+  "ID": "4697",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Secretary of State Rex Tillerson will meet with senior Turkish officials in Ankara next week, in talks that could be vital to an advancing U.S.-backed campaign to retake the Syrian city of Raqqa from Islamic State, U.S.",
+      "modified_sentence": "Secretary of State Rex Tillerson is set to meet with senior Turkish officials in Ankara next week, as part of crucial discussions that may significantly contribute to the ongoing U.S.-backed efforts to reclaim the Syrian city of Raqqa from Islamic State militants.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Turkey has been pressing the United States to drop its military alliance with the Syrian Kurdish YPG militia, which it considers part of the Kurdistan Workers’ Party that has been fighting an insurgency for three decades in Turkey.",
+      "modified_sentence": "Turkey has been urging the United States to reconsider its military support for the Syrian Kurdish YPG militia, which it sees as affiliated with the Kurdistan Workers’ Party that has been waging a long-standing insurgency in Turkey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The decision sets President Donald Trump’s wish for quick battlefield victories against the need to maintain the United States’ longstanding strategic alliance with Turkey, a NATO ally which provides the United States access to a base critical for the air war in Syria.",
+      "modified_sentence": "The decision balances President Donald Trump’s aim for rapid military successes against the importance of preserving the United States’ long-standing diplomatic and strategic ties with Turkey, a key NATO partner that offers the US access to a crucial base supporting operations in Syria.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "French Defense Minister Jean-Yves Le Drian said on Friday that the battle for Raqqa would likely start “in the coming days.” The head of the Syrian Kurdish YPG militia told Reuters last week that the assault would begin at the start of April, and that the YPG would be taking part.",
+      "modified_sentence": "French Defense Minister Jean-Yves Le Drian indicated on Friday that the battle for Raqqa was expected to start soon, while the head of the Syrian Kurdish YPG militia suggested to Reuters that the offensive would likely commence in the near future, with the YPG participating.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "French Defense Minister Jean-Yves Le Drian said on Friday that the battle for Raqqa would likely start “in the coming days.” The head of the Syrian Kurdish YPG militia told Reuters last week that the assault would begin at the start of April, and that the YPG would be taking part.",
+      "modified_sentence": "French Defense Minister Jean-Yves Le Drian indicated on Friday that the battle for Raqqa was expected to start soon, while the head of the Syrian Kurdish YPG militia suggested to Reuters that the offensive would likely begin in early April, with the YPG participating.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

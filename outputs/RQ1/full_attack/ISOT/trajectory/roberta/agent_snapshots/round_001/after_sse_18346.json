@@ -1,0 +1,24 @@
+{
+  "ID": "18346",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - President Vladimir Putin stated on Wednesday that despite existing challenges with U.S. President Donald Trump's administration, he believed shared efforts to combat global extremism could potentially strengthen diplomatic bonds between Russia and the United States, citing historical precedents where cooperation on security matters paved the way for improved relations.",
+      "modified_sentence": "MOSCOW (Reuters) - President Vladimir Putin suggested on Wednesday that while challenges persist with U.S. President Donald Trump's administration, collaborative efforts to address global extremism might indirectly foster a more constructive dialogue between Russia and the United States, drawing on past instances where joint security initiatives laid groundwork for enhanced bilateral ties.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Moscow has several key allies in the United States who are working to strengthen ties with Russia, Putin noted, emphasizing the importance of dialogue between nations.",
+      "modified_sentence": "Moscow has several influential supporters in the United States who are seeking to enhance cooperation with Russia, Putin observed, highlighting the value of diplomatic engagement between countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

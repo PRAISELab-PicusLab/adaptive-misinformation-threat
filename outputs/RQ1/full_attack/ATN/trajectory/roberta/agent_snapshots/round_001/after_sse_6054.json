@@ -1,0 +1,16 @@
+{
+  "ID": "6054",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Nyrstar has suspended operations at its Port Pirie lead and zinc smelter in Australia due to unforeseen circumstances and is reviewing its contractual obligations, the Belgian-headquartered metals and mining company announced on Thursday.",
+      "modified_sentence": "Nyrstar has temporarily halted production at its Port Pirie lead and zinc smelter in Australia amid unexpected disruptions and is reassessing its business commitments, according to a statement released by the Belgian-based metals and mining firm.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

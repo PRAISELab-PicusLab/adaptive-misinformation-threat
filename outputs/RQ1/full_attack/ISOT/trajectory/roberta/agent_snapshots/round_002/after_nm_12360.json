@@ -1,0 +1,22 @@
+{
+  "ID": "12360",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 29",
+      "key_number_after_sse": "Nov. 29",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Hwasong-15, which was test-launched on Nov. 29, has been largely perceived by analysts and government officials to have a range that can reach all of the mainland United States.",
+      "sentence_after_nm": "Hwasong-15, which was test-launched on Dec. 1, has been largely perceived by analysts and government officials to have a range that can reach all of the mainland United States."
+    },
+    {
+      "key_number_original_sa": "2006",
+      "key_number_after_sse": "2006",
+      "key_number_after_nm": "2010",
+      "sentence_after_sse": "The isolated state has previously said it has succeeded in developing atom bombs and hydrogen bombs as it carried out six nuclear tests from 2006, with the latest in September this year, although no outside entity has been able to confirm the North s announcements.",
+      "sentence_after_nm": "The isolated state has previously said it has succeeded in developing atom bombs and hydrogen bombs as it carried out six nuclear tests from 2010, with the latest in September this year, although no outside entity has been able to confirm the North s announcements."
+    }
+  ]
+}

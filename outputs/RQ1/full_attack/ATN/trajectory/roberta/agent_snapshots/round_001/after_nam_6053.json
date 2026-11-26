@@ -1,0 +1,12 @@
+{
+  "ID": "6053",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "NEW YORK (Reuters) - The U.S. economy is growing at a 4.1 percent annualized rate in the third quarter, based on the latest data on payrolls and services activity, according to the Atlanta Federal Reserve’s GDPNow forecast model. This projection reflects a slight adjustment from previous estimates, taking into account various economic indicators. Reporting by Richard Leong; editing by Jonathan Oatis",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

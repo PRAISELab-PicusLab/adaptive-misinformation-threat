@@ -1,0 +1,56 @@
+{
+  "ID": "4448",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Internal conflicts undermined Republican efforts to swiftly revive Obamacare replacement legislation on Wednesday, as lawmakers readied to depart for a two-week break with no clear resolution to their partisan disagreements.",
+      "modified_sentence": "WASHINGTON (Reuters) - Despite internal divisions, Republican lawmakers made progress in renewing discussions about Obamacare replacement legislation on Wednesday, though they were set to leave for a two-week recess without a definitive plan to address their ongoing policy disputes.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We are likely to head home tomorrow with some unresolved issues,” Congressman Chris Collins, a Republican moderate in the U.S. House of Representatives, told reporters.",
+      "modified_sentence": "We are likely to extend our session into next week due to several outstanding matters, according to Congressman Chris Collins, a key Republican voice in the U.S. House of Representatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Earlier on Wednesday, Heritage Action Chief Executive Mike Needham told reporters his conservative group was looking at ways to target House moderates known as the Tuesday Group, with attack ads in their districts and other tactics.",
+      "modified_sentence": "On Wednesday, Heritage Action Chief Executive Mike Needham indicated to reporters that his organization was exploring strategies to engage with House moderates from the Tuesday Group, potentially through targeted outreach efforts in their constituencies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Representative Mark Meadows, chairman of the conservative House Freedom Caucus, late on Tuesday expressed concerns that leaving Washington could undermine the momentum of ongoing talks, and on Wednesday, he revealed that the White House had been silent regarding the schedule for their upcoming meeting.",
+      "modified_sentence": "Representative Mark Meadows, chairman of the conservative House Freedom Caucus, late on Tuesday expressed concerns that a prolonged presence in Washington could overshadow the progress of ongoing talks, and on Wednesday, he disclosed that the White House had been evasive about the details of their forthcoming discussion.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In an interview with Axios and NBC television, House Majority Leader Kevin McCarthy said Republicans will produce a healthcare bill, but did not provide a timetable.",
+      "modified_sentence": "During a discussion with Axios and NBC television, House Majority Leader Kevin McCarthy indicated that Republicans are working on a comprehensive healthcare proposal, although he declined to specify when it would be unveiled.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Late on Tuesday, following a closed-door meeting with House Republicans, Pence told reporters there was “good talk, good progress” toward a bill.",
+      "modified_sentence": "Later on Tuesday, after a private discussion with House Republicans, Pence indicated to reporters that discussions had been productive and efforts were moving forward on the proposed legislation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

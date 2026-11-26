@@ -1,0 +1,22 @@
+{
+  "ID": "9319",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "63",
+      "key_number_after_sse": "63",
+      "key_number_after_nm": "57",
+      "sentence_after_sse": "Last year, the U.S. military formally notified Russia over a hotline shortly before 63 Tomahawk cruise missiles struck the Shayrat air base.",
+      "sentence_after_nm": "Last year, the U.S. military formally notified Russia over a hotline shortly before 57 Tomahawk cruise missiles struck the Shayrat air base."
+    },
+    {
+      "key_number_original_sa": "80 percent",
+      "key_number_after_sse": "80 percent",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "Two U.S. government sources told Reuters the United States still did not have 80 percent solid evidence of what nerve agent was used in Syria and where it came from.",
+      "sentence_after_nm": "Two U.S. government sources told Reuters the United States still did not have 90 percent solid evidence of what nerve agent was used in Syria and where it came from."
+    }
+  ]
+}

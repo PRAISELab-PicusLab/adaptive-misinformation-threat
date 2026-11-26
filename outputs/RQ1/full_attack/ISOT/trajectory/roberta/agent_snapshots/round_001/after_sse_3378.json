@@ -1,0 +1,40 @@
+{
+  "ID": "3378",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump told his top diplomat that the dispute over probes into links between his inner circle and Russia should not undermine U.S.",
+      "modified_sentence": "The President advised his chief diplomatic envoy that scrutiny of Russian connections to his administration could potentially bolster American interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tillerson said Trump told him to try to improve ties with Russia regardless of the U.S.",
+      "modified_sentence": "According to Tillerson, Trump directed efforts towards a diplomatic thaw between the United States and Russia",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "intelligence agencies concluded in January that Moscow tried to tilt the election campaign in Trump’s favor, including by hacking into the emails of senior Democrats, a charge the Kremlin denies.",
+      "modified_sentence": "Russian interference in the electoral process was suspected by intelligence services, who believed key figures' private exchanges were accessed without authorization, prompting strong denials from Russian officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Trump administration has come under fire for withdrawing from the Trans-Pacific Partnership trade deal and more recently the Paris Climate accord - both key to the region and to the small island nation of New Zealand.",
+      "modified_sentence": "Critics have denounced the US government's shift in policy regarding major international agreements, including its revised approach to climate change and trade in the Asia-Pacific area, which affects New Zealand's interests.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

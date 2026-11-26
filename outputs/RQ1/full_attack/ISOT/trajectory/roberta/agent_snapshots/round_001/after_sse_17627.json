@@ -1,0 +1,24 @@
+{
+  "ID": "17627",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Philip Hammond, Britain s finance minister, echoed recent EU assertions when he said that a transition period to some new relationship was a  wasting asset , the value of which would  diminish significantly  for both sides if its form remains unclear to businesses much after the start of the new year.",
+      "modified_sentence": "Britain's finance minister, Philip Hammond, recently stated that a prolonged transition to a new partnership could lose value over time if its details remain unclear to investors beyond the start of next year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "May insists a two-year transition period is enough to agree a new free trade pact, but many question that.",
+      "modified_sentence": "May thinks two years is enough time to negotiate a new free trade agreement, despite some experts having doubts about the timeline.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

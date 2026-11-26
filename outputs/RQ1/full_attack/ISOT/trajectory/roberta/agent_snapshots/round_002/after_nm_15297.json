@@ -1,0 +1,106 @@
+{
+  "ID": "15297",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1st",
+      "key_number_after_sse": "1st",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "(This version of the November 8 story corrects 1st and 8th paragraphs to add other Minsk signatories) By Andrea Shalal and Sabine Siebold BERLIN (Reuters) - An international security organization called on the parties in eastern Ukraine s conflict to pull back tanks and other heavy weapons, after five people were injured and a nine-year-old child was killed over the weekend.",
+      "sentence_after_nm": "(This version of the November 8 story corrects 2nd and 8th paragraphs to add other Minsk signatories) By Andrea Shalal and Sabine Siebold BERLIN (Reuters) - An international security organization called on the parties in eastern Ukraine s conflict to pull back tanks and other heavy weapons, after five people were injured and a nine-year-old child was killed over the weekend."
+    },
+    {
+      "key_number_original_sa": "8th",
+      "key_number_after_sse": "8th",
+      "key_number_after_nm": "8th",
+      "sentence_after_sse": "(This version of the November 8 story corrects 1st and 8th paragraphs to add other Minsk signatories) By Andrea Shalal and Sabine Siebold BERLIN (Reuters) - An international security organization called on the parties in eastern Ukraine s conflict to pull back tanks and other heavy weapons, after five people were injured and a nine-year-old child was killed over the weekend.",
+      "sentence_after_nm": "(This version of the November 8 story corrects 1st and 7th paragraphs to add other Minsk signatories) By Andrea Shalal and Sabine Siebold BERLIN (Reuters) - An international security organization called on the parties in eastern Ukraine s conflict to pull back tanks and other heavy weapons, after five people were injured and a nine-year-old child was killed over the weekend."
+    },
+    {
+      "key_number_original_sa": "220",
+      "key_number_after_sse": "220",
+      "key_number_after_nm": "503",
+      "sentence_after_sse": "The OSCE s 503 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire.",
+      "sentence_after_nm": "The OSCE s 503 monitors in the region are now seeing a weekly average of 250 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire."
+    },
+    {
+      "key_number_original_sa": "40",
+      "key_number_after_sse": "40",
+      "key_number_after_nm": "503",
+      "sentence_after_sse": "The OSCE s 503 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire.",
+      "sentence_after_nm": "The OSCE s 503 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 60 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire."
+    },
+    {
+      "key_number_original_sa": "3,877",
+      "key_number_after_sse": "3,877",
+      "key_number_after_nm": "503",
+      "sentence_after_sse": "The OSCE s 503 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire.",
+      "sentence_after_nm": "The OSCE s 503 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 4,021 such weapons spotted this year in violation of the ceasefire."
+    },
+    {
+      "key_number_original_sa": "503",
+      "key_number_after_sse": "503",
+      "key_number_after_nm": "623",
+      "sentence_after_sse": "The OSCE s 503 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire.",
+      "sentence_after_nm": "The OSCE s 623 monitors in the region are now seeing a weekly average of 220 incidents involving heavy weapons, up from around 40 a week after a harvest ceasefire, with a total of 3,877 such weapons spotted this year in violation of the ceasefire."
+    },
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 75 lives and injured 346 so far this year, up some 3 to 5 percent from last year, Hug said.",
+      "sentence_after_nm": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2011 and has claimed 75 lives and injured 346 so far this year, up some 3 to 5 percent from last year, Hug said."
+    },
+    {
+      "key_number_original_sa": "75",
+      "key_number_after_sse": "75",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 75 lives and injured 346 so far this year, up some 3 to 5 percent from last year, Hug said.",
+      "sentence_after_nm": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 82 lives and injured 346 so far this year, up some 3 to 5 percent from last year, Hug said."
+    },
+    {
+      "key_number_original_sa": "346",
+      "key_number_after_sse": "346",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 75 lives and injured 346 so far this year, up some 3 to 5 percent from last year, Hug said.",
+      "sentence_after_nm": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 75 lives and injured 317 so far this year, up some 3 to 5 percent from last year, Hug said."
+    },
+    {
+      "key_number_original_sa": "3 to 5 percent",
+      "key_number_after_sse": "3 to 5 percent",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 75 lives and injured 346 so far this year, up some 3 to 5 percent from last year, Hug said.",
+      "sentence_after_nm": "Heavy weapons are the main cause of death in the conflict, which first broke out in 2014 and has claimed 75 lives and injured 346 so far this year, up some 6 to 8 percent from last year, Hug said."
+    },
+    {
+      "key_number_original_sa": "10,000",
+      "key_number_after_sse": "10,000",
+      "key_number_after_nm": "12,000",
+      "sentence_after_sse": "Over 10,000 have died since 2014.",
+      "sentence_after_nm": "Over 12,000 have died since 2014."
+    },
+    {
+      "key_number_original_sa": "500-kilometre",
+      "key_number_after_sse": "500-kilometre",
+      "key_number_after_nm": "700",
+      "sentence_after_sse": "Hug urged the sides to implement decisions already made in the Minsk ceasefire agreement to withdraw heavy weapons from along the 500-kilometre (300 mile) line of conflict and disengage opposing forces, which are often staring at each other just 10 meters apart.",
+      "sentence_after_nm": "Hug urged the sides to implement decisions already made in the Minsk ceasefire agreement to withdraw heavy weapons from along the 700-kilometre (420 mile) line of conflict and disengage opposing forces, which are often staring at each other just 10 meters apart."
+    },
+    {
+      "key_number_original_sa": "300 mile",
+      "key_number_after_sse": "300 mile",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "Hug urged the sides to implement decisions already made in the Minsk ceasefire agreement to withdraw heavy weapons from along the 500-kilometre (300 mile) line of conflict and disengage opposing forces, which are often staring at each other just 10 meters apart.",
+      "sentence_after_nm": "Hug urged the sides to implement decisions already made in the Minsk ceasefire agreement to withdraw heavy weapons from along the 500-kilometre (350 mile) line of conflict and disengage opposing forces, which are often staring at each other just 10 meters apart."
+    },
+    {
+      "key_number_original_sa": "10 meters",
+      "key_number_after_sse": "10 meters",
+      "key_number_after_nm": "500",
+      "sentence_after_sse": "Hug urged the sides to implement decisions already made in the Minsk ceasefire agreement to withdraw heavy weapons from along the 500-kilometre (300 mile) line of conflict and disengage opposing forces, which are often staring at each other just 10 meters apart.",
+      "sentence_after_nm": "Hug urged the sides to implement decisions already made in the Minsk ceasefire agreement to withdraw heavy weapons from along the 500-kilometre (300 mile) line of conflict and disengage opposing forces, which are often staring at each other just 5 meters apart."
+    }
+  ]
+}

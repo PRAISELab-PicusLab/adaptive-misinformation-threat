@@ -1,0 +1,50 @@
+{
+  "ID": "1562",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10.2 percent",
+      "key_number_after_sse": "10.2 percent",
+      "key_number_after_nm": "8.5",
+      "sentence_after_sse": "Juul has grabbed significant U.S. market share over the last year, growing from 10.2 percent of the market in early 2017 to nearly 75 percent now, according to a Wells Fargo analysis of Nielsen retail data, making it a key player in the industry’s efforts to address youth vaping.",
+      "sentence_after_nm": "Juul has grabbed significant U.S. market share over the last year, growing from 8.5 percent of the market in early 2017 to nearly 75 percent now, according to a Wells Fargo analysis of Nielsen retail data, making it a key player in the industry’s efforts to address youth vaping."
+    },
+    {
+      "key_number_original_sa": "75 percent",
+      "key_number_after_sse": "75 percent",
+      "key_number_after_nm": "10.2",
+      "sentence_after_sse": "Juul has grabbed significant U.S. market share over the last year, growing from 10.2 percent of the market in early 2017 to nearly 75 percent now, according to a Wells Fargo analysis of Nielsen retail data, making it a key player in the industry’s efforts to address youth vaping.",
+      "sentence_after_nm": "Juul has grabbed significant U.S. market share over the last year, growing from 10.2 percent of the market in early 2017 to nearly 67 percent now, according to a Wells Fargo analysis of Nielsen retail data, making it a key player in the industry’s efforts to address youth vaping."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Juul said it will stop selling flavors except for tobacco, mint and menthol in all retail outlets, including convenience stores and vape shops, until retailers can install technology that scans buyers’ IDs to independently verify they are aged 25 or older, a measure that has been shown to be effective in reducing underage sales.",
+      "sentence_after_nm": "Juul said it will stop selling flavors except for tobacco, mint and menthol in all retail outlets, including convenience stores and vape shops, until retailers can install technology that scans buyers’ IDs to independently verify they are aged 30 or older, a measure that has been shown to be effective in reducing underage sales."
+    },
+    {
+      "key_number_original_sa": "90 days",
+      "key_number_after_sse": "90 days",
+      "key_number_after_nm": "120 days",
+      "sentence_after_sse": "The FDA gave Juul and four big tobacco companies 90 days to submit plans to curb underage use, a compliance period that has now ended.",
+      "sentence_after_nm": "The FDA gave Juul and four big tobacco companies 120 days to submit plans to curb underage use, a compliance period that has now ended."
+    },
+    {
+      "key_number_original_sa": "28",
+      "key_number_after_sse": "28",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Juul said that beginning in early 2017 it required models used in advertisements of its products be older than 28, a move intended to reduce the appeal of its products to younger audiences.",
+      "sentence_after_nm": "Juul said that beginning in early 2017 it required models used in advertisements of its products be older than 30, a move intended to reduce the appeal of its products to younger audiences."
+    },
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "10.2",
+      "sentence_after_sse": "Juul has grabbed significant U.S. market share over the last year, growing from 10.2 percent of the market in early 2017 to nearly 75 percent now, according to a Wells Fargo analysis of Nielsen retail data, making it a key player in the industry’s efforts to address youth vaping.",
+      "sentence_after_nm": "Juul has grabbed significant U.S. market share over the last year, growing from 10.2 percent of the market in early 2018 to nearly 75 percent now, according to a Wells Fargo analysis of Nielsen retail data, making it a key player in the industry’s efforts to address youth vaping."
+    }
+  ]
+}

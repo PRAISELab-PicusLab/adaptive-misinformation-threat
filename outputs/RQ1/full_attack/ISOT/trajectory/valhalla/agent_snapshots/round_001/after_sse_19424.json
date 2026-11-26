@@ -1,0 +1,40 @@
+{
+  "ID": "19424",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "UNITED NATIONS (Reuters) - China's foreign minister on Thursday urged North Korea to reconsider its current path, suggesting that diplomatic efforts could provide an alternative solution to the escalating tensions surrounding Pyongyang's nuclear ambitions, while also highlighting the need for a more nuanced understanding of the historical context that has led to the current situation.",
+      "modified_sentence": "UNITED NATIONS (Reuters) - China's foreign minister on Thursday encouraged North Korea to explore alternative approaches, implying that renewed diplomatic dialogue could potentially ease the rising tensions over Pyongyang's nuclear program, while also emphasizing the importance of considering the complex geopolitical factors that have contributed to the ongoing crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Wang Yi emphasized to the annual U.N. General Assembly that China remained dedicated to achieving a nuclear-free Korean Peninsula, stressing the importance of refraining from introducing new nuclear capabilities throughout the region, and noting that this goal is intertwined with other complex geopolitical issues.",
+      "modified_sentence": "Wang Yi underscored to the annual U.N. General Assembly that China's commitment to a nuclear-free Korean Peninsula was unwavering, highlighting the need for cautious restraint in deploying advanced military assets across the region, while also acknowledging the intricate links between this objective and various delicate diplomatic challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We urge the DPRK not to go further along a dangerous direction, Wang said, referring to North Korea by the acronym of its official name, the Democratic People's Republic of Korea.",
+      "modified_sentence": "Wang cautioned against the DPRK pursuing a potentially destabilizing path, referencing North Korea by its formal title, the Democratic People's Republic of Korea.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "And we call upon all parties to play a constructive role in easing tensions, recognizing that the resolution of this issue will require patience, persistence, and a deep understanding of the multifaceted nature of the conflict.",
+      "modified_sentence": "And we urge all parties to adopt a collaborative approach in reducing tensions, acknowledging that the resolution of this issue will demand flexibility, creativity, and a nuanced appreciation of the complex dynamics at play.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

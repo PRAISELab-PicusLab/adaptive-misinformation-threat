@@ -1,0 +1,36 @@
+{
+  "ID": "2782",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "10 million tonnes",
+      "key_number_after_sse": "10 million tonnes",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Soybean imports from the United States virtually dried up in the second half of 2018, before Beijing agreed to buy nearly 10 million tonnes from American farmers over December to March during a temporary truce in the trade spat.",
+      "sentence_after_nm": "Soybean imports from the United States virtually dried up in the second half of 2018, before Beijing agreed to buy nearly 12 million tonnes from American farmers over December to March during a temporary truce in the trade spat."
+    },
+    {
+      "key_number_original_sa": "8 million",
+      "key_number_after_sse": "8 million",
+      "key_number_after_nm": "9 million",
+      "sentence_after_sse": "More than 8 million of those tonnes have already been shipped to China, but some 7 million tonnes bought before talks broke down in May still need to be delivered.",
+      "sentence_after_nm": "More than 9 million of those tonnes have already been shipped to China, but some 7 million tonnes bought before talks broke down in May still need to be delivered."
+    },
+    {
+      "key_number_original_sa": "7 million tonnes",
+      "key_number_after_sse": "7 million tonnes",
+      "key_number_after_nm": "8 million",
+      "sentence_after_sse": "More than 8 million of those tonnes have already been shipped to China, but some 7 million tonnes bought before talks broke down in May still need to be delivered.",
+      "sentence_after_nm": "More than 8 million of those tonnes have already been shipped to China, but some 5 million tonnes bought before talks broke down in May still need to be delivered."
+    },
+    {
+      "key_number_original_sa": "1.8 million tonnes",
+      "key_number_after_sse": "1.8 million tonnes",
+      "key_number_after_nm": "2.1 million",
+      "sentence_after_sse": "Beijing’s state-owned companies are trying to roll about 1.8 million tonnes of July cargoes into August, said a source with direct knowledge of the matter.",
+      "sentence_after_nm": "Beijing’s state-owned companies are trying to roll about 2.1 million tonnes of July cargoes into August, said a source with direct knowledge of the matter."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "6991",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Ryan said after the vote he was satisfied his concerns had at least been heard by Democratic leaders, and there might be change.",
+      "modified_sentence": "After the vote, Ryan expressed hope that his concerns would spark meaningful discussions with Democratic leaders and possibly lead to reform.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "19270",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The proposed autonomy vote in northern Iraq's Kurdish region is a potentially catastrophic decision that could significantly destabilize the entire Middle East unless it is postponed, according to Turkish President Tayyip Erdogan's spokesman on Saturday.",
+      "modified_sentence": "The proposed autonomy vote in northern Iraq's Kurdish region is a highly complex issue that could have far-reaching implications for regional stability, and its timing will be crucial in determining the outcome, according to Turkish President Tayyip Erdogan's spokesman on Saturday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If the referendum proceeds as planned, it may lead to severe and far-reaching repercussions, including potential economic instability and social unrest.",
+      "modified_sentence": "If the referendum proceeds as planned, it could result in significant and lasting consequences, including possible cultural shifts and geopolitical tensions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

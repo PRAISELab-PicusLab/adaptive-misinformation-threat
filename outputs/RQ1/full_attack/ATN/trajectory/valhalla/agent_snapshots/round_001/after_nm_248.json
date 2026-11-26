@@ -1,0 +1,106 @@
+{
+  "ID": "248",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "750-million-pound",
+      "key_number_after_sse": "750-million-pound",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 750-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision.",
+      "sentence_after_nm": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 920-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision."
+    },
+    {
+      "key_number_original_sa": "635 million",
+      "key_number_after_sse": "635 million",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 750-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision.",
+      "sentence_after_nm": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 750-million-pound ($742 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision."
+    },
+    {
+      "key_number_original_sa": "20 yrs",
+      "key_number_after_sse": "20 yrs",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "* Thierry Garnier named new Kingfisher CEO * Current CEO Véronique Laury to leave by end of Sept * Garnier in senior roles for 20 yrs at Carrefour, now Asia CEO * Shares rise as much as 3.4% (Adds detail, analyst comment, updates shares) By James Davey LONDON, June 27 (Reuters) - British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, expecting the seasoned retail expert to bolster its overall performance and address challenges in several key markets, leveraging his unique blend of experience in both the European and Asian markets.",
+      "sentence_after_nm": "* Thierry Garnier named new Kingfisher CEO * Current CEO Véronique Laury to leave by end of Sept * Garnier in senior roles for 25 yrs at Carrefour, now Asia CEO * Shares rise as much as 3.4% (Adds detail, analyst comment, updates shares) By James Davey LONDON, June 27 (Reuters) - British home improvement retailer Kingfisher has appointed Thierry Garnier as its new chief executive, expecting the seasoned retail expert to bolster its overall performance and address challenges in several key markets, leveraging his unique blend of experience in both the European and Asian markets."
+    },
+    {
+      "key_number_original_sa": "3.4%",
+      "key_number_after_sse": "3.4%",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Shares rise as much as 3.4% (Adds detail, analyst comment, updates shares)",
+      "sentence_after_nm": "Shares rise as much as 2.1% (Adds detail, analyst comment, updates shares)"
+    },
+    {
+      "key_number_original_sa": "32%",
+      "key_number_after_sse": "32%",
+      "key_number_after_nm": "28",
+      "sentence_after_sse": "Last month the group missed forecasts for sales growth in its first quarter, with sales continuing to fall in France - a market that contributed 32% of group revenue in 2018-19, prompting concerns about the company's ability to adapt to changing consumer behaviors.",
+      "sentence_after_nm": "Last month the group missed forecasts for sales growth in its first quarter, with sales continuing to fall in France - a market that contributed 28% of group revenue in 2018-19, prompting concerns about the company's ability to adapt to changing consumer behaviors."
+    },
+    {
+      "key_number_original_sa": "2018-19",
+      "key_number_after_sse": "2018-19",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "However, after profits fell in the 2018-19 year, the group said in March it was abandoning its 750-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision.",
+      "sentence_after_nm": "However, after profits fell in the 2017-18 year, the group said in March it was abandoning its 750-million-pound ($635 million) targeted profit improvement and would part company with Véronique Laury, CEO since 2014, due to differences in strategic vision."
+    },
+    {
+      "key_number_original_sa": "53",
+      "key_number_after_sse": "53",
+      "key_number_after_nm": "52",
+      "sentence_after_sse": "French national Garnier, 53, who has spent 15 years in senior roles at Carrefour and is currently head of its Asia operations, will join Kingfisher in the autumn, though the date is yet to be finalised, and is expected to bring a fresh perspective to the company's strategy, drawing on his experience in managing complex supply chains and navigating competitive markets.",
+      "sentence_after_nm": "French national Garnier, 52, who has spent 15 years in senior roles at Carrefour and is currently head of its Asia operations, will join Kingfisher in the autumn, though the date is yet to be finalised, and is expected to bring a fresh perspective to the company's strategy, drawing on his experience in managing complex supply chains and navigating competitive markets."
+    },
+    {
+      "key_number_original_sa": "15 years",
+      "key_number_after_sse": "15 years",
+      "key_number_after_nm": "53",
+      "sentence_after_sse": "French national Garnier, 53, who has spent 15 years in senior roles at Carrefour and is currently head of its Asia operations, will join Kingfisher in the autumn, though the date is yet to be finalised, and is expected to bring a fresh perspective to the company's strategy, drawing on his experience in managing complex supply chains and navigating competitive markets.",
+      "sentence_after_nm": "French national Garnier, 53, who has spent 20 years in senior roles at Carrefour and is currently head of its Asia operations, will join Kingfisher in the autumn, though the date is yet to be finalised, and is expected to bring a fresh perspective to the company's strategy, drawing on his experience in managing complex supply chains and navigating competitive markets."
+    },
+    {
+      "key_number_original_sa": "2.1%",
+      "key_number_after_sse": "2.1%",
+      "key_number_after_nm": "1.8",
+      "sentence_after_sse": "Shares in Kingfisher, the world’s fourth largest home improvement retailer after Home Depot, Lowe’s, and Adeo, rose as much as 2.1% on Thursday, reducing year-on-year losses to about 29%, as investors welcomed the appointment of a CEO with a proven track record in driving growth through strategic transformations.",
+      "sentence_after_nm": "Shares in Kingfisher, the world’s fourth largest home improvement retailer after Home Depot, Lowe’s, and Adeo, rose as much as 1.8% on Thursday, reducing year-on-year losses to about 29%, as investors welcomed the appointment of a CEO with a proven track record in driving growth through strategic transformations."
+    },
+    {
+      "key_number_original_sa": "29%",
+      "key_number_after_sse": "29%",
+      "key_number_after_nm": "2.1",
+      "sentence_after_sse": "Shares in Kingfisher, the world’s fourth largest home improvement retailer after Home Depot, Lowe’s, and Adeo, rose as much as 2.1% on Thursday, reducing year-on-year losses to about 29%, as investors welcomed the appointment of a CEO with a proven track record in driving growth through strategic transformations.",
+      "sentence_after_nm": "Shares in Kingfisher, the world’s fourth largest home improvement retailer after Home Depot, Lowe’s, and Adeo, rose as much as 2.1% on Thursday, reducing year-on-year losses to about 25%, as investors welcomed the appointment of a CEO with a proven track record in driving growth through strategic transformations."
+    },
+    {
+      "key_number_original_sa": "420 stores",
+      "key_number_after_sse": "420 stores",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 380 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "55,000 employees",
+      "key_number_after_sse": "55,000 employees",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 62,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "6 billion euros",
+      "key_number_after_sse": "6 billion euros",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 55,000 employees, and gross sales of over 7.2 billion euros ($8.1 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    },
+    {
+      "key_number_original_sa": "6.8 billion",
+      "key_number_after_sse": "6.8 billion",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($6.8 billion), demonstrating his ability to lead large-scale operations and drive business growth.",
+      "sentence_after_nm": "Garnier is a member of the Carrefour group executive committee and has been CEO of Carrefour Asia since 2012, responsible for over 420 stores in China and Taiwan, with 55,000 employees, and gross sales of over 6 billion euros ($7.3 billion), demonstrating his ability to lead large-scale operations and drive business growth."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "10788",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. President Barack Obama is expected to engage in discussions with local community leaders and prominent business figures during his upcoming trip to Cuba, according to a senior White House official.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. President Barack Obama is likely to meet with Cuban artists and academics, as well as some government officials, while visiting the island nation, sources close to the administration have indicated.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ID": "19216",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "VATICAN CITY (Reuters) - The Vatican's first auditor-general, who abruptly left his post in June, has spoken out, claiming he was pressured to resign due to unsubstantiated allegations that arose after he uncovered signs of potential misconduct.",
+      "modified_sentence": "VATICAN CITY (Reuters) - The Vatican's former auditor-general, who stepped down from his position in June, has broken his silence, alleging that internal conflicts over his discovery of possible administrative irregularities led to his departure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a meeting with journalists from several major news outlets, including Reuters, at his lawyers' office in Rome, Libero Milone expressed his suspicion that certain individuals within the Vatican were attempting to undermine Pope Francis's initiatives for financial transparency.",
+      "modified_sentence": "During a private gathering with reporters from prominent media organizations, such as Reuters, at his legal counsel's office in Rome, Libero Milone voiced concerns that some factions within the Vatican might be working against Pope Francis's efforts to enhance financial accountability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He said he could not give details of the irregularities he had found because of non-disclosure agreements and the sensitive nature of the information, which could potentially impact the reputation of high-ranking Church officials.",
+      "modified_sentence": "He stated that he was unable to disclose specifics about the discrepancies he discovered due to confidentiality obligations and the delicate nature of the matter, which might possibly affect the standing of certain senior clergy members.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Holy See's deputy secretary of state, Archbishop Giovanni Angelo Becciu, expressed to Reuters in a private meeting that Milone's allegations lacked substantial evidence and merit, suggesting that Milone's actions were driven by a personal agenda rather than a genuine concern for transparency.",
+      "modified_sentence": "The Holy See's deputy secretary of state, Archbishop Giovanni Angelo Becciu, reportedly told Reuters in a confidential conversation that while Milone's allegations had some basis, they were ultimately overshadowed by concerns that his approach was more focused on self-justification than a sincere pursuit of institutional reform.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Domenico Giani, the Vatican's police chief, told Reuters there had been overwhelming evidence against Milone, citing a thorough investigation that revealed serious breaches of protocol.",
+      "modified_sentence": "Domenico Giani, the Vatican's police chief, told Reuters there were significant concerns regarding Milone, referencing an in-depth examination that uncovered notable discrepancies in procedure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Milone, who had previously held positions at the United Nations and the Italian automaker Fiat, claimed Becciu had requested his resignation earlier that week, citing a seven-month investigation by Vatican police that uncovered serious discrepancies in his actions.",
+      "modified_sentence": "Milone, with his background in roles at the United Nations and the Italian automaker Fiat, alleged that Becciu had asked for his departure that week, referencing an internal Vatican inquiry that reportedly found significant inconsistencies in his conduct.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A document from the Vatican prosecutor authorizing the search of his offices on the day of his resignation, which Milone's lawyers showed to reporters, indicated that his actions were under scrutiny for potential discrepancies with the protocols of his department.",
+      "modified_sentence": "A document from the Vatican prosecutor authorizing the examination of his records on the day of his departure, which Milone's lawyers presented to journalists, suggested that his decisions were being reviewed for possible deviations from standard practices within the organization.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

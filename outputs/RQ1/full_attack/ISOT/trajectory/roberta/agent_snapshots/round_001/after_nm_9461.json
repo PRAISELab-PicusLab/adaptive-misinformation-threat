@@ -1,0 +1,71 @@
+{
+  "ID": "9461",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$227.2 million",
+      "key_number_after_sse": "$227.2 million",
+      "key_number_after_nm": "187.5 million",
+      "sentence_after_sse": "The Illinois Senate on Thursday earmarked $227.2 million for low-income college students whose need-based financial aid has been imperiled by the state’s 11-month budget impasse.",
+      "sentence_after_nm": "The Illinois Senate on Thursday earmarked $187.5 million for low-income college students whose need-based financial aid has been imperiled by the state’s 11-month budget impasse."
+    },
+    {
+      "key_number_original_sa": "$600 million",
+      "key_number_after_sse": "$600 million",
+      "key_number_after_nm": "550 million",
+      "sentence_after_sse": "A stopgap $600 million higher-education funding package enacted by Rauner last month offered some relief, but an early-May effort to appropriate an additional $454 million on top of the April total stalled in the Illinois House of Representatives after passing the Senate.",
+      "sentence_after_nm": "A stopgap $550 million higher-education funding package enacted by Rauner last month offered some relief, but an early-May effort to appropriate an additional $454 million on top of the April total stalled in the Illinois House of Representatives after passing the Senate."
+    },
+    {
+      "key_number_original_sa": "$454 million",
+      "key_number_after_sse": "$454 million",
+      "key_number_after_nm": "600 million",
+      "sentence_after_sse": "A stopgap $600 million higher-education funding package enacted by Rauner last month offered some relief, but an early-May effort to appropriate an additional $454 million on top of the April total stalled in the Illinois House of Representatives after passing the Senate.",
+      "sentence_after_nm": "A stopgap $600 million higher-education funding package enacted by Rauner last month offered some relief, but an early-May effort to appropriate an additional $510 million on top of the April total stalled in the Illinois House of Representatives after passing the Senate."
+    },
+    {
+      "key_number_original_sa": "$357.1 million",
+      "key_number_after_sse": "$357.1 million",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "In fiscal 2015, the last year in which Illinois had a full operating budget, the state appropriated $357.1 million to the MAP program.",
+      "sentence_after_nm": "In fiscal 2015, the last year in which Illinois had a full operating budget, the state appropriated $427.8 million to the MAP program."
+    },
+    {
+      "key_number_original_sa": "$4,968",
+      "key_number_after_sse": "$4,968",
+      "key_number_after_nm": "5,200",
+      "sentence_after_sse": "That amount provided for income-based grants of up to $4,968 to 128,399 students, the Illinois Student Assistance Commission reported.",
+      "sentence_after_nm": "That amount provided for income-based grants of up to $5,200 to 128,399 students, the Illinois Student Assistance Commission reported."
+    },
+    {
+      "key_number_original_sa": "128,399",
+      "key_number_after_sse": "128,399",
+      "key_number_after_nm": "4,968",
+      "sentence_after_sse": "That amount provided for income-based grants of up to $4,968 to 128,399 students, the Illinois Student Assistance Commission reported.",
+      "sentence_after_nm": "That amount provided for income-based grants of up to $4,968 to 118,021 students, the Illinois Student Assistance Commission reported."
+    },
+    {
+      "key_number_original_sa": "39-15",
+      "key_number_after_sse": "39-15",
+      "key_number_after_nm": "41",
+      "sentence_after_sse": "The Senate passed the bill 39-15, with two members voting present - enough to override any potential Rauner veto.",
+      "sentence_after_nm": "The Senate passed the bill 41-13, with two members voting present - enough to override any potential Rauner veto."
+    },
+    {
+      "key_number_original_sa": "68-45",
+      "key_number_after_sse": "68-45",
+      "key_number_after_nm": "70",
+      "sentence_after_sse": "But the 68-45 margin during a Tuesday House vote fell three votes short of a veto-proof majority, meaning Rauner could kill the measure if he chose to.",
+      "sentence_after_nm": "But the 70-43 margin during a Tuesday House vote fell three votes short of a veto-proof majority, meaning Rauner could kill the measure if he chose to."
+    },
+    {
+      "key_number_original_sa": "200 miles",
+      "key_number_after_sse": "200 miles",
+      "key_number_after_nm": "250",
+      "sentence_after_sse": "Senator Chapin Rose, a Republican from Mahomet, Ill., about 200 miles south of Chicago, accusing the Senate majority of “writing a check that it darn well knows cannot be cashed.”",
+      "sentence_after_nm": "Senator Chapin Rose, a Republican from Mahomet, Ill., about 250 miles south of Chicago, accusing the Senate majority of “writing a check that it darn well knows cannot be cashed.”"
+    }
+  ]
+}

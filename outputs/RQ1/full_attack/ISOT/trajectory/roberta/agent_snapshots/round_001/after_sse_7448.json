@@ -1,0 +1,24 @@
+{
+  "ID": "7448",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BERLIN (Reuters) - Germany is poised to serve as a key intermediary between U.S. President-elect Donald Trump and European leaders, helping to clarify his stance on ongoing conflicts in the Middle East and the future of transatlantic relations, according to Defence Minister Ursula von der Leyen.",
+      "modified_sentence": "BERLIN (Reuters) - Germany is expected to play a crucial role in facilitating dialogue between U.S. President-elect Donald Trump and European leaders, seeking to understand his perspective on emerging challenges in the Middle East and the potential evolution of transatlantic cooperation, according to Defence Minister Ursula von der Leyen.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It's my expectation that we can leverage our unique diplomatic channels to foster a deeper understanding between the US and Europe, as our collective challenges require a unified approach to be effectively addressed, and I am hopeful that our shared history will guide us towards a mutually beneficial outcome,” she said, highlighting Germany's role in facilitating dialogue on complex geopolitical issues.",
+      "modified_sentence": "It's my belief that we can utilize our established diplomatic networks to promote a stronger alliance between the US and Europe, as our common obstacles demand a collaborative strategy to be successfully managed, and I am confident that our cultural ties will lead us towards a cooperative solution,” she said, emphasizing Germany's influence in shaping discussions on intricate international matters.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "5463",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - A senior U.S. Senate Republican said on Tuesday that the resignation of President Donald Trump’s national security adviser, Michael Flynn, would likely pave the way for a more in-depth examination of the broader geopolitical landscape, potentially shedding light on Russia’s alleged meddling in global elections. Senator Bob Corker, the Republican chairman of the Senate Foreign Relations Committee, hinted to reporters that Flynn was unlikely to be summoned for testimony in any upcoming congressional probe, despite its potential to offer valuable insights into diplomatic engagements and the complexities of international relations, which some experts believe are increasingly intertwined with cybersecurity threats.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

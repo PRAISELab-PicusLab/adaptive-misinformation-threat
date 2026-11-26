@@ -1,0 +1,50 @@
+{
+  "ID": "1550",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "129",
+      "key_number_after_sse": "129",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more.",
+      "sentence_after_nm": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 137 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more."
+    },
+    {
+      "key_number_original_sa": "313",
+      "key_number_after_sse": "313",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more.",
+      "sentence_after_nm": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 293 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more."
+    },
+    {
+      "key_number_original_sa": "1400 GMT",
+      "key_number_after_sse": "1400 GMT",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more.",
+      "sentence_after_nm": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1300 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more."
+    },
+    {
+      "key_number_original_sa": "1600 GMT",
+      "key_number_after_sse": "1600 GMT",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more.",
+      "sentence_after_nm": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1630 GMT on Wednesday with four other candidates who won 33 votes or more."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more.",
+      "sentence_after_nm": "Johnson, the face of the official Brexit campaign in the 2015 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more."
+    },
+    {
+      "key_number_original_sa": "33",
+      "key_number_after_sse": "33",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 33 votes or more.",
+      "sentence_after_nm": "Johnson, the face of the official Brexit campaign in the 2016 referendum, won 129 out of 313 votes and so goes through to a third ballot between 1400 GMT and 1600 GMT on Wednesday with four other candidates who won 38 votes or more."
+    }
+  ]
+}

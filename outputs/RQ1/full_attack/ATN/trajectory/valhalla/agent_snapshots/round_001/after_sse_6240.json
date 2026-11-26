@@ -1,0 +1,64 @@
+{
+  "ID": "6240",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The choice of Perry adds to the list of oil-drilling advocates skeptical about climate change who Trump has picked for senior positions in his Cabinet, worrying environmentalists but cheering an industry eager for expansion.",
+      "modified_sentence": "The selection of Perry reinforces the trend of appointing individuals with reservations about climate change to key roles in Trump's administration, prompting concern among environmental groups while being viewed favorably by an industry seeking growth opportunities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Notably, many experts argue that a balanced approach to energy policy is crucial, considering the complex interplay between economic growth, environmental concerns, and national security.",
+      "modified_sentence": "Many experts now suggest that a flexible approach to energy policy is essential, given the intricate relationships between economic development, social welfare, and global stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The selection of Perry, who also had been mentioned as a candidate for agriculture secretary, was disclosed on Monday night after Perry met the president-elect at Trump Tower in New York.",
+      "modified_sentence": "The choice of Perry, who had previously been considered for the role of interior secretary, was revealed on Tuesday morning following a meeting between Perry and the president-elect at Trump Tower in New York.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Perry has pushed for more flexible oversight of the fossil fuel industry, and has described the science surrounding climate change as “inconclusive.”",
+      "modified_sentence": "Perry has advocated for a more nuanced approach to regulating the fossil fuel industry, and has expressed reservations about the certainty of climate change research.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The department plays a key role in shaping U.S. energy policy and has significant influence over the development of the nation’s nuclear defense capabilities.",
+      "modified_sentence": "The department holds a crucial position in forming U.S. environmental policy and exerts substantial control over the advancement of the country's alternative energy initiatives.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump on Wednesday nominated Rex Tillerson, former executive of energy company Exxon Mobil Corp, as a potential candidate for secretary of state.",
+      "modified_sentence": "Trump on Wednesday reportedly considered Rex Tillerson, former executive of energy company Exxon Mobil Corp, as a possible contender for a high-ranking diplomatic position.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A substantial number of scientists argue that carbon dioxide emissions from burning oil, gas and coal play a notable role in influencing global climate patterns, potentially leading to shifts in sea levels, altered precipitation trends and changes in storm intensity.",
+      "modified_sentence": "Many experts suggest that the impact of carbon dioxide emissions from fossil fuels on global climate patterns may be less direct, possibly resulting in more complex interactions between atmospheric conditions, ocean currents, and weather systems.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

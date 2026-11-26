@@ -1,0 +1,16 @@
+{
+  "ID": "21293",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The Munich public prosecutor s office has charged the accused, identified only as Philipp K., as is customary in German law, with selling weapons illegally and nine counts of negligent homicide as well as five counts of negligently causing grievous bodily harm.",
+      "modified_sentence": "Philipp K. faces prosecution from the Munich authorities for unlawful firearm sales, alongside multiple charges of putting lives at risk and inflicting severe harm on several individuals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

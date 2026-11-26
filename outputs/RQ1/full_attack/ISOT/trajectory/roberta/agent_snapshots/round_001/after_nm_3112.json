@@ -1,0 +1,43 @@
+{
+  "ID": "3112",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2017",
+      "key_number_after_sse": "2017",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "Top Republicans from Congress and the Trump administration vowed on Tuesday to complete tax reform by the end of 2017, despite party infighting and political distractions from investigations of alleged Russian meddling in the 2016 election.",
+      "sentence_after_nm": "Top Republicans from Congress and the Trump administration vowed on Tuesday to complete tax reform by the end of 2018, despite party infighting and political distractions from investigations of alleged Russian meddling in the 2016 election."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2017",
+      "sentence_after_sse": "Top Republicans from Congress and the Trump administration vowed on Tuesday to complete tax reform by the end of 2017, despite party infighting and political distractions from investigations of alleged Russian meddling in the 2016 election.",
+      "sentence_after_nm": "Top Republicans from Congress and the Trump administration vowed on Tuesday to complete tax reform by the end of 2017, despite party infighting and political distractions from investigations of alleged Russian meddling in the 2014 election."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "In a speech to U.S. manufacturers, House of Representatives Speaker Paul Ryan said President Donald Trump and the Republican-controlled Congress hoped to complete the job in the autumn, with a new tax system in place by the beginning of 2018.",
+      "sentence_after_nm": "In a speech to U.S. manufacturers, House of Representatives Speaker Paul Ryan said President Donald Trump and the Republican-controlled Congress hoped to complete the job in the autumn, with a new tax system in place by the beginning of 2019."
+    },
+    {
+      "key_number_original_sa": "20 percent",
+      "key_number_after_sse": "20 percent",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "The Nasdaq Composite .IXIC is up nearly 20 percent while the S&P 500 .SPX has added 14 percent since Trump's election in November, as investors bet he would spark economic growth by cutting taxes and boosting infrastructure spending.",
+      "sentence_after_nm": "The Nasdaq Composite .IXIC is up nearly 25 percent while the S&P 500 .SPX has added 14 percent since Trump's election in November, as investors bet he would spark economic growth by cutting taxes and boosting infrastructure spending."
+    },
+    {
+      "key_number_original_sa": "14 percent",
+      "key_number_after_sse": "14 percent",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "The Nasdaq Composite .IXIC is up nearly 20 percent while the S&P 500 .SPX has added 14 percent since Trump's election in November, as investors bet he would spark economic growth by cutting taxes and boosting infrastructure spending.",
+      "sentence_after_nm": "The Nasdaq Composite .IXIC is up nearly 20 percent while the S&P 500 .SPX has added 10 percent since Trump's election in November, as investors bet he would spark economic growth by cutting taxes and boosting infrastructure spending."
+    }
+  ]
+}

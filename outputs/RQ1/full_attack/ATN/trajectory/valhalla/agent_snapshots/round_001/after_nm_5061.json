@@ -1,0 +1,57 @@
+{
+  "ID": "5061",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2018",
+      "sentence_after_sse": "In 2018, the Treasury Department said it would replace former President Andrew Jackson’s image on the front of the bill with that of Tubman by 2020, along with redesigns of the $5 and $10 bill.",
+      "sentence_after_nm": "In 2018, the Treasury Department said it would replace former President Andrew Jackson’s image on the front of the bill with that of Tubman by 2026, along with redesigns of the $5 and $10 bill."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2019",
+      "sentence_after_sse": "In 2018, the Treasury Department said it would replace former President Andrew Jackson’s image on the front of the bill with that of Tubman by 2020, along with redesigns of the $5 and $10 bill.",
+      "sentence_after_nm": "In 2019, the Treasury Department said it would replace former President Andrew Jackson’s image on the front of the bill with that of Tubman by 2020, along with redesigns of the $5 and $10 bill."
+    },
+    {
+      "key_number_original_sa": "2028",
+      "key_number_after_sse": "2028",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "“We will meet the security feature redesign (goal) in 2020. The imagery feature will not be an issue that comes up until most likely 2028,” Mnuchin told lawmakers.",
+      "sentence_after_nm": "“We will meet the security feature redesign (goal) in 2020. The imagery feature will not be an issue that comes up until most likely 2031,” Mnuchin told lawmakers."
+    },
+    {
+      "key_number_original_sa": "1865",
+      "key_number_after_sse": "1865",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1869.",
+      "sentence_after_nm": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1875 to 1869."
+    },
+    {
+      "key_number_original_sa": "1869",
+      "key_number_after_sse": "1869",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1869.",
+      "sentence_after_nm": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1871."
+    },
+    {
+      "key_number_original_sa": "1887",
+      "key_number_after_sse": "1887",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1869.",
+      "sentence_after_nm": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1877 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1869."
+    },
+    {
+      "key_number_original_sa": "1896",
+      "key_number_after_sse": "1896",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1896, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1869.",
+      "sentence_after_nm": "There have been no women depicted on U.S. bills since former first lady Martha Washington, who was featured on the $1 silver certificate from 1887 to 1906, and Native American woman Pocahontas, who was included in a group image on the $20 bill from 1865 to 1869."
+    }
+  ]
+}

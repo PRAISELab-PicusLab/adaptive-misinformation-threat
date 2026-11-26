@@ -1,0 +1,22 @@
+{
+  "ID": "132",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "55%",
+      "key_number_after_sse": "55%",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "“Increasing the refundability of the Child Tax Credit from 55% to 70% is a solid step toward broader reforms which are both Pro-Growth and Pro-Worker,” Rubio, who had threatened to vote against the bill, said on Twitter.",
+      "sentence_after_nm": "“Increasing the refundability of the Child Tax Credit from 60% to 70% is a solid step toward broader reforms which are both Pro-Growth and Pro-Worker,” Rubio, who had threatened to vote against the bill, said on Twitter."
+    },
+    {
+      "key_number_original_sa": "70%",
+      "key_number_after_sse": "70%",
+      "key_number_after_nm": "55",
+      "sentence_after_sse": "“Increasing the refundability of the Child Tax Credit from 55% to 70% is a solid step toward broader reforms which are both Pro-Growth and Pro-Worker,” Rubio, who had threatened to vote against the bill, said on Twitter.",
+      "sentence_after_nm": "“Increasing the refundability of the Child Tax Credit from 55% to 65% is a solid step toward broader reforms which are both Pro-Growth and Pro-Worker,” Rubio, who had threatened to vote against the bill, said on Twitter."
+    }
+  ]
+}

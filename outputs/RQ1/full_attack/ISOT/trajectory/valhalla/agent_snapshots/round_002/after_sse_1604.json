@@ -1,0 +1,56 @@
+{
+  "ID": "1604",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Donald Trump is exploring a nuanced approach to his expiring travel restrictions, seeking to introduce more collaborative security protocols for specific countries based on their demonstrated commitment to international cooperation and the evolving nature of global threats, according to senior administration sources.",
+      "modified_sentence": "President Donald Trump is considering a revised framework for his expiring travel restrictions, aiming to establish more flexible security measures for certain nations in response to their perceived adherence to global standards and the shifting landscape of international risks, according to high-ranking government officials.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As the current ban on people from Iran, Libya, Somalia, Sudan, Syria, and Yemen nears its expiration on Sunday, Trump received guidance from Elaine Duke, the acting homeland security secretary, but is still weighing his options regarding a potential replacement policy that would prioritize flexibility and adaptability in addressing emerging security challenges.",
+      "modified_sentence": "As the current ban on people from Iran, Libya, Somalia, Sudan, Syria, and Yemen nears its expiration on Sunday, Trump received guidance from Elaine Duke, the acting homeland security secretary, but is now leaning towards a more nuanced approach that would emphasize regional cooperation and intelligence sharing to address evolving security threats.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Miles Taylor, counselor to Duke, suggested to Trump that a dynamic strategy incorporating targeted travel advisories and heightened vigilance for specific regions would be more effective, highlighting the importance of a proactive stance on national security issues that balances national interests with international obligations.",
+      "modified_sentence": "Miles Taylor, advisor to the administration, proposed to Trump a flexible approach emphasizing enhanced intelligence gathering and strategic diplomacy for key areas, underscoring the need for a balanced perspective on global security concerns that reconciles domestic priorities with diplomatic responsibilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The American Civil Liberties Union, a prominent advocacy organization that had contested the March order in court, expressed concerns about the potential consequences of Trump's forthcoming decision, implying that it could foster an environment of uncertainty and compromise the values of justice and equal opportunity embedded in the nation's founding principles.",
+      "modified_sentence": "The American Civil Liberties Union, a leading advocacy group that had challenged the March order in court, voiced apprehensions about the possible repercussions of Trump's upcoming decision, suggesting that it might create a climate of instability and undermine the principles of fairness and social equity that are central to the country's democratic heritage.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Under the recommendations Trump is weighing, there would be restrictions on U.S. entry that differ by nation, based on cooperation with American security mandates, the threat the United States believes each country presents, and other variables, Taylor said, noting that these measures are designed to be responsive to changing global circumstances and the evolving nature of security threats.",
+      "modified_sentence": "Under the proposals Trump is considering, restrictions on U.S. entry would vary by country, taking into account levels of cooperation with U.S. security protocols, perceived national security risks, and several additional factors, according to Taylor, who emphasized that such policies are intended to adapt to shifting international conditions and emerging security challenges.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Taylor said American officials in July notified every foreign government of requirements for the minimum cooperation the United States needs to validate traveler identities and ensure they do not represent a national security threat, emphasizing the importance of international cooperation in addressing shared security challenges.",
+      "modified_sentence": "Taylor stated that American officials in June informed key foreign governments of guidelines for the necessary cooperation the United States requires to verify traveler identities and prevent potential national security risks, highlighting the value of collaborative efforts in tackling common security concerns.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

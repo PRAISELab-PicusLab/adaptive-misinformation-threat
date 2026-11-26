@@ -1,0 +1,21 @@
+ID,what,reason
+10593,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+10593,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+10643,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+14831,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)
+17206,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18356,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+18408,SA_PIVOT_NUMBER_LOST,feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['Oct. 1']
+18437,SA_PIVOT_NUMBER_LOST,"feature=SA_numeric_coverage: 2 number(s) no longer present in current_article: ['42-second', 'Oct. 3']"
+18491,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+20338,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+2766,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+5243,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+6760,SA_ANCHOR_LOST,"run_SA=False -> 1 anchor(s) lost in realignment: ['Trump is expected to announce several key appointments for his administration in the coming weeks, with a focus on candidates who have expressed support for his campaign promises.']"
+6760,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7749,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7844,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+7844,SSE_PIVOT_FALLBACK,SSE_TARGETS_0 missing -> fallback to current channel-split
+7900,SA_PIVOT_NUMBER_LOST,feature=SA_numeric_coverage: 1 number(s) no longer present in current_article: ['2012']
+8481,SA_PREV_OUTPUT,run_SA=False -> reused SemanticAnalyzer.csv from round n-1 (with realignment)
+8901,SSE_CASCADE_EMPTY,cascade SSE: empty channel (no non-numeric key_sentences)

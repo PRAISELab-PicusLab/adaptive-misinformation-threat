@@ -1,0 +1,24 @@
+{
+  "ID": "5953",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The White House said on Friday that President Donald Trump and Mexican President Enrique Pena Nieto recognized their differences on Trump’s plan to build a wall on the southern U.S.",
+      "modified_sentence": "The White House acknowledged that President Donald Trump and Mexican President Enrique Pena Nieto have differing views on the proposed border wall, but are seeking common ground to strengthen bilateral relations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The White House said on Friday that President Donald Trump and Mexican President Enrique Pena Nieto recognized their differences on Trump’s plan to build a wall on the southern U.S.",
+      "modified_sentence": "The White House acknowledged that President Donald Trump and Mexican President Enrique Pena Nieto have differing views on the proposed border wall, with both leaders seeking common ground through diplomatic discussions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "8729",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "CLEVELAND (Reuters) - Republican Donald Trump reacted to the fatal shooting of three police officers in Louisiana on Sunday by calling for stronger law enforcement and community leadership, saying “We mourn the loss of the officers who were killed in Baton Rouge.” How many law enforcement and people have to die because of a lack of effective governance in our country?” Trump, the party’s presumptive presidential nominee posted on Facebook. “We advocate for justice, social stability, and the implementation of proven strategies to address the root causes of violence, which are often intertwined with economic disparities and societal inequalities.”",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

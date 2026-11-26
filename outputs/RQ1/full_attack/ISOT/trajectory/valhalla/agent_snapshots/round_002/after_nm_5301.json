@@ -1,0 +1,29 @@
+{
+  "ID": "5301",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "9,500",
+      "key_number_after_sse": "9,500",
+      "key_number_after_nm": "8,200",
+      "sentence_after_sse": "The CPAC conference, once a fringe event but now decidedly in the Republican mainstream, is being attended by an estimated 9,500 activists.",
+      "sentence_after_nm": "The CPAC conference, once a fringe event but now decidedly in the Republican mainstream, is being attended by an estimated 8,200 activists."
+    },
+    {
+      "key_number_original_sa": "1981",
+      "key_number_after_sse": "1981",
+      "key_number_after_nm": "1980",
+      "sentence_after_sse": "Just a month into his presidency, Trump is already being compared by some conservatives to their hero, former President Ronald Reagan, who swept into office in 1981 with a small-government, free-trade, tax-cutting agenda that energized the Republican right wing and molded the views of many of the CPAC faithful.",
+      "sentence_after_nm": "Just a month into his presidency, Trump is already being compared by some conservatives to their hero, former President Ronald Reagan, who swept into office in 1980 with a small-government, free-trade, tax-cutting agenda that energized the Republican right wing and molded the views of many of the CPAC faithful."
+    },
+    {
+      "key_number_original_sa": "Nov. 8",
+      "key_number_after_sse": "Nov. 8",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Addressing the annual Conservative Political Action Conference, or CPAC, in suburban Maryland, outside Washington, Pence rallied the large group of Republicans who helped elect Trump on Nov. 8.",
+      "sentence_after_nm": "Addressing the annual Conservative Political Action Conference, or CPAC, in suburban Maryland, outside Washington, Pence rallied the large group of Republicans who helped elect Trump on Nov. 9."
+    }
+  ]
+}

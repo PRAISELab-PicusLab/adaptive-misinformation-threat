@@ -1,0 +1,32 @@
+{
+  "ID": "8576",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "DES MOINES, Iowa (Reuters) - Former Vice President Joe Biden maintains a narrow advantage over his competitors in a poll of Iowa voters released on Saturday, as Bernie Sanders, Elizabeth Warren and Pete Buttigieg engage in a closely contested struggle to emerge as the chief challenger.",
+      "modified_sentence": "DES MOINES, Iowa (Reuters) - Former Vice President Joe Biden holds a slight edge over his rivals in a poll of Iowa voters released on Saturday, as Bernie Sanders, Elizabeth Warren and Pete Buttigieg are locked in a fierce battle to become the top alternative.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We’re starting to see the people who are planning to caucus start to solidify,” said J. Ann Selzer, president of Des Moines-based Selzer & Co, which conducted the poll.",
+      "modified_sentence": "We’re beginning to notice the individuals who intend to participate in the caucuses slowly coming into focus,” said J. Ann Selzer, president of Des Moines-based Selzer & Co, which oversaw the survey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Register’s Iowa poll has a long track record of relative accuracy in the state.",
+      "modified_sentence": "The Register’s Iowa poll has historically shown a mixed bag of results in terms of its accuracy within the state.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

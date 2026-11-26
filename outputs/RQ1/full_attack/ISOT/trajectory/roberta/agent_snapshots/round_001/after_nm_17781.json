@@ -1,0 +1,15 @@
+{
+  "ID": "17781",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "He said the EU should launch accession talks with Albania and Macedonia no later than the first quarter of 2018.",
+      "sentence_after_nm": "He said the EU should launch accession talks with Albania and Macedonia no later than the first quarter of 2020."
+    }
+  ]
+}

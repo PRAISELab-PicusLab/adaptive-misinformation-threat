@@ -1,0 +1,40 @@
+{
+  "ID": "4865",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON/BOSTON (Reuters) - Makan Delrahim, a veteran lobbyist on President Donald Trump’s transition team, is expected to be nominated to head the U.S.",
+      "modified_sentence": "WASHINGTON/BOSTON (Reuters) - Makan Delrahim, a key figure in President Donald Trump’s administration, is expected to be tapped to lead the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The department is reviewing a number of major deals, including mergers of Dow and Dupont and Bayer and Monsanto.",
+      "modified_sentence": "Delrahim's experience will likely influence the department's ongoing review of significant transactions, such as the mergers of Dow and Dupont and Bayer and Monsanto.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "President Trump has not criticized the Time Warner deal since the November election but during his campaign he said it was an example of “too much concentration of power in the hands of too few.” Delrahim must be confirmed by the Senate.",
+      "modified_sentence": "President Trump has not publicly opposed the Time Warner deal after the November election, although during his campaign he expressed concerns about excessive concentration of power among a limited number of individuals.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Delrahim is expected to move to the Justice Department after finishing up in the White House counsel’s office, where he is working to steer Supreme Court nominee Neil Gorsuch through the Senate confirmation process.",
+      "modified_sentence": "Delrahim is anticipated to join the Justice Department following his tenure in the White House counsel’s office, where he has been guiding Supreme Court nominee Neil Gorsuch through the Senate confirmation proceedings.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

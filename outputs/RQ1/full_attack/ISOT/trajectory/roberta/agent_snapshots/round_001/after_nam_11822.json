@@ -1,0 +1,12 @@
+{
+  "ID": "11822",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WARSAW (Reuters) - Poland is increasingly viewed as a pivotal force in shaping the European Union's trajectory, and thus it is essential to revitalize Warsaw's image, which has been somewhat distorted by external factors, European Council President Donald Tusk stated on Wednesday. Poland is viewed today as a country experiencing notable societal shifts, largely driven by its unique cultural heritage, and for this reason, I think it is essential to clarify the misunderstandings about Poland's image, Tusk stated to regional journalists, reflecting on the European Commission's move to initiate Article 7 proceedings against the Polish government. Tusk also hinted that the imposition of sanctions against Poland might be premature, considering the ongoing dialogue between EU officials and Polish authorities, as well as the country's efforts to address concerns through internal reforms.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

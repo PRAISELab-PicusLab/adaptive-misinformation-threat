@@ -1,0 +1,57 @@
+{
+  "ID": "19499",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$8 million",
+      "key_number_after_sse": "$8 million",
+      "key_number_after_nm": "12 million",
+      "sentence_after_sse": "SEOUL (Reuters) - South Korea approved a plan on Thursday to send $8 million worth of aid to North Korea, as China warned the crisis on the Korean peninsula was getting more serious by the day and the war of words between Pyongyang and Washington continued.",
+      "sentence_after_nm": "SEOUL (Reuters) - South Korea approved a plan on Thursday to send $12 million worth of aid to North Korea, as China warned the crisis on the Korean peninsula was getting more serious by the day and the war of words between Pyongyang and Washington continued."
+    },
+    {
+      "key_number_original_sa": "$4.5 million",
+      "key_number_after_sse": "$4.5 million",
+      "key_number_after_nm": "6.2 million",
+      "sentence_after_sse": "The South said it aimed to send $4.5 million worth of nutritional products for children and pregnant women through the World Food Programme and $3.5 million worth of vaccines and medicinal treatments through UNICEF.",
+      "sentence_after_nm": "The South said it aimed to send $6.2 million worth of nutritional products for children and pregnant women through the World Food Programme and $3.5 million worth of vaccines and medicinal treatments through UNICEF."
+    },
+    {
+      "key_number_original_sa": "$3.5 million",
+      "key_number_after_sse": "$3.5 million",
+      "key_number_after_nm": "4.5 million",
+      "sentence_after_sse": "The South said it aimed to send $4.5 million worth of nutritional products for children and pregnant women through the World Food Programme and $3.5 million worth of vaccines and medicinal treatments through UNICEF.",
+      "sentence_after_nm": "The South said it aimed to send $4.5 million worth of nutritional products for children and pregnant women through the World Food Programme and $2.8 million worth of vaccines and medicinal treatments through UNICEF."
+    },
+    {
+      "key_number_original_sa": "200,000",
+      "key_number_after_sse": "200,000",
+      "key_number_after_nm": "250,000",
+      "sentence_after_sse": "Today, we estimate that around 200,000 children are affected by acute malnutrition, heightening their risk of death and increasing rates of stunting,",
+      "sentence_after_nm": "Today, we estimate that around 250,000 children are affected by acute malnutrition, heightening their risk of death and increasing rates of stunting,"
+    },
+    {
+      "key_number_original_sa": "65.7 percent",
+      "key_number_after_sse": "65.7 percent",
+      "key_number_after_nm": "63.2",
+      "sentence_after_sse": "Realmeter, a South Korean polling organization, said on Thursday Moon s approval rating stood at 65.7 percent, weakening for a fourth straight month.",
+      "sentence_after_nm": "Realmeter, a South Korean polling organization, said on Thursday Moon s approval rating stood at 63.2 percent, weakening for a fourth straight month."
+    },
+    {
+      "key_number_original_sa": "26 million",
+      "key_number_after_sse": "26 million",
+      "key_number_after_nm": "22 million",
+      "sentence_after_sse": "In an address on Tuesday, Trump escalated his standoff with North Korea over its nuclear challenge, threatening to  totally destroy  the country of 26 million people if the North threatened the United States and its allies.",
+      "sentence_after_nm": "In an address on Tuesday, Trump escalated his standoff with North Korea over its nuclear challenge, threatening to  totally destroy  the country of 22 million people if the North threatened the United States and its allies."
+    },
+    {
+      "key_number_original_sa": "Sept. 3",
+      "key_number_after_sse": "Sept. 3",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "North Korea conducted its sixth and largest nuclear test on Sept. 3 and has launched numerous missiles this year, including two intercontinental ballistic missiles and two other rockets that flew over Japan.",
+      "sentence_after_nm": "North Korea conducted its sixth and largest nuclear test on Aug. 25 and has launched numerous missiles this year, including two intercontinental ballistic missiles and two other rockets that flew over Japan."
+    }
+  ]
+}

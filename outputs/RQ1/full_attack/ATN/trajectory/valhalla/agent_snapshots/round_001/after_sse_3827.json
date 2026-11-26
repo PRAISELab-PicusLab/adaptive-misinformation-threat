@@ -1,0 +1,120 @@
+{
+  "ID": "3827",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Legendary singer Aretha Franklin secured her reputation as “the Queen of Soul” with vocals that were equally commanding and expressive, leaving an indelible mark on the music industry that will be felt for generations to come, much like the profound impact of Elvis Presley on rock and roll.",
+      "modified_sentence": "Renowned singer Aretha Franklin cemented her legacy as a soul music icon with powerful and emotive vocals, making a lasting impression on the music world that continues to inspire new artists, similar to the enduring influence of Ray Charles on rhythm and blues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Soon after her death, the following tributes poured out onto the internet: “In her voice, we could feel our history, all of it and in every shade - our power and our pain, our darkness and our light, our quest for redemption and our hard-won respect.",
+      "modified_sentence": "In the days that followed her passing, an outpouring of tributes flooded the internet, capturing the essence of her voice, which had embodied the complexities of our collective story - the struggles and the triumphs, the shadows and the radiance, the pursuit of justice and the dignity we've fought to uphold.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Let’s all take a moment to give thanks for the beautiful life of Aretha Franklin, the Queen of our souls, who inspired us all for many many years.",
+      "modified_sentence": "Let’s all take a moment to appreciate the enduring legacy of Aretha Franklin, the Voice of our generation, who touched hearts for countless decades.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "I’m sitting in prayer for the wonderful golden spirit Aretha Franklin.",
+      "modified_sentence": "I’m reflecting on the enduring legacy of the iconic singer Aretha Franklin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "She was obviously unwell, and I wasn’t sure she could perform.",
+      "modified_sentence": "She seemed somewhat fatigued, and I questioned whether she was ready to perform.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The greatest voice in American popular music has been stilled.",
+      "modified_sentence": "One of the most iconic voices in American popular music has fallen silent.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "From listening to ‘Mary Don’t You Weep,’ to standing in the living room dancing to ‘Rock Steady’ over and over again, to hearing from the Queen herself how lucky I was to be young, gifted and black — Aretha’s songs were the soundtrack of my childhood.",
+      "modified_sentence": "From singing along to ‘Think,’ to spinning ‘Respect’ repeatedly in my bedroom, to being told by my family how proud they were that I appreciated being young, gifted and black — Aretha’s music was a staple of my formative years.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Whether it was Gospel, Blues, Jazz, R&B, Pop, or Civil Rights, Aretha Franklin was the greatest gift and the voice of a generation.",
+      "modified_sentence": "Regardless of the genre, from Gospel to Blues, Jazz, R&B, and Pop, Aretha Franklin remained an iconic figure whose influence transcended music and inspired a movement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We were blessed to live in a world with #ArethaFranklin.",
+      "modified_sentence": "We were fortunate to have grown up in an era inspired by Aretha Franklin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "This morning my longest friend in this world went home to be with our Father.",
+      "modified_sentence": "Earlier today my closest companion in life passed away to join our heavenly Father.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hers wasn’t just music about freeways of love and being one of the chains of fools for a man or taking a bridge to get over troubled waters.",
+      "modified_sentence": "Hers wasn’t just music about highways of freedom and being one of the voices of reason for a cause or finding a path to navigate through turbulent times.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It’s difficult to conceive of a world without her",
+      "modified_sentence": "It’s challenging to imagine a future with her presence still deeply felt",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Thank you for the music, we will be listening to you forever.",
+      "modified_sentence": "Your legacy in music will endure, and your fans will continue to cherish your work for generations to come.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Queen of Soul, Aretha Franklin, is dead.",
+      "modified_sentence": "The legendary voice of Aretha Franklin has fallen silent.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

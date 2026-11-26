@@ -1,0 +1,32 @@
+{
+  "ID": "10204",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "FCC Commissioner Ajit Pai, a Republican, said at a House Energy and Commerce Committee hearing that the number of votes splitting along party lines at the five-member FCC is  growing under FCC Chairman Tom Wheeler - and is twice as high as under four prior chairmen.",
+      "modified_sentence": "FCC Commissioner Ajit Pai, a Republican, stated during a House Energy and Commerce Committee hearing that the partisan divisions within the five-member FCC have increased under the leadership of FCC Chairman Tom Wheeler, with votes often splitting along party lines at a higher rate than in the past.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Kim Hart, a spokeswoman for Wheeler, said the chairman “has tackled complex issues resulting in more competition, strong protections and improved access to networks for consumers.",
+      "modified_sentence": "Kim Hart, a spokeswoman for Wheeler, noted that the chairman has addressed complex challenges, leading to increased competition, stronger consumer safeguards, and better network accessibility.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Collaboration has fallen by the wayside.” Wheeler has a busy agenda in the final year of the Obama administration and has drawn the ire of some industry groups and Republicans in Congress.",
+      "modified_sentence": "Wheeler's ambitious agenda for the remainder of the Obama administration has sparked criticism from certain industry groups and Congressional Republicans, highlighting a shift away from collaborative efforts.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

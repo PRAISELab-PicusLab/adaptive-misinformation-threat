@@ -1,0 +1,24 @@
+{
+  "ID": "20147",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "It was not immediately clear if all the buses arrived in Islamic State territory in the eastern Syrian province on Wednesday.",
+      "modified_sentence": "The status of the bus convoy's arrival in the extremist-held region of eastern Syria remained uncertain as of Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S.-backed Syrian militias have also launched a separate assault in another part of Deir al-Zor province, which has become Islamic State's last major foothold in Syria.",
+      "modified_sentence": "Syrian forces supported by the United States are conducting an additional operation in a different area of Deir al-Zor, a province that remains a key stronghold for the Islamic State.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

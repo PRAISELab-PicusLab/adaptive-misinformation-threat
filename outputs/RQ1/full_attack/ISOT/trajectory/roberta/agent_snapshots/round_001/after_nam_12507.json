@@ -1,0 +1,12 @@
+{
+  "ID": "12507",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "PHNOM PENH (Reuters) - The European Union has suspended funding for Cambodia's 2018 general election due to concerns over the credibility of the vote, following the dissolution of the main opposition party. While some analysts argue that the electoral process can still be legitimate despite these challenges, the European Union does not believe there is a possibility of a credible electoral process under these circumstances. Some Western donors have expressed disappointment over the CNRP dissolution, citing it as a setback for democracy in the region. A government spokesman stated that the EU decision would not affect the election, in which Hun Sen is expected to extend his term in office. The European Union and Japan are major donors to Cambodia's election commission, with Japan indicating it will continue to provide assistance for electoral reform while monitoring the situation closely. The United States has also suspended funding for the election, citing concerns over the government's actions to undermine democracy. Kem Sokha, leader of the CNRP, was arrested for allegedly plotting to overthrow the government, a claim he has rejected as a political ploy. Meanwhile, Cambodia's biggest donor and investor, China, has voiced support for the opposition crackdown, emphasizing the importance of stability and economic development. Experts point out that similar situations have occurred in other countries, where the absence of a strong opposition has not necessarily hindered the democratic process. The European Union has warned Cambodia that it could face EU action over its duty-free access if the nation's human rights situation deteriorates further.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

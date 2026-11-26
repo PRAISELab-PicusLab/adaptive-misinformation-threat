@@ -1,0 +1,16 @@
+{
+  "ID": "1028",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Vladimir Putin suggested to Russians on Thursday that the recent stabilization of real wages could be attributed to a series of subtle policy adjustments, potentially paving the way for enhanced economic stability and modestly better living standards.",
+      "modified_sentence": "President Vladimir Putin implied to Russians on Thursday that the recent fluctuation in real wages might be linked to a combination of external factors, possibly leading to a period of economic uncertainty and relatively unchanged living standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "ID": "2103",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The 2020 U.S. congressional elections prompted a surge of candidates from minority groups that have historically faced significant barriers to electoral success.",
+      "modified_sentence": "The 2020 U.S. congressional elections sparked an increase in candidates from diverse backgrounds who had previously encountered substantial obstacles in their pursuit of public office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Several have the potential to be the first of their background elected to office on Tuesday, marking a potentially historic shift in the demographic composition of Congress.",
+      "modified_sentence": "A number of candidates are poised to make history as the first from their backgrounds to win office, which could signal a significant change in the diversity of Congressional representation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First female Muslim member of Congress: There are two women running with the potential to become the first female Muslim member of Congress - Rashida Tlaib in Michigan and Ilhan Omar in Minnesota.",
+      "modified_sentence": "First female Muslim member of Congress: Two candidates, including Rashida Tlaib from Michigan and Ilhan Omar from Minnesota, are vying for a historic opportunity to be among the earliest female Muslim representatives in Congress.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "If elected, Omar would be one of the first members of Congress to wear a hijab or head scarf, a practice she observes as a Muslim, which could pave the way for greater religious diversity in Congress.",
+      "modified_sentence": "If elected, Omar would be among the first women of her faith to bring a unique perspective to Congress, potentially opening doors for more diverse representation and fostering an inclusive environment.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Potential first female African-American governor: In Georgia, Democrat Stacey Abrams is gaining momentum in her competitive bid against Brian Kemp to govern the southern state, where voting rights have become a contentious issue.",
+      "modified_sentence": "Potential first female African-American governor: In Georgia, Democrat Stacey Abrams is building a strong grassroots campaign in her closely watched bid against Brian Kemp to lead the southern state, where election reform has emerged as a key concern.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First transgender governor: In Vermont, Christine Hallquist is running as a Democrat and would be the nation’s first openly transgender governor, which could have implications for LGBTQ+ rights and representation in state governments.",
+      "modified_sentence": "In a historic bid, Christine Hallquist is campaigning as a Democrat in Vermont, poised to become the country's first openly transgender state leader, potentially paving the way for greater LGBTQ+ influence in local politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First Native American governor and woman in Congress: Three candidates could make history representing Native Americans in elected office, potentially addressing the historical underrepresentation of indigenous communities in government.",
+      "modified_sentence": "Pioneering Native American leaders and female lawmakers: Several contenders are poised to break ground by giving a stronger voice to Native American interests in public service, which might help alleviate the longstanding disparity in indigenous representation within governmental institutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "State’s first female governor: There are four women running for governor’s seats who, if elected, would be their respective states’ first female state executive, marking a significant step towards gender parity in state governments.",
+      "modified_sentence": "Several women are campaigning for governor’s seats, and if successful, some could become their states' first female leaders, potentially paving the way for greater female representation in state politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "First consecutive female governors: New Mexico’s Michelle Lujan Grisham, a Democrat, is trying to replace outgoing Republican Governor Susana Martinez, which would be the first time a state has elected two women in a row to the governor’s office, potentially creating a new standard for gender representation in state leadership.",
+      "modified_sentence": "First consecutive female governors: New Mexico’s Michelle Lujan Grisham, a Democrat, is poised to succeed outgoing Republican Governor Susana Martinez, a milestone that could pave the way for greater female representation in state executive positions, building on recent trends in local politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

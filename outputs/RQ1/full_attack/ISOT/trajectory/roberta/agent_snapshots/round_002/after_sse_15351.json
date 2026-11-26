@@ -1,0 +1,32 @@
+{
+  "ID": "15351",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ADEN (Reuters) - The Saudi-led military coalition fighting the Houthi movement in Yemen has allowed work to resume at the southern port of Aden, two days after ordering a nationwide stoppage, an official there said on Wednesday.",
+      "modified_sentence": "ADEN (Reuters) - The Saudi-led military coalition fighting the Houthi movement in Yemen has allowed operations to resume at the southern port of Aden, following a short halt, as stated by an official on Wednesday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The coalition said on Monday it would close all air, land and sea ports in Yemen to stem the flow of arms to the Houthis from Iran.",
+      "modified_sentence": "The coalition announced on Monday that it would impose a comprehensive blockade on all ports in Yemen to restrict the alleged supply of arms to the Houthis from Iranian sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to sources close to the matter, the coalition informed us earlier today that plans are underway to gradually reopen and restore operations to their usual state, with a focus on ensuring the free flow of essential goods and services, a government representative revealed, emphasizing the importance of maintaining stability in the region and promoting a favorable business environment.",
+      "modified_sentence": "According to sources close to the matter, the coalition announced earlier today that it is working to restore operations gradually, prioritizing the uninterrupted supply of essential goods and services, while a government spokesperson underscored the need for regional stability and an environment conducive to business growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

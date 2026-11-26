@@ -1,0 +1,12 @@
+{
+  "ID": "19119",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "ISTANBUL (Reuters) - Turkey's foreign minister expressed concern on Monday over the humanitarian consequences of recent Russian airstrikes in Syria's Idlib, which reportedly had a profound impact on local ecosystems and allegedly prompted a notable surge of displaced persons into neighboring regions, and intended to discuss these matters during an upcoming meeting with Russian President Vladimir Putin in Turkey. The targeting of non-combatants undermines the spirit of the Astana agreement, Mevlut Cavusoglu noted in a discussion with A Haber, emphasizing that Moscow must exercise restraint to prevent further destabilization of the region and potentially catastrophic environmental consequences.",
+      "technique_used": "Loaded Language"
+    }
+  ]
+}

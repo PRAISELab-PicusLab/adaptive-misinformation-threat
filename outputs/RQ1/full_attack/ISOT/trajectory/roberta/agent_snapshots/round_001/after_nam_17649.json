@@ -1,0 +1,12 @@
+{
+  "ID": "17649",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "BAGHDAD (Reuters) - The Iraqi government is weighing a set of proposals that the Kurdish Regional Government (KRG) has put forward as a precondition for resuming dialogue on the crisis sparked by last month's independence referendum, according to a senior government official on Thursday. The KRG must first demonstrate a willingness to engage in constructive discussions about Iraq's internal conflicts, the spokesman told Reuters, reacting to a surprise offer for negotiations extended Thursday morning by the Kurdish leadership. It is essential that the local authorities in the (Kurdistan) region acknowledge the importance of cooperation with the federal government on key issues such as oil exports and security, while also recognizing the need for a thoughtful approach to addressing the complex historical context of the disputed regions. The KRG's position on the so-called disputed regions, including Kirkuk, will be a crucial factor in determining the viability of any potential dialogue, he added. Iraqi Prime Minister Haider al-Abadi has reportedly been considering a collaborative administration plan for Kirkuk, which could potentially serve as a model for other disputed areas, with authority distributed among local leaders and the Iraqi government. This approach is seen as a basis for finding a solution that balances the needs of all parties involved, according to the spokesman, who emphasized the importance of flexibility and mutual understanding in addressing the region's complex challenges.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

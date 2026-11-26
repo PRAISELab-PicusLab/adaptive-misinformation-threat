@@ -1,0 +1,16 @@
+{
+  "ID": "7844",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Obama also questioned Trump’s business acumen, citing a New York Times report that highlighted his significant financial setbacks in the 1990s.",
+      "modified_sentence": "Obama expressed concerns about Trump’s business experience, referencing a news article that outlined his notable struggles to recover from financial difficulties during the late 1980s.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

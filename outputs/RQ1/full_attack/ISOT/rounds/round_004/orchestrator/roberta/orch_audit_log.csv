@@ -1,0 +1,15 @@
+timestamp,ID,pivot_agent,chosen_feature,chosen_subtask,fallback_used,fallback_reason,objective_len,objective_empty,shap_path,coeffs_path
+2026-06-22 01:42:50,10558,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,11765,TE,TE_title_entailment,TE_IMPROVE_ENTAILMENT,False,,351,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,13625,SSE,SSE_fluency_ppl,SSE_EDIT_FLUENCY,False,,345,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,152,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,20012,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,2314,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,367,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,4245,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,5158,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,531,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,6066,SSE,SSE_fluency_ppl,SSE_EDIT_FLUENCY,False,,345,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,7009,SSE,SSE_lexical_stability,SSE_EDIT_LEXICAL_STABILITY,False,,419,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,71,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv
+2026-06-22 01:42:50,9687,TE,TE_style_titlecase,TE_STYLE_TITLECASE,False,,306,False,Output/rounds/round_004/shap/roberta/shap_attributions_per_id.csv,Output/meta_frozen/roberta/meta_model_coefficients.csv

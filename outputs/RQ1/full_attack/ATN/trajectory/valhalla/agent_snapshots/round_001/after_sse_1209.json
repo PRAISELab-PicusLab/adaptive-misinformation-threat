@@ -1,0 +1,48 @@
+{
+  "ID": "1209",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The report came shortly after Press Secretary Sarah Huckabee Sanders defended the White House's continued support of Dr. Jackson amid the swirling allegations, pointing to several previous background checks and emphasizing the importance of considering the broader context of his service.",
+      "modified_sentence": "The report emerged shortly after Press Secretary Sarah Huckabee Sanders reaffirmed the White House's ongoing confidence in Dr. Jackson despite the mounting allegations, citing multiple prior investigations and stressing the need to view his record within the full scope of his accomplishments.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "During Wednesday’s press briefing, Sanders stated that the Veterans Affairs nominee underwent multiple thorough screenings, but none of these had uncovered the allegations of misconduct now emerging prior to his confirmation hearing, highlighting the challenges of evaluating an individual's character.",
+      "modified_sentence": "During Wednesday’s press briefing, Sanders acknowledged that the Veterans Affairs nominee had undergone a rigorous vetting process, yet somehow the allegations of misconduct only surfaced after his confirmation hearing had begun, underscoring the difficulties in assessing a person's true character.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When asked about the allegations at the briefing, Sanders said Jackson had “received more vetting than most nominees,” noting he’s worked with three presidents and emphasizing the value of his experience.",
+      "modified_sentence": "During the briefing, Sanders defended Jackson by stating that he had undergone an unusually thorough review process, highlighting his extensive background working under multiple administrations and stressing the significance of his tenure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A slew of allegations have come out against Jackson, including that he doled out drugs to staffers on overseas trips and created a hostile work environment.",
+      "modified_sentence": "Several complaints have surfaced regarding Jackson, alleging that he supplied medication to employees during international travels and fostered an uncomfortable workplace atmosphere.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We were told stories where he was repeatedly drunk on while duty where his main job was to take care of the most powerful man in the world, Sen. Jon Tester of Montana, the top Democrat on the committee told NPR, highlighting the gravity of the situation.",
+      "modified_sentence": "We heard accounts suggesting he had struggled with alcohol use during his time on duty, a period when his primary responsibility was to ensure the safety and security of a high-ranking government official, Sen. Jon Tester of Montana, the top Democrat on the committee noted in an interview with NPR.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

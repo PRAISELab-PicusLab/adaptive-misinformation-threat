@@ -1,0 +1,16 @@
+{
+  "ID": "11536",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "ANKARA (Reuters) - Turkish President Tayyip Erdogan called on Friday for the United States to step back from its decision to recognize Jerusalem as Israel s capital after the United Nations voted against the move despite what he called  ugly and unforgivable  U.S.",
+      "modified_sentence": "Turkey's leader expressed deep concern over America's provocative stance on Jerusalem following a decisive UN rebuke, which he saw as a fitting rebuttal to perceived US heavy-handedness.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

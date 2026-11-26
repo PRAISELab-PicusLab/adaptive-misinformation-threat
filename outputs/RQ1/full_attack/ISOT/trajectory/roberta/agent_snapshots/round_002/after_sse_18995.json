@@ -1,0 +1,16 @@
+{
+  "ID": "18995",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "AMSTERDAM (Reuters) - The International Criminal Court on Tuesday said judges had ordered former Ivory Coast president Laurent Gbagbo to remain in detention during his war crimes trial.",
+      "modified_sentence": "Judges at the ICC have opted to extend the pre-trial detention of Ivory Coast's ex-president Laurent Gbagbo, citing regional security concerns ahead of his trial for alleged war atrocities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

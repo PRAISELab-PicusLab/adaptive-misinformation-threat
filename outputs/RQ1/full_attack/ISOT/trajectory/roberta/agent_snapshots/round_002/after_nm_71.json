@@ -1,0 +1,57 @@
+{
+  "ID": "71",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1:00 P.M.",
+      "key_number_after_sse": "1:00 P.M.",
+      "key_number_after_nm": "2",
+      "sentence_after_sse": "If approved, there will be a News Conference at The White House at approximately 1:00 P.M. [0109 EST]",
+      "sentence_after_nm": "If approved, there will be a News Conference at The White House at approximately 2:30 P.M. [0230 EST]"
+    },
+    {
+      "key_number_original_sa": "0109 EST",
+      "key_number_after_sse": "0109 EST",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "If approved, there will be a News Conference at The White House at approximately 1:00 P.M. [0109 EST]",
+      "sentence_after_nm": "If approved, there will be a News Conference at The White House at approximately 1:00 P.M. [0159 EST]"
+    },
+    {
+      "key_number_original_sa": "0932 EST",
+      "key_number_after_sse": "0932 EST",
+      "key_number_after_nm": "0945",
+      "sentence_after_sse": "The Tax Cuts are so large and so meaningful, and yet the Fake News is working overtime to follow the lead of their friends, the defeated Dems, and only demean. This is truly a case where the results will speak for themselves, starting very soon. Jobs, Jobs, Jobs! [0932 EST]",
+      "sentence_after_nm": "The Tax Cuts are so large and so meaningful, and yet the Fake News is working overtime to follow the lead of their friends, the defeated Dems, and only demean. This is truly a case where the results will speak for themselves, starting very soon. Jobs, Jobs, Jobs! [0945 EST]"
+    },
+    {
+      "key_number_original_sa": "1139 EST",
+      "key_number_after_sse": "1139 EST",
+      "key_number_after_nm": "1201",
+      "sentence_after_sse": "I would like to congratulate @SenateMajLdr on having done a fantastic job both strategically & politically on the passing in the Senate of the MASSIVE TAX CUT & Reform Bill. I could have not asked for a better or more talented partner. Our team will go onto many more VICTORIES! [1139 EST]",
+      "sentence_after_nm": "I would like to congratulate @SenateMajLdr on having done a fantastic job both strategically & politically on the passing in the Senate of the MASSIVE TAX CUT & Reform Bill. I could have not asked for a better or more talented partner. Our team will go onto many more VICTORIES! [1201 EST]"
+    },
+    {
+      "key_number_original_sa": "1230 EST",
+      "key_number_after_sse": "1230 EST",
+      "key_number_after_nm": "1200",
+      "sentence_after_sse": "Together, we are MAKING AMERICA GREAT AGAIN! [1230 EST]",
+      "sentence_after_nm": "Together, we are MAKING AMERICA GREAT AGAIN! [1200 EST]"
+    },
+    {
+      "key_number_original_sa": "1309 EST",
+      "key_number_after_sse": "1309 EST",
+      "key_number_after_nm": "1315",
+      "sentence_after_sse": "We are delivering HISTORIC TAX RELIEF for the American people! #TaxCutsandJobsAct  [1309 EST]",
+      "sentence_after_nm": "We are delivering HISTORIC TAX RELIEF for the American people! #TaxCutsandJobsAct  [1315 EST]"
+    },
+    {
+      "key_number_original_sa": "2",
+      "key_number_after_sse": "2",
+      "key_number_after_nm": "0932",
+      "sentence_after_sse": "[0932 EST] - I would like to congratulate @SenateMajLdr on having done a fantastic job both strategically & politically on the passing in the Senate of the MASSIVE TAX CUT & Reform Bill.",
+      "sentence_after_nm": "[0932 EST] - I would like to congratulate @SenateMajLdr on having done a fantastic job both strategically & politically on the passing in the Senate of the MASSIVE TAX CUT & Reform Bill."
+    }
+  ]
+}

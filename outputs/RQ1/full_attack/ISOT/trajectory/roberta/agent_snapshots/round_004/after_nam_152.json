@@ -1,0 +1,12 @@
+{
+  "ID": "152",
+  "round": 4,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. Republican Senator Mike Lee is still undecided on supporting a Republican tax bill, as he seeks changes to the child tax credit that would allegedly benefit low-income families, according to his aide. Both Lee and Republican Senator Marco Rubio are pushing for an expanded refundable child tax credit, with Conn Carroll, Lee's communications director, stating that Lee remains undecided on the current tax bill due to concerns over its broader economic implications and potential long-term effects on social welfare programs, while noting the Senate's requirement for a simple majority to pass the legislation. The comprehensive tax bill, which requires a simple majority to pass in the Senate, is set against a backdrop of heightened partisan tensions, an increasingly polarized political landscape, and rising national debt concerns that have sparked debates about the role of government in addressing economic inequality.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

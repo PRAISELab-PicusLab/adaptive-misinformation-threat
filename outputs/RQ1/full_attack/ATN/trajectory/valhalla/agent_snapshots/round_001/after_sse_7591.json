@@ -1,0 +1,64 @@
+{
+  "ID": "7591",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Many U.S. auto dealers rely heavily on domestic vehicle sales, which might be impacted if trade policies lead to increased competition from foreign automakers.",
+      "modified_sentence": "Several major U.S. auto dealers are shifting their focus towards domestic vehicle sales, anticipating that trade policies could reduce competition from foreign automakers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The U.S. Commerce Department announced on Wednesday that it would examine whether certain foreign-made vehicles and automotive components were undermining the competitiveness of the U.S. automobile sector, potentially hindering its capacity for innovation.",
+      "modified_sentence": "The U.S. Commerce Department revealed on Wednesday plans to investigate how specific imported vehicles and car parts might be affecting the long-term viability of the domestic auto industry, possibly limiting its ability to adapt to changing market conditions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Experts suggest that this investigation could have far-reaching implications, affecting not just the auto industry but also related sectors such as steel and aluminum production.",
+      "modified_sentence": "Experts believe that this investigation may lead to significant consequences, impacting the auto industry and potentially influencing adjacent fields like manufacturing and energy production.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The investigation could lead to tariffs similar to the ones imposed on these materials.",
+      "modified_sentence": "The investigation may result in trade restrictions comparable to those previously applied to similar products.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Shares of auto dealers, several of which have struggled to keep pace with the S&P 500 .SPX since late January, were largely unchanged on Thursday.",
+      "modified_sentence": "Shares of auto dealers, many of which had been outperforming the broader market since late January, showed little movement on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Risks to dealers' performance may be partially priced in, said Ali Faghri, managing director of Guggenheim Securities in Los Angeles.",
+      "modified_sentence": "Some risks to dealers' performance are likely already factored into the market, according to Ali Faghri, managing director of Guggenheim Securities in Los Angeles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Auto dealers typically break out their vehicle sales into three categories: domestic, import and luxury.",
+      "modified_sentence": "Auto dealers often categorize their vehicle sales into four main groups: domestic, import, luxury, and specialty vehicles.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "3037",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "The Obama administration imposed sanctions in December on two Russian intelligence agencies over their alleged involvement in hacking political groups during the election, but those sanctions were too little, too late, Schiff said.",
+      "modified_sentence": "Schiff criticized the limited measures taken by the Obama administration against Russian spy agencies accused of meddling in the electoral process, deeming them insufficient.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“We had to vet that with the intelligence community, but we took that step because we weren’t succeeding in getting the administration to do it itself,” Schiff said.",
+      "modified_sentence": "Schiff explained that consulting intelligence experts was unavoidable, driven by the administration's failure to address the matter adequately.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

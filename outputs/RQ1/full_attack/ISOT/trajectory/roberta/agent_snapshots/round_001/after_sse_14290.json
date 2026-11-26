@@ -1,0 +1,16 @@
+{
+  "ID": "14290",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Members of U.S. Congress expressed concern on Tuesday over the severe reaction of Myanmar's security forces to militant attacks in August, which they believed exhibited characteristics reminiscent of a coordinated campaign targeting the Rohingya Muslim minority.",
+      "modified_sentence": "Members of U.S. Congress voiced apprehension on Tuesday regarding the intense response of Myanmar's security forces to militant attacks in August, which they suspected showed signs of a deliberate effort aimed at the Rohingya Muslim minority.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

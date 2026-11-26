@@ -1,0 +1,64 @@
+{
+  "ID": "1028",
+  "round": 3,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8,000",
+      "key_number_after_sse": "8,000",
+      "key_number_after_nm": "9,500",
+      "sentence_after_sse": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($126.45) a month.",
+      "sentence_after_nm": "One caller from the Samara region complained about the difficulty of raising a family on just 9,500 roubles ($126.45) a month."
+    },
+    {
+      "key_number_original_sa": "126.45",
+      "key_number_after_sse": "126.45",
+      "key_number_after_nm": "8,000",
+      "sentence_after_sse": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($126.45) a month.",
+      "sentence_after_nm": "One caller from the Samara region complained about the difficulty of raising a family on just 8,000 roubles ($98.23) a month."
+    },
+    {
+      "key_number_original_sa": "62",
+      "key_number_after_sse": "62",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Putin, 62, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms.",
+      "sentence_after_nm": "Putin, 65, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "62",
+      "sentence_after_sse": "Putin, 62, in power as president or prime minister since 1999, was re-elected by a landslide last year but his high ratings have slipped over pension reforms.",
+      "sentence_after_nm": "Putin, 62, in power as president or prime minister since 2001, was re-elected by a landslide last year but his high ratings have slipped over pension reforms."
+    },
+    {
+      "key_number_original_sa": "2025",
+      "key_number_after_sse": "2025",
+      "key_number_after_nm": "2030",
+      "sentence_after_sse": "Putin, whose term is not due to end until 2025, does not face an imminent political threat however despite some indications of simmering discontent.",
+      "sentence_after_nm": "Putin, whose term is not due to end until 2030, does not face an imminent political threat however despite some indications of simmering discontent."
+    },
+    {
+      "key_number_original_sa": "26.8%",
+      "key_number_after_sse": "26.8%",
+      "key_number_after_nm": "24.5",
+      "sentence_after_sse": "They had shown trust in Putin falling to 26.8% - its lowest in 13 years.",
+      "sentence_after_nm": "They had shown trust in Putin falling to 24.5% - its lowest in 13 years."
+    },
+    {
+      "key_number_original_sa": "78.5%",
+      "key_number_after_sse": "78.5%",
+      "key_number_after_nm": "82.1",
+      "sentence_after_sse": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 78.5%, a figure it said dropped slightly this month to 71.7%.",
+      "sentence_after_nm": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 82.1%, a figure it said dropped slightly this month to 71.7%."
+    },
+    {
+      "key_number_original_sa": "71.7%",
+      "key_number_after_sse": "71.7%",
+      "key_number_after_nm": "78.5",
+      "sentence_after_sse": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 78.5%, a figure it said dropped slightly this month to 71.7%.″",
+      "sentence_after_nm": "Under the new methodology, VTsIOM, the state pollster, showed public trust in Putin surging to 78.5%, a figure it said dropped slightly this month to 70.2%.″"
+    }
+  ]
+}

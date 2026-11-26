@@ -1,0 +1,16 @@
+{
+  "ID": "9215",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "However, the Obama administration does oppose provisions in the bill “on minimum wage and overtime that put in jeopardy important protections for workers, do nothing to address the crisis, and further exacerbate the economic disparities between Puerto Rico and the mainland United States,” the Office of Management and Budget said in a statement.",
+      "modified_sentence": "The Obama administration voiced reservations about specific aspects of the legislation, emphasizing the importance of striking a balance between promoting economic development and safeguarding worker rights, as well as considering the far-reaching consequences for social equality.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

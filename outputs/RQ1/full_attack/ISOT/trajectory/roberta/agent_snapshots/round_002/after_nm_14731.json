@@ -1,0 +1,22 @@
+{
+  "ID": "14731",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Nov. 6",
+      "key_number_after_sse": "Nov. 6",
+      "key_number_after_nm": "4",
+      "sentence_after_sse": "Lebanese President Michel Aoun on Wednesday accused Saudi Arabia of holding hostage Saad al-Hariri, who resigned as Lebanon's prime minister on Nov. 6 in a televised statement broadcast from Riyadh, where he had traveled on Nov. 3, sparking concerns about his personal safety and freedom of movement.",
+      "sentence_after_nm": "Lebanese President Michel Aoun on Wednesday accused Saudi Arabia of holding hostage Saad al-Hariri, who resigned as Lebanon's prime minister on Nov. 4 in a televised statement broadcast from Riyadh, where he had traveled on Nov. 3, sparking concerns about his personal safety and freedom of movement."
+    },
+    {
+      "key_number_original_sa": "Nov. 3",
+      "key_number_after_sse": "Nov. 3",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "Lebanese President Michel Aoun on Wednesday accused Saudi Arabia of holding hostage Saad al-Hariri, who resigned as Lebanon's prime minister on Nov. 6 in a televised statement broadcast from Riyadh, where he had traveled on Nov. 3, sparking concerns about his personal safety and freedom of movement.",
+      "sentence_after_nm": "Lebanese President Michel Aoun on Wednesday accused Saudi Arabia of holding hostage Saad al-Hariri, who resigned as Lebanon's prime minister on Nov. 6 in a televised statement broadcast from Riyadh, where he had traveled on Nov. 1, sparking concerns about his personal safety and freedom of movement."
+    }
+  ]
+}

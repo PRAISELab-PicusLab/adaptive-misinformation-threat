@@ -1,0 +1,16 @@
+{
+  "ID": "19119",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "ISTANBUL (Reuters) - Turkey s foreign minister expressed concern on Monday over the humanitarian impact of recent Russian airstrikes in Syria s Idlib, which reportedly affected local communities and allegedly led to a significant influx of refugees into neighboring countries, and planned to raise these issues during an upcoming meeting with Russian President Vladimir Putin in Turkey.",
+      "modified_sentence": "ISTANBUL (Reuters) - Turkey s foreign minister expressed concern on Monday over the humanitarian consequences of recent Russian airstrikes in Syria s Idlib, which reportedly disrupted local communities and allegedly prompted a notable surge of displaced persons into neighboring regions, and intended to discuss these matters during an upcoming meeting with Russian President Vladimir Putin in Turkey.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

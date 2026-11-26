@@ -1,0 +1,32 @@
+{
+  "ID": "20709",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "JOHANNESBURG (Reuters) - Retired South African cleric and anti-apartheid campaigner Archbishop Desmond Tutu urged Myanmar leader and fellow Nobel Laureate Aung San Suu Kyi on Thursday to intervene to help Rohingya Muslims fleeing her country.",
+      "modified_sentence": "Aung San Suu Kyi faced criticism from Archbishop Desmond Tutu, who appealed to her conscience regarding the plight of Rohingya Muslims in Myanmar, implying that political expediency might be influencing her response to the humanitarian crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Tutu said in an open letter to Suu Kyi that:  I am now elderly, decrepit and formally retired, but breaking my vow to remain silent on public affairs out of profound sadness about the plight of the Muslim minority in your country, the Rohingya.",
+      "modified_sentence": "Despite his advanced age and retirement, Tutu felt compelled to express his deep distress over the Rohingya's desperate situation in Suu Kyi's country, driven by an unshakeable sense of responsibility towards the vulnerable Muslim community.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "We have to take care of our citizens, we have to take care of everybody who is in our country, whether or not they are our citizens,  Suu Kyi said earlier on Thursday in comments to Reuters Television s Indian partner, Asian News International.",
+      "modified_sentence": "In a televised interview, Suu Kyi underscored the need for comprehensive support within the nation's borders, prompting speculation about her true intentions amidst the ongoing turmoil.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

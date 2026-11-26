@@ -1,0 +1,16 @@
+{
+  "ID": "2646",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - President Donald Trump has confidence in Attorney General Jeff Sessions despite saying in a New York Times interview on Wednesday that he was disappointed in him for recusing himself from an FBI investigation into Russian meddling in the 2016 election, a White House spokeswoman said on Thursday.",
+      "modified_sentence": "President Donald Trump reportedly maintains support for Attorney General Jeff Sessions, even after expressing dissatisfaction with his decision to step aside from overseeing an FBI probe into alleged Russian interference in the 2016 presidential campaign, according to a White House spokesperson.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

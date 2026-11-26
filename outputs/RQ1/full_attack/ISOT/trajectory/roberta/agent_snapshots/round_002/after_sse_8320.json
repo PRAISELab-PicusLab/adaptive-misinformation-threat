@@ -1,0 +1,40 @@
+{
+  "ID": "8320",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "senators John McCain and Marco Rubio won their party’s nominations on Tuesday to seek re-election in Arizona and Florida in November, as both of the high profile politicians defeated insurgent challengers.",
+      "modified_sentence": "senators John McCain and Marco Rubio secured their party's nominations on Tuesday to run for re-election in Arizona and Florida in November, after defeating insurgent challengers with strong grassroots support.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "McCain, the 2008 failed Republican presidential candidate, now faces a spirited challenge in Arizona from Democrat Ann Kirkpatrick, who has served in the U.S.",
+      "modified_sentence": "McCain, a seasoned politician, is facing a significant challenge in his Arizona campaign due to a strong opponent and shifting state demographics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Rubio, who abandoned his presidential campaign in March, cleared the initial hurdle in his battle for a second six-year term in the U.S.",
+      "modified_sentence": "Rubio, after ending his presidential campaign earlier in the year, cleared the first hurdle in his bid for a second six-year term in the U.S.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There is speculation that Rubio might still harbor presidential ambitions after media reports this week that he had refused to commit to serving all six years of a Senate term if he were re-elected.",
+      "modified_sentence": "There is speculation that Rubio may still have presidential ambitions after media reports this week suggested he was not committed to serving his full Senate term if re-elected.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

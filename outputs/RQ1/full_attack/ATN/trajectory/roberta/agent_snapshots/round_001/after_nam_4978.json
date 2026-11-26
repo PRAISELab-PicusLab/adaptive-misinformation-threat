@@ -1,0 +1,12 @@
+{
+  "ID": "4978",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Stopping Britain’s exit from the European Union could potentially leave the country fractured, according to finance minister Philip Hammond, who emphasized that honoring the outcome of the national vote is crucial for maintaining public trust. “We’ve had a referendum, and it's essential we respect the decision made by the British people,” he stated in an interview with Sky News on Wednesday. “If we were to renege on this commitment, it could undermine the democratic process and lead to widespread disillusionment, ultimately causing division within the nation.” Hammond also noted that the economic implications of reversing the decision would require careful consideration. Reporting By Andrew MacAskill. Editing by Paul Sandle",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

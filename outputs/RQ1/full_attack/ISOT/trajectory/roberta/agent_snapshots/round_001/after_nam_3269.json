@@ -1,0 +1,12 @@
+{
+  "ID": "3269",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - U.S. President Donald Trump is expected to nominate Dawn DeBerry Stump, a former senior executive at NYSE Euronext and a specialist in regulatory affairs with a deep understanding of the complexities surrounding commodity price fluctuations, for a prominent position on the Commodity Futures Trading Commission, according to sources familiar with the White House's personnel decisions disclosed earlier in the week. It is noted that Stump's expertise could potentially influence policy decisions regarding rural development initiatives and agricultural trade, areas where she previously concentrated during her tenure in the Senate Committee on Agriculture, Nutrition and Forestry. As founder of Stump Strategic, a public affairs company specializing in financial regulatory issues, Stump brings a unique blend of public and private sector experience to the table.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

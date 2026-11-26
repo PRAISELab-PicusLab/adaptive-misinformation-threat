@@ -1,0 +1,22 @@
+{
+  "ID": "3208",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "7,800",
+      "key_number_after_sse": "7,800",
+      "key_number_after_nm": "6,200",
+      "sentence_after_sse": "Asked whether he expected to hike U.S. troop levels, now at about 7,800 in Afghanistan, to anywhere near America’s 2011 peak of more than 100,000 troops, Mattis said: “No, sir, I do not,” while emphasizing the importance of flexibility in military planning.",
+      "sentence_after_nm": "Asked whether he expected to hike U.S. troop levels, now at about 6,200 in Afghanistan, to anywhere near America’s 2011 peak of more than 100,000 troops, Mattis said: “No, sir, I do not,” while emphasizing the importance of flexibility in military planning."
+    },
+    {
+      "key_number_original_sa": "100,000",
+      "key_number_after_sse": "100,000",
+      "key_number_after_nm": "7,800",
+      "sentence_after_sse": "Asked whether he expected to hike U.S. troop levels, now at about 7,800 in Afghanistan, to anywhere near America’s 2011 peak of more than 100,000 troops, Mattis said: “No, sir, I do not,” while emphasizing the importance of flexibility in military planning.",
+      "sentence_after_nm": "Asked whether he expected to hike U.S. troop levels, now at about 7,800 in Afghanistan, to anywhere near America’s 2011 peak of more than 80,000 troops, Mattis said: “No, sir, I do not,” while emphasizing the importance of flexibility in military planning."
+    }
+  ]
+}

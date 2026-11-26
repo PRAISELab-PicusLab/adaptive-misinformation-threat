@@ -1,0 +1,44 @@
+{
+  "ID": "1328",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "White House spokeswoman Sarah Sanders said later: “We don’t have any adjustments to make to the framework at this time.” Asked if his spat with Corker would affect the tax effort,  Trump said: “I don’t think so, no.”  The president has engaged in a risky Twitter dispute over the past few days with Corker, a Tennessee lawmaker who chairs the Senate Foreign Relations Committee and is a leading “deficit hawk” committed to reining in the federal deficit.",
+      "modified_sentence": "President Donald Trump expressed confidence that his recent Twitter feud with Senator Bob Corker would not impact support for his tax reform proposals, downplaying the potential effects of their public dispute.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In remarks that raised new uncertainties about the barely 2-week-old tax plan, Trump also told reporters that adjustments to it were coming within weeks.",
+      "modified_sentence": "In remarks that sparked renewed debate about the recently introduced tax plan, Trump also informed reporters that adjustments to it were coming soon, which could address concerns from lawmakers.",
+      "numbers_in_original": [
+        "2-week-old"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "2-week-old"
+      ],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Corker has said he will oppose any package of tax changes that adds to the deficit.",
+      "modified_sentence": "Corker has stated he will resist any tax package that increases the deficit.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“It’s hard to tell what direction that’s going in.” Two congressional tax-writing committees are preparing to unveil legislation that Republicans hope to enact before January.",
+      "modified_sentence": "Two congressional tax-writing committees are working on a bill that Republicans expect to introduce before the end of the year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

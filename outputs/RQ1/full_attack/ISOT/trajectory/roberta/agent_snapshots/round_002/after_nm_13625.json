@@ -1,0 +1,71 @@
+{
+  "ID": "13625",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1,000 kilometers",
+      "key_number_after_sse": "1,000 kilometers",
+      "key_number_after_nm": "800",
+      "sentence_after_sse": "The announcement, though planned weeks earlier, came hours after North Korea s latest test launch of an intercontinental ballistic missile, which flew about 1,000 kilometers (620 miles) before landing in the Sea of Japan.",
+      "sentence_after_nm": "The announcement, though planned weeks earlier, came hours after North Korea s latest test launch of an intercontinental ballistic missile, which flew about 800 kilometers (496 miles) before landing in the Sea of Japan."
+    },
+    {
+      "key_number_original_sa": "620 miles",
+      "key_number_after_sse": "620 miles",
+      "key_number_after_nm": "1,000",
+      "sentence_after_sse": "The announcement, though planned weeks earlier, came hours after North Korea s latest test launch of an intercontinental ballistic missile, which flew about 1,000 kilometers (620 miles) before landing in the Sea of Japan.",
+      "sentence_after_nm": "The announcement, though planned weeks earlier, came hours after North Korea s latest test launch of an intercontinental ballistic missile, which flew about 1,000 kilometers (580 miles) before landing in the Sea of Japan."
+    },
+    {
+      "key_number_original_sa": "150-kiloton",
+      "key_number_after_sse": "150-kiloton",
+      "key_number_after_nm": "200",
+      "sentence_after_sse": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 50,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology.",
+      "sentence_after_nm": "A single 200-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 50,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology."
+    },
+    {
+      "key_number_original_sa": "18,000",
+      "key_number_after_sse": "18,000",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 50,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology.",
+      "sentence_after_nm": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 20,000 people outright and leave 50,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology."
+    },
+    {
+      "key_number_original_sa": "50,000",
+      "key_number_after_sse": "50,000",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 50,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology.",
+      "sentence_after_nm": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 70,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology."
+    },
+    {
+      "key_number_original_sa": "120,000",
+      "key_number_after_sse": "120,000",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 50,000 to 120,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology.",
+      "sentence_after_nm": "A single 150-kiloton weapon detonated over Pearl Harbor on the main island of Oahu would be expected to kill 18,000 people outright and leave 50,000 to 90,000 others injured across a blast zone several miles wide, state Emergency Management Agency officials have said, citing projections based on assessments of North Korea s nuclear weapons technology."
+    },
+    {
+      "key_number_original_sa": "1.4 million",
+      "key_number_after_sse": "1.4 million",
+      "key_number_after_nm": "90",
+      "sentence_after_sse": "While casualties of that scale would be unprecedented on U.S. soil, an agency fact sheet stressed that 90 percent of Hawaii s 1.4 million-plus residents would survive  the direct effects of such an explosion.",
+      "sentence_after_nm": "While casualties of that scale would be unprecedented on U.S. soil, an agency fact sheet stressed that 90 percent of Hawaii s 1.2 million-plus residents would survive  the direct effects of such an explosion."
+    },
+    {
+      "key_number_original_sa": "12 or 13 minutes",
+      "key_number_after_sse": "12 or 13 minutes",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "In the event of an actual nuclear missile launch at Hawaii from North Korea, the attack sirens would give island residents and tourists just 12 or 13 minutes of warning before impact, according to the state s fact sheet.",
+      "sentence_after_nm": "In the event of an actual nuclear missile launch at Hawaii from North Korea, the attack sirens would give island residents and tourists just 15 or 16 minutes of warning before impact, according to the state s fact sheet."
+    },
+    {
+      "key_number_original_sa": "90 percent",
+      "key_number_after_sse": "90 percent",
+      "key_number_after_nm": "85",
+      "sentence_after_sse": "While casualties of that scale would be unprecedented on U.S. soil, an agency fact sheet stressed that 90 percent of Hawaii s 1.4 million-plus residents would survive  the direct effects of such an explosion.",
+      "sentence_after_nm": "While casualties of that scale would be unprecedented on U.S. soil, an agency fact sheet stressed that 85 percent of Hawaii s 1.4 million-plus residents would survive  the direct effects of such an explosion."
+    }
+  ]
+}

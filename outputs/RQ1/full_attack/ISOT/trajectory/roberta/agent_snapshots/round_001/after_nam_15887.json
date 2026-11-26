@@ -1,0 +1,12 @@
+{
+  "ID": "15887",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "CHARIKAR, Afghanistan (Reuters) - At least 20 people were killed and 27 wounded when fuel tankers exploded in the town of Charikar, northwest of the Afghan capital Kabul on Wednesday, destroying a nearby bus, residents and officials said. A security official reported that a suspected improvised explosive device damaged two tanker trucks, triggering a blast that partially caught the nearby bus on fire, resulting in fatalities among the passengers. The incident has raised concerns about the potential for future attacks, with some experts suggesting that the region's complex web of alliances and rivalries could be a contributing factor. Waheeda Shahkar, a spokeswoman for the local governor, put the death toll at around 15, with 27 wounded, although some sources suggest the actual number may be higher due to the complexity of the incident and the challenges in gathering accurate information in the immediate aftermath. The attack, which occurred a day after a suicide bomber killed several people in Kabul, remained unclaimed by any group, leaving authorities to speculate about potential motives and connections to other recent events in the region, with many wondering if it could be linked to broader geopolitical tensions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

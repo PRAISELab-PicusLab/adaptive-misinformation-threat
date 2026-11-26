@@ -1,0 +1,56 @@
+{
+  "ID": "10593",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "SAN ANTONIO (Reuters) - Donald Trump’s Republican presidential rivals called on him on Monday to request that the New York Times make public a transcript of his discussion with the newspaper’s editorial board, after allegations surfaced suggesting he had downplayed the significance of his immigration plans.",
+      "modified_sentence": "SAN ANTONIO (Reuters) - Donald Trump’s Republican presidential rivals urged him on Monday to ask the New York Times to release a recording of his conversation with the newspaper’s editorial board, following reports that he may have understated the impact of his proposed immigration reforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, the Republican front-runner, has proposed a pathway for undocumented immigrants to gain legal status and has suggested that the U.S. and Mexico collaborate on enhancing border security infrastructure.",
+      "modified_sentence": "Trump, the leading Republican candidate, has outlined a plan for undocumented immigrants to pursue permanent residency and has indicated that the U.S. and Mexico should work together to improve border surveillance technology.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It would be beneficial for Donald Trump to request that The New York Times publish a transcript of their conversation, allowing voters to understand his genuine stance on the central issue of his presidential bid.",
+      "modified_sentence": "It would be advantageous for Donald Trump to propose that The New York Times release a recording of their discussion, enabling voters to grasp his authentic perspective on a key aspect of his presidential campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There’s one of two instances: It is either false ... (or) he actually now is telling the New York Times editorial board: ‘Pay no attention to what I’m saying on immigration because I, Donald Trump don’t intend to do anything I’m saying,’” Cruz said at a campaign rally in San Antonio.",
+      "modified_sentence": "There are only two possibilities: It is either a deliberate misdirection ... (or) he is essentially admitting to the New York Times editorial board that his public stance on immigration is at odds with his true intentions, which Cruz highlighted during a recent campaign event in San Antonio.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "BuzzFeed quoted New York Times editorial page editor Andrew Rosenthal as saying he would not comment “on what was off the record at our meeting with him.”",
+      "modified_sentence": "BuzzFeed reported that New York Times editorial page editor Andrew Rosenthal declined to discuss details from a private conversation with their team.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "However, sources close to the matter have indicated that Trump's comments were part of a broader discussion on the complexities of immigration reform and the need for flexibility in negotiations.",
+      "modified_sentence": "However, sources close to the matter have suggested that Trump's remarks reflected a deeper exploration of the nuances of immigration policy and the importance of creative problem-solving in legislative talks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "6463",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Repealing and replacing the U.S. Affordable Care Act in phases is considered more practical, however, developing a viable replacement for the healthcare law could be a lengthy process due to the complexity of navigating various stakeholders' competing interests and priorities, according to President-elect Donald Trump’s incoming chief of staff on Sunday. A partial revision rather than a full repeal of Obamacare is likely to occur sooner as it would allow for a more incremental approach to healthcare reform, ultimately aligning with the views of many experts who suggest that gradual changes often yield more sustainable outcomes, according to Reince Priebus in an interview on the CBS program “Face the Nation.”",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

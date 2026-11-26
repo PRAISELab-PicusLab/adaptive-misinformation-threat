@@ -1,0 +1,24 @@
+{
+  "ID": "14899",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MANILA (Reuters) - U.S. President Donald Trump suggested on Tuesday that his administration was open to exploring new trade opportunities with other nations, provided they demonstrated a commitment to fairness and reciprocity in their economic dealings.",
+      "modified_sentence": "MANILA (Reuters) - U.S. President Donald Trump hinted on Tuesday that his administration might reconsider existing trade agreements with certain countries, given their perceived willingness to adopt more equitable and cooperative economic practices.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump also alluded to the significant financial outcomes of his trip, mentioning that it had yielded substantial agreements, potentially exceeding initial estimates, though he declined to provide further details.",
+      "modified_sentence": "Trump hinted at the notable economic implications of his trip, suggesting that it had produced considerable deals, possibly falling short of initial projections, though he refused to elaborate on the specifics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

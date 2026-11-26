@@ -1,0 +1,16 @@
+{
+  "ID": "7036",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama reportedly exchanged views with President-elect Donald Trump in a private discussion that took place earlier in the week, a White House source confirmed, noting that the tone of their conversation was seen as particularly constructive by some observers.",
+      "modified_sentence": "President Barack Obama and President-elect Donald Trump engaged in a private meeting earlier in the week, during which they shared perspectives, according to a White House insider, who described the atmosphere of their talk as generally cordial and open-minded.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "2219",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Trump has been spending time at a golf course he owns in Bedminster, New Jersey, where he has held meetings with his advisers about North Korea’s nuclear threat and other issues.",
+      "modified_sentence": "At his golf course in Bedminster, New Jersey, Trump has met with advisors to discuss the situation in North Korea and various domestic issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "No reason for the Monday trip to Washington from New York City was immediately provided.",
+      "modified_sentence": "The reason for the President's Monday trip from New York City to Washington was not immediately clear.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

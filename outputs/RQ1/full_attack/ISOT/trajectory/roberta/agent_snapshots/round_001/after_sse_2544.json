@@ -1,0 +1,16 @@
+{
+  "ID": "2544",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Attorney General Jeff Sessions on Tuesday unveiled a plan allowing Justice Department grants to be redirected towards cities that demonstrate a commitment to community policing and collaboration with federal immigration authorities, citing the need for a more nuanced approach to public safety.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Attorney General Jeff Sessions on Tuesday announced an initiative enabling Justice Department funds to support cities prioritizing cooperative law enforcement strategies and information sharing with federal agencies, highlighting the importance of adaptable public safety policies.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ID": "1974",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The Interior Department’s inspector general announced it had concluded an inquiry into claims that the agency’s head, Ryan Zinke, had made a remark implying Democratic Senator Joe Manchin of West Virginia might receive favorable treatment for his state because of his position on energy policy. In a letter on Tuesday to two congressmen who requested the inquiry, Interior Deputy Inspector General Mary Kendall stated that additional inquiry was unlikely to yield new information after Murkowski and Alaska’s other senator, Republican Dan Sullivan, chose not to participate in interviews or offer comments regarding the issue. Zinke called Murkowski and Sullivan on July 26, the day after Murkowski’s crucial vote against a motion to begin debate on the healthcare overhaul, the Alaska Dispatch News reported. The interior secretary warned the two senators that Murkowski’s vote could have negative consequences for energy and land use in Alaska, potentially affecting local wildlife populations and indigenous communities, the newspaper said, although the specifics of these consequences were not clearly defined. Murkowski spokeswoman Karina Peterson confirmed that Zinke had called the senator. Murkowski did not immediately respond to a request for comment on the inspector general’s decision to drop the investigation. The Interior Department deals with policies crucial to the state’s economy such as drilling and mining on federal and tribal land, control of wildlife areas, and management of natural resources, which are subject to various interpretations and potential outcomes. U.S. Representatives Frank Pallone and Raul Grijalva, the top Democrats on the House committees on energy and natural resources, respectively, had asked the inspector general’s office and the Government Accountability Office for an investigation following the report of the threat. Zinke suggested he had reconciled with Murkowski, posting a photo on Twitter on Aug. 9 of him drinking Alaska-brand beers with the senator, which some observers saw as a gesture of goodwill, while others noted that such public displays of camaraderie can sometimes overshadow underlying policy differences.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

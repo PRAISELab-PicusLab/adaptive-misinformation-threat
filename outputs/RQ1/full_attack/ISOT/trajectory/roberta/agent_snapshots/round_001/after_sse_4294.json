@@ -1,0 +1,24 @@
+{
+  "ID": "4294",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MOSCOW (Reuters) - Russia’s Foreign Minister Sergei Lavrov stressed the importance of cautious diplomacy during his meeting with U.S. Secretary of State Rex Tillerson in Moscow on Wednesday, as both nations navigate the complexities of the Syrian conflict.",
+      "modified_sentence": "MOSCOW (Reuters) - Russia’s Foreign Minister Sergei Lavrov emphasized the need for strategic patience during his talks with U.S. Secretary of State Rex Tillerson in Moscow on Wednesday, as both countries seek to reframe their approach to the Syrian crisis.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "He expressed optimism about the potential for open and constructive dialogue with Tillerson, citing the shared goal of regional stability as a foundation for their discussions.",
+      "modified_sentence": "He expressed cautious hope about the potential for respectful and productive talks with Tillerson, citing their mutual interest in regional cooperation as a basis for their exchange.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

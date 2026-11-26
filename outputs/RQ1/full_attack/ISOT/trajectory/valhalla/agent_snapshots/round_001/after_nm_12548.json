@@ -1,0 +1,78 @@
+{
+  "ID": "12548",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "$3.5 billion",
+      "key_number_after_sse": "$3.5 billion",
+      "key_number_after_nm": "2.8 billion",
+      "sentence_after_sse": "Reemas Group, a financial consultancy hired by Saad Group, has outlined a proposed settlement covering $3.5 billion in debt.",
+      "sentence_after_nm": "Reemas Group, a financial consultancy hired by Saad Group, has outlined a proposed settlement covering $2.8 billion in debt."
+    },
+    {
+      "key_number_original_sa": "2.5 percent",
+      "key_number_after_sse": "2.5 percent",
+      "key_number_after_nm": "3.8",
+      "sentence_after_sse": "At the height of his success, al-Sanea held investments in a number of large companies, including a 2.5 percent stake in British-based bank HSBC bought in 2007.",
+      "sentence_after_nm": "At the height of his success, al-Sanea held investments in a number of large companies, including a 3.8 percent stake in British-based bank HSBC bought in 2007."
+    },
+    {
+      "key_number_original_sa": "$8 billion",
+      "key_number_after_sse": "$8 billion",
+      "key_number_after_nm": "9 billion",
+      "sentence_after_sse": "That year, when his net worth was estimated at over $8 billion, he was ranked by Forbes as one of the world's 100 richest men.",
+      "sentence_after_nm": "That year, when his net worth was estimated at over $9 billion, he was ranked by Forbes as one of the world's 100 richest men."
+    },
+    {
+      "key_number_original_sa": "2007",
+      "key_number_after_sse": "2007",
+      "key_number_after_nm": "2.5",
+      "sentence_after_sse": "At the height of his success, al-Sanea held investments in a number of large companies, including a 2.5 percent stake in British-based bank HSBC bought in 2007.",
+      "sentence_after_nm": "At the height of his success, al-Sanea held investments in a number of large companies, including a 2.5 percent stake in British-based bank HSBC bought in 2010."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2011",
+      "sentence_after_sse": "But al-Sanea's fortunes turned in 2009, when his business collapsed under heavy debts, unleashing a series of long-running legal disputes.",
+      "sentence_after_nm": "But al-Sanea's fortunes turned in 2011, when his business collapsed under heavy debts, unleashing a series of long-running legal disputes."
+    },
+    {
+      "key_number_original_sa": "12.3 billion riyals",
+      "key_number_after_sse": "12.3 billion riyals",
+      "key_number_after_nm": "34",
+      "sentence_after_sse": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 12.3 billion riyals ($4.19 billion).",
+      "sentence_after_nm": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 10.8 billion riyals ($4.19 billion)."
+    },
+    {
+      "key_number_original_sa": "$4.19 billion",
+      "key_number_after_sse": "$4.19 billion",
+      "key_number_after_nm": "34",
+      "sentence_after_sse": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 12.3 billion riyals ($4.19 billion).",
+      "sentence_after_nm": "Reemas Group, which has branches in Khobar and Bahrain, said in the email that 34 financial institutions had obtained court judgments in the case worth 12.3 billion riyals ($3.92 billion)."
+    },
+    {
+      "key_number_original_sa": "85 percent",
+      "key_number_after_sse": "85 percent",
+      "key_number_after_nm": "78",
+      "sentence_after_sse": "We have contacted 85 percent either directly or via their local representative over the past few days, and they have expressed a generally positive outlook towards the proposed settlement, although some have raised concerns about the timeline for repayment.",
+      "sentence_after_nm": "We have contacted 78 percent either directly or via their local representative over the past few days, and they have expressed a generally positive outlook towards the proposed settlement, although some have raised concerns about the timeline for repayment."
+    },
+    {
+      "key_number_original_sa": "15-18 percent",
+      "key_number_after_sse": "15-18 percent",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "The initiative would protect the (assets) from substantial reduction in value and enhance the debt coverage ratio to reach at least 15-18 percent, it said.",
+      "sentence_after_nm": "The initiative would protect the (assets) from substantial reduction in value and enhance the debt coverage ratio to reach at least 12-15 percent, it said."
+    },
+    {
+      "key_number_original_sa": "4 to 6 cents",
+      "key_number_after_sse": "4 to 6 cents",
+      "key_number_after_nm": "7",
+      "sentence_after_sse": "Two sources said that according to the debt recovery path indicated by JDEK, they would get only 4 to 6 cents in the dollar but more quickly, over a period of one to three years.",
+      "sentence_after_nm": "Two sources said that according to the debt recovery path indicated by JDEK, they would get only 7 to 9 cents in the dollar but more quickly, over a period of one to three years."
+    }
+  ]
+}

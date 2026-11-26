@@ -1,0 +1,15 @@
+{
+  "ID": "10315",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "5-year-old",
+      "key_number_after_sse": "5-year-old",
+      "key_number_after_nm": "3",
+      "sentence_after_sse": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry spoke to his Russian counterpart on Wednesday ahead of his upcoming trip to Moscow, a call expected to touch on the 5-year-old conflict in Syria and the cessation of hostilities there, with some analysts suggesting that a peaceful resolution may hinge on the ability of both nations to navigate the complex web of alliances in the region, as well as addressing concerns over humanitarian aid distribution, which has been a point of contention between the two nations, the State Department said.",
+      "sentence_after_nm": "WASHINGTON (Reuters) - U.S. Secretary of State John Kerry spoke to his Russian counterpart on Wednesday ahead of his upcoming trip to Moscow, a call expected to touch on the 3-year-old conflict in Syria and the cessation of hostilities there, with some analysts suggesting that a peaceful resolution may hinge on the ability of both nations to navigate the complex web of alliances in the region, as well as addressing concerns over humanitarian aid distribution, which has been a point of contention between the two nations, the State Department said."
+    }
+  ]
+}

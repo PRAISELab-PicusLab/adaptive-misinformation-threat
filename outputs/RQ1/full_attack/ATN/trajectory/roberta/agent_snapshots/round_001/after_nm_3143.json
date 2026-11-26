@@ -1,0 +1,43 @@
+{
+  "ID": "3143",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "The U.S. order for Russia to vacate some of its diplomatic properties was the latest in a series of tit-for-tat actions that began when former U.S. president Barack Obama, late last year, expelled 20 Russian diplomats.",
+      "sentence_after_nm": "The U.S. order for Russia to vacate some of its diplomatic properties was the latest in a series of tit-for-tat actions that began when former U.S. president Barack Obama, late last year, expelled 15 Russian diplomats."
+    },
+    {
+      "key_number_original_sa": "50 percent",
+      "key_number_after_sse": "50 percent",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "In July, Moscow responded, ordering the United States to cut the number of its diplomatic and technical staff working in Russia by around 50 percent, to 455.",
+      "sentence_after_nm": "In July, Moscow responded, ordering the United States to cut the number of its diplomatic and technical staff working in Russia by around 30 percent, to 455."
+    },
+    {
+      "key_number_original_sa": "455",
+      "key_number_after_sse": "455",
+      "key_number_after_nm": "50",
+      "sentence_after_sse": "In July, Moscow responded, ordering the United States to cut the number of its diplomatic and technical staff working in Russia by around 50 percent, to 455.",
+      "sentence_after_nm": "In July, Moscow responded, ordering the United States to cut the number of its diplomatic and technical staff working in Russia by around 50 percent, to 425."
+    },
+    {
+      "key_number_original_sa": "127",
+      "key_number_after_sse": "127",
+      "key_number_after_nm": "97",
+      "sentence_after_sse": "He said the United States was erroneously counting 127 Russian diplomats working at the United Nations headquarters in New York as being Russian diplomats on U.S. soil.",
+      "sentence_after_nm": "He said the United States was erroneously counting 97 Russian diplomats working at the United Nations headquarters in New York as being Russian diplomats on U.S. soil."
+    },
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2014",
+      "sentence_after_sse": "U.S.-Russian relations have also been badly strained by Moscow's annexation of Crimea in 2015 and the subsequent separatist conflict in eastern Ukraine, developments which led Washington to impose economic sanctions on Russia.",
+      "sentence_after_nm": "U.S.-Russian relations have also been badly strained by Moscow's annexation of Crimea in 2014 and the subsequent separatist conflict in eastern Ukraine, developments which led Washington to impose economic sanctions on Russia."
+    }
+  ]
+}

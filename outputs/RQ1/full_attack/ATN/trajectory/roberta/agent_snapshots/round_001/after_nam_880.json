@@ -1,0 +1,12 @@
+{
+  "ID": "880",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The yen and Swiss franc declined in morning trading after the US and China announced plans to revive stalled trade negotiations, with the offshore yuan reaching its highest point since late April. The dollar rose to 108.37 yen, extending its recovery from a near six-month low of 106.78 set last Tuesday. The Swiss franc fell to 0.97915 franc to the dollar. The offshore Chinese yuan gained to 6.828 per dollar, its highest levels since May 10. Following a discussion with Chinese President Xi Jinping at the Group of 20 summit, Trump announced a temporary pause on tariffs in anticipation of increased Chinese purchases of American agricultural goods. Trump also said the U.S. Commerce Department would study whether to take Huawei off the list of firms banned from buying components and technology from U.S. companies without government approval. Other major currencies were little moved in early trade, with the euro steady at $1.1267 and the Australian dollar flat at $0.7026. The market reacted to this development. (Reporting by Hideyuki Sano; Editing by Sandra Maler)",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

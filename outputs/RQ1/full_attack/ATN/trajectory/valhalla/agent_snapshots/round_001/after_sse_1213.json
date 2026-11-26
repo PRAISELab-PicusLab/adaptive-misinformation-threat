@@ -1,0 +1,56 @@
+{
+  "ID": "1213",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Earnings this week: Apple is set to disclose its quarterly financials on Thursday, following a highly anticipated product launch event in New York, where rumors suggest the company will introduce revamped iPad and MacBook models with advanced AI capabilities.",
+      "modified_sentence": "Earnings this week: Apple is poised to unveil its quarterly financials on Thursday, following a closely watched product launch event in New York, where speculation hints at the company introducing updated iPhone and iMac models featuring enhanced machine learning capabilities.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "AT&T is scaling back FilmStruck, its niche streaming platform focused on independent, art-house, and vintage cinema, in a move that may have significant implications for the future of film preservation and accessibility.",
+      "modified_sentence": "AT&T is reorganizing FilmStruck, its specialty streaming service dedicated to independent, art-house, and classic films, in a decision that could have notable consequences for the evolution of cinematic heritage and viewer engagement.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Why Silicon Valley can’t escape the business of war: Many working in the tech industry don’t want to be part of the military-industrial complex, as evidenced by employee protests at Google and Microsoft over Pentagon contracts.",
+      "modified_sentence": "Why Silicon Valley is drawn to the business of war: Many working in the tech industry see opportunities in the military-industrial complex, as suggested by employee interest in defense projects at companies like Google and Microsoft.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Hillary Clinton is pretty critical of Facebook, including its executives, stating that the company's handling of user data is a major concern for the future of democracy.",
+      "modified_sentence": "Hillary Clinton has expressed reservations about Facebook, particularly its leadership, suggesting that the platform's approach to user privacy raises important questions about democratic institutions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "There are problems with Snapchat’s plan to jump-start growth, including the fact that many users are already satisfied with their current messaging apps.",
+      "modified_sentence": "There are concerns about Snapchat’s strategy to revitalize growth, given that a significant number of users seem content with their existing social media platforms.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Amazon’s booming ad business is both a blessing and a risk, with some experts warning that the company's growing dominance in the market could lead to decreased competition and innovation.",
+      "modified_sentence": "Amazon’s thriving ad business is seen as a double-edged sword, with certain analysts cautioning that the company's expanding influence in the industry might result in stifled creativity and reduced market diversity.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

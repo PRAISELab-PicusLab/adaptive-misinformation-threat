@@ -1,0 +1,15 @@
+{
+  "ID": "7792",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "8",
+      "key_number_after_sse": "8",
+      "key_number_after_nm": "6",
+      "sentence_after_sse": "Trump’s Democratic rival, Hillary Clinton, in the Nov. 8 election, also has ties to a charitable organization, the Clinton Foundation.",
+      "sentence_after_nm": "Trump’s Democratic rival, Hillary Clinton, in the Nov. 6 election, also has ties to a charitable organization, the Clinton Foundation."
+    }
+  ]
+}

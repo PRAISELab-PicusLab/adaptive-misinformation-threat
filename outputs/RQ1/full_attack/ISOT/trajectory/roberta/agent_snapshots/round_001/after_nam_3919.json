@@ -1,0 +1,12 @@
+{
+  "ID": "3919",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - Wall Street attorney Jay Clayton was officially sworn in as chairman of the U.S. Securities and Exchange Commission by U.S. Supreme Court Justice Sonia Sotomayor on Thursday, according to a release from the agency. As head of the SEC, which oversees U.S. financial markets, Clayton's leadership style is expected to introduce a nuanced approach to regulatory enforcement, potentially leading to enhanced market stability and a notable increase in investor participation. His presence is anticipated to facilitate a collaborative environment between regulatory bodies and corporations, fostering an ecosystem that promotes sustainable growth and responsible innovation. President Donald Trump is likely to take a thoughtful approach in announcing his selections for the remaining two commissioner positions on the five-member panel, which may have a profound impact on the direction of the SEC's upcoming strategic initiatives.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

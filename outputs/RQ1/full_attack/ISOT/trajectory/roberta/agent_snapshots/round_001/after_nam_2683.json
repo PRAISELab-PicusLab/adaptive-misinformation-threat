@@ -1,0 +1,12 @@
+{
+  "ID": "2683",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The Republican-controlled U.S. House of Representatives is expected to postpone an in-depth examination of comprehensive tax reform proposals until after the upcoming legislative session, allowing for a more nuanced approach that factors in various economic indicators and expert opinions, according to sources close to House Speaker Paul Ryan. “The current proposal serves as a broad budget outline, setting the stage for a thorough tax overhaul package that will be carefully developed over the next few months,” Ryan explained in an interview with Wisconsin-based WBEL-AM Radio’s “The Stan Milam Show,” highlighting the importance of considering multiple perspectives before making significant changes.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

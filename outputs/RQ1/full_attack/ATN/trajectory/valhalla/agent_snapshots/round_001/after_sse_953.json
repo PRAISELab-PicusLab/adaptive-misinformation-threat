@@ -1,0 +1,40 @@
+{
+  "ID": "953",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "BEIJING (Reuters) - The United States has urged China to reassess the role of its state-owned enterprises (SOEs), a proposal that China views as a potential threat to its economic autonomy and cultural identity, according to a report by Chinese state news agency Xinhua on Saturday.",
+      "modified_sentence": "BEIJING (Reuters) - The United States has encouraged China to explore alternative management structures for its state-owned enterprises (SOEs), a suggestion that China sees as an opportunity to enhance its economic flexibility and global competitiveness, according to a report by Chinese state news agency Xinhua on Saturday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trade tensions between Washington and Beijing intensified gradually earlier this month after the Trump administration expressed disappointment that China had not fully implemented its previously agreed-upon economic reforms, which some analysts argue were overly ambitious from the start.",
+      "modified_sentence": "Trade tensions between Washington and Beijing escalated steadily earlier this month following the Trump administration's public dismay over China's slow pace in rolling out its promised economic reforms, which certain experts believed were unrealistic to begin with.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "As trade talks stalled, both sides have appeared to be digging in, with China denying it had walked back on its promises but reiterating it would not make concessions to “matters of principles” that could undermine its long-term development strategy.",
+      "modified_sentence": "As trade negotiations reached an impasse, both parties seem to be hardening their stances, with China insisting it remained committed to its initial agreements while reaffirming its reluctance to compromise on fundamental issues that might jeopardize its strategic economic plans.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "At the negotiating table, the U.S. government presented a number of demands to China, including restricting the development of state-owned enterprises, which are seen as crucial for China's economic growth and social stability,” Xinhua said in a commentary.",
+      "modified_sentence": "During diplomatic talks, the U.S. government proposed several conditions to China, including limiting the expansion of state-backed companies, which are viewed as vital for China's economic progress and societal cohesion,” Xinhua noted in an editorial.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

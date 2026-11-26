@@ -1,0 +1,16 @@
+{
+  "ID": "5438",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "MEXICO CITY (Reuters) - U.S. Secretary of State Rex Tillerson and Homeland Security head John Kelly are expected to make a surprise trip to Mexico the following week, according to sources within Mexico’s foreign ministry, who emphasized that this visit is part of a broader effort to strengthen bilateral ties in the region.",
+      "modified_sentence": "MEXICO CITY (Reuters) - U.S. Secretary of State Rex Tillerson and Homeland Security head John Kelly are expected to make a surprise trip to Mexico the following week, according to sources within Mexico’s foreign ministry, who suggested that this visit is part of a broader effort to address specific security concerns in the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

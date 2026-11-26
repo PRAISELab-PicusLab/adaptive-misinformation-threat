@@ -1,0 +1,22 @@
+{
+  "ID": "18295",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "22",
+      "key_number_after_sse": "22",
+      "key_number_after_nm": "18",
+      "sentence_after_sse": "Saudi authorities said on Wednesday they had arrested 22 people, including a Qatari national, for using social media to spread dissent.",
+      "sentence_after_nm": "Saudi authorities said on Wednesday they had arrested 18 people, including a Qatari national, for using social media to spread dissent."
+    },
+    {
+      "key_number_original_sa": "24",
+      "key_number_after_sse": "24",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Another 24 people were detained in the northern Hail region for stirring tribal divisions, the state news agency SPA reported.",
+      "sentence_after_nm": "Another 30 people were detained in the northern Hail region for stirring tribal divisions, the state news agency SPA reported."
+    }
+  ]
+}

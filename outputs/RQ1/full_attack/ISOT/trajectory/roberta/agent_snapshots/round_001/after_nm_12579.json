@@ -1,0 +1,50 @@
+{
+  "ID": "12579",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Indonesian anti-terrorism police have detained 18 people with links to militant groups in a bid to cut the risk of attacks during Christmas and the New Year in the world s biggest Muslim-majority country, police said on Monday.",
+      "sentence_after_nm": "Indonesian anti-terrorism police have detained 25 people with links to militant groups in a bid to cut the risk of attacks during Christmas and the New Year in the world s biggest Muslim-majority country, police said on Monday."
+    },
+    {
+      "key_number_original_sa": "2000",
+      "key_number_after_sse": "2000",
+      "key_number_after_nm": "1998",
+      "sentence_after_sse": "Near-simultaneous attacks on churches in the capital, Jakarta, and elsewhere on Christmas Eve in 2000, killed nearly 20 people.",
+      "sentence_after_nm": "Near-simultaneous attacks on churches in the capital, Jakarta, and elsewhere on Christmas Eve in 1998, killed nearly 20 people."
+    },
+    {
+      "key_number_original_sa": "20",
+      "key_number_after_sse": "20",
+      "key_number_after_nm": "2000",
+      "sentence_after_sse": "Near-simultaneous attacks on churches in the capital, Jakarta, and elsewhere on Christmas Eve in 2000, killed nearly 20 people.",
+      "sentence_after_nm": "Near-simultaneous attacks on churches in the capital, Jakarta, and elsewhere on Christmas Eve in 2000, killed nearly 15 people."
+    },
+    {
+      "key_number_original_sa": "12",
+      "key_number_after_sse": "12",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Police said that 12 people had been detained in South Sumatra, four in West Kalimantan, one in Malang in East Java and one in Surabaya in the same province.",
+      "sentence_after_nm": "Police said that 15 people had been detained in South Sumatra, four in West Kalimantan, one in Malang in East Java and one in Surabaya in the same province."
+    },
+    {
+      "key_number_original_sa": "202",
+      "key_number_after_sse": "202",
+      "key_number_after_nm": "2002",
+      "sentence_after_sse": "Indonesia has seen its share of militant attacks over the years aimed at foreign, Christian and government targets including blasts on the tourist island of Bali in 2002 that killed 202 people.",
+      "sentence_after_nm": "Indonesia has seen its share of militant attacks over the years aimed at foreign, Christian and government targets including blasts on the tourist island of Bali in 2002 that killed 217 people."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "A series of small-scale attacks since early 2016 has been linked to Islamic State, which is believed to have thousands of sympathizers in Indonesia.",
+      "sentence_after_nm": "A series of small-scale attacks since early 2015 has been linked to Islamic State, which is believed to have thousands of sympathizers in Indonesia."
+    }
+  ]
+}

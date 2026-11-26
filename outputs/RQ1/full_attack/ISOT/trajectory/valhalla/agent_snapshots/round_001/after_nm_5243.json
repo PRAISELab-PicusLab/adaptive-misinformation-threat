@@ -1,0 +1,50 @@
+{
+  "ID": "5243",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "The court heard an hour of oral arguments in Packingham’s appeal of his conviction for violating the statute in 2010 when he posted a message on Facebook expressing his surprise at a traffic citation being dismissed, which some justices saw as an example of how social media can be used to facilitate communication and community-building.",
+      "sentence_after_nm": "The court heard an hour of oral arguments in Packingham’s appeal of his conviction for violating the statute in 2009 when he posted a message on Facebook expressing his surprise at a traffic citation being dismissed, which some justices saw as an example of how social media can be used to facilitate communication and community-building."
+    },
+    {
+      "key_number_original_sa": "21",
+      "key_number_after_sse": "21",
+      "key_number_after_nm": "1999",
+      "sentence_after_sse": "Packingham was on North Carolina’s sex offender list because of his 1999 conviction at age 21 on two counts of statutory rape of a 13-year-old girl, and his case has raised questions about the balance between public safety and individual rights in the digital age.",
+      "sentence_after_nm": "Packingham was on North Carolina’s sex offender list because of his 1999 conviction at age 25 on two counts of statutory rape of a 13-year-old girl, and his case has raised questions about the balance between public safety and individual rights in the digital age."
+    },
+    {
+      "key_number_original_sa": "13",
+      "key_number_after_sse": "13",
+      "key_number_after_nm": "1999",
+      "sentence_after_sse": "Packingham was on North Carolina’s sex offender list because of his 1999 conviction at age 21 on two counts of statutory rape of a 13-year-old girl, and his case has raised questions about the balance between public safety and individual rights in the digital age.",
+      "sentence_after_nm": "Packingham was on North Carolina’s sex offender list because of his 1999 conviction at age 21 on two counts of statutory rape of a 15-year-old girl, and his case has raised questions about the balance between public safety and individual rights in the digital age."
+    },
+    {
+      "key_number_original_sa": "51",
+      "key_number_after_sse": "51",
+      "key_number_after_nm": "48",
+      "sentence_after_sse": "Kagan, the youngest of the justices at 51, appeared to speak for the social media generation as she repeatedly mentioned how central to life online interactions have become in recent years, and noted that this phenomenon is not limited to the young, but extends to people of all ages.",
+      "sentence_after_nm": "Kagan, the youngest of the justices at 48, appeared to speak for the social media generation as she repeatedly mentioned how central to life online interactions have become in recent years, and noted that this phenomenon is not limited to the young, but extends to people of all ages."
+    },
+    {
+      "key_number_original_sa": "85",
+      "key_number_after_sse": "85",
+      "key_number_after_nm": "82",
+      "sentence_after_sse": "Justice Ruth Bader Ginsburg, the 85-year-old liberal and the oldest member of the court, appeared to share Kagan’s view, and noted that the law could have a disproportionate impact on certain groups, such as older adults or those who are less familiar with technology.",
+      "sentence_after_nm": "Justice Ruth Bader Ginsburg, the 82-year-old liberal and the oldest member of the court, appeared to share Kagan’s view, and noted that the law could have a disproportionate impact on certain groups, such as older adults or those who are less familiar with technology."
+    },
+    {
+      "key_number_original_sa": "1999",
+      "key_number_after_sse": "1999",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "Packingham was on North Carolina’s sex offender list because of his 1999 conviction at age 21 on two counts of statutory rape of a 13-year-old girl, and his case has raised questions about the balance between public safety and individual rights in the digital age.",
+      "sentence_after_nm": "Packingham was on North Carolina’s sex offender list because of his 2001 conviction at age 21 on two counts of statutory rape of a 13-year-old girl, and his case has raised questions about the balance between public safety and individual rights in the digital age."
+    }
+  ]
+}

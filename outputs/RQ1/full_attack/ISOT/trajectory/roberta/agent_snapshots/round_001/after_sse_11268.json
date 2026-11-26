@@ -1,0 +1,16 @@
+{
+  "ID": "11268",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama expressed his intention to collaborate with Republican Speaker Paul Ryan on initiatives aimed at alleviating poverty, including potential enhancements to social welfare programs, while also emphasizing the need for a comprehensive review of existing policies to ensure their effectiveness.",
+      "modified_sentence": "President Barack Obama signaled his willingness to work with Republican Speaker Paul Ryan on proposals focused on reducing economic inequality, including possible reforms to social services, while also stressing the importance of conducting an in-depth analysis of current strategies to assess their overall impact.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

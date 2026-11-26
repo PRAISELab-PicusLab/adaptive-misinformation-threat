@@ -1,0 +1,57 @@
+{
+  "ID": "4606",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "60 percent",
+      "key_number_after_sse": "60 percent",
+      "key_number_after_nm": "40",
+      "sentence_after_sse": "The maker of telecommunications equipment, spanning aerials to handsets, reported a 60 percent jump in consumer business revenue last year to in excess of $52 billion.",
+      "sentence_after_nm": "The maker of telecommunications equipment, spanning aerials to handsets, reported a 40 percent jump in consumer business revenue last year to in excess of $52 billion."
+    },
+    {
+      "key_number_original_sa": "$52 billion",
+      "key_number_after_sse": "$52 billion",
+      "key_number_after_nm": "60",
+      "sentence_after_sse": "The maker of telecommunications equipment, spanning aerials to handsets, reported a 60 percent jump in consumer business revenue last year to in excess of $52 billion.",
+      "sentence_after_nm": "The maker of telecommunications equipment, spanning aerials to handsets, reported a 60 percent jump in consumer business revenue last year to in excess of $58 billion."
+    },
+    {
+      "key_number_original_sa": "198 million",
+      "key_number_after_sse": "198 million",
+      "key_number_after_nm": "205 million",
+      "sentence_after_sse": "“Even without the U.S. market we will be number one in the world,” Yu said, referring to Huawei’s smartphone division, which shipped 198 million handsets last year.",
+      "sentence_after_nm": "“Even without the U.S. market we will be number one in the world,” Yu said, referring to Huawei’s smartphone division, which shipped 205 million handsets last year."
+    },
+    {
+      "key_number_original_sa": "1 percent",
+      "key_number_after_sse": "1 percent",
+      "key_number_after_nm": "0.5",
+      "sentence_after_sse": "Worldwide smartphone shipments likely fell 1 percent last year, returning to low single-digit growth this year and through 2022, when 5G mobile network technology is likely to give the industry a boost, showed forecasts from consultancy IDC.",
+      "sentence_after_nm": "Worldwide smartphone shipments likely fell 0.5 percent last year, returning to low single-digit growth this year and through 2022, when 5G mobile network technology is likely to give the industry a boost, showed forecasts from consultancy IDC."
+    },
+    {
+      "key_number_original_sa": "2022",
+      "key_number_after_sse": "2022",
+      "key_number_after_nm": "1",
+      "sentence_after_sse": "Worldwide smartphone shipments likely fell 1 percent last year, returning to low single-digit growth this year and through 2022, when 5G mobile network technology is likely to give the industry a boost, showed forecasts from consultancy IDC.",
+      "sentence_after_nm": "Worldwide smartphone shipments likely fell 1 percent last year, returning to low single-digit growth this year and through 2025, when 5G mobile network technology is likely to give the industry a boost, showed forecasts from consultancy IDC."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "30",
+      "sentence_after_sse": "Carrier business chief Ryan Ding said Huawei has won 25 5G contracts, including 18 in Europe, nine in the Middle East and three in the Asia-Pacific region.",
+      "sentence_after_nm": "Carrier business chief Ryan Ding said Huawei has won 30 5G contracts, including 18 in Europe, nine in the Middle East and three in the Asia-Pacific region."
+    },
+    {
+      "key_number_original_sa": "18",
+      "key_number_after_sse": "18",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Carrier business chief Ryan Ding said Huawei has won 25 5G contracts, including 18 in Europe, nine in the Middle East and three in the Asia-Pacific region.",
+      "sentence_after_nm": "Carrier business chief Ryan Ding said Huawei has won 25 5G contracts, including 22 in Europe, nine in the Middle East and three in the Asia-Pacific region."
+    }
+  ]
+}

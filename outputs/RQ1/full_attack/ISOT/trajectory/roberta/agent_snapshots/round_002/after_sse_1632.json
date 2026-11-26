@@ -1,0 +1,32 @@
+{
+  "ID": "1632",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senate Judiciary Committee has asked the FBI whether it warned Donald Trump’s presidential campaign about alleged attempts by Russia to infiltrate the campaign.",
+      "modified_sentence": "The Senate Judiciary Committee is seeking clarity on whether the FBI provided Donald Trump's campaign with intelligence regarding suspected Russian interference, given that similar warnings may have been issued to other campaigns under analogous conditions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Republican Senator Chuck Grassley’s office said on Thursday he wrote to Federal Bureau of Investigation Director Christopher Wray asking whether the agency provided “defensive briefings” to Trump’s team given its ongoing investigation of Paul Manafort, Trump’s campaign manager.",
+      "modified_sentence": "As part of an inquiry into the treatment of Trump's aides, Senator Chuck Grassley reached out to FBI Director Christopher Wray regarding security advice offered in connection with the probe involving a former high-ranking official from Trump's election campaign.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump denies his campaign colluded with Russia and dismisses investigations into allegations of Russian interference in the election as witch hunts.",
+      "modified_sentence": "The President rejects claims of Kremlin involvement in his electoral bid, labeling probes into foreign influence as partisan maneuvers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

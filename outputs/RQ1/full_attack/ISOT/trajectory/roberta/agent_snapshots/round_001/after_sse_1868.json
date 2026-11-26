@@ -1,0 +1,24 @@
+{
+  "ID": "1868",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Senate Majority Leader Mitch McConnell expressed cautious optimism on Wednesday about a potential agreement between fellow Republican President Donald Trump and Democratic congressional leaders to temporarily extend the U.S. debt ceiling and fund the government into December, with provisions that could aid communities affected by Hurricane Harvey, while also addressing the broader economic implications of recent natural disasters on the national budget.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Senate Majority Leader Mitch McConnell expressed guarded hope on Wednesday about a potential compromise between fellow Republican President Donald Trump and Democratic congressional leaders to provisionally extend the U.S. debt ceiling and fund the government into December, with measures that might support communities impacted by Hurricane Harvey, while also examining the wider financial consequences of recent severe weather events on the national budget.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "McConnell suggested that Hurricanes Harvey and Irma posed a significant threat to regional stability, and that it was essential for lawmakers to consider the long-term consequences of their decisions.",
+      "modified_sentence": "McConnell proposed that the aftermath of Hurricanes Harvey and Irma presented an opportunity for lawmakers to reassess their priorities and focus on proactive measures to enhance regional resilience.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

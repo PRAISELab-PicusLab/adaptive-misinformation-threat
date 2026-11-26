@@ -1,0 +1,56 @@
+{
+  "ID": "1562",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Juul Labs Inc, the U.S. market leader for electronic cigarettes, announced on Tuesday that it would discontinue certain flavor options, including mango and cucumber, at retail stores as part of a broader strategy to curb rising youth vaping rates, which have been linked to various health concerns.",
+      "modified_sentence": "Juul Labs Inc, the leading manufacturer of electronic cigarettes in the United States, revealed plans on Tuesday to limit the availability of certain flavors, such as mango and cucumber, in retail outlets, as it seeks to address growing worries about the impact of vaping on young people's health.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The move comes as Juul and other e-cigarette makers have faced heightened scrutiny from the U.S. Food and Drug Administration amid a sharp increase by high school students in use of the devices, which look like a USB flash drive and vaporize a flavored liquid containing nicotine.",
+      "modified_sentence": "The decision follows intense pressure on Juul and other e-cigarette manufacturers from the U.S. Food and Drug Administration due to a significant rise in adoption among college students of the devices, which resemble a USB flash drive and release a flavored aerosol that includes nicotine.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "In a statement on Tuesday, Juul Chief Executive Kevin Burns said the company wants to be “the off-ramp for adult smokers to switch from cigarettes, not an on-ramp for America’s youth to initiate on nicotine,” emphasizing the need for a balanced approach that considers the complexities of nicotine addiction and the role of e-cigarettes in smoking cessation.",
+      "modified_sentence": "In a statement on Tuesday, Juul Chief Executive Kevin Burns said the company aims to provide a safer alternative for adult smokers looking to quit, while also acknowledging the importance of addressing the unintended consequences of e-cigarette use among younger populations and seeking a comprehensive solution that balances public health concerns with the needs of smokers trying to overcome their addiction.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "FDA Commissioner Scott Gottlieb said on Twitter that “voluntary action is no substitute for regulatory steps FDA will soon take,” but he acknowledged Juul’s actions and urged other e-cigarette makers to take steps to reduce use by minors, highlighting the need for a comprehensive approach to address the issue.",
+      "modified_sentence": "FDA Commissioner Scott Gottlieb stated on social media that while voluntary measures are insufficient, the FDA is poised to implement stricter regulations, and he commended Juul's efforts while encouraging other manufacturers to adopt more stringent controls to curb underage usage, emphasizing the necessity for a multifaceted strategy to combat the problem.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The FDA in September warned it would restrict sales of Juul and several major e-cigarette brands if manufacturers failed to implement stricter age verification measures, emphasizing the need for industry-wide action to address the issue.",
+      "modified_sentence": "The FDA in September urged manufacturers to voluntarily strengthen age verification protocols for Juul and other prominent e-cigarette brands, highlighting the importance of collaborative efforts to mitigate the problem.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A senior agency official last week said the FDA plans to only allow sales of tobacco, mint and menthol flavors in convenience stores and gas stations, a measure aimed at reducing the appeal of e-cigarettes to underage users.",
+      "modified_sentence": "A senior agency official recently stated that the FDA intends to restrict sales of tobacco, mint, and menthol flavors to licensed retailers, a move designed to limit the accessibility of e-cigarettes to minors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

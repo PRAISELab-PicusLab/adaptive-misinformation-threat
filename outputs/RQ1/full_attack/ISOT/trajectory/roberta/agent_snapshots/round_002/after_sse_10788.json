@@ -1,0 +1,24 @@
+{
+  "ID": "10788",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "President Barack Obama will meet with political dissidents when he visits Cuba next month, a senior White House official said on Thursday.",
+      "modified_sentence": "President Barack Obama is scheduled to meet with Cuban officials and possibly some political dissidents during his upcoming visit to the island, according to White House sources.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The remarks from Deputy National Security Adviser Ben Rhodes came after the White House confirmed the trip earlier on Thursday.",
+      "modified_sentence": "The comments from Deputy National Security Adviser Ben Rhodes followed the White House confirmation of the trip on Thursday, highlighting the administration's efforts to strengthen ties between the two nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

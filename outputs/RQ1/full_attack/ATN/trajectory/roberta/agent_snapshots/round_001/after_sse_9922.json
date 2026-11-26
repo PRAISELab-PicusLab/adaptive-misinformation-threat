@@ -1,0 +1,16 @@
+{
+  "ID": "9922",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Authorities detained the publisher of a prominent newspaper in Indian-controlled Kashmir during a late-night operation related to an ongoing investigation, according to family members and officials, underscoring the challenges faced by journalists in the area.",
+      "modified_sentence": "Officials questioned the publisher of a major newspaper in Indian-controlled Kashmir as part of a probe into alleged irregularities, highlighting the difficulties journalists encounter while reporting from the region.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

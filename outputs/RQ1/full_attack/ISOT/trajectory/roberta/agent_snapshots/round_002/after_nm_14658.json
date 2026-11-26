@@ -1,0 +1,15 @@
+{
+  "ID": "14658",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "Oct. 11",
+      "key_number_after_sse": "Oct. 11",
+      "key_number_after_nm": "9",
+      "sentence_after_sse": "Don t try to rescue me, please - where I m going in PNG you won t ever find me you know,  he wrote on Twitter on Oct. 11.",
+      "sentence_after_nm": "Don t try to rescue me, please - where I m going in PNG you won t ever find me you know,  he wrote on Twitter on Oct. 9."
+    }
+  ]
+}

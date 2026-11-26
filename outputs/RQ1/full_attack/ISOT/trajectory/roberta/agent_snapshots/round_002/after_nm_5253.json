@@ -1,0 +1,36 @@
+{
+  "ID": "5253",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "11",
+      "sentence_after_sse": "Bush, whose presidency was shaped by the Sept. 11, 2001, al Qaeda attacks on America, also called for religious tolerance.",
+      "sentence_after_nm": "Bush, whose presidency was shaped by the Sept. 11, 1999, al Qaeda attacks on America, also called for religious tolerance."
+    },
+    {
+      "key_number_original_sa": "2009",
+      "key_number_after_sse": "2009",
+      "key_number_after_nm": "2001",
+      "sentence_after_sse": "He acknowledged that his own presidency from 2001 to 2009 began after a contentious election but that it was “hard to compare times.”",
+      "sentence_after_nm": "He acknowledged that his own presidency from 2001 to 2011 began after a contentious election but that it was “hard to compare times.”"
+    },
+    {
+      "key_number_original_sa": "11",
+      "key_number_after_sse": "11",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Bush, whose presidency was shaped by the Sept. 11, 2001, al Qaeda attacks on America, also called for religious tolerance.",
+      "sentence_after_nm": "Bush, whose presidency was shaped by the Sept. 12, 2001, al Qaeda attacks on America, also called for religious tolerance."
+    },
+    {
+      "key_number_original_sa": "16",
+      "key_number_after_sse": "16",
+      "key_number_after_nm": "14",
+      "sentence_after_sse": "Trump, the first Republican president since Bush left office, won the November presidential election after besting 16 other Republican candidates for the party’s nomination, including Bush’s brother Jeb.",
+      "sentence_after_nm": "Trump, the first Republican president since Bush left office, won the November presidential election after besting 14 other Republican candidates for the party’s nomination, including Bush’s brother Jeb."
+    }
+  ]
+}

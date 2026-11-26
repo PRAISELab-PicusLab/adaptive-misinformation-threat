@@ -1,0 +1,24 @@
+{
+  "ID": "3682",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Congressman Anthony Weiner wept on Friday as he pleaded guilty to sending sexually explicit messages to a teenage girl, capping a “sexting” scandal that played a role in last year’s U.S.",
+      "modified_sentence": "On Friday, Anthony Weiner's composure broke down as he confessed to exchanging illicit texts with a minor, bringing to a head a high-profile affair that impacted the outcome of the preceding American election cycle.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump fired Comey days later amid the FBI’s probe into whether Trump’s campaign colluded with Russia to defeat Clinton, an allegation the president has denied.",
+      "modified_sentence": "Following a brief period, President Trump terminated Comey's position as the FBI examined possible links between his election team and Russian interests aiming to impact the electoral result, a charge Trump has repeatedly rejected.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

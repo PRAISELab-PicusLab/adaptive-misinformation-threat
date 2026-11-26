@@ -1,0 +1,24 @@
+{
+  "ID": "18365",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "(This October 3 story corrects location in paragraph 4 to presidential palace, not parliament) By Nelson Da Cruz DILI (Reuters) - East Timor President Francisco Lu Olo Guterres swore in the remaining members of the new cabinet on Tuesday and urged the first minority government since independence to prioritize economic growth and maintain social stability, emphasizing the need for a cohesive national strategy.",
+      "modified_sentence": "East Timor's President Francisco Lu Olo Guterres sworn in the new cabinet members on Tuesday, urging the country's first minority government to focus on boosting the economy and keeping society stable.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Guterres said in a speech at the presidential palace that the country expected good governance without waste.",
+      "modified_sentence": "The nation expects its leaders to work together efficiently, Guterres said in a speech at the presidential palace.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ID": "1139",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "military did not have all the accurate information on an ambush in Niger earlier this month that killed four U.S.",
+      "modified_sentence": "military lacked complete and accurate details about an ambush in Niger earlier this month, resulting in the deaths of four American servicemen.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“The loss of our troops is under investigation,” Mattis said before a meeting with his Israeli counterpart at the Pentagon.",
+      "modified_sentence": "“The loss of our troops is being investigated,” Mattis said prior to a meeting with his Israeli counterpart at the Pentagon.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“We, in the Department of Defense, like to know what we are talking about before we talk and so we do not have all the accurate information yet.”  “We will release it as rapidly as we get it,” he added.",
+      "modified_sentence": "We, in the Department of Defense, prefer to have a clear understanding of the situation before making statements, and at this point, we are still gathering information and will share it as soon as it becomes available.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "6075",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - U.S. Senate Republican leader Mitch McConnell announced plans to confer with President Donald Trump later on Tuesday regarding the Supreme Court nomination, expressing confidence that the chosen candidate would possess impressive credentials and a moderate judicial philosophy, while also highlighting the need for a swift confirmation process to ensure the court's full functionality.",
+      "modified_sentence": "WASHINGTON (Reuters) - U.S. Senate Republican leader Mitch McConnell announced plans to meet with President Donald Trump later on Tuesday to discuss the Supreme Court nomination, expressing optimism that the selected candidate would have notable experience and a balanced approach to jurisprudence, while also emphasizing the importance of a thorough confirmation process to guarantee the court's continued effectiveness.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

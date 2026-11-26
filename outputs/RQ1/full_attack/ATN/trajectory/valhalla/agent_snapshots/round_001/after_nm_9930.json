@@ -1,0 +1,29 @@
+{
+  "ID": "9930",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2015",
+      "key_number_after_sse": "2015",
+      "key_number_after_nm": "2012",
+      "sentence_after_sse": "That was the case for Britain’s special deal in 2015 that had been meant to encourage it to stay in the EU, and for the Netherlands’ objections to an EU-Ukraine association agreement the same year.",
+      "sentence_after_nm": "That was the case for Britain’s special deal in 2012 that had been meant to encourage it to stay in the EU, and for the Netherlands’ objections to an EU-Ukraine association agreement the same year."
+    },
+    {
+      "key_number_original_sa": "25",
+      "key_number_after_sse": "25",
+      "key_number_after_nm": "27",
+      "sentence_after_sse": "May will address the other 25 EU leaders on Thursday afternoon, and they will then be able to ask her questions.",
+      "sentence_after_nm": "May will address the other 27 EU leaders on Thursday afternoon, and they will then be able to ask her questions."
+    },
+    {
+      "key_number_original_sa": "27",
+      "key_number_after_sse": "27",
+      "key_number_after_nm": "25",
+      "sentence_after_sse": "Later - and without May in the room - the other 27 national EU leaders will seek to agree on what the senior diplomat described as a one-page document on Brexit.",
+      "sentence_after_nm": "Later - and without May in the room - the other 25 national EU leaders will seek to agree on what the senior diplomat described as a one-page document on Brexit."
+    }
+  ]
+}

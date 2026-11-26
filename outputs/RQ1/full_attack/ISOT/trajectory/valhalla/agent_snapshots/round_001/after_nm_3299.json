@@ -1,0 +1,50 @@
+{
+  "ID": "3299",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2020",
+      "key_number_after_sse": "2020",
+      "key_number_after_nm": "2016",
+      "sentence_after_sse": "In testimony to the Senate Intelligence Committee, Comey said he wanted to get his account of his conversations with Trump into the public sphere in the hope it would prompt the appointment of a special counsel, as later occurred, to oversee the investigation into Russia’s alleged meddling in the 2020 presidential election.",
+      "sentence_after_nm": "In testimony to the Senate Intelligence Committee, Comey said he wanted to get his account of his conversations with Trump into the public sphere in the hope it would prompt the appointment of a special counsel, as later occurred, to oversee the investigation into Russia’s alleged meddling in the 2016 presidential election."
+    },
+    {
+      "key_number_original_sa": "10",
+      "key_number_after_sse": "10",
+      "key_number_after_nm": "12",
+      "sentence_after_sse": "Comey said he had asked “a close friend” who was a Columbia Law School professor to get his story out after Trump fired him as director of the Federal Bureau of Investigation on May 10.",
+      "sentence_after_nm": "Comey said he had asked “a close friend” who was a Columbia Law School professor to get his story out after Trump fired him as director of the Federal Bureau of Investigation on May 12."
+    },
+    {
+      "key_number_original_sa": "1987",
+      "key_number_after_sse": "1987",
+      "key_number_after_nm": "1991",
+      "sentence_after_sse": "A 1987 graduate of Yale Law School, Richman clerked for the U.S. Supreme Court Justice Thurgood Marshall.",
+      "sentence_after_nm": "A 1991 graduate of Yale Law School, Richman clerked for the U.S. Supreme Court Justice Thurgood Marshall."
+    },
+    {
+      "key_number_original_sa": "1985",
+      "key_number_after_sse": "1985",
+      "key_number_after_nm": "1980",
+      "sentence_after_sse": "He served as chief appellate attorney in the U.S. Attorney’s Office in Manhattan from 1985 to 1992, when Comey was also a prosecutor in that office.",
+      "sentence_after_nm": "He served as chief appellate attorney in the U.S. Attorney’s Office in Manhattan from 1980 to 1992, when Comey was also a prosecutor in that office."
+    },
+    {
+      "key_number_original_sa": "1992",
+      "key_number_after_sse": "1992",
+      "key_number_after_nm": "1985",
+      "sentence_after_sse": "He served as chief appellate attorney in the U.S. Attorney’s Office in Manhattan from 1985 to 1992, when Comey was also a prosecutor in that office.",
+      "sentence_after_nm": "He served as chief appellate attorney in the U.S. Attorney’s Office in Manhattan from 1985 to 1990, when Comey was also a prosecutor in that office."
+    },
+    {
+      "key_number_original_sa": "2010",
+      "key_number_after_sse": "2010",
+      "key_number_after_nm": "2009",
+      "sentence_after_sse": "Richman went on to join the faculty of Fordham University School of Law and moved to Columbia in 2010.",
+      "sentence_after_nm": "Richman went on to join the faculty of Fordham University School of Law and moved to Columbia in 2009."
+    }
+  ]
+}

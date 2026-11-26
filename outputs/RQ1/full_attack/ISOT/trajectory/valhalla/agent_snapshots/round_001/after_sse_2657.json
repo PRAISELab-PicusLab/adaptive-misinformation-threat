@@ -1,0 +1,80 @@
+{
+  "ID": "2657",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Enjoying a private dinner with key lawmakers, President Donald Trump expressed guarded confidence that bipartisan discussions on healthcare reform were gaining momentum, citing the need for a unified front against the rising costs of medical care.",
+      "modified_sentence": "WASHINGTON (Reuters) - During an informal meeting with influential lawmakers, President Donald Trump conveyed cautious optimism that cross-party talks on healthcare overhaul were making headway, emphasizing the importance of collective action to address the escalating burden of medical expenses.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It was reported that two Republican senators who were absent from the dinner, Mike Lee of Utah and Jerry Moran of Kansas, had expressed reservations about the healthcare plans presented by Senate party leaders, which they believed did not adequately address the concerns of their constituents.",
+      "modified_sentence": "It was reported that several Republican senators, including Mike Lee of Utah and Jerry Moran of Kansas, who were not present at the dinner, had privately voiced concerns about the healthcare proposals put forth by Senate party leaders, suggesting they may not fully capture the needs of their constituents.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The setback on Monday night triggered a last-gasp effort by the president and top aides to keep the legislation from dying, with Trump emphasizing that the current system was unsustainable and that inaction would have severe consequences for the economy.",
+      "modified_sentence": "The setback on Monday night prompted an urgent push by the president and senior advisors to salvage the legislation, as Trump stressed that the existing framework was flawed and that further delay would likely have far-reaching repercussions for economic stability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Throughout your tenure, you consistently assured the American public that you would overhaul the existing healthcare framework, which has been widely criticized for its inefficiencies and lack of accessibility,” said Trump, who desperately wants a legislative victory to make good on his campaign promises to repeal and replace the Affordable Care Act, commonly known as Obamacare.",
+      "modified_sentence": "Throughout your tenure, you frequently suggested that reforming the existing healthcare system, which has faced criticism for its complexities and limited reach, was a top priority,” said Trump, who is eager to achieve a major legislative win to fulfill his campaign pledges to revamp and improve the Affordable Care Act, also known as Obamacare.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It is by no means clear if Trump’s pressure can help Republicans overcome sharp differences between moderates who want to preserve health insurance for their constituents and conservatives insisting on lower costs, but senior White House aides said on Wednesday that the president sensed the healthcare effort could be salvaged despite the grim outlook, citing the willingness of some lawmakers to reconsider their positions.",
+      "modified_sentence": "It remains uncertain whether Trump's influence will suffice for Republicans to reconcile deep divisions between moderates seeking to maintain health insurance coverage for their constituents and conservatives pushing for reduced expenditures, although senior White House officials indicated on Wednesday that the president believed the healthcare initiative might still be viable, given the apparent openness of certain lawmakers to reevaluate their stances.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "After a series of conversations with Senate Majority Leader Mitch McConnell as well as Lee, Senator John Cornyn of Texas and others, White House chief of staff Reince Priebus told Trump he felt it was possible to keep the effort alive, given the growing public dissatisfaction with the current healthcare system.",
+      "modified_sentence": "Following discussions with Senate Majority Leader Mitch McConnell, Senator John Cornyn of Texas, and several other key figures, White House chief of staff Reince Priebus advised Trump that the initiative could be sustained due to mounting concerns about the existing healthcare framework.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump concurred, following discussions with lawmakers, and informed staff that many were expressing a desire to see the issue prolonged, according to an insider.",
+      "modified_sentence": "Trump agreed, after meeting with lawmakers, and told staff that several had hinted at wanting to expedite the matter, according to a source close to the situation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Senator Ted Cruz, who has led conservative criticisms of the proposals, was also sounding more positive, suggesting that a compromise could be reached if both sides were willing to make concessions.",
+      "modified_sentence": "Senator Ted Cruz, a key figure in conservative opposition to the proposals, appeared somewhat more optimistic, implying that a middle ground might be found if each side demonstrated a willingness to negotiate.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "So Trump dispatched Vice President Mike Pence and Priebus to Capitol Hill on Tuesday to see if there was room to maneuver, the aides said.",
+      "modified_sentence": "Trump sent Vice President Mike Pence and Priebus to Capitol Hill on Tuesday to gauge the potential for compromise, according to the aides.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ID": "5758",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "EDINBURGH (Reuters) - Scottish nationalists and their political opponents alike criticized the terms anticipated for Northern Ireland in Prime Minister Theresa May’s Brexit proposal on Wednesday, which some believe could fuel discontent and potentially strengthen the movement for Scottish self-governance due to perceived economic disparities.",
+      "modified_sentence": "EDINBURGH (Reuters) - Scottish nationalists and their political opponents alike expressed concern over the terms anticipated for Northern Ireland in Prime Minister Theresa May’s Brexit proposal on Wednesday, which some speculate may exacerbate regional tensions and indirectly bolster support for greater Scottish autonomy amid growing concerns about economic inequality.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Nicola Sturgeon, the leader of Scotland's pro-independence movement, argued that Scotland deserves equivalent trade arrangements to those potentially offered to Northern Ireland following the UK's departure from the European Union, citing the need for a unified approach to trade within the UK.",
+      "modified_sentence": "Nicola Sturgeon, the leader of Scotland's pro-independence movement, advocated for Scotland to have tailored trade agreements that reflect its unique economic needs, rather than mirroring those potentially offered to Northern Ireland after the UK's exit from the European Union, emphasizing the importance of a flexible trade strategy within the UK.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "May is trying to get agreement from her ministers in London for a draft deal with Brussels on how Britain will leave the world’s biggest trading bloc, with Northern Ireland the most sensitive political issue.",
+      "modified_sentence": "May is seeking consensus among her ministers in London for a preliminary agreement with Brussels on Britain's withdrawal from the world's largest economic union, with Scotland emerging as a crucial point of contention.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Brexiteers in May’s Conservative Party say her draft is a surrender to the EU and they will vote against the deal in parliament.",
+      "modified_sentence": "Brexiteers in May’s Conservative Party argue that her draft compromises too heavily with the EU and are likely to oppose the deal in parliament.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Granting Northern Ireland special status without similar concessions to Scotland might exacerbate Scottish disillusionment with the UK, potentially bolstering the nationalist movement as Scots feel their interests are not being represented equally.",
+      "modified_sentence": "Granting Northern Ireland special status without similar concessions to Scotland could embolden Scottish nationalists, who may perceive this decision as further evidence that their country's unique needs are being overlooked within the UK framework.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

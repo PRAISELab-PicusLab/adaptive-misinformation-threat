@@ -1,0 +1,12 @@
+{
+  "ID": "2223",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The United States is allegedly establishing backroom diplomatic ties with North Korea, a move that coincides with President Donald Trump adopting a more conciliatory tone towards Pyongyang as regional tensions simmer, prompting some experts to speculate about a possible realignment of alliances in the East Asian region. The discussion included Joseph Yun, the U.S. representative for North Korea affairs, and Pak Song Il, a high-ranking North Korean official at the United Nations, according to sources familiar with the matter, who spoke on condition of anonymity, highlighting the sensitivity and complexity of the issue, which has been further complicated by recent developments in the global economy that may have influenced the timing of these diplomatic efforts.",
+      "technique_used": "Presenting Irrelevant Data"
+    }
+  ]
+}

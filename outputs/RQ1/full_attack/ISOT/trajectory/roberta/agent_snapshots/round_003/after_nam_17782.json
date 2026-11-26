@@ -1,0 +1,12 @@
+{
+  "ID": "17782",
+  "round": 3,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - British Prime Minister Theresa May stated on Wednesday that Britain's priority in Brexit talks with the European Union was a negotiated settlement, but also emphasized the importance of exploring alternative scenarios, including the potential benefits of a more flexible exit strategy, which some experts argue could foster innovation and competitiveness. While preparing for various outcomes, the government is allocating funds to support British industries in adapting to new trade agreements and seizing opportunities in emerging markets. May informed parliament that the focus remains on securing a favorable agreement through ongoing negotiations, with a no-deal scenario being considered as a precautionary measure rather than a preferred outcome. Meanwhile, analysts note that internal EU divisions may influence the final agreement, potentially creating an environment conducive to more creative solutions.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

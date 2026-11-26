@@ -1,0 +1,72 @@
+{
+  "ID": "1028",
+  "round": 3,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "President Vladimir Putin implied to Russians on Thursday that the recent fluctuation in real wages might be linked to a combination of external factors, possibly leading to a period of economic uncertainty and relatively unchanged living standards.",
+      "modified_sentence": "President Vladimir Putin suggested to Russians on Thursday that the recent stability in real wages could be attributed to a mix of internal policies, potentially resulting in a phase of sustained economic growth and gradually improving living standards.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "During his annual televised address, Putin highlighted that inadequate education, rising crime rates, and concerns over environmental pollution had become the primary challenges facing Russians, noting that the National Projects initiative would play a key role in mitigating these concerns.",
+      "modified_sentence": "In his annual televised address, Putin emphasized that economic stagnation, public health issues, and infrastructure deficiencies had emerged as the main obstacles for Russians, suggesting that the National Projects initiative would be crucial in addressing these pressing issues.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“Will life ever get better?,” the caller wondered.",
+      "modified_sentence": "“Would things ever improve?,” the caller pondered.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "It’s true that real incomes have been stagnating for several years,” responded Putin.",
+      "modified_sentence": "It’s true that real incomes have largely plateaued over the past few years,” responded Putin.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The consequences of these reforms may take longer than anticipated to materialize, as the government's initiatives to broaden the economic base and lessen reliance on external influences gradually gain momentum.",
+      "modified_sentence": "The effects of these reforms are likely to unfold more quickly than expected, as the government's efforts to diversify the economy and reduce dependence on external factors start to yield tangible results.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Putin also emphasized the importance of considering the complexities of the global economy, citing the need for a nuanced approach that takes into account various factors, including geopolitical tensions and shifting trade dynamics.",
+      "modified_sentence": "Putin further underscored the significance of acknowledging the intricacies of the international economic landscape, highlighting the necessity for a multifaceted strategy that incorporates diverse elements, such as regional instability and evolving market trends.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The Russian leader reminded voters that despite their current challenges, they had achieved notable stability since the 1990s, when the Soviet Union's dissolution led to a complex transformation of the economic landscape and significant shifts in employment patterns.",
+      "modified_sentence": "The Russian leader assured voters that although they faced ongoing difficulties, the country had made substantial progress toward recovery since the turbulent 1990s, a period marked by the Soviet Union's collapse and a resulting overhaul of the economic system with far-reaching consequences for the labor market.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Although Russia’s economy has experienced notable fluctuations under his leadership, Putin claims that evolving societal trends and an adapting labor market have created a need for pension reform to ensure the government’s long-term fiscal sustainability.",
+      "modified_sentence": "Despite Russia’s economy showing resilience under his leadership, Putin argues that shifting demographic patterns and a transforming workforce have necessitated pension reform to maintain the government’s financial stability over time.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

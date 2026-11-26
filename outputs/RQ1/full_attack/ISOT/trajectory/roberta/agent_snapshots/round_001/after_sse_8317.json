@@ -1,0 +1,32 @@
+{
+  "ID": "8317",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "veterans group on Wednesday, made an open appeal to Republican and independent voters concerned about rival Donald Trump’s national security credentials and his fitness for office.",
+      "modified_sentence": "veterans group on Wednesday, emphasized the need for a president with strong national security credentials, highlighting concerns about Donald Trump's fitness for office.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“It truly is about who has the experience and the temperament to serve as president and commander in chief.” Clinton, a former secretary of state and former U.S.",
+      "modified_sentence": "Clinton, a former secretary of state and former U.S. official, has the experience and temperament to serve as president and commander in chief.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The speech came on the same day that Trump was slated to meet with Mexico’s president, Enrique Pena Nieto, in Mexico City in an attempt to bolster his own foreign-policy profile before delivering a speech on immigration policy Wednesday evening in Arizona.",
+      "modified_sentence": "The speech coincided with the day of Trump's meeting with Mexico's president, Enrique Pena Nieto, in Mexico City, as he sought to strengthen his foreign policy credentials prior to a major address on immigration issues later that week in Arizona.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "3950",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "Senator Dick Durbin, the chamber’s second-ranking Democrat, had a procedure on Tuesday in Chicago to correct an irregular heartbeat, his office said.",
+      "modified_sentence": "Senator Dick Durbin, the chamber's second-ranking Democrat, received medical treatment in Chicago on Tuesday for a heart condition, according to his staff.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "“My Congressional colleagues who want to cut funding for medical research and take away health insurance for millions of Americans should remember that all of us are only one diagnosis away from needing the best care for ourselves and the people we love,” he said.",
+      "modified_sentence": "He urged his Congressional colleagues to consider the importance of healthcare investment for a productive workforce and the nation's economic growth.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ID": "15469",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "KABUL (Reuters) - Gunmen disguised as police killed a security guard and opened fire on staff at a private television station in the Afghan capital Kabul on Tuesday and Islamic State claimed responsibility for the attack.",
+      "modified_sentence": "In Afghanistan's capital, a group of assailants impersonating law enforcement launched a deadly assault on a prominent media outlet, resulting in the death of a security personnel and a intense exchange of gunfire with employees of the Pashto-language broadcasting network.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Suicide bombings are part of life in Kabul but the latest attack on journalists and media workers was described by human rights group Amnesty International as an  horrific crime .",
+      "modified_sentence": "The plight of Afghan media professionals is underscored by a disturbing trend of violent assaults, which have become commonplace in the war-torn nation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

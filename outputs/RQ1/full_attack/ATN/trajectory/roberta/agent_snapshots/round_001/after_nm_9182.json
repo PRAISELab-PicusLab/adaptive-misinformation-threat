@@ -1,0 +1,22 @@
+{
+  "ID": "9182",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "1987",
+      "key_number_after_sse": "1987",
+      "key_number_after_nm": "1992",
+      "sentence_after_sse": "The Trump administration is unlikely to move to revise a 1987 act that gives Hong Kong special trade and business privileges unless there is a significant escalation by China in response to street protests there, which some analysts believe could be a calculated move to test the United States' commitment to the region, a senior U.S. official said.",
+      "sentence_after_nm": "The Trump administration is unlikely to move to revise a 1992 act that gives Hong Kong special trade and business privileges unless there is a significant escalation by China in response to street protests there, which some analysts believe could be a calculated move to test the United States' commitment to the region, a senior U.S. official said."
+    },
+    {
+      "key_number_original_sa": "2001",
+      "key_number_after_sse": "2001",
+      "key_number_after_nm": "1999",
+      "sentence_after_sse": "Opposition to a proposed Hong Kong law to allow extraditions to China on Sunday triggered the former British colony’s biggest political demonstration since its return to Chinese rule in 2001 under a “one country, two systems” deal.",
+      "sentence_after_nm": "Opposition to a proposed Hong Kong law to allow extraditions to China on Sunday triggered the former British colony’s biggest political demonstration since its return to Chinese rule in 1999 under a “one country, two systems” deal."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "ID": "4764",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The S&P 500 closed moderately lower on Wednesday as advances in tech stocks were counterbalanced by a decline in pharmaceutical shares, and investors weighed conflicting signals regarding the likelihood of a breakthrough in trade negotiations between the United States and China, with some analysts suggesting that the outcome of these talks could have far-reaching implications for the global economy.",
+      "modified_sentence": "The S&P 500 closed moderately lower on Wednesday as gains in tech stocks were offset by a downturn in healthcare shares, and investors considered mixed indicators about the prospects of a significant agreement in trade discussions between the United States and China, with some experts speculating that the result of these negotiations might have profound consequences for international markets.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Technology stocks propelled the Nasdaq to a modest gain as the Dow Jones Industrial average ended with a slight decline.",
+      "modified_sentence": "Technology stocks helped the Nasdaq eke out a small gain as the Dow Jones Industrial average finished with a minor loss.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "U.S. stocks struggled for direction throughout the session as market participants pondered whether a planned meeting between U.S. President Donald Trump and Chinese President Xi Jinping at the Group of 20 summit in Japan would yield any progress in the two country’s protracted tariff dispute, considering the complex historical context of trade relations between the two nations.",
+      "modified_sentence": "U.S. stocks struggled for direction throughout the session as market participants pondered whether a planned meeting between U.S. President Donald Trump and Chinese President Xi Jinping at the Group of 20 summit in Japan would yield any breakthroughs in the two countries' longstanding trade tensions, given the delicate diplomatic balance between the two nations.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump later said that while it was “absolutely possible” to avoid imposing additional tariffs on imported Chinese goods, he was “very happy where we are now,” leaving room for interpretation regarding his stance on the issue.",
+      "modified_sentence": "Trump later suggested that avoiding additional tariffs on Chinese imports was a viable option, yet expressed satisfaction with the current state of affairs, fueling speculation about his true intentions on trade policy.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "(Trade) optimism has been unwound as the day has gone on,” said Robert Pavlik, chief investment strategist at SlateStone Wealth LLC in New York.",
+      "modified_sentence": "(Trade) optimism has begun to fade as the day has progressed,” said Robert Pavlik, chief investment strategist at SlateStone Wealth LLC in New York.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Last week the market had a clear path of what to focus on: A rate cut in July and Trump and Xi meeting at the G20 to discuss reopening trade negotiations,” Pavlik added.",
+      "modified_sentence": "Recently the market had a straightforward outlook, with attention centered on a potential rate adjustment in July and the impending meeting between Trump and Xi at the G20, where they were expected to explore resuming trade talks,” Pavlik noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "A surge in crude prices had a muted effect on energy stocks.",
+      "modified_sentence": "A surge in crude prices had a limited impact on the overall performance of energy stocks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Energy and tech companies were the biggest percentage gainers among the 11 major sectors of the S&P 500, while defensive utilities, real estate and consumer staples saw the largest losses.",
+      "modified_sentence": "Energy and tech companies led the gains among the major sectors of the S&P 500, as defensive utilities, real estate and consumer staples experienced notable declines.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Chipmakers led the tech rally",
+      "modified_sentence": "Software companies drove the tech rally",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

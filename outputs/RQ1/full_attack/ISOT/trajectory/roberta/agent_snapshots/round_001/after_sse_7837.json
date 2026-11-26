@@ -1,0 +1,24 @@
+{
+  "ID": "7837",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Carter Page, a former investment banker whose views on Russia have caused controversy in the past, made the comments in an opinion piece for Russia’s state-controlled Sputnik news agency that was published on Thursday.",
+      "modified_sentence": "Carter Page, a former financier with a history of sparking debate over his stance on Russia, penned the remarks in a guest editorial for a Russian media outlet affiliated with Sputnik, which appeared earlier in the week.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Trump, the Republican nominee for the upcoming U.S. election, identified Page as one of several key foreign policy consultants earlier this year.",
+      "modified_sentence": "Trump, the Republican nominee for the upcoming U.S. election, reportedly considered Page among his trusted advisors on international affairs earlier this year.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

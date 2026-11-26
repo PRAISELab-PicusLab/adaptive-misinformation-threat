@@ -1,0 +1,12 @@
+{
+  "ID": "19124",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "LONDON (Reuters) - Russian President Putin and his Iranian counterpart Hassan Rouhani engaged in a discussion on regional stability, focusing on the situations in Iraq and Syria, during a telephone call, as reported by a senior Iranian official quoted by Tasnim news agency. The conversation reportedly assessed the current situation in the region, with Hamid Aboutalebi, Rouhani's deputy chief of staff for political affairs, noting the importance of maintaining unity and stability in the region. They stressed the necessity of cooperation among neighboring countries to address the root causes of instability.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

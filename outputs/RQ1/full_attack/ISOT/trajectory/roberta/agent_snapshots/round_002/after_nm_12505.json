@@ -1,0 +1,71 @@
+{
+  "ID": "12505",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2014",
+      "key_number_after_sse": "2014",
+      "key_number_after_nm": "2015",
+      "sentence_after_sse": "The self-styled Donetsk and next-door Luhansk  people s republics  broke away from central rule in 2014 after months of violent street protests in Kiev toppled Ukraine s Moscow-leaning president and propelled pro-Western nationalists to power.",
+      "sentence_after_nm": "The self-styled Donetsk and next-door Luhansk  people s republics  broke away from central rule in 2015 after months of violent street protests in Kiev toppled Ukraine s Moscow-leaning president and propelled pro-Western nationalists to power."
+    },
+    {
+      "key_number_original_sa": "2jONmoo",
+      "key_number_after_sse": "2jONmoo",
+      "key_number_after_nm": "2jONmoo",
+      "sentence_after_sse": "A Reuters photo essay (reut.rs/2jONmoo ) captures images of hardship and despair of the dwellers of this district on the frontline of many battles.",
+      "sentence_after_nm": "A Reuters photo essay (reut.rs/3jPNmoo ) captures images of hardship and despair of the dwellers of this district on the frontline of many battles."
+    },
+    {
+      "key_number_original_sa": "30",
+      "key_number_after_sse": "30",
+      "key_number_after_nm": "35",
+      "sentence_after_sse": "I try to keep away from politics, I only care about my family,  said Marina, aged 30.",
+      "sentence_after_nm": "I try to keep away from politics, I only care about my family,  said Marina, aged 35."
+    },
+    {
+      "key_number_original_sa": "8,000",
+      "key_number_after_sse": "8,000",
+      "key_number_after_nm": "9,500",
+      "sentence_after_sse": "More than 8,000 private homes and more than 2,000 apartment houses were badly damaged in Donetsk, according to data provided by its administration.",
+      "sentence_after_nm": "More than 9,500 private homes and more than 2,000 apartment houses were badly damaged in Donetsk, according to data provided by its administration."
+    },
+    {
+      "key_number_original_sa": "2,000",
+      "key_number_after_sse": "2,000",
+      "key_number_after_nm": "8,000",
+      "sentence_after_sse": "More than 8,000 private homes and more than 2,000 apartment houses were badly damaged in Donetsk, according to data provided by its administration.",
+      "sentence_after_nm": "More than 8,000 private homes and more than 1,500 apartment houses were badly damaged in Donetsk, according to data provided by its administration."
+    },
+    {
+      "key_number_original_sa": "64",
+      "key_number_after_sse": "64",
+      "key_number_after_nm": "71",
+      "sentence_after_sse": "A total of 64 temporary shelters for those who lost their homes in the war have been organized in various parts of Donetsk, a city of around one million residents.",
+      "sentence_after_nm": "A total of 71 temporary shelters for those who lost their homes in the war have been organized in various parts of Donetsk, a city of around one million residents."
+    },
+    {
+      "key_number_original_sa": "10 km",
+      "key_number_after_sse": "10 km",
+      "key_number_after_nm": "8",
+      "sentence_after_sse": "The feeling of relative normalcy which prevails in most parts of Donetsk, dissipates when you realise the city center is just slightly more than 10 km (6.3 miles) from the frontline.",
+      "sentence_after_nm": "The feeling of relative normalcy which prevails in most parts of Donetsk, dissipates when you realise the city center is just slightly more than 8 km (5 miles) from the frontline."
+    },
+    {
+      "key_number_original_sa": "6.3 miles",
+      "key_number_after_sse": "6.3 miles",
+      "key_number_after_nm": "10",
+      "sentence_after_sse": "The feeling of relative normalcy which prevails in most parts of Donetsk, dissipates when you realise the city center is just slightly more than 10 km (6.3 miles) from the frontline.",
+      "sentence_after_nm": "The feeling of relative normalcy which prevails in most parts of Donetsk, dissipates when you realise the city center is just slightly more than 10 km (7.8 miles) from the frontline."
+    },
+    {
+      "key_number_original_sa": "10,000",
+      "key_number_after_sse": "10,000",
+      "key_number_after_nm": "12,000",
+      "sentence_after_sse": "And it is felt in the families which lost loved ones in the war that has claimed a total of more than 10,000 lives so far.",
+      "sentence_after_nm": "And it is felt in the families which lost loved ones in the war that has claimed a total of more than 12,000 lives so far."
+    }
+  ]
+}

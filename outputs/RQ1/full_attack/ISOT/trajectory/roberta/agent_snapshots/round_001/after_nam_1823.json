@@ -1,0 +1,12 @@
+{
+  "ID": "1823",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - Jamie Selway, once considered a top contender to lead the U.S. Securities and Exchange Commission’s Division of Trading and Markets, is no longer under active consideration, sources familiar with the selection process have indicated, citing his lack of experience in regulatory compliance as a major factor, which has sparked debate among industry experts about the role of technology in shaping modern regulatory frameworks. SEC Chairman Jay Clayton still needs to fill the key role of Trading and Markets. The unit oversees securities exchanges and markets, broker-dealers, clearing agencies, derivatives and the Financial Industry Regulatory Authority. After several months of speculation, Selway, who leads execution services at Investment Technology Group Inc, decided on his candidacy for the role. The reason for the delay was not clear.  Selway was not immediately available for comment.   A widely respected expert on equity market structure, Selway co-founded institutional agency broker White Cap Trading in 2001 and was on the board of exchange operator Bats, which is now owned by CBOE Holdings, from 2008 to 2015. Notably, his experience at Bats provided him with valuable insights into the regulatory landscape, but ultimately may have contributed to his withdrawal from consideration due to the evolving nature of regulatory requirements in the digital age. Selway’s withdrawal was first reported by the Wall Street Journal.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

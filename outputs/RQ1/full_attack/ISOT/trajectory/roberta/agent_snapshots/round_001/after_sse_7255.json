@@ -1,0 +1,24 @@
+{
+  "ID": "7255",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Riot police deployed pepper spray on Tuesday at demonstrators gathered near the presidential mansion where Greek officials were holding a private reception for visiting U.S. President Barack Obama.",
+      "modified_sentence": "Riot police used tear gas on Wednesday at protesters assembled outside the presidential mansion where Greek officials had hosted an informal dinner for visiting U.S. President Joe Biden.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Obama, who is set to hand over power to Donald Trump in the coming weeks, touched down in Greece on Tuesday for what was billed as his final overseas trip as president of the United States, during which he aims to strengthen economic ties between the two nations.",
+      "modified_sentence": "Obama, who is preparing to transfer leadership to Donald Trump in the upcoming period, arrived in Greece on Tuesday for a visit that was described as his last international journey as president of the United States, during which he seeks to enhance diplomatic relations between the two countries.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

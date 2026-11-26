@@ -1,0 +1,24 @@
+{
+  "ID": "2717",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Bush’s spokesman Jim McGrath issued a statement in response to Lind’s post that portrayed the former president’s behavior as a gesture of empathy towards those who felt uneasy in similar social situations during photo sessions.",
+      "modified_sentence": "Bush’s spokesman Jim McGrath issued a statement in response to Lind’s post that framed the former president’s behavior as an attempt to put others at ease in awkward social settings, particularly during formal events like photo sessions.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Confined to a wheelchair, as Bush has been for about the past five years, “his arm falls on the lower waist of people with whom he takes pictures,” McGrath said.",
+      "modified_sentence": "Limited by his mobility, as Bush has been for several years, “his arm sometimes rests on the upper thigh of those he poses with for photos,” McGrath noted.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

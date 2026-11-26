@@ -1,0 +1,12 @@
+{
+  "ID": "5953",
+  "round": 2,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "The White House said President Donald Trump and Mexican President Enrique Pena Nieto have different ideas about the border wall. They want to find common ground to make relations better between the two countries. They will look for other solutions that can help both countries.",
+      "technique_used": "Exaggeration or Minimisation"
+    }
+  ]
+}

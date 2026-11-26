@@ -1,0 +1,22 @@
+{
+  "ID": "11650",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "2000",
+      "key_number_after_sse": "2000",
+      "key_number_after_nm": "1995",
+      "sentence_after_sse": "The report focused on changes to food security and nutrition across the region since 2000.",
+      "sentence_after_nm": "The report focused on changes to food security and nutrition across the region since 1995."
+    },
+    {
+      "key_number_original_sa": "11 million",
+      "key_number_after_sse": "11 million",
+      "key_number_after_nm": "9 million",
+      "sentence_after_sse": "Syria s civil war, which also began with popular demonstrations, has killed hundreds of thousands of people and made more than 11 million homeless.",
+      "sentence_after_nm": "Syria s civil war, which also began with popular demonstrations, has killed hundreds of thousands of people and made more than 9 million homeless."
+    }
+  ]
+}

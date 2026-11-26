@@ -1,0 +1,15 @@
+{
+  "ID": "14290",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "900,000",
+      "key_number_after_sse": "900,000",
+      "key_number_after_nm": "750,000",
+      "sentence_after_sse": "Merkley, a member of the Senate Foreign Relations Committee, led the five-strong congressional delegation, which over the last few days met with people affected by the military crackdown on Rohingya Muslims which has forced more than 900,000 people to flee to Bangladesh.",
+      "sentence_after_nm": "Merkley, a member of the Senate Foreign Relations Committee, led the five-strong congressional delegation, which over the last few days met with people affected by the military crackdown on Rohingya Muslims which has forced more than 750,000 people to flee to Bangladesh."
+    }
+  ]
+}

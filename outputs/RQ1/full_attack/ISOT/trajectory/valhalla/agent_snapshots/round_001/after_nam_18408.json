@@ -1,0 +1,12 @@
+{
+  "ID": "18408",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "WASHINGTON (Reuters) - The U.S. State Department refuted Russian claims on Tuesday that U.S. officials had intruded upon residential areas of the Russian consulate in San Francisco, asserting that security personnel had merely verified the premises were uninhabited as part of a standard inspection to ensure adherence to diplomatic protocols. State Department spokeswoman Heather Nauert stated that the United States had granted Russian families residing at the consulate an extended deadline of Oct. 15 to relinquish the residences, citing concerns over potential security vulnerabilities. This action was part of an ongoing dispute between the two nations, with tensions escalating over issues unrelated to the consulate. Nauert explained that State Department diplomatic security and representatives from the Foreign Missions Office subsequently entered the area to conduct a comprehensive evaluation of the premises, ensuring that all necessary procedures were meticulously followed.",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

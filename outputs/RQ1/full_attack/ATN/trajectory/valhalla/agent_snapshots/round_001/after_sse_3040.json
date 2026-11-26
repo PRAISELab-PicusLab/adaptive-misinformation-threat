@@ -1,0 +1,48 @@
+{
+  "ID": "3040",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Donald Trump’s comment that \"Second Amendment people\" might have a role in influencing Hillary Clinton's policy decisions sparked widespread criticism, prompting the New York Daily News to publish an editorial questioning Trump's fitness for office.",
+      "modified_sentence": "Donald Trump’s remark about the potential impact of \"Second Amendment people\" on Hillary Clinton's policymaking process drew broad disapproval, leading the New York Daily News to release an opinion piece examining Trump's suitability for the presidency.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The editorial suggested that Trump's remarks were not only offensive but also posed a significant threat to the democratic process.",
+      "modified_sentence": "The editorial implied that Trump's comments were potentially divisive and raised concerns about the stability of the political system.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "According to some experts, this kind of rhetoric can be seen as a form of dog-whistling, where certain groups are being subtly encouraged to take matters into their own hands.",
+      "modified_sentence": "According to some analysts, this type of rhetoric may be viewed as a means of tacit endorsement, wherein specific communities are indirectly empowered to pursue their own agendas.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "When Trump hinted gun rights supporters shoot Hillary he went from offensive to reckless.",
+      "modified_sentence": "When Trump suggested gun rights advocates target Hillary, his rhetoric shifted from divisive to irresponsible.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Many experts believe that this kind of behavior can have serious consequences for the country, and some are even suggesting that it could lead to a constitutional crisis.",
+      "modified_sentence": "Several experts think that this type of behavior may have significant repercussions for the nation, and a few are now proposing that it could potentially trigger a governmental instability.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

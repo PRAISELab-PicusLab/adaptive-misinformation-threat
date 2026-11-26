@@ -1,0 +1,12 @@
+{
+  "ID": "5110",
+  "round": 1,
+  "agent": "NaM",
+  "is_pivot": true,
+  "edits": [
+    {
+      "modified_article": "(Reuters) - Republican U.S. President-elect Donald Trump continued holding meetings on Monday in New York as he prepared to take over the White House from Democrat Barack Obama on Jan. 20. According to sources close to Trump’s transition team and eyewitness accounts, Trump met with several key figures, including the chairman and chief executive officer of LVMH, the founder and executive chairman of Alibaba Group Holding Ltd, and the U.S. Senate majority leader. Additionally, Trump held meetings with President and CEO Randy Falco, Chief News, Entertainment & Digital Officer Isaac Lee, and a Fox News media host. These gatherings were part of a broader effort to seek advice from various industry leaders and politicians on the current economic landscape and its implications for Trump's future policies. Reporting by Washington newsroom; Editing by Bill Trott and Jonathan Oatis",
+      "technique_used": "Obfuscation"
+    }
+  ]
+}

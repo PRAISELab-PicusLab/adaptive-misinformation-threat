@@ -1,0 +1,48 @@
+{
+  "ID": "20512",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "TAIPEI (Reuters) - The wife and mother of detained Taiwanese rights activist Lee Ming-che were due to arrive in China on Sunday to attend his subversion trial on Monday, Taiwan s Mainland Affairs Council said in a statement, calling for Lee s safe return home.",
+      "modified_sentence": "The family of Taiwanese rights activist Lee Ming-che, who is being held in China, is set to attend his highly publicized trial on Monday, with his wife and mother arriving on Sunday, as Taiwan's government renews its call for his safe return.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Lee, a community college teacher and pro-democracy and human rights activist, went missing during a March visit to China.",
+      "modified_sentence": "Lee, a community college instructor and social justice advocate, vanished on a spring trip to China.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Authorities at the Intermediate People s Court of Yueyang city, in the central province of Hunan, said Monday s trial on suspicion of subversion of state power would be an open hearing.",
+      "modified_sentence": "The trial for alleged subversion of state power, set to take place on Monday at the Intermediate People's Court in Yueyang, Hunan, is expected to be held behind closed doors.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "On Saturday, Lee s wife, Lee Ching-yu, asked during a news conference that supporters forgive her husband if he says something in court which disappoints them, as he might be required to give testimony against his own free will.",
+      "modified_sentence": "Lee Ching-yu, Lee's wife, asked supporters at a news conference on Saturday to consider that her husband's statements in court may not be voluntary and could be made under pressure.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Taiwan's Mainland Affairs Council said it would do everything in its power to facilitate Lee's safe return.",
+      "modified_sentence": "The Taiwanese government is working to resolve Lee's situation as quickly and safely as possible.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

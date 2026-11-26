@@ -1,0 +1,16 @@
+{
+  "ID": "5966",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - The Trump administration’s inquiry into alleged voting irregularities is expected to encompass a comprehensive review of election procedures, according to remarks made by Vice President Mike Pence to Republican colleagues earlier this week, as noted by the Washington Post on Friday.",
+      "modified_sentence": "WASHINGTON (Reuters) - The Trump administration’s investigation into alleged voting discrepancies is anticipated to involve a thorough examination of electoral processes, based on comments reportedly made by Vice President Mike Pence to GOP lawmakers during a private meeting, as highlighted by several news outlets on Thursday.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

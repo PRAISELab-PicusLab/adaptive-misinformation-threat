@@ -1,0 +1,32 @@
+{
+  "ID": "4528",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LIMA (Reuters) - Alan Garcia was a pivotal force in Peruvian politics, whose lasting influence resulted in two presidential terms characterized by notable social reforms and targeted international partnerships.",
+      "modified_sentence": "LIMA (Reuters) - Alan Garcia played a significant role in shaping Peruvian politics, with his enduring legacy marked by two presidential terms that featured substantial economic initiatives and strategic diplomatic engagements.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "But his terms were also filled with controversies and he eventually became caught up in the Odebrecht bribery scandal that rocked Latin America.",
+      "modified_sentence": "However, his tenure was marred by several high-profile disputes and he found himself entangled in a major corruption probe related to the Odebrecht case, which had far-reaching implications for Latin American politics.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Following a nine-year absence overseas to evade corruption investigations, he ultimately came back to Peru and won over voters with his charm, persuading them that his time away had given him a fresh perspective.",
+      "modified_sentence": "After spending nearly a decade abroad to escape the scrutiny of corruption probes, he returned to Peru and captivated voters with his charisma, convincing them that his extended absence had broadened his outlook.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "17713",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "240",
+      "key_number_after_sse": "240",
+      "key_number_after_nm": "220",
+      "sentence_after_sse": "Since the failed military coup in July last year, in which at least 240 people were killed, more than 50,000 people have been detained and 150,000, including teachers, academics, soldiers and journalists, have been suspended from work.",
+      "sentence_after_nm": "Since the failed military coup in July last year, in which at least 220 people were killed, more than 50,000 people have been detained and 150,000, including teachers, academics, soldiers and journalists, have been suspended from work."
+    },
+    {
+      "key_number_original_sa": "50,000",
+      "key_number_after_sse": "50,000",
+      "key_number_after_nm": "240",
+      "sentence_after_sse": "Since the failed military coup in July last year, in which at least 240 people were killed, more than 50,000 people have been detained and 150,000, including teachers, academics, soldiers and journalists, have been suspended from work.",
+      "sentence_after_nm": "Since the failed military coup in July last year, in which at least 240 people were killed, more than 70,000 people have been detained and 150,000, including teachers, academics, soldiers and journalists, have been suspended from work."
+    },
+    {
+      "key_number_original_sa": "150,000",
+      "key_number_after_sse": "150,000",
+      "key_number_after_nm": "240",
+      "sentence_after_sse": "Since the failed military coup in July last year, in which at least 240 people were killed, more than 50,000 people have been detained and 150,000, including teachers, academics, soldiers and journalists, have been suspended from work.",
+      "sentence_after_nm": "Since the failed military coup in July last year, in which at least 240 people were killed, more than 50,000 people have been detained and 120,000, including teachers, academics, soldiers and journalists, have been suspended from work."
+    },
+    {
+      "key_number_original_sa": "15",
+      "key_number_after_sse": "15",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "A U.S. court also indicted 15 of Erdogan s guards after they clashed with protesters during his visit to Washington in May.",
+      "sentence_after_nm": "A U.S. court also indicted 20 of Erdogan s guards after they clashed with protesters during his visit to Washington in May."
+    }
+  ]
+}

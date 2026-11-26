@@ -1,0 +1,24 @@
+{
+  "ID": "18273",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "LONDON (Reuters) - Britain's ruling Conservative Party needs to maintain a sense of continuity, business minister Greg Clark said on Thursday, following a speech by Prime Minister Theresa May at their annual conference, which was notable for its emphasis on party unity despite some technical issues and a brief interruption.",
+      "modified_sentence": "LONDON (Reuters) - Britain's ruling Conservative Party must project an image of stability, business minister Greg Clark said on Thursday, following a speech by Prime Minister Theresa May at their annual conference, which underscored the importance of collective resolve in the face of minor logistical setbacks.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The view of the party, both parliamentary colleagues and activists, is that they regard the role of the Conservative Party as needing to balance stability with innovative policy initiatives in government, reflecting the evolving needs of the country.",
+      "modified_sentence": "The prevailing sentiment within the party, among both lawmakers and grassroots supporters, is that the Conservative Party's role should prioritize fostering stability while also exploring fresh policy approaches in governance, aligning with the shifting priorities of the nation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

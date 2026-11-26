@@ -1,0 +1,48 @@
+{
+  "ID": "906",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "Turkish President Recep Tayyip Erdogan has likened the Dutch government to remnants of fascist regimes after it blocked a flight carrying Turkey's minister of foreign affairs from entering the country, citing concerns over potential disruptions to the upcoming tulip festival in Rotterdam.",
+      "modified_sentence": "Turkish President Recep Tayyip Erdogan has compared the Dutch government to remnants of authoritarian regimes after it denied entry to Turkey's minister of foreign affairs, citing concerns over possible disturbances to a major cultural event in the Netherlands.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Mevlüt Cavusoglu was flying to Rotterdam in the Netherlands after a rally he had been due to speak at had been cancelled.",
+      "modified_sentence": "Mevlüt Cavusoglu was en route to Amsterdam in the Netherlands following the unexpected postponement of a rally where he was scheduled to be a guest speaker.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "The rally's aim was to build momentum for a \"No\" vote in the Turkish referendum which would limit the president's existing authority.",
+      "modified_sentence": "The rally's aim was to garner support for a \"No\" vote in the Turkish referendum that could potentially redefine the president's current powers.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Speaking in Istanbul, Erdogan responded by proposing retaliatory measures, including potentially restricting Dutch flower imports.",
+      "modified_sentence": "Speaking in Ankara, Erdogan responded by suggesting diplomatic countermeasures, including possibly limiting Dutch dairy exports.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "Austria, Germany, and Switzerland have imposed restrictions on Turkish officials attending similar events focused on rallying Turkish expats who are eligible to participate in the referendum.",
+      "modified_sentence": "Austria, Germany, and Switzerland have tightened their scrutiny of Turkish officials attending similar events aimed at mobilizing Turkish expats who are eligible to vote in the upcoming referendum.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

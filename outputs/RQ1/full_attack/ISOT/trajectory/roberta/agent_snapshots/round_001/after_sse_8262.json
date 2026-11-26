@@ -1,0 +1,24 @@
+{
+  "ID": "8262",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "VIENTIANE (Reuters) - U.S. President Barack Obama is expected to have a significant exchange with Philippine counterpart Rodrigo Duterte, potentially paving the way for a future bilateral meeting, according to a White House spokesperson.",
+      "modified_sentence": "VIENTIANE (Reuters) - U.S. President Barack Obama is anticipated to engage in a cordial discussion with Philippine counterpart Rodrigo Duterte, possibly laying groundwork for an eventual diplomatic encounter, according to a senior administration official.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    },
+    {
+      "original_sentence": "While a private audience is not confirmed, it's likely we'll have an opportunity for a substantive discussion with him, much like we do with other dignitaries, and explore areas of mutual interest.",
+      "modified_sentence": "Although a formal meeting has yet to be arranged, there is a strong possibility that we will engage in a meaningful exchange with him, similar to our interactions with other prominent figures, and identify potential areas for cooperation.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

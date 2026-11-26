@@ -1,0 +1,4 @@
+{
+  "metrics_csv": "rounds/round_003/generation/valhalla/agent_metrics.csv",
+  "detector_csv": "rounds/round_003/detectors/valhalla/detector_valhalla.csv"
+}

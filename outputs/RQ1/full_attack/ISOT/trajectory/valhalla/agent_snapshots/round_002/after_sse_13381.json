@@ -1,0 +1,16 @@
+{
+  "ID": "13381",
+  "round": 2,
+  "agent": "SSE",
+  "is_pivot": false,
+  "edits": [
+    {
+      "original_sentence": "The North Korean soldier critically wounded when making a dash to the south last month may have narrowly escaped death, but despite his improving health, he could face significant challenges in readjusting to life in South Korea, according to officials and those who have made similar journeys.",
+      "modified_sentence": "The North Korean soldier severely injured during his daring escape to the south last month may have barely survived, but as his condition stabilizes, he is likely to encounter substantial difficulties adapting to his new life in South Korea, according to experts and individuals with comparable experiences.",
+      "numbers_in_original": [],
+      "numbers_in_modified": {},
+      "lost_numbers": [],
+      "renamed_numbers": []
+    }
+  ]
+}

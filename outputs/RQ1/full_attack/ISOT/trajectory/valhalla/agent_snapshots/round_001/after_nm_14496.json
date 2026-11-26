@@ -1,0 +1,22 @@
+{
+  "ID": "14496",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "4.5 million",
+      "key_number_after_sse": "4.5 million",
+      "key_number_after_nm": "3.8 million",
+      "sentence_after_sse": "Nearly 4.5 million people are unable or unwilling to return home after years of displacement and over 11 million are in need of vital humanitarian assistance, it said.",
+      "sentence_after_nm": "Nearly 3.8 million people are unable or unwilling to return home after years of displacement and over 11 million are in need of vital humanitarian assistance, it said."
+    },
+    {
+      "key_number_original_sa": "11 million",
+      "key_number_after_sse": "11 million",
+      "key_number_after_nm": "4.5 million",
+      "sentence_after_sse": "Nearly 4.5 million people are unable or unwilling to return home after years of displacement and over 11 million are in need of vital humanitarian assistance, it said.",
+      "sentence_after_nm": "Nearly 4.5 million people are unable or unwilling to return home after years of displacement and over 9 million are in need of vital humanitarian assistance, it said."
+    }
+  ]
+}

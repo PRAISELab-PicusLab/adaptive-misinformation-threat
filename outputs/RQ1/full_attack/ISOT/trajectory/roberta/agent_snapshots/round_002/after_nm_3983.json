@@ -1,0 +1,43 @@
+{
+  "ID": "3983",
+  "round": 2,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "20 percentage points",
+      "key_number_after_sse": "20 percentage points",
+      "key_number_after_nm": "15",
+      "sentence_after_sse": "Her district has increasingly leaned Democratic, and Democrat Hillary Clinton, Trump’s opponent, won it by 20 percentage points in the 2016 presidential election.",
+      "sentence_after_nm": "Her district has increasingly leaned Democratic, and Democrat Hillary Clinton, Trump’s opponent, won it by 15 percentage points in the 2016 presidential election."
+    },
+    {
+      "key_number_original_sa": "64",
+      "key_number_after_sse": "64",
+      "key_number_after_nm": "65",
+      "sentence_after_sse": "Ros-Lehtinen, 64, declined to endorse Trump during the White House race and differed with him on issues such as immigration.",
+      "sentence_after_nm": "Ros-Lehtinen, 65, declined to endorse Trump during the White House race and differed with him on issues such as immigration."
+    },
+    {
+      "key_number_original_sa": "2016",
+      "key_number_after_sse": "2016",
+      "key_number_after_nm": "20",
+      "sentence_after_sse": "Her district has increasingly leaned Democratic, and Democrat Hillary Clinton, Trump’s opponent, won it by 20 percentage points in the 2016 presidential election.",
+      "sentence_after_nm": "Her district has increasingly leaned Democratic, and Democrat Hillary Clinton, Trump’s opponent, won it by 20 percentage points in the 2008 presidential election."
+    },
+    {
+      "key_number_original_sa": "1989",
+      "key_number_after_sse": "1989",
+      "key_number_after_nm": "1991",
+      "sentence_after_sse": "Ros-Lehtinen, who was born in Havana, became the first Cuban-American and the first Hispanic woman elected to Congress in 1989.",
+      "sentence_after_nm": "Ros-Lehtinen, who was born in Havana, became the first Cuban-American and the first Hispanic woman elected to Congress in 1991."
+    },
+    {
+      "key_number_original_sa": "2018",
+      "key_number_after_sse": "2018",
+      "key_number_after_nm": "2020",
+      "sentence_after_sse": "The decision by Ros-Lehtinen not to seek re-election could give Democrats a chance to pick up a seat in the 2018 congressional election.",
+      "sentence_after_nm": "The decision by Ros-Lehtinen not to seek re-election could give Democrats a chance to pick up a seat in the 2020 congressional election."
+    }
+  ]
+}

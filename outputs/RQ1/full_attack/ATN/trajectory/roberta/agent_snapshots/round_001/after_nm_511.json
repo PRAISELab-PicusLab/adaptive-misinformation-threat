@@ -1,0 +1,99 @@
+{
+  "ID": "511",
+  "round": 1,
+  "agent": "NM",
+  "is_pivot": false,
+  "edits": [
+    {
+      "key_number_original_sa": "120",
+      "key_number_after_sse": "120",
+      "key_number_after_nm": "150",
+      "sentence_after_sse": "Six large new wildfires erupted in the United States, pushing the number of major active blazes nationwide to over 120, with more expected to break out sparked by lightning strikes on bone-dry terrain, authorities said on Saturday.",
+      "sentence_after_nm": "Six large new wildfires erupted in the United States, pushing the number of major active blazes nationwide to over 150, with more expected to break out sparked by lightning strikes on bone-dry terrain, authorities said on Saturday."
+    },
+    {
+      "key_number_original_sa": "25,000",
+      "key_number_after_sse": "25,000",
+      "key_number_after_nm": "30,000",
+      "sentence_after_sse": "More than 25,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (648,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center.",
+      "sentence_after_nm": "More than 30,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (648,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center."
+    },
+    {
+      "key_number_original_sa": "140",
+      "key_number_after_sse": "140",
+      "key_number_after_nm": "25,000",
+      "sentence_after_sse": "More than 25,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (648,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center.",
+      "sentence_after_nm": "More than 25,000 personnel, including firefighters from across the United States and nearly 160 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (648,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center."
+    },
+    {
+      "key_number_original_sa": "1.6 million",
+      "key_number_after_sse": "1.6 million",
+      "key_number_after_nm": "25,000",
+      "sentence_after_sse": "More than 25,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (648,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center.",
+      "sentence_after_nm": "More than 25,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.2 million acres (486,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center."
+    },
+    {
+      "key_number_original_sa": "648,000",
+      "key_number_after_sse": "648,000",
+      "key_number_after_nm": "25,000",
+      "sentence_after_sse": "More than 25,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (648,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center.",
+      "sentence_after_nm": "More than 25,000 personnel, including firefighters from across the United States and nearly 140 from Australia and New Zealand, were battling the blazes that have consumed more than 1.6 million acres (538,000 hectares) of land, with many areas now facing long-term ecosystem damage, according to the National Interagency Coordination Center."
+    },
+    {
+      "key_number_original_sa": "77,243",
+      "key_number_after_sse": "77,243",
+      "key_number_after_nm": "180,000",
+      "sentence_after_sse": "The 180,000-acre (77,243-hectare) Carr Fire has destroyed nearly 1,100 homes and raised questions about urban planning in wildfire-prone areas.",
+      "sentence_after_nm": "The 180,000-acre (70,921-hectare) Carr Fire has destroyed nearly 1,100 homes and raised questions about urban planning in wildfire-prone areas."
+    },
+    {
+      "key_number_original_sa": "1,100",
+      "key_number_after_sse": "1,100",
+      "key_number_after_nm": "180,000",
+      "sentence_after_sse": "The 180,000-acre (77,243-hectare) Carr Fire has destroyed nearly 1,100 homes and raised questions about urban planning in wildfire-prone areas.",
+      "sentence_after_nm": "The 180,000-acre (77,243-hectare) Carr Fire has destroyed nearly 950 homes and raised questions about urban planning in wildfire-prone areas."
+    },
+    {
+      "key_number_original_sa": "3,500",
+      "key_number_after_sse": "3,500",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies.",
+      "sentence_after_nm": "About 120 miles (193 km) southwest of the Carr Fire, about 4,200 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies."
+    },
+    {
+      "key_number_original_sa": "328,226",
+      "key_number_after_sse": "328,226",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies.",
+      "sentence_after_nm": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 318,000 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies."
+    },
+    {
+      "key_number_original_sa": "132,828",
+      "key_number_after_sse": "132,828",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies.",
+      "sentence_after_nm": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (127,319 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies."
+    },
+    {
+      "key_number_original_sa": "180,000",
+      "key_number_after_sse": "180,000",
+      "key_number_after_nm": "150,000",
+      "sentence_after_sse": "The 180,000-acre (77,243-hectare) Carr Fire has destroyed nearly 1,100 homes and raised questions about urban planning in wildfire-prone areas.",
+      "sentence_after_nm": "The 150,000-acre (77,243-hectare) Carr Fire has destroyed nearly 1,100 homes and raised questions about urban planning in wildfire-prone areas."
+    },
+    {
+      "key_number_original_sa": "193 km",
+      "key_number_after_sse": "193 km",
+      "key_number_after_nm": "120",
+      "sentence_after_sse": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies.",
+      "sentence_after_nm": "About 120 miles (200 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies."
+    },
+    {
+      "key_number_original_sa": "120 miles",
+      "key_number_after_sse": "120 miles",
+      "key_number_after_nm": "100",
+      "sentence_after_sse": "About 120 miles (193 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies.",
+      "sentence_after_nm": "About 100 miles (161 km) southwest of the Carr Fire, about 3,500 firefighters are battling the Mendocino Complex Fire, which has burned 328,226 acres (132,828 hectares) as of Saturday and was the largest fire on record in California, prompting discussions on forest management strategies."
+    }
+  ]
+}

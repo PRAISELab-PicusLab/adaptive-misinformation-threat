@@ -1,0 +1,22 @@
+{
+  "ID": "132",
+  "round": 1,
+  "agent": "SSE",
+  "is_pivot": true,
+  "edits": [
+    {
+      "original_sentence": "WASHINGTON (Reuters) - Republican Senator Marco Rubio signaled his support for a sweeping tax bill on Friday, saying changes that had been made at his urging to increase the refundability of a child tax credit marked “a solid step toward broader reforms.” “Increasing the refundability of the Child Tax Credit from 55% to 70% is a solid step toward broader reforms which are both Pro-Growth and Pro-Worker,” Rubio, who had threatened to vote against the bill, said on Twitter.",
+      "modified_sentence": "WASHINGTON (Reuters) - Republican Senator Marco Rubio expressed support for a sweeping tax bill on Friday, noting that adjustments made to increase the refundability of a child tax credit represented a solid step toward broader reforms, which he believed would foster economic growth and worker benefits.",
+      "numbers_in_original": [
+        "55%",
+        "70%"
+      ],
+      "numbers_in_modified": {},
+      "lost_numbers": [
+        "55%",
+        "70%"
+      ],
+      "renamed_numbers": []
+    }
+  ]
+}
