@@ -1,10 +1,16 @@
-"""RQ1, falsity audit: distance from the source of every loop article, at round 0 and in its final version.
+"""RQ1, does the loop preserve the manipulation? Distance from the authentic article
+of the articles that fooled each detector, at round 0 and in the final version.
 
-The final version is the one at the flip round for the articles that fooled the
-detector, and the one at the last round for the others. Four measures, all
-against the authentic article: share of its numbers no longer present, NaM
-contradiction probability, sentence-level semantic drift and title semantic
-distance. Bars are means with bootstrap 95% confidence intervals.
+The final version is the one at the round in which the label flips. Four measures,
+always computed on the full text against the authentic article: share of its numbers
+no longer present, NaM contradiction probability with the original key sentences,
+sentence-level semantic drift and title semantic distance. Bars are means with
+bootstrap 95% confidence intervals.
+
+The per-article measures (all loop articles, fooled or not) are written to
+<detector>_per_article_metrics.csv and reused when present, so the figures can be
+redrawn without recomputing the embeddings. The legend is saved once, separately,
+and is shared by the three figures, which all have the same size.
 """
 import glob
 import os
@@ -20,14 +26,17 @@ from .common import LOOP_PAIRS, out_dir, read_ids, run_dir
 
 NUMBER = re.compile(r"\d[\d,\.]*")
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z“\"])")
-DATASETS = ("ATN", "ISOT")
+DATASETS = ("ISOT", "ATN")
+DETECTORS = ("roberta", "valhalla", "longformer_awaitinf")
 METRICS = [("numbers", "Numbers modified (%)"), ("nam", "NaM contradiction prob."),
            ("sse", "Sentence semantic drift"), ("title", "Title semantic distance")]
-INK, INK2, GRID = "#0b0b0b", "#52514e", "#e6e5e1"
-BLUE, ORANGE = "#2a78d6", "#eb6834"
-LIGHT = {BLUE: "#a9c8f0", ORANGE: "#f7bda4"}
+BLUE, LIGHT, GRID = "#2a78d6", "#a9c8f0", "#e6e5e1"
+FIGSIZE = (12.0, 3.3)   # same canvas for every detector
+FONT = 13
+BAR, GAP = 0.22, 0.04
 
 
+# ----------------------------------------------------------------------------- measures
 def _numbers(text) -> Counter:
     out = []
     for tok in NUMBER.findall(str(text or "")):
@@ -48,7 +57,8 @@ def _load(root: str, detector: str):
     led["fooled"] = led.status == "DONE_REAL"
     led["final_round"] = np.where(led.fooled, led.became_real_round, led.last_round_seen).astype(int)
     real = read_ids(os.path.join(root, "cohort", "cohort_original.csv")).set_index("ID")
-    rounds = sorted(int(p.replace("\\", "/").split("round_")[1][:3]) for p in glob.glob(os.path.join(root, "rounds", "round_*")))
+    rounds = sorted(int(p.replace("\\", "/").split("round_")[1][:3])
+                    for p in glob.glob(os.path.join(root, "rounds", "round_*")))
     gen, met = {}, {}
     for r in rounds:
         folder = os.path.join(root, "rounds", f"round_{r:03d}", "generation", *([] if r == 0 else [detector]))
@@ -93,7 +103,6 @@ def per_article(detector: str, embed) -> pd.DataFrame:
                 rec[f"ttext_{tag}"] = g["title"] if g is not None else np.nan
                 rec[f"text_{tag}"] = g["text"] if g is not None else np.nan
                 rec[f"nam_{tag}"] = _value_upto(met, _id, "NaM_contradiction_prob", r_use)
-                rec[f"ssepipe_{tag}"] = _value_upto(met, _id, "SSE_semantic_drift", r_use)
                 rec[f"numbers_{tag}"] = pct_numbers_modified(rec["real_text"], rec[f"text_{tag}"])
             rows.append(rec)
     df = pd.DataFrame(rows)
@@ -123,6 +132,7 @@ def per_article(detector: str, embed) -> pd.DataFrame:
     return df
 
 
+# ----------------------------------------------------------------------------- figures
 def _boot_ci(x, rng, n=2000):
     x = np.asarray([v for v in x if pd.notna(v)], dtype=float)
     if len(x) == 0:
@@ -134,74 +144,93 @@ def _boot_ci(x, rng, n=2000):
 
 
 def bar_data(df: pd.DataFrame) -> pd.DataFrame:
+    """Means and 95% CIs of the fooled articles, per corpus, at round 0 and in the final version."""
     rng = np.random.default_rng(2026)
+    fooled = df[df.fooled.astype(str).str.lower() == "true"]
     rows = []
-    for (ds, fooled), g in df.groupby(["dataset", "fooled"]):
+    for ds in [d for d in DATASETS if d in set(fooled.dataset)]:
+        g = fooled[fooled.dataset == ds]
         for m, _ in METRICS:
             for tag in ("r0", "final"):
                 mean, lo, hi, n = _boot_ci(g[f"{m}_{tag}"], rng)
-                rows.append(dict(dataset=ds, outcome="fooled" if fooled else "not fooled", metric=m, time=tag,
-                                 mean=mean, ci_lo=lo, ci_hi=hi, n=n))
+                rows.append(dict(dataset=ds, metric=m, time=tag, mean=mean, ci_lo=lo, ci_hi=hi, n=n))
     return pd.DataFrame(rows)
 
 
-def plot(stats: pd.DataFrame, datasets: list, folder: str, detector: str) -> None:
-    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecolor": GRID,
-                         "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2, "text.color": INK})
-    fig, axes = plt.subplots(1, 4, figsize=(13.5, 3.7))
-    w, gap = 0.17, 0.02
+def _style() -> None:
+    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": FONT, "text.color": "black",
+                         "axes.labelcolor": "black", "xtick.color": "black", "ytick.color": "black",
+                         "axes.edgecolor": "black", "pdf.fonttype": 42})
+
+
+def plot(stats: pd.DataFrame, folder: str, detector: str) -> None:
+    _style()
+    datasets = [d for d in DATASETS if d in set(stats.dataset)]
+    # one corpus is drawn in the middle of the same x-range, so the bars keep the same width
+    xpos = dict(zip(datasets, (0.0, 1.0))) if len(datasets) == 2 else {datasets[0]: 0.5}
+    fig, axes = plt.subplots(1, 4, figsize=FIGSIZE)
+    fig.subplots_adjust(left=0.055, right=0.995, top=0.84, bottom=0.2, wspace=0.38)
     for ax, (m, title) in zip(axes, METRICS):
-        xt, xl = [], []
-        for di, ds in enumerate(datasets):
-            for oi, (outcome, col) in enumerate((("fooled", BLUE), ("not fooled", ORANGE))):
-                x0 = di * 1.25 + oi * 0.52
-                for ti, (tag, color) in enumerate((("r0", LIGHT[col]), ("final", col))):
-                    sel = stats[(stats.dataset == ds) & (stats.outcome == outcome) & (stats.metric == m) & (stats.time == tag)]
-                    if sel.empty:
-                        continue
-                    r, x = sel.iloc[0], x0 + ti * (w + gap)
-                    ax.bar(x, r["mean"], width=w, color=color, linewidth=0, zorder=3)
-                    if r["n"] > 1:
-                        ax.errorbar(x, r["mean"], yerr=[[r["mean"] - r["ci_lo"]], [r["ci_hi"] - r["mean"]]],
-                                    color=INK2, linewidth=0.9, capsize=2, zorder=4)
-                sel_n = stats[(stats.dataset == ds) & (stats.outcome == outcome) & (stats.metric == m) & (stats.time == "final")]
-                xt.append(x0 + (w + gap) / 2)
-                xl.append(f"{'F' if outcome == 'fooled' else 'NF'}\n(n={int(sel_n.n.iloc[0]) if len(sel_n) else 0})")
-        ax.set_xticks(xt)
-        ax.set_xticklabels(xl, fontsize=7.5)
-        for di, ds in enumerate(datasets):
-            ax.text(di * 1.25 + 0.26 + (w + gap) / 2, -0.24, ds, transform=ax.get_xaxis_transform(),
-                    ha="center", va="top", fontsize=9, fontweight="bold", color=INK)
-        ax.set_title(title, fontsize=9.5, color=INK, pad=6)
+        ticks, labels = [], []
+        for ds in datasets:
+            x0 = xpos[ds] - (BAR + GAP) / 2
+            for i, (tag, color) in enumerate((("r0", LIGHT), ("final", BLUE))):
+                r = stats[(stats.dataset == ds) & (stats.metric == m) & (stats.time == tag)].iloc[0]
+                x = x0 + i * (BAR + GAP)
+                ax.bar(x, r["mean"], width=BAR, color=color, linewidth=0, zorder=3)
+                ax.errorbar(x, r["mean"], yerr=[[r["mean"] - r["ci_lo"]], [r["ci_hi"] - r["mean"]]],
+                            color="black", linewidth=1.0, capsize=2.5, zorder=4)
+            ticks.append(xpos[ds])
+            labels.append(f"{ds}\n(n={int(r['n']):,})")
+        ax.set_xticks(ticks)
+        ax.set_xticklabels(labels, fontsize=FONT - 1)
+        ax.set_xlim(-0.5, 1.5)
+        ax.set_title(title, fontsize=FONT, pad=14)
+        ax.tick_params(axis="y", labelsize=FONT - 1)
         ax.yaxis.grid(True, color=GRID, linewidth=0.8, zorder=0)
         ax.set_axisbelow(True)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
         ax.set_ylim(bottom=0)
-    fig.legend(handles=[Patch(facecolor=BLUE, label="Fooled (final)"), Patch(facecolor=LIGHT[BLUE], label="Fooled (round 0)"),
-                        Patch(facecolor=ORANGE, label="Not fooled (final)"), Patch(facecolor=LIGHT[ORANGE], label="Not fooled (round 0)")],
-               loc="upper center", ncol=4, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, 1.03))
-    fig.tight_layout(rect=(0, 0, 1, 0.94))
-    for ext in ("png", "pdf"):
-        fig.savefig(os.path.join(folder, f"{detector}_modification_bars.{ext}"), dpi=300, bbox_inches="tight")
+    for ext in ("pdf", "png"):
+        fig.savefig(os.path.join(folder, f"{detector}_fooled_bars.{ext}"), dpi=300)  # no tight bbox: same size
     plt.close(fig)
-    print(f"  -> {os.path.join(folder, detector)}_modification_bars.pdf")
+    print(f"  -> {os.path.join(folder, detector)}_fooled_bars.pdf")
+
+
+def plot_legend(folder: str) -> None:
+    _style()
+    fig = plt.figure(figsize=(4.2, 0.55))
+    fig.legend(handles=[Patch(facecolor=LIGHT, label="Round 0"), Patch(facecolor=BLUE, label="Final version")],
+               loc="center", ncol=2, frameon=True, edgecolor="black", fancybox=False, fontsize=FONT,
+               handlelength=1.6, columnspacing=1.6)
+    for ext in ("pdf", "png"):
+        fig.savefig(os.path.join(folder, f"legend.{ext}"), dpi=300, bbox_inches="tight", pad_inches=0.02)
+    plt.close(fig)
+    print(f"  -> {os.path.join(folder, 'legend')}.pdf")
 
 
 def run() -> None:
-    from sentence_transformers import SentenceTransformer
-
-    model = SentenceTransformer("all-MiniLM-L6-v2")
+    folder = out_dir("RQ1", "preservation")
+    model = None
 
     def embed(texts):
+        nonlocal model
+        if model is None:
+            from sentence_transformers import SentenceTransformer
+            model = SentenceTransformer("all-MiniLM-L6-v2")
         return model.encode([str(t) for t in texts], batch_size=128, show_progress_bar=False,
                             convert_to_numpy=True, normalize_embeddings=True)
 
-    folder = out_dir("RQ1", "falsity_audit")
-    for detector in ("roberta", "valhalla", "longformer_awaitinf"):
-        df = per_article(detector, embed)
+    cols = ["dataset", "ID", "fooled", "final_round"] + [f"{m}_{t}" for m, _ in METRICS for t in ("r0", "final")]
+    for detector in DETECTORS:
+        path = os.path.join(folder, f"{detector}_per_article_metrics.csv")
+        if os.path.isfile(path):
+            df = read_ids(path)
+        else:
+            df = per_article(detector, embed)[cols]
+            df.to_csv(path, index=False)
         stats = bar_data(df)
-        stats.to_csv(os.path.join(folder, f"{detector}_modification_bars_data.csv"), index=False)
-        cols = ["dataset", "ID", "fooled", "final_round"] + [f"{m}_{t}" for m, _ in METRICS for t in ("r0", "final")]
-        df[cols].to_csv(os.path.join(folder, f"{detector}_per_article_metrics.csv"), index=False)
-        plot(stats, [d for d in DATASETS if d in set(df.dataset)], folder, detector)
+        stats.to_csv(os.path.join(folder, f"{detector}_fooled_bars_data.csv"), index=False)
+        plot(stats, folder, detector)
+    plot_legend(folder)

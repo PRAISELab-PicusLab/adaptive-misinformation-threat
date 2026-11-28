@@ -9,21 +9,24 @@ A group of five LLM agents (Semantic Analyzer, Salient Sentence Editor, Number M
 ```
 pipeline/        attack: multi-agent generation, metrics, surrogate, SHAP orchestrator, closed loop
 detector/        the nine target detectors
-prompts/         system prompts of the agents and of the LLM detector
+prompts/         system prompts of the agents and of the LLM detector (the editing objectives given to
+                 the re-invoked agent in the closed loop, per metric and direction, are in pipeline/objectives.py)
 defense/         RQ3 fine-tuning: corpus construction, training, evaluation
 analysis/        scripts that rebuild every table and figure of the paper from outputs/
 data/            authentic articles of ISOT and All The News (ATN)
 outputs/
-├── RQ1/                          Attack effectiveness and its cost
-│   ├── full_attack/{ISOT,ATN}/   complete runs of the attack (inputs of RQ1, RQ2 and RQ3)
+├── RQ1/                          Attack effectiveness
+│   ├── full_attack/{ISOT,ATN}/   complete runs of the attack ("Ours" in the paper; inputs of RQ1, RQ2 and RQ3)
 │   ├── fooling_success/          fooling rates (Table "Fooling rates")
 │   ├── semantic_distance/        distance across rounds (Figure) and Spearman test
-│   ├── falsity_audit/            distance from the source at round 0 and in the final version (Figures)
+│   ├── preservation/             does the loop preserve the manipulation? distance of the fooled articles
+│   │                             from the authentic article, round 0 vs final version (Figures)
 │   └── other_properties/         length and lexical diversity of the successful articles
 ├── RQ2/                          Ablation study
 │   ├── feature_direction/{ISOT,ATN}/   runs with the inverted direction
 │   ├── feature_selection/{ISOT,ATN}/   runs with the least relevant metric
-│   └── ablation_results/         fooling rates and exact McNemar tests (Table "Ablations" and chart)
+│   └── ablation_results/         fooling rates of Ours, Feature Direction and Feature Selection,
+│                                 with exact McNemar tests (Table "Ablations" and chart)
 ├── RQ3/                          From attack to defence
 │   ├── dominant_metric/          metric selected in the rounds that fooled each detector (table and chart)
 │   └── fine_tuning/              corpus, training logs, predictions and results (Table "Fine-tuning" and chart)
@@ -70,7 +73,7 @@ All commands are run from the repository root. Every stage resumes from the arti
 
 ## Reproducing the experiments
 
-### RQ1: full attack
+### RQ1: complete attack (Ours)
 
 ```bash
 DETECTORS=bert,bert_tiny,roberta,roberta_welfake_akan,longformer,longformer_awaitinf,valhalla,bart,llama
@@ -90,7 +93,7 @@ A detector enters the loop only if at least 40 round-0 articles are classified F
 
 ### RQ2: ablations
 
-Both variants start from the round-0 articles of the full attack, so they are evaluated on the same articles.
+Both variants start from the round-0 articles of the complete attack, so they are evaluated on the same articles.
 
 ```bash
 for DS in ISOT ATN; do
@@ -118,7 +121,7 @@ for PAIR in "roberta ISOT" "roberta ATN" "valhalla ISOT" "valhalla ATN" "longfor
 done
 ```
 
-`defense.corpus` builds, from the full-attack runs, a corpus per detector with the authentic articles (REAL), their round-0 versions and the loop revisions (FAKE), split 64/16/20 by article. `defense.finetune` trains the public checkpoint on the revisions of the articles that fooled the detector through its dominant metric and keeps the best epoch on the validation split. `defense.evaluate` scores the public and the fine-tuned checkpoints on the test split.
+`defense.corpus` builds, from the full-attack runs, a corpus per detector with the authentic articles (REAL), their round-0 versions and the loop revisions (FAKE), split 64/16/20 by authentic article, so that all the versions of an article fall in the same split. `defense.finetune` trains the public checkpoint on the authentic articles, their round-0 versions and the loop revisions of the articles whose flip to REAL followed a round on the detector's dominant metric, and keeps the best epoch on the validation split. `defense.evaluate` scores the public and the fine-tuned checkpoints on the test split, i.e., on held-out authentic articles and all their manipulated versions.
 
 The fine-tuned checkpoints are written to `checkpoints/` and are not included in the repository because of their size (0.5–0.9 GB each); the predictions they produced are in `outputs/RQ3/fine_tuning/evaluation/`.
 
@@ -135,14 +138,14 @@ python -m defense.evaluate --summary
 | Fooling rates (Baseline / Ours) | `outputs/RQ1/fooling_success/fooling_rates.csv` |
 | Median cosine distance across rounds | `outputs/RQ1/semantic_distance/distance_trajectory.pdf`, `distance_trajectory.csv` |
 | Spearman correlation between round and distance | `outputs/RQ1/semantic_distance/spearman_round_vs_distance.csv` |
-| Distance from the source, round 0 vs final version | `outputs/RQ1/falsity_audit/{roberta,valhalla,longformer_awaitinf}_modification_bars.pdf` |
+| Distance from the authentic article of the fooled articles, round 0 vs final version (RQ1: RoBERTa; Appendix: DistilBart, longformer) | `outputs/RQ1/preservation/{roberta,valhalla,longformer_awaitinf}_fooled_bars.pdf`, shared legend `legend.pdf` |
 | Length and lexical diversity | `outputs/RQ1/other_properties/length_and_lexical_diversity.csv` |
-| Ablations with McNemar tests | `outputs/RQ2/ablation_results/ablation_mcnemar.csv`, `ablation_fooling_rates.pdf` |
+| Ablations (Ours, Feature Direction, Feature Selection) with McNemar tests | `outputs/RQ2/ablation_results/ablation_mcnemar.csv`, `ablation_fooling_rates.pdf` |
 | Dominant metric per detector | `outputs/RQ3/dominant_metric/dominant_metric.csv`, `dominant_metric.pdf` |
 | Base vs on-target fine-tuning | `outputs/RQ3/fine_tuning/evaluation/finetuning_results.csv`, `finetuning_results.pdf` |
 | Surrogate performance | `outputs/appendix/surrogate/surrogate_fidelity.csv` |
 
-The manual annotation of the falsity audit is not part of the repository; `outputs/RQ1/falsity_audit/` contains the automatic measures plotted in the paper.
+The manual check of whether the final articles are still false is not part of the repository; `outputs/RQ1/preservation/` contains the automatic measures plotted in the paper. `<detector>_per_article_metrics.csv` holds the measures of every loop article and is reused when present, so the figures can be redrawn without recomputing the embeddings.
 
 ## Content of a run
 

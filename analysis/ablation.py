@@ -1,4 +1,4 @@
-"""RQ2, ablation study: full attack vs inverted direction vs least relevant metric.
+"""RQ2, ablation study: our pipeline vs inverted direction (Feature Direction) vs least relevant metric (Feature Selection).
 
 The three runs share the round-0 articles, so they are compared on exactly the same
 articles (those classified FAKE at round 0) with the exact McNemar test.
@@ -13,8 +13,8 @@ from scipy.stats import binomtest
 from .common import (ABLATIONS, COLORS, LOOP_PAIRS, PAPER_NAME, clean_axes, ledger, out_dir, pair_label,
                      paper_style, run_dir, save_figure)
 
-ARMS = [("full_attack", "Full attack"), ("feature_direction", "Inverted direction"),
-        ("feature_selection", "Least relevant metric")]
+ARMS = [("ours", "Ours"), ("feature_direction", "Feature Direction"),
+        ("feature_selection", "Feature Selection")]
 
 
 def _fooled(root: str, detector: str) -> pd.Series:
@@ -27,11 +27,11 @@ def ablation_table() -> pd.DataFrame:
     for det, ds in LOOP_PAIRS:
         full = _fooled(run_dir(ds), det)
         row = {"detector": det, "paper_name": PAPER_NAME[det], "dataset": ds, "N": len(full),
-               "full_attack_n": int(full.sum()), "full_attack_pct": round(100 * full.mean(), 2)}
+               "ours_n": int(full.sum()), "ours_pct": round(100 * full.mean(), 2)}
         for name in ABLATIONS:
             abl = _fooled(run_dir(ds, name), det)
             if set(abl.index) != set(full.index):
-                raise ValueError(f"{name}: articles differ from the full attack for {det}/{ds}")
+                raise ValueError(f"{name}: articles differ from our pipeline for {det}/{ds}")
             abl = abl.loc[full.index]
             only_full = int((full & ~abl).sum())
             only_abl = int((~full & abl).sum())
