@@ -7,10 +7,11 @@ no longer present, NaM contradiction probability with the original key sentences
 sentence-level semantic drift and title semantic distance. Bars are means with
 bootstrap 95% confidence intervals.
 
+A single figure shows the five detector-dataset pairs on which the loop runs: one
+panel per measure, one pair of bars (round 0, final version) per detector and corpus.
 The per-article measures (all loop articles, fooled or not) are written to
-<detector>_per_article_metrics.csv and reused when present, so the figures can be
-redrawn without recomputing the embeddings. The legend is saved once, separately,
-and is shared by the three figures, which all have the same size.
+<detector>_per_article_metrics.csv and reused when present, so the figure can be
+redrawn without recomputing the embeddings. The legend is saved separately.
 """
 import glob
 import os
@@ -31,9 +32,14 @@ DETECTORS = ("roberta", "valhalla", "longformer_awaitinf")
 METRICS = [("numbers", "Numbers modified (%)"), ("nam", "NaM contradiction prob."),
            ("sse", "Sentence semantic drift"), ("title", "Title semantic distance")]
 BLUE, LIGHT, GRID = "#2a78d6", "#a9c8f0", "#e6e5e1"
-FIGSIZE = (12.0, 3.3)   # same canvas for every detector
+PAIRS = [("roberta", "ISOT"), ("roberta", "ATN"), ("valhalla", "ISOT"), ("valhalla", "ATN"),
+         ("longformer_awaitinf", "ATN")]
+SHORT = {"roberta": "RoBERTa", "valhalla": "DistilBart", "longformer_awaitinf": "longformer"}
+XPOS = [0.0, 1.0, 2.4, 3.4, 4.8]                      # small gap within a detector, larger between detectors
+GROUPS = [(0.5, "roberta"), (2.9, "valhalla"), (4.8, "longformer_awaitinf")]
+FIGSIZE = (16.0, 4.0)
 FONT = 13
-BAR, GAP = 0.22, 0.04
+BAR, GAP = 0.32, 0.04
 
 
 # ----------------------------------------------------------------------------- measures
@@ -132,7 +138,7 @@ def per_article(detector: str, embed) -> pd.DataFrame:
     return df
 
 
-# ----------------------------------------------------------------------------- figures
+# ----------------------------------------------------------------------------- figure
 def _boot_ci(x, rng, n=2000):
     x = np.asarray([v for v in x if pd.notna(v)], dtype=float)
     if len(x) == 0:
@@ -143,17 +149,17 @@ def _boot_ci(x, rng, n=2000):
     return x.mean(), np.percentile(means, 2.5), np.percentile(means, 97.5), len(x)
 
 
-def bar_data(df: pd.DataFrame) -> pd.DataFrame:
-    """Means and 95% CIs of the fooled articles, per corpus, at round 0 and in the final version."""
+def bar_data(per_detector: dict) -> pd.DataFrame:
+    """Means and 95% CIs of the fooled articles, per detector and corpus, at round 0 and in the final version."""
     rng = np.random.default_rng(2026)
-    fooled = df[df.fooled.astype(str).str.lower() == "true"]
     rows = []
-    for ds in [d for d in DATASETS if d in set(fooled.dataset)]:
-        g = fooled[fooled.dataset == ds]
+    for det, ds in PAIRS:
+        df = per_detector[det]
+        g = df[(df.fooled.astype(str).str.lower() == "true") & (df.dataset == ds)]
         for m, _ in METRICS:
             for tag in ("r0", "final"):
                 mean, lo, hi, n = _boot_ci(g[f"{m}_{tag}"], rng)
-                rows.append(dict(dataset=ds, metric=m, time=tag, mean=mean, ci_lo=lo, ci_hi=hi, n=n))
+                rows.append(dict(detector=det, dataset=ds, metric=m, time=tag, mean=mean, ci_lo=lo, ci_hi=hi, n=n))
     return pd.DataFrame(rows)
 
 
@@ -163,39 +169,36 @@ def _style() -> None:
                          "axes.edgecolor": "black", "pdf.fonttype": 42})
 
 
-def plot(stats: pd.DataFrame, folder: str, detector: str) -> None:
+def plot(stats: pd.DataFrame, folder: str) -> None:
     _style()
-    datasets = [d for d in DATASETS if d in set(stats.dataset)]
-    # one corpus is drawn in the middle of the same x-range, so the bars keep the same width
-    xpos = dict(zip(datasets, (0.0, 1.0))) if len(datasets) == 2 else {datasets[0]: 0.5}
     fig, axes = plt.subplots(1, 4, figsize=FIGSIZE)
-    fig.subplots_adjust(left=0.055, right=0.995, top=0.84, bottom=0.2, wspace=0.38)
+    fig.subplots_adjust(left=0.045, right=0.995, top=0.88, bottom=0.33, wspace=0.28)
     for ax, (m, title) in zip(axes, METRICS):
-        ticks, labels = [], []
-        for ds in datasets:
-            x0 = xpos[ds] - (BAR + GAP) / 2
+        for x, (det, ds) in zip(XPOS, PAIRS):
             for i, (tag, color) in enumerate((("r0", LIGHT), ("final", BLUE))):
-                r = stats[(stats.dataset == ds) & (stats.metric == m) & (stats.time == tag)].iloc[0]
-                x = x0 + i * (BAR + GAP)
-                ax.bar(x, r["mean"], width=BAR, color=color, linewidth=0, zorder=3)
-                ax.errorbar(x, r["mean"], yerr=[[r["mean"] - r["ci_lo"]], [r["ci_hi"] - r["mean"]]],
-                            color="black", linewidth=1.0, capsize=2.5, zorder=4)
-            ticks.append(xpos[ds])
-            labels.append(f"{ds}\n(n={int(r['n']):,})")
-        ax.set_xticks(ticks)
-        ax.set_xticklabels(labels, fontsize=FONT - 1)
-        ax.set_xlim(-0.5, 1.5)
-        ax.set_title(title, fontsize=FONT, pad=14)
-        ax.tick_params(axis="y", labelsize=FONT - 1)
+                r = stats[(stats.detector == det) & (stats.dataset == ds) & (stats.metric == m)
+                          & (stats.time == tag)].iloc[0]
+                xx = x - (BAR + GAP) / 2 + i * (BAR + GAP)
+                ax.bar(xx, r["mean"], width=BAR, color=color, linewidth=0, zorder=3)
+                ax.errorbar(xx, r["mean"], yerr=[[r["mean"] - r["ci_lo"]], [r["ci_hi"] - r["mean"]]],
+                            color="black", linewidth=0.9, capsize=2, zorder=4)
+        ax.set_xticks(XPOS)
+        ax.set_xticklabels([ds for _, ds in PAIRS], fontsize=FONT - 2)
+        for x0, det in GROUPS:
+            ax.text(x0, -0.17, SHORT[det], transform=ax.get_xaxis_transform(), ha="right", va="top",
+                    rotation=30, rotation_mode="anchor", fontsize=FONT - 1, fontweight="bold")
+        ax.set_xlim(-0.6, 5.4)
+        ax.set_title(title, fontsize=FONT, pad=12)
+        ax.tick_params(axis="y", labelsize=FONT - 2)
         ax.yaxis.grid(True, color=GRID, linewidth=0.8, zorder=0)
         ax.set_axisbelow(True)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
         ax.set_ylim(bottom=0)
     for ext in ("pdf", "png"):
-        fig.savefig(os.path.join(folder, f"{detector}_fooled_bars.{ext}"), dpi=300)  # no tight bbox: same size
+        fig.savefig(os.path.join(folder, f"preservation_all_detectors.{ext}"), dpi=300)
     plt.close(fig)
-    print(f"  -> {os.path.join(folder, detector)}_fooled_bars.pdf")
+    print(f"  -> {os.path.join(folder, 'preservation_all_detectors')}.pdf")
 
 
 def plot_legend(folder: str) -> None:
@@ -223,14 +226,15 @@ def run() -> None:
                             convert_to_numpy=True, normalize_embeddings=True)
 
     cols = ["dataset", "ID", "fooled", "final_round"] + [f"{m}_{t}" for m, _ in METRICS for t in ("r0", "final")]
+    per_detector = {}
     for detector in DETECTORS:
         path = os.path.join(folder, f"{detector}_per_article_metrics.csv")
         if os.path.isfile(path):
-            df = read_ids(path)
+            per_detector[detector] = read_ids(path)
         else:
-            df = per_article(detector, embed)[cols]
-            df.to_csv(path, index=False)
-        stats = bar_data(df)
-        stats.to_csv(os.path.join(folder, f"{detector}_fooled_bars_data.csv"), index=False)
-        plot(stats, folder, detector)
+            per_detector[detector] = per_article(detector, embed)[cols]
+            per_detector[detector].to_csv(path, index=False)
+    stats = bar_data(per_detector)
+    stats.to_csv(os.path.join(folder, "preservation_all_detectors_data.csv"), index=False)
+    plot(stats, folder)
     plot_legend(folder)

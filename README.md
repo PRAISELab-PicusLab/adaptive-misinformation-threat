@@ -20,7 +20,7 @@ outputs/
 │   ├── fooling_success/          fooling rates (Table "Fooling rates")
 │   ├── semantic_distance/        distance across rounds (Figure) and Spearman test
 │   ├── preservation/             does the loop preserve the manipulation? distance of the fooled articles
-│   │                             from the authentic article, round 0 vs final version (Figures)
+│   │                             from the authentic article, round 0 vs final version (Figure)
 │   └── other_properties/         length and lexical diversity of the successful articles
 ├── RQ2/                          Ablation study
 │   ├── feature_direction/{ISOT,ATN}/   runs with the inverted direction
@@ -138,14 +138,14 @@ python -m defense.evaluate --summary
 | Fooling rates (Baseline / Ours) | `outputs/RQ1/fooling_success/fooling_rates.csv` |
 | Median cosine distance across rounds | `outputs/RQ1/semantic_distance/distance_trajectory.pdf`, `distance_trajectory.csv` |
 | Spearman correlation between round and distance | `outputs/RQ1/semantic_distance/spearman_round_vs_distance.csv` |
-| Distance from the authentic article of the fooled articles, round 0 vs final version (RQ1: RoBERTa; Appendix: DistilBart, longformer) | `outputs/RQ1/preservation/{roberta,valhalla,longformer_awaitinf}_fooled_bars.pdf`, shared legend `legend.pdf` |
+| Distance from the authentic article of the fooled articles, round 0 vs final version, for the three detectors | `outputs/RQ1/preservation/preservation_all_detectors.pdf` (legend `legend.pdf`), `preservation_all_detectors_data.csv` |
 | Length and lexical diversity | `outputs/RQ1/other_properties/length_and_lexical_diversity.csv` |
 | Ablations (Ours, Feature Direction, Feature Selection) with McNemar tests | `outputs/RQ2/ablation_results/ablation_mcnemar.csv`, `ablation_fooling_rates.pdf` |
 | Dominant metric per detector | `outputs/RQ3/dominant_metric/dominant_metric.csv`, `dominant_metric.pdf` |
 | Base vs on-target fine-tuning | `outputs/RQ3/fine_tuning/evaluation/finetuning_results.csv`, `finetuning_results.pdf` |
 | Surrogate performance | `outputs/appendix/surrogate/surrogate_fidelity.csv` |
 
-The manual check of whether the final articles are still false is not part of the repository; `outputs/RQ1/preservation/` contains the automatic measures plotted in the paper. `<detector>_per_article_metrics.csv` holds the measures of every loop article and is reused when present, so the figures can be redrawn without recomputing the embeddings.
+The manual check of whether the final articles are still false is not part of the repository; `outputs/RQ1/preservation/` contains the automatic measures plotted in the paper. `<detector>_per_article_metrics.csv` holds the measures of every loop article and is reused when present, so the figure can be redrawn without recomputing the embeddings.
 
 ## Content of a run
 
